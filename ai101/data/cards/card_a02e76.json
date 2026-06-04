@@ -1,0 +1,99 @@
+{
+  "id": "card_a02e76",
+  "slug": "xprize-wildfire-detection",
+  "type": "news",
+  "title": "AI Can Spot a Wildfire in Minutes. Stopping It Is Another Story.",
+  "hook": "The winners of an $11 million XPRIZE detected wildfires within 10 minutes — but couldn't put them out. A clear lesson in what AI-powered sensing solves, and what it doesn't.",
+  "key_points": [
+    "XPRIZE ran an $11 million competition on fighting wildfires with new technology.",
+    "Winning teams spotted fires within 10 minutes, Ars Technica reports.",
+    "But they couldn't stop the fires — suppression proved much harder than detection.",
+    "Detecting is a sensing-and-pattern problem AI is good at; stopping fires is a physical, logistical one.",
+    "Early warning still matters: it buys time for crews and evacuations."
+  ],
+  "content_html": "\u003cp\u003eAn $11 million competition just put wildfire tech to the test, and the results split neatly in two. Ars Technica reports that XPRIZE Wildfire's winners spotted fires within 10 minutes — but couldn't stop them. As the report sums it up, detection is still easier than stopping fires.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat gap is a good illustration of where AI shines. Spotting a fire early is a sensing problem: watch camera or satellite feeds and flag the telltale pattern of smoke or heat, fast and around the clock. That's the kind of pattern-matching modern AI does well. Putting a fire out is a different problem entirely — physics, terrain, weather, and getting crews and equipment to the right place in time.\u003c/p\u003e\n\u003cp\u003eFast detection still has real value: minutes matter when it comes to dispatching firefighters and warning people to leave. But it's a reminder not to mistake an AI that \u003cem\u003enotices\u003c/em\u003e a problem for one that \u003cem\u003esolves\u003c/em\u003e it.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Jeremy Hsu"
+    ],
+    "url": "https://arstechnica.com/gadgets/2026/09/xprize-wildfire-winners-spotted-fires-within-10-min-but-couldnt-stop-them",
+    "published_at": "2026-09-23",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-everyday",
+    "ai-limits",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "vision"
+  ],
+  "importance": 2,
+  "difficulty": "intro",
+  "created_at": "2026-09-24",
+  "date": "2026-09-23",
+  "related": [
+    {
+      "id": "card_6e9316",
+      "slug": "firesat-wildfire-satellites",
+      "type": "news",
+      "title": "Satellites Now Use AI to Catch Wildfires the Size of a Tennis Court",
+      "hook": "Three new satellites just launched with one job: spot a wildfire early enough to matter — using AI that checks every image against a thousand before it, to tell smoke from a false alarm.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-17"
+    },
+    {
+      "id": "card_2475ca",
+      "slug": "flash-flood-ai-warnings",
+      "type": "news",
+      "title": "Flash Floods Arrive Before the Warning. Satellites and ML Might Fix That.",
+      "hook": "Flash floods can go from heavy rain to a flooded yard faster than any alert system reacts. A new satellite-plus-machine-learning approach is trying to buy people minutes.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-18"
+    },
+    {
+      "id": "card_102f69",
+      "slug": "what-ai-cant-do",
+      "type": "concept",
+      "title": "What AI Can't Do",
+      "hook": "Today's AI can write a sonnet and flunk a question a child gets right. Knowing its hard edges — no real understanding, no live truth, no common sense — is what makes you good at using it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a02e76#0",
+      "format": "quiz",
+      "prompt": "What did the XPRIZE Wildfire results show?",
+      "choices": [
+        {
+          "text": "Detecting fires quickly is now easier than stopping them",
+          "correct": true
+        },
+        {
+          "text": "AI can now put out wildfires on its own",
+          "correct": false
+        },
+        {
+          "text": "Wildfire detection still takes many hours",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWinners spotted fires within 10 minutes but couldn't stop them — suppression remains\nthe hard, physical part of the problem.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a02e76#1",
+      "format": "flip",
+      "prompt": "Why is spotting a fire a better fit for AI than stopping one?",
+      "back_html": "\u003cp\u003eSpotting means finding a pattern in sensor data — AI's strength. Stopping a fire\nmeans getting water, crews, and equipment to the right place fast.\u003c/p\u003e"
+    }
+  ]
+}

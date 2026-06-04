@@ -1,0 +1,130 @@
+{
+  "id": "card_27b72b",
+  "slug": "factoring-without-entanglement",
+  "type": "paper",
+  "title": "Factoring Six-Digit Numbers Without Entanglement",
+  "hook": "A superconducting circuit factored six-digit integers using no two-qubit gates and no entanglement at all. That is the interesting part — and also the reason it is not a threat to your encryption.",
+  "key_points": [
+    "Microwave drives shape a highly tunable effective two-level Hamiltonian whose eigenvalues can be read off spectroscopically.",
+    "The target integer N and each candidate factor pair (p,q) are encoded in the amplitude, frequency and phase of the drives.",
+    "Scanning candidate pairs and watching for a spectral response at zero energy reveals which pair divides N.",
+    "The demonstration reached integers up to six digits.",
+    "The protocol uses neither two-qubit gates nor entanglement — so it is an analog search, not Shor's algorithm, and offers no exponential speedup.",
+    "Precision of microwave control and the finite linewidth of the spectral response set the current ceiling."
+  ],
+  "content_html": "\u003cp\u003eInteger factorization is the problem public-key cryptography leans on, and Shor's algorithm is the reason quantum computers make cryptographers nervous. So a paper reporting six-digit factorization on a superconducting circuit deserves a careful read — especially the sentence saying it used neither two-qubit gates nor any entanglement.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eZhang, Tan and Yu engineer a highly tunable effective two-level Hamiltonian out of microwave drives applied to a superconducting circuit, and arrange things so its eigenvalues can be measured spectroscopically. The target integer N and each candidate factor pair (p, q) get encoded into the amplitudes, frequencies and phases of those drives. Sweep through candidate pairs while watching the spectral response near zero energy, and the pairs that actually divide N announce themselves. Up to six digits, it works.\u003c/p\u003e\n\u003cp\u003eWhat it is not is a quantum speedup. Without entanglement, this is an analog physical search over candidates — the circuit is a cleverly built resonance detector, and the scan still has to visit the candidates. That places it alongside the annealing and adiabatic \u0026quot;factoring records\u0026quot; that periodically make headlines without moving the cryptographic needle. Taken on its own terms it is a nice piece of Hamiltonian engineering, and the authors are clear about the limits: microwave control precision and the finite linewidth of the spectral response cap the accessible range, with better control and longer coherence times pushing it further.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Xi Zhang",
+      "Xinsheng Tan",
+      "Yang Yu"
+    ],
+    "url": "https://arxiv.org/abs/2609.12592",
+    "published_at": "2026-09-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper",
+    "architecture"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-14",
+  "date": "2026-09-11",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_9ababf",
+      "slug": "quantum-speedups-need-structure-or-depth",
+      "type": "paper",
+      "title": "Why Quantum Speedups Need Structure",
+      "hook": "A long-standing conjecture says quantum computers can't beat classical ones on unstructured problems. It's now settled for parallel algorithms — and depth is the deciding resource.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_083e80",
+      "slug": "the-race-to-build-a-qubit",
+      "type": "news",
+      "title": "Nobody Knows Which Qubit Wins",
+      "hook": "Superconducting circuits, trapped ions, neutral atoms, spins in silicon — no one yet knows which will power real quantum computers, and the uncertainty is producing spectacular machinery.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_cf6284",
+      "slug": "laptop-beats-77-qubit-chemistry-run",
+      "type": "paper",
+      "title": "A Laptop Redoes a 77-Qubit Chemistry Experiment in Under a Minute",
+      "hook": "One of the largest quantum-chemistry runs ever took 77 qubits and a supercomputer's worth of post-processing. A new classical algorithm reproduces it on a laptop — and does better.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_27b72b#0",
+      "format": "quiz",
+      "prompt": "How does the circuit signal that a candidate pair (p,q) factors N?",
+      "choices": [
+        {
+          "text": "The spectroscopic response appears at zero energy for that setting of the drives",
+          "correct": true
+        },
+        {
+          "text": "The qubits become maximally entangled",
+          "correct": false
+        },
+        {
+          "text": "The circuit's readout resonator shifts frequency by a fixed amount",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eN and the candidate pair are encoded into the drive amplitudes, frequencies and phases;\nthe factor condition shows up as a spectral response at zero energy.\u003c/p\u003e"
+    },
+    {
+      "id": "card_27b72b#1",
+      "format": "flip",
+      "prompt": "Why does 'no entanglement, no two-qubit gates' matter here?",
+      "back_html": "\u003cp\u003eIt means this is an \u003cstrong\u003eanalog spectroscopic search\u003c/strong\u003e over candidate pairs, not Shor's\nalgorithm — so it carries none of Shor's exponential speedup and no cryptographic threat.\u003c/p\u003e"
+    },
+    {
+      "id": "card_27b72b#2",
+      "format": "quiz",
+      "prompt": "What currently limits how large an integer this method can handle?",
+      "choices": [
+        {
+          "text": "Microwave control precision and the finite linewidth of the spectral response",
+          "correct": true
+        },
+        {
+          "text": "The number of physical qubits available on the chip",
+          "correct": false
+        },
+        {
+          "text": "The lack of an error-correcting code for the protocol",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors identify control accuracy and linewidth as the ceiling; better control and\nlonger coherence would extend the range.\u003c/p\u003e"
+    }
+  ]
+}

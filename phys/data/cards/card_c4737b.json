@@ -1,0 +1,134 @@
+{
+  "id": "card_c4737b",
+  "slug": "gw190521-was-eccentric",
+  "type": "paper",
+  "title": "GW190521's Black Holes Were Probably on a Stretched Orbit",
+  "hook": "The heaviest early black hole merger has puzzled astronomers for years. A reanalysis says the pair crashed on a highly eccentric orbit — and the apparent wobble was an illusion.",
+  "key_points": [
+    "GW190521 was so massive that detectors caught only a few wave cycles, leaving several interpretations tangled together.",
+    "Using waveform models that include both eccentricity and spin-precession, the team infers an eccentricity of about 0.81 at 5 Hz.",
+    "Once eccentricity is allowed, the hint of spin-precession vanishes — the two effects can mimic each other in a short signal.",
+    "The heavier black hole sits in the pair-instability mass gap (~60–130 solar masses) with at least 97% probability.",
+    "A highly eccentric merger points to a dynamical origin, like capture in a dense environment, rather than a quiet binary."
+  ],
+  "content_html": "\u003cp\u003eGW190521, detected in 2019, was the merger of two unusually heavy black holes — so heavy that LIGO and Virgo caught only a handful of wave cycles before the signal ended. With so little to go on, competing explanations (a lopsided pair, wobbling spins, an elongated orbit) all fit. Aasim Jan, Katerina Chatziioannou and colleagues report on arXiv a reanalysis using several waveform families, including one that models eccentricity and spin-precession together.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey find evidence for a highly eccentric orbit, with eccentricity around 0.81 at 5 Hz, and argue that earlier circular-orbit fits missed it because they never explored the high-eccentricity region where the likelihood peaks. With eccentricity in the model, the hint of spin-precession disappears — the two effects are degenerate for so short a signal. The primary black hole lies in the pair-instability mass gap with at least 97% probability; whether the secondary does depends on the waveform model. Tests on simulated signals suggest that disagreements between models came from unmodeled eccentricity, not intrinsic model differences. Since the inferred eccentricity lies beyond current models' calibration range, the authors also checked recovery against numerical-relativity waveforms. An eccentric merger favors a dynamical formation story, such as two black holes captured in a crowded environment.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Aasim Jan",
+      "Sophia Nicolella",
+      "Aaron Zimmerman",
+      "Deirdre Shoemaker",
+      "Katerina Chatziioannou",
+      "Richard O'Shaughnessy",
+      "Muhammed Saleem"
+    ],
+    "url": "https://arxiv.org/abs/2610.09199",
+    "published_at": "2026-10-06",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-08",
+  "date": "2026-10-06",
+  "related": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e9da69",
+      "slug": "gravitational-wave-catalog-390-detections",
+      "type": "news",
+      "title": "390 Gravitational Waves In, and Black Hole Astronomy Is Just Getting Started",
+      "hook": "The latest gravitational-wave catalog leaps to 390 confirmed detections — including the clearest signal ever caught and evidence some black holes are built from earlier mergers.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-01"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_c4737b#0",
+      "format": "flip",
+      "prompt": "Why was GW190521 so hard to interpret?",
+      "back_html": "\u003cp\u003eIts total mass was so high that detectors saw only a few wave cycles, so different\nphysical explanations (eccentricity, precession, mass ratio) fit the data almost equally well.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c4737b#1",
+      "format": "quiz",
+      "prompt": "What happened to the apparent spin-precession signal once eccentricity was included?",
+      "choices": [
+        {
+          "text": "It disappeared — eccentricity can mimic precession in a short signal",
+          "correct": true
+        },
+        {
+          "text": "It grew stronger, confirming wildly tilted spins",
+          "correct": false
+        },
+        {
+          "text": "It was unchanged, independent of the orbit's shape",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe reanalysis finds no sign of precession when eccentricity is modeled, suggesting the earlier\nhint came partly from an eccentricity–precession degeneracy.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c4737b#2",
+      "format": "quiz",
+      "prompt": "Why is a black hole in the pair-instability mass gap interesting?",
+      "choices": [
+        {
+          "text": "Ordinary stellar collapse isn't expected to make black holes of ~60–130 solar masses",
+          "correct": true
+        },
+        {
+          "text": "Black holes in that range cannot emit gravitational waves",
+          "correct": false
+        },
+        {
+          "text": "It means the black hole must be primordial",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe gap is a mass range stars shouldn't leave behind; finding the primary there (≥97% probability)\nhints it formed another way, such as an earlier merger.\u003c/p\u003e"
+    }
+  ]
+}

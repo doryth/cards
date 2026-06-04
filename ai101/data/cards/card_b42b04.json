@@ -1,0 +1,98 @@
+{
+  "id": "card_b42b04",
+  "slug": "google-ai-satellite-suncatcher",
+  "type": "news",
+  "title": "Google Is Testing AI Chips in Orbit",
+  "hook": "Data centers on Earth are fighting over power, water, and land. Google's answer-in-progress: send the chips to space and see if they survive.",
+  "key_points": [
+    "Google plans to launch a satellite carrying its own Tensor AI processors to test how they perform in space.",
+    "It's part of Project Suncatcher, an experimental effort that could eventually put AI data centers in orbit.",
+    "This launch is a hardware test, not a working space data center — the big idea is still unproven.",
+    "Per Ars Technica, the fridge-sized satellite launches October 1 with four TPUs and about one kilowatt of solar power.",
+    "It shows how far the AI industry is looking for room to grow as ground-based data centers face pushback."
+  ],
+  "content_html": "\u003cp\u003eGoogle is about to launch a satellite carrying its own AI processors to test how they perform in space, The Verge's Emma Roth reports, following an earlier New York Times story. The flight is part of Project Suncatcher, Google's experimental initiative that could one day put AI data centers into orbit.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eKeep the scale in mind: this is a single test satellite, not a server farm among the stars. Ars Technica reports the satellite, called MVP, launches October 1. It is about the size of a refrigerator, carries four of Google's TPU chips, and has solar panels supplying roughly one kilowatt, about enough for a hair dryer. A data center on Earth runs thousands of these chips. The spacecraft itself comes from the satellite imagery firm Planet Labs. The point is to find out whether chips built for AI can do their job in the harsh conditions of space at all. But the fact that one of the biggest AI companies is running the experiment says something about the pressure on the ground. The electricity, water, and local opposition covered elsewhere in this deck are real constraints on how fast AI can grow, and Suncatcher is a bet that some of that growth might eventually happen off the planet. Whether that turns out to be practical, or just an expensive idea, is still an open question.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/tech/1000015/google-ai-satellite-space-project-suncatcher",
+    "published_at": "2026-09-24",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-energy",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "efficiency"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-24",
+  "date": "2026-09-24",
+  "related": [
+    {
+      "id": "card_969523",
+      "slug": "ai-energy-and-water",
+      "type": "concept",
+      "title": "AI's Energy \u0026 Water",
+      "hook": "Every chatbot reply runs in a warehouse of power-hungry computers somewhere. AI's convenience has a real physical footprint — in electricity, water for cooling, and carbon.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_199fae",
+      "slug": "data-center-backlash",
+      "type": "news",
+      "title": "Communities Are Pushing Back on AI Data Centers",
+      "hook": "The warehouses that power AI need land, power, and water — and neighbors are starting to say no. New York just signed the nation's first statewide data center ban into law.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-05"
+    },
+    {
+      "id": "card_7ece25",
+      "slug": "powering-ai-architecture-problem",
+      "type": "news",
+      "title": "When 3 Gigawatts of AI Vanish in Seconds",
+      "hook": "One faulty transmission line near Washington, DC knocked more than 3 gigawatts of data centers off the grid in seconds. Packing AI into a few giant clusters makes the grid fragile.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b42b04#0",
+      "format": "quiz",
+      "prompt": "What is Google's upcoming satellite launch actually meant to do?",
+      "choices": [
+        {
+          "text": "Test how its AI chips perform in space",
+          "correct": true
+        },
+        {
+          "text": "Run a full AI data center in orbit starting next week",
+          "correct": false
+        },
+        {
+          "text": "Beam internet access to people who use Gemini",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIt's an experiment: a satellite carrying Google's AI processors to see how they\nhold up in space. Orbital data centers remain a long-term, unproven goal.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b42b04#1",
+      "format": "flip",
+      "prompt": "Why would a company even consider putting AI data centers in space?",
+      "back_html": "\u003cp\u003eGround-based data centers are running into limits on power, water, and local\nacceptance. Project Suncatcher explores whether orbit could be a way around them.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "card_1e0ae2",
+  "slug": "newsom-kill-switch-order",
+  "type": "news",
+  "title": "California Puts a Frontier-Model Kill Switch on the Table",
+  "hook": "Gov. Gavin Newsom's executive order convenes experts to recommend AI oversight within two months — including whether to mandate a 'kill switch' for frontier models.",
+  "key_points": [
+    "Newsom issued an executive order positioning California to lead on AI oversight.",
+    "It convenes a group of experts to deliver recommendations within two months.",
+    "Mandating a 'kill switch' for frontier models is explicitly on the table.",
+    "California matters disproportionately: most frontier labs are headquartered there.",
+    "An executive order starts a process — it isn't a rule anyone has to follow yet."
+  ],
+  "content_html": "\u003cp\u003eCalifornia Gov. Gavin Newsom signed an executive order moving the state toward a leading role in AI oversight. It directs officials to convene a group of experts who will deliver recommendations within two months — and, per The Verge, the possibility of mandating a \u0026quot;kill switch\u0026quot; for frontier models is explicitly among the things they'll consider.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTwo things make a state order worth more attention than it might sound. First, geography: the companies training frontier models are overwhelmingly headquartered in California, so a California rule reaches most of the industry without needing to be national. Second, timing — with federal AI legislation stalled, states have become where the concrete proposals live.\u003c/p\u003e\n\u003cp\u003eKeep the stage in mind, though. An executive order like this one commissions advice; it doesn't create an obligation. The recommendations may be softened, ignored, or preempted. And \u0026quot;kill switch\u0026quot; remains a phrase that's much easier to say than to build: a frontier model runs across many machines and its weights can be copied, so an orderly shutdown is a hard engineering problem sitting underneath a simple-sounding policy.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Lauren Feiner"
+    ],
+    "url": "https://theverge.com/policy/997516/california-governor-newsom-ai-kill-switch",
+    "published_at": "2026-09-18",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-regulation",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_88e089",
+      "slug": "ai-kill-switch-bill",
+      "type": "news",
+      "title": "A Bill to Give AI an Emergency 'Kill Switch'",
+      "hook": "A bipartisan bill would let a US agency order AI companies to hit the brakes — shut a system down or throttle it. It's still just a proposal, but it puts a government 'off switch' on the table.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_18caec",
+      "slug": "ai-rules-and-regulation",
+      "type": "concept",
+      "title": "Rules \u0026 Regulation",
+      "hook": "AI raced ahead of the law, and governments are now scrambling to catch up. The big debate: how to curb real harms without strangling a genuinely useful technology.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_62f06b",
+      "slug": "who-checks-ai-for-danger",
+      "type": "news",
+      "title": "Who Actually Checks Whether AI Is Dangerous",
+      "hook": "There is a small world of researchers whose job is to poke at unreleased AI models until something breaks — and The Verge says it just got very busy.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_1e0ae2#0",
+      "format": "quiz",
+      "prompt": "Why does a California AI rule carry outsized weight?",
+      "choices": [
+        {
+          "text": "Most frontier AI labs are headquartered in California",
+          "correct": true
+        },
+        {
+          "text": "California rules automatically apply nationwide",
+          "correct": false
+        },
+        {
+          "text": "Federal law requires other states to copy California",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eState rules bind companies in that state — and the companies building frontier models\nare largely Californian, so a state rule reaches most of the industry.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1e0ae2#1",
+      "format": "flip",
+      "prompt": "What does Newsom's executive order actually do right now?",
+      "back_html": "\u003cp\u003eIt convenes a group of experts to deliver oversight recommendations within two months.\nIt starts a process; it doesn't impose a rule.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1e0ae2#2",
+      "format": "flip",
+      "prompt": "Why is a model 'kill switch' hard to implement?",
+      "back_html": "\u003cp\u003eFrontier models run across many machines and can be copied, so there's rarely one\nplug to pull — the hard part is technical, not just legal.\u003c/p\u003e"
+    }
+  ]
+}

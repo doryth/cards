@@ -1,0 +1,100 @@
+{
+  "id": "card_9719e0",
+  "slug": "atomic-steps-guide-quantum-vortices",
+  "type": "news",
+  "title": "One-Atom-High Steps Become Rails for Quantum Vortices",
+  "hook": "In an ultrathin superconductor, steps just one atom tall steer magnetic vortices so well that they slide along the steps over 1,000 times more easily than across them.",
+  "key_points": [
+    "Magnetic fields poke into superconductors as tiny whirlpools of current called vortices; moving vortices waste energy.",
+    "NIMS researchers found regularly spaced one-atom-high steps on an atomic-layer superconductor guide these vortices.",
+    "Along the steps, vortices moved over 1,000 times more easily than across them at intermediate fields.",
+    "Between about 0.10 and 0.20 tesla, vortices flowed along steps without getting stuck on defects.",
+    "At the lowest temperatures, the vortex motion is governed by quantum tunneling."
+  ],
+  "content_html": "\u003cp\u003eWhen a magnetic field pushes into a superconductor, it threads through as tiny quantized whirlpools of current called vortices. Left to wander, they dissipate energy — bad news for superconducting electronics. Takashi Uchihashi and colleagues at Japan's National Institute for Materials Science (NIMS) found a natural way to tame them: atomic steps, each just one atom high, on the surface of an ultrathin atomic-layer superconductor act as rails that guide the vortices.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eScanning tunneling microscopy showed the steps running in parallel with vortices sitting along them, and resistance measurements revealed vortices moved more than 1,000 times more easily along the steps than across them at intermediate magnetic fields. Between roughly 0.10 and 0.20 tesla the team saw \u0026quot;one-dimensional pinning-free vortex flow\u0026quot; — vortices gliding along the steps without snagging on imperfections — and at the lowest temperatures the motion was governed by quantum tunneling. The effect can be tuned with temperature and field. The work appears in \u003cem\u003ePhysical Review B\u003c/em\u003e; the researchers note practical devices will need further development.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/10/261014072018.htm",
+    "published_at": "2026-10-16",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-19",
+  "date": "2026-10-16",
+  "related": [
+    {
+      "id": "card_5f57f5",
+      "slug": "superconductivity",
+      "type": "concept",
+      "title": "Superconductivity: Electricity with Zero Resistance",
+      "hook": "Cool certain materials cold enough and their electrical resistance vanishes completely. A current set flowing in a loop would, in principle, circle forever without fading.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4007e4",
+      "slug": "photon-vortices-in-superconductors",
+      "type": "paper",
+      "title": "Direct Observation of Photon-Induced Vortices in Superconducting Films",
+      "hook": "Hit a superconducting wire with a single photon, and it kicks up a tiny quantum 'tornado' — and by counting the tornadoes one at a time, physicists can now count photons one at a time.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-15"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_5f57f5",
+      "slug": "superconductivity",
+      "type": "concept",
+      "title": "Superconductivity: Electricity with Zero Resistance",
+      "hook": "Cool certain materials cold enough and their electrical resistance vanishes completely. A current set flowing in a loop would, in principle, circle forever without fading.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_9719e0#0",
+      "format": "flip",
+      "prompt": "What role do the one-atom-high steps play in this superconductor?",
+      "back_html": "\u003cp\u003eThey act like rails: vortices (whirlpools of current where magnetic field penetrates) move\nalong the steps far more easily than across them — over 1,000 times more at intermediate fields.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9719e0#1",
+      "format": "quiz",
+      "prompt": "Why does controlling vortex motion matter for superconducting electronics?",
+      "choices": [
+        {
+          "text": "Uncontrolled vortex motion wastes energy, so guiding it could enable more efficient devices",
+          "correct": true
+        },
+        {
+          "text": "Vortices are what make a material superconduct in the first place",
+          "correct": false
+        },
+        {
+          "text": "Moving vortices raise the critical temperature of the material",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDrifting vortices dissipate energy. Steering them along predictable paths is a route to\nmore energy-efficient superconducting electronics, though applications need more work.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9719e0#2",
+      "format": "flip",
+      "prompt": "What governs vortex motion at the very lowest temperatures in this experiment?",
+      "back_html": "\u003cp\u003eQuantum tunneling — the vortices move by tunneling rather than by being thermally kicked.\u003c/p\u003e"
+    }
+  ]
+}

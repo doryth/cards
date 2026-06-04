@@ -1,0 +1,113 @@
+{
+  "id": "card_9a9ca8",
+  "slug": "super-k-takes-the-suns-core-temperature",
+  "type": "paper",
+  "title": "Taking the Sun's Core Temperature With Neutrinos",
+  "hook": "Sixteen years of solar neutrinos at Super-Kamiokande put an upper limit on how big the Sun's fusion core can be and give a direct reading of its temperature.",
+  "key_points": [
+    "Boron-8 neutrinos come straight from the Sun's core, and how many are made depends sharply on the core temperature.",
+    "Their flavor change inside the Sun depends on the local electron density, which falls off roughly exponentially with radius.",
+    "Together, these let Super-K infer the core's size, density, and temperature from 5805 days of data (phases I-IV).",
+    "At 90% confidence the core lies within 0.499 solar radii for a standard high-metallicity Sun, tightening to 0.268 when combined with SNO.",
+    "For that model, the inferred central temperature is about 15.6 million kelvin."
+  ],
+  "content_html": "\u003cp\u003eNeutrinos are the only messengers that leave the Sun's core directly. The Super-Kamiokande\nCollaboration used them as a probe of the core's size and temperature, analyzing 5805 days of\nboron-8 solar neutrino data collected over the detector's first four phases.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe method has two parts. The boron-8 production rate is very sensitive to temperature. The\nneutrinos' adiabatic flavor conversion on the way out depends on the electron density where\nthey are produced, and that density falls off roughly exponentially with distance from the\ncenter. Fitting both effects lets the team constrain where in the Sun the neutrinos come from.\u003c/p\u003e\n\u003cp\u003eFor the standard high-metallicity B16+GS98 solar model, the paper puts an outer bound on the\ncore of 0.499 solar radii at 90% confidence. Adding SNO data tightens this to 0.268. A model with\nprotosolar accretion gives tighter limits (0.381 and 0.215). If the core's density and size are\nfixed at their nominal values, the inferred central temperature is about 15.6 million kelvin. The\nresults depend on the chosen solar model, which is why the authors report several metallicity cases.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Super-Kamiokande Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2611.17651",
+    "published_at": "2026-11-13",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-11-16",
+  "date": "2026-11-13",
+  "related": [
+    {
+      "id": "card_3bf1e2",
+      "slug": "what-powers-the-sun",
+      "type": "concept",
+      "title": "What Powers the Sun",
+      "hook": "The Sun isn't burning like a fire — it's fusing hydrogen into helium in its core, and a sliver of mass turning into pure energy is what lights up our sky.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_42eda2",
+      "slug": "xenonnt-sees-pp-solar-neutrinos",
+      "type": "paper",
+      "title": "A Dark Matter Detector Catches the Sun's Faintest Neutrinos",
+      "hook": "XENONnT was built to find dark matter. Instead it made the first keV-scale measurement of solar neutrinos scattering off electrons — the lowest-energy neutrino detection to date.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-29"
+    },
+    {
+      "id": "card_de1e09",
+      "slug": "super-k-sees-reactor-antineutrinos",
+      "type": "paper",
+      "title": "Super-Kamiokande Finally Hears the Reactors",
+      "hook": "A pinch of gadolinium in 50,000 tonnes of water let Super-Kamiokande catch antineutrinos from distant nuclear reactors for the first time, at about 6 sigma.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_9a9ca8#0",
+      "format": "flip",
+      "prompt": "Why are boron-8 solar neutrinos a good thermometer for the Sun's core?",
+      "back_html": "\u003cp\u003eThey are made by fusion in the core, and their production rate is very sensitive to the\ncore temperature. They also escape straight out, so the count Super-K measures reflects\nconditions at the center.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9a9ca8#1",
+      "format": "quiz",
+      "prompt": "How do neutrinos tell Super-K anything about the size of the Sun's core?",
+      "choices": [
+        {
+          "text": "Their flavor conversion depends on the electron density where they are born, and that density changes with radius",
+          "correct": true
+        },
+        {
+          "text": "Neutrinos from a larger core arrive at Earth noticeably later",
+          "correct": false
+        },
+        {
+          "text": "A larger core blocks more neutrinos, so fewer reach the detector",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eFlavor conversion depends on the local electron density, which falls off roughly\nexponentially with radius. The observed conversion therefore limits how far out\nproduction can extend.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9a9ca8#2",
+      "format": "flip",
+      "prompt": "Why do the core-size limits differ between solar models?",
+      "back_html": "\u003cp\u003eThe inference depends on the assumed solar composition (metallicity). The bound is\n0.499 solar radii for the high-metallicity B16+GS98 model and 0.381 for a model that\nincludes accretion.\u003c/p\u003e"
+    }
+  ]
+}

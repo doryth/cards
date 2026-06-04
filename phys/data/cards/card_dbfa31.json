@@ -1,0 +1,107 @@
+{
+  "id": "card_dbfa31",
+  "slug": "sbnd-electron-neutrinos-on-argon",
+  "type": "paper",
+  "title": "SBND Measures How Often Electron Neutrinos Hit Argon",
+  "hook": "Future neutrino experiments hunt for electron neutrinos appearing in argon detectors. Fermilab's SBND just measured how often they interact there — and the models overshoot.",
+  "key_points": [
+    "SBND, Fermilab's Short-Baseline Near Detector, measured electron neutrino charged-current cross sections on argon.",
+    "It's the highest-statistics inclusive measurement of this channel on argon, and the first with the Booster Neutrino Beam.",
+    "729 candidate events were selected; cross sections were also measured versus electron energy and angle.",
+    "Flux-averaged result: about 3.9 x 10^-39 cm^2 per nucleon at an average neutrino energy of 1.8 GeV.",
+    "Data favor event generators that predict a lower overall cross section."
+  ],
+  "content_html": "\u003cp\u003eNeutrino physics' next big questions — including searches for physics beyond the Standard Model — hinge on watching muon neutrinos turn into electron neutrinos inside argon detectors. To interpret those signals, physicists need to know how often electron neutrinos actually interact with argon. The SBND collaboration at Fermilab now reports the most statistically powerful inclusive measurement of that to date.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eUsing the Booster Neutrino Beam (a first for this measurement) and 729 selected candidate events with electrons above 500 MeV, SBND extracted the total charged-current cross section for electron neutrinos and antineutrinos on argon — about 3.9 x 10^-39 cm^2 per nucleon at an average neutrino energy of 1.8 GeV — plus differential cross sections in electron energy and angle. Compared with the event generators that experiments rely on, the data prefer those predicting a lower overall cross section, giving modelers a concrete target for future long- and short-baseline oscillation studies.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "SBND Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2611.25098",
+    "published_at": "2026-11-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-23",
+  "date": "2026-11-18",
+  "related": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "card_28ad49",
+      "slug": "juno-neutrino-first-results",
+      "type": "news",
+      "title": "JUNO's First Look at Shape-Shifting Neutrinos",
+      "hook": "A giant detector buried under China caught neutrinos changing identity mid-flight — and in just 59 days made one of the sharpest measurements yet of the ghost particle's habits.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-12"
+    },
+    {
+      "id": "card_b98f68",
+      "slug": "atmospheric-neutrinos-favor-normal-ordering",
+      "type": "paper",
+      "title": "Three Neutrino Telescopes Together Lean Hard Toward 'Normal' Ordering",
+      "hook": "Pool the atmospheric-neutrino data from Super-Kamiokande, IceCube-DeepCore and KM3NeT/ORCA, and the 'inverted' neutrino mass order is disfavored at 3.3 sigma.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-10-08"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_dbfa31#0",
+      "format": "flip",
+      "prompt": "Why do electron neutrino cross sections on argon matter?",
+      "back_html": "\u003cp\u003eUpcoming oscillation experiments look for electron neutrinos appearing in argon detectors,\nso they need to know precisely how often those neutrinos interact with argon.\u003c/p\u003e"
+    },
+    {
+      "id": "card_dbfa31#1",
+      "format": "quiz",
+      "prompt": "How did SBND's data compare with common neutrino event generators?",
+      "choices": [
+        {
+          "text": "They preferred generators predicting a lower overall cross section",
+          "correct": true
+        },
+        {
+          "text": "They preferred generators predicting a higher overall cross section",
+          "correct": false
+        },
+        {
+          "text": "They matched every generator equally well",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe measurement favors models with smaller predicted cross sections, useful feedback for\ntuning simulations used by future experiments.\u003c/p\u003e"
+    }
+  ]
+}

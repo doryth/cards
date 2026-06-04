@@ -1,0 +1,105 @@
+{
+  "id": "card_4f7c17",
+  "slug": "fusion-heat-first-then-densify",
+  "type": "news",
+  "title": "A Shortcut to Fusion: Heat the Plasma First, Then Pack It",
+  "hook": "Fusion reactors usually build density and temperature together. Princeton calculations suggest flipping the order — heat first, then densify — could reach ignition with far less energy.",
+  "key_points": [
+    "A fusion reactor must make plasma hot and dense enough to become self-sustaining ('ignition').",
+    "Princeton Plasma Physics Laboratory researchers propose reversing the usual approach: heat first, then raise density.",
+    "Their calculations suggest this path could reach self-sustaining fusion with far less input energy.",
+    "The route also seems to sidestep hidden problems that make ignition harder along the conventional path.",
+    "It is a theoretical result so far — a recipe for future reactors, not a demonstrated machine."
+  ],
+  "content_html": "\u003cp\u003eTo get energy out of fusion, a reactor has to bring its plasma to a self-sustaining state — ignition — where the fusion reactions themselves keep the fuel hot. According to ScienceDaily's report, researchers at the Princeton Plasma Physics Laboratory have found what may be a much more efficient path there, by reversing the traditional approach: heat the plasma first, and only then increase its density.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir calculations suggest that taking this route could let future reactors reach self-sustaining fusion using far less energy, while avoiding hidden problems that make ignition harder along the conventional path. This is a theoretical result about how to steer a plasma, not an experimental demonstration — but in a field where every bit of input energy counts against the payoff, the order in which you do things turns out to matter. For the underlying physics, see \u003cem\u003eNuclear Fusion\u003c/em\u003e.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/10/261008005242.htm",
+    "published_at": "2026-10-10",
+    "license": "© ScienceDaily (summary; educational reference)"
+  },
+  "topic_ids": [
+    "atomic-nuclear",
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-12",
+  "date": "2026-10-10",
+  "related": [
+    {
+      "id": "card_d1ba32",
+      "slug": "nuclear-fusion",
+      "type": "concept",
+      "title": "Nuclear Fusion",
+      "hook": "The same reaction that powers every star — squeezing light nuclei together — could one day give Earth nearly limitless clean energy, if we can hold a sun in a box.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_343964",
+      "slug": "ai-controls-fusion-plasma",
+      "type": "news",
+      "title": "An AI Referee for Fusion Plasma",
+      "hook": "A fusion plasma can tear itself off course faster than a human can blink. An AI in the control loop saw one instability coming 200 milliseconds early.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-06"
+    },
+    {
+      "id": "card_3bf1e2",
+      "slug": "what-powers-the-sun",
+      "type": "concept",
+      "title": "What Powers the Sun",
+      "hook": "The Sun isn't burning like a fire — it's fusing hydrogen into helium in its core, and a sliver of mass turning into pure energy is what lights up our sky.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_d1ba32",
+      "slug": "nuclear-fusion",
+      "type": "concept",
+      "title": "Nuclear Fusion",
+      "hook": "The same reaction that powers every star — squeezing light nuclei together — could one day give Earth nearly limitless clean energy, if we can hold a sun in a box.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_4f7c17#0",
+      "format": "flip",
+      "prompt": "What does 'ignition' mean for a fusion plasma?",
+      "back_html": "\u003cp\u003eThe point where the plasma's fusion reactions keep it hot enough to \u003cstrong\u003esustain itself\u003c/strong\u003e, rather\nthan relying on constant outside heating.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4f7c17#1",
+      "format": "quiz",
+      "prompt": "What change to the route toward ignition do the Princeton researchers propose?",
+      "choices": [
+        {
+          "text": "Heat the plasma first, then increase its density",
+          "correct": true
+        },
+        {
+          "text": "Increase density first, then heat the plasma",
+          "correct": false
+        },
+        {
+          "text": "Replace the plasma with a solid fuel pellet",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTheir calculations reverse the traditional ordering — heating before densifying — which could\ncut the energy needed and avoid hidden obstacles to ignition.\u003c/p\u003e"
+    }
+  ]
+}

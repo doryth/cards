@@ -1,0 +1,119 @@
+{
+  "id": "card_eaecd3",
+  "slug": "school-ai-gun-false-alarms",
+  "type": "news",
+  "title": "A Bag of Doritos, an AI Gun Alert, and the Cost of False Alarms",
+  "hook": "A school's AI flagged a snack bag as a gun, and police responded. Now the teens are suing, and their lawsuit claims nearly every alert the system raised was wrong.",
+  "key_points": [
+    "Teens are suing their school and police after an AI system mistook a Doritos bag for a gun.",
+    "The lawsuit claims over 99% of the school system's AI gun alerts were false positives.",
+    "A false positive is when a detector raises an alarm for something harmless.",
+    "Tuning a detector to miss fewer threats usually means more false alarms, and each alarm has real costs.",
+    "When most alerts are wrong, people either overreact to every one or learn to ignore them."
+  ],
+  "content_html": "\u003cp\u003eArs Technica reported on November 19, 2026 that a group of teens is suing their school and the police after an AI weapon-detection system flagged a bag of Doritos as a gun, setting off a police response that the suit says left them traumatized. The lawsuit claims that over 99% of the school system's AI gun alerts were false positives.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat claim is the flip side of an earlier case, where an AI detector \u003cem\u003emissed\u003c/em\u003e a real weapon. Every detector makes two kinds of errors: misses and false alarms. Tune it to catch more threats and you usually get more false alarms. In a school, a false alarm isn't a harmless beep. It can mean armed officers confronting a student holding a snack.\u003c/p\u003e\n\u003cp\u003eThe 99% figure is the plaintiffs' allegation, not a finding. Still, the lesson holds even if the exact number turns out differently. Before trusting a safety system, ask both questions: how often does it miss, and how often does it cry wolf? A system that is mostly wrong teaches people to panic or to stop paying attention, and neither makes anyone safer.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Ashley Belanger"
+    ],
+    "url": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert",
+    "published_at": "2026-11-19",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-limits",
+    "ai-news"
+  ],
+  "tags": [
+    "safety",
+    "vision",
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-11-23",
+  "date": "2026-11-19",
+  "related": [
+    {
+      "id": "card_91d606",
+      "slug": "ai-gun-detection-failure",
+      "type": "news",
+      "title": "When 'Good Enough' AI Isn't: A Gun-Detection Lawsuit",
+      "hook": "An AI system meant to spot weapons on school cameras missed a gun before a shooting — and a survivor is suing. It poses a hard question for any safety AI: how accurate does it have to be?",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-07"
+    },
+    {
+      "id": "card_102f69",
+      "slug": "what-ai-cant-do",
+      "type": "concept",
+      "title": "What AI Can't Do",
+      "hook": "Today's AI can write a sonnet and flunk a question a child gets right. Knowing its hard edges — no real understanding, no live truth, no common sense — is what makes you good at using it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_95563d",
+      "slug": "facial-recognition-and-surveillance",
+      "type": "concept",
+      "title": "Facial Recognition",
+      "hook": "The same AI that unlocks your phone can pick your face out of a crowd. It's convenient at your fingertips and unsettling at a city's scale — and it makes mistakes, unevenly.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_eaecd3#0",
+      "format": "flip",
+      "prompt": "What is a 'false positive' in an AI detector?",
+      "back_html": "\u003cp\u003eAn alarm raised for something harmless. Here, the AI flagged a bag of\nDoritos as a gun.\u003c/p\u003e"
+    },
+    {
+      "id": "card_eaecd3#1",
+      "format": "quiz",
+      "prompt": "Why can't a gun detector simply be tuned to never miss a weapon?",
+      "choices": [
+        {
+          "text": "Catching more real threats usually means raising more false alarms",
+          "correct": true
+        },
+        {
+          "text": "Detectors can only be tuned once, at the factory",
+          "correct": false
+        },
+        {
+          "text": "Missing weapons is never a risk with camera-based AI",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDetectors trade misses against false alarms. Turn up the sensitivity and\nharmless objects start getting flagged, and each one triggers a real response.\u003c/p\u003e"
+    },
+    {
+      "id": "card_eaecd3#2",
+      "format": "quiz",
+      "prompt": "What's the danger when most of a safety system's alerts are wrong?",
+      "choices": [
+        {
+          "text": "People either overreact to harmless alerts or start ignoring all of them",
+          "correct": true
+        },
+        {
+          "text": "The system gets more accurate on its own over time",
+          "correct": false
+        },
+        {
+          "text": "Nothing, as long as some alerts are right",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIf over 99% of alerts are false, as the lawsuit claims, every alert can bring\na frightening response, or staff learn to tune them out.\u003c/p\u003e"
+    }
+  ]
+}

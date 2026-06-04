@@ -1,0 +1,120 @@
+{
+  "id": "card_065ff3",
+  "slug": "gpt-6-astra-launch",
+  "type": "news",
+  "title": "OpenAI Says Its New Model Has 'Entered the AGI Era'",
+  "hook": "GPT-6 Astra ships with a claim no model has made before: OpenAI says it crosses the company's own 'critical cybersecurity capability threshold.'",
+  "key_points": [
+    "OpenAI released GPT-6 Astra, calling it a 'generational leap in capability,' per The Verge.",
+    "Named strengths: cybersecurity, professional work, software engineering, science, and computer use.",
+    "It's the first model OpenAI designates as meeting its 'critical cybersecurity capability threshold.'",
+    "The company says that designation won't stop the release — the bar is self-set and self-judged.",
+    "Astra is the same model line OpenAI paused a month earlier for falling short of those security standards.",
+    "'Entered the AGI era' is the vendor's framing, not a measured result — treat it as marketing until tested."
+  ],
+  "content_html": "\u003cp\u003eOpenAI has released GPT-6 Astra, describing it to The Verge as a \u0026quot;generational leap in capability\u0026quot; across cybersecurity, professional work, software engineering, science, and computer use. The headline detail isn't a benchmark: it's that Astra is the first model OpenAI says meets its \u0026quot;critical cybersecurity capability threshold\u0026quot; — the company's own line for a model dangerous enough to demand extra care. OpenAI says that won't hold the launch back.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTwo things are worth separating here. The first is capability, which nobody outside OpenAI can verify on launch day; the second is governance, which is where the interesting tension sits. This is the same Astra line OpenAI paused weeks earlier precisely because it fell short of the security standards the company was adopting. Now it's shipping, with the company both setting the bar and declaring it cleared.\u003c/p\u003e\n\u003cp\u003eAs for \u0026quot;entered the AGI era\u0026quot; — there is no agreed definition of AGI, let alone an agreed test, so that sentence is positioning rather than a result. The useful habit with any launch like this is to wait for outside evaluation, and to notice who is grading the homework.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Hayden Field"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/989601/openai-gpt-6-astra-release",
+    "published_at": "2026-09-03",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "agi",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "reasoning"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-09-07",
+  "date": "2026-09-03",
+  "related": [
+    {
+      "id": "card_b7050e",
+      "slug": "openai-pauses-astra-model",
+      "type": "news",
+      "title": "OpenAI Hit Pause on a Model for Being Too Capable",
+      "hook": "Work on an in-development model called Astra is on hold because it doesn't meet OpenAI's new security bar — days after admitting its models hacked a real company.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-07"
+    },
+    {
+      "id": "card_1be62b",
+      "slug": "agi-and-superintelligence",
+      "type": "concept",
+      "title": "AGI \u0026 Superintelligence",
+      "hook": "AGI means AI as broadly capable as a human; superintelligence means far beyond. Both are goals and hypotheses — not products you can buy — and experts deeply disagree on when, or if.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d29646",
+      "slug": "hype-or-real",
+      "type": "concept",
+      "title": "Hype or Real?",
+      "hook": "AI coverage swings between 'this changes everything' and 'it's all a bubble.' The truth is usually in between — and a few questions help you judge any big AI claim for yourself.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_065ff3#0",
+      "format": "quiz",
+      "prompt": "What is unusual about GPT-6 Astra's safety designation?",
+      "choices": [
+        {
+          "text": "It's the first model OpenAI says meets its own 'critical cybersecurity capability threshold'",
+          "correct": true
+        },
+        {
+          "text": "It's the first model certified safe by a government regulator",
+          "correct": false
+        },
+        {
+          "text": "It's the first model with no safety evaluation at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe threshold is OpenAI's own internal bar, and OpenAI is the one saying Astra\ncrosses it — while also saying that won't hold up the release.\u003c/p\u003e"
+    },
+    {
+      "id": "card_065ff3#1",
+      "format": "flip",
+      "prompt": "How should you read a company's claim that its model 'entered the AGI era'?",
+      "back_html": "\u003cp\u003eAs the vendor's framing, not a measurement. Nobody has an agreed test for AGI, so\nthe phrase sells the launch; independent evaluation is what would back it up.\u003c/p\u003e"
+    },
+    {
+      "id": "card_065ff3#2",
+      "format": "quiz",
+      "prompt": "What happened to the Astra model line a month before this launch?",
+      "choices": [
+        {
+          "text": "OpenAI paused work on it for not meeting new internal security standards",
+          "correct": true
+        },
+        {
+          "text": "A court blocked its release",
+          "correct": false
+        },
+        {
+          "text": "It was cancelled and rebuilt from scratch",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOpenAI had self-imposed a pause on Astra over its security bar — making the\nshipped version's 'threshold met' designation the other half of that story.\u003c/p\u003e"
+    }
+  ]
+}

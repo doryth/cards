@@ -1,0 +1,84 @@
+{
+  "id": "card_cffd15",
+  "slug": "splitting-detectors-to-test-cosmic-birefringence",
+  "type": "news",
+  "title": "A Self-Check for the Twist in the Universe's Oldest Light",
+  "hook": "Is the cosmic microwave background's polarisation really rotated, or are telescopes just miscalibrated? Comparing detector groups against each other offers a new way to tell.",
+  "key_points": [
+    "Cosmic birefringence — a rotation of CMB polarisation — would hint at new physics, but a detector misalignment mimics it.",
+    "UC San Diego physicists compare separate polarisation maps from different detector groups instead of one combined map.",
+    "Any rotation common to all maps cancels, leaving only calibration differences between groups.",
+    "On eight Planck maps the method agreed with the established Minami–Komatsu analysis: 0.37° ± 0.12°.",
+    "It can't set the absolute angle by itself, so it doesn't independently confirm the rotation is real."
+  ],
+  "content_html": "\u003cp\u003eLight left over from the Big Bang is slightly polarised, and several analyses have hinted that its polarisation plane has been rotated on the way to us — \u0026quot;cosmic birefringence,\u0026quot; which could point to axion-like fields or dynamical dark energy. The catch: a tiny error in how a telescope's detectors are oriented produces the same signal.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAnto Lonappan, Brian Keating and Kam Arnold at UC San Diego propose a consistency test, published in \u003cem\u003eThe Astrophysical Journal Letters\u003c/em\u003e. Rather than analysing one combined polarisation map, they compare maps made by different groups of detectors. A rotation shared by every map — whether cosmic or a common error — cancels out, exposing only the calibration differences between groups.\u003c/p\u003e\n\u003cp\u003eApplied to eight Planck maps, and combined with the overall calibration from the established Minami–Komatsu method, it gives a birefringence angle of 0.37° ± 0.12°, matching earlier work. The authors stress this agreement is not independent proof that the light has rotated; the method still needs an absolute reference. Its value is as a check for upcoming experiments like the Simons Observatory, which will also hunt for primordial gravitational-wave B-modes.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/11/261116023348.htm",
+    "published_at": "2026-11-17",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "cosmology",
+    "light-optics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-17",
+  "related": [
+    {
+      "id": "card_39c2b3",
+      "slug": "cosmic-birefringence-hint",
+      "type": "paper",
+      "title": "Is Something Rotating the Universe's Oldest Light?",
+      "hook": "Combining two CMB telescopes gives a 4.8σ hint that light from the Big Bang has had its polarisation twisted on the way here — which the standard model of cosmology forbids.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-06"
+    },
+    {
+      "id": "card_489e0d",
+      "slug": "vacuum-birefringence-magnetar",
+      "type": "news",
+      "title": "Empty Space Bends Light After All",
+      "hook": "A magnetar's absurd magnetic field may have twisted starlight in a way only the quantum vacuum can explain — the first direct hint of an effect Heisenberg predicted 90 years ago.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-18"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_cffd15#0",
+      "format": "flip",
+      "prompt": "Why is cosmic birefringence so hard to confirm?",
+      "back_html": "\u003cp\u003eA small error in a telescope's polarisation-angle calibration rotates the measured\npolarisation exactly like a real cosmic twist would.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cffd15#1",
+      "format": "quiz",
+      "prompt": "What does comparing maps from separate detector groups reveal?",
+      "choices": [
+        {
+          "text": "Calibration differences between the groups, since any shared rotation cancels",
+          "correct": true
+        },
+        {
+          "text": "The absolute cosmic birefringence angle directly",
+          "correct": false
+        },
+        {
+          "text": "The distance to the last-scattering surface",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA rotation common to all maps — real or a shared error — drops out, so what's left is\nrelative miscalibration. The absolute angle still needs an independent reference.\u003c/p\u003e"
+    }
+  ]
+}

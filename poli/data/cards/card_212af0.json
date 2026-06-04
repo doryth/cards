@@ -1,0 +1,120 @@
+{
+  "id": "card_212af0",
+  "slug": "who-protects-the-people-who-run-elections",
+  "type": "news",
+  "title": "Elections Are Run by People Who Can Be Threatened",
+  "hook": "Ballots are counted by county clerks and volunteers, not by an abstraction called 'the system.' When those officials are threatened, the pressure lands on the weakest point in the machinery.",
+  "key_points": [
+    "In the U.S., elections are administered locally — thousands of county and municipal officials, many part-time, run the actual voting and counting.",
+    "NPR reports hundreds of election officials meeting to discuss defending the integrity of the midterms, including against federal government interference.",
+    "That decentralization is a security feature — there is no single system to capture — and a vulnerability, because individual administrators are exposed.",
+    "Threats work as attrition: experienced officials leave, and institutional knowledge of how to run a clean count leaves with them.",
+    "Protections are practical rather than constitutional — doxxing laws, physical security funding, and legal support for administrators.",
+    "Officials in this account frame the threat as coming from multiple directions, including from federal authorities, not only from private actors."
+  ],
+  "content_html": "\u003cp\u003eIt is easy to talk about \u0026quot;the election system\u0026quot; as though it were a machine. In the United States it is mostly people — county clerks, municipal registrars, and part-time poll workers spread across thousands of jurisdictions, who between them do the actual work of registering voters, opening polls, and counting ballots. NPR reports that hundreds of these officials gathered to discuss how to defend the integrity of the midterms, including against interference from the federal government.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat local structure is usually described as a security advantage, and it is: there is no single national system to compromise, and no one lever that changes a national result. The cost of the same design is that the people doing the work are individually reachable — by name, at a home address, at a public meeting. The damage from sustained threats is rarely dramatic on election night; it shows up as attrition, as officials who know how to run a clean count decide the job is not worth it, taking years of procedural knowledge with them. The countermeasures are correspondingly unglamorous: laws against publishing officials' personal details, funding for physical security, and legal support for administrators who come under pressure. (U.S. example; most democracies concentrate administration in a national commission instead, which trades this vulnerability for a different one.)\u003c/p\u003e",
+  "source": {
+    "name": "NPR",
+    "authors": [
+      "Frank Langfitt"
+    ],
+    "url": "https://npr.org/2026/09/14/nx-s1-5954286/inside-the-unprecedented-threats-election-officials-are-facing-ahead-of-mid-terms",
+    "published_at": "2026-09-14",
+    "license": "© NPR (educational reference)"
+  },
+  "topic_ids": [
+    "elections-voting-systems",
+    "accountability-and-corruption"
+  ],
+  "tags": [
+    "foundational",
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-17",
+  "date": "2026-09-14",
+  "related": [
+    {
+      "id": "card_7b5975",
+      "slug": "who-pays-to-run-an-election",
+      "type": "news",
+      "title": "Who Actually Pays to Run an Election",
+      "hook": "National elections are run by local governments on local budgets. The people closest to the ballots are usually the ones worrying about affording them.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-12"
+    },
+    {
+      "id": "card_644144",
+      "slug": "federal-help-for-local-election-security",
+      "type": "news",
+      "title": "Local Officials Run the Election; Federal Money Defends It",
+      "hook": "Thousands of county and city offices actually run American elections — but the cyber defense behind them leans on federal money and expertise. When that support pauses, the vulnerability is local.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-03"
+    },
+    {
+      "id": "card_a2d914",
+      "slug": "election-assistance-commission-independence",
+      "type": "news",
+      "title": "What the Election Assistance Commission Does — and Why Its Independence Matters",
+      "hook": "A little-known federal commission certifies voting machines and helps run U.S. elections. In 2026 the president removed its last sitting members, months before the midterms.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-10"
+    },
+    {
+      "id": "card_872551",
+      "slug": "why-vote-counts-shift",
+      "type": "blog",
+      "title": "Why Vote Counts Shift After Election Night",
+      "hook": "Watch a close race and the leader can flip in the days after polls close. The usual cause is boring — who votes by mail, and when those ballots get counted — not fraud.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_7b5975",
+      "slug": "who-pays-to-run-an-election",
+      "type": "news",
+      "title": "Who Actually Pays to Run an Election",
+      "hook": "National elections are run by local governments on local budgets. The people closest to the ballots are usually the ones worrying about affording them.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-12"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_212af0#0",
+      "format": "flip",
+      "prompt": "Why is decentralized election administration both a strength and a weakness?",
+      "back_html": "\u003cp\u003eNo single system can be captured at once — but each local official is\nindividually exposed to pressure and threats.\u003c/p\u003e"
+    },
+    {
+      "id": "card_212af0#1",
+      "format": "quiz",
+      "prompt": "How do sustained threats against election officials damage an election system over time?",
+      "choices": [
+        {
+          "text": "By attrition — experienced administrators leave and take institutional knowledge with them",
+          "correct": true
+        },
+        {
+          "text": "By automatically invalidating the results of the next election",
+          "correct": false
+        },
+        {
+          "text": "By transferring vote counting to the federal government",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe harm is slow: running a clean count is skilled work, and it is\nlearned on the job by people who can be driven out of it.\u003c/p\u003e"
+    }
+  ]
+}

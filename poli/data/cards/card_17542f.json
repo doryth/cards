@@ -1,0 +1,129 @@
+{
+  "id": "card_17542f",
+  "slug": "export-controls-and-the-cloud-loophole",
+  "type": "news",
+  "title": "Export Controls and the Cloud Loophole",
+  "hook": "The U.S. banned selling top AI chips to China, but a company abroad could still rent out their computing power. A new rule targets access, not just shipment.",
+  "key_points": [
+    "Since October 2022, U.S. firms have usually needed a Commerce Department license to sell advanced AI chips to China.",
+    "Those rules governed physical sales. Chinese firms could still use the chips remotely through data centers in third countries.",
+    "A November 2026 Commerce (BIS) rule restricts remote access to advanced AI chips and servers through overseas data centers.",
+    "It followed a probe of Singapore-based Megaspeed, suspected of selling remote chip access to Chinese companies.",
+    "Before the Nvidia scandal, the administration had resisted tighter limits and dropped a Biden-era global chip framework."
+  ],
+  "content_html": "\u003cp\u003eExport controls traditionally govern things that cross a border. Since October 2022, U.S. companies have usually needed a license from the Commerce Department's Bureau of Industry and Security to sell chips above set performance thresholds to China, including Hong Kong and Macau. Cloud computing broke that model: a firm in China could rent advanced chips sitting in a data center in a third country and use their power without a single chip being shipped.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn November 2026, BIS announced a rule restricting remote access to advanced AI chips and servers through overseas data centers, NPR's Katie McQue reports. It came amid fallout at Nvidia after reports linked CEO Jensen Huang to a former executive of Megaspeed, a Singapore-based data center company with facilities in Malaysia. Commerce and Justice said Megaspeed has been under criminal investigation for potential export-control violations; the company says it conducts lawful business.\u003c/p\u003e\n\u003cp\u003eThe rule marked a turn. The Biden administration had issued a framework to control global distribution of AI chips days before leaving office; in May 2025 Trump's Commerce Department said it would not enforce it, calling it \u0026quot;ill-conceived and counterproductive.\u0026quot; The broader lesson: when a technology's value is in computing rather than the physical object, a control that only watches shipments leaves the main door open.\u003c/p\u003e",
+  "source": {
+    "name": "NPR",
+    "authors": [
+      "Katie McQue"
+    ],
+    "url": "https://npr.org/2026/11/16/nx-s1-6042883/nvidia-jensen-huang-commerce-department",
+    "published_at": "2026-11-16",
+    "license": "© NPR (educational reference)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "global-political-economy"
+  ],
+  "tags": [
+    "foundational",
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-16",
+  "related": [
+    {
+      "id": "card_a31ea5",
+      "slug": "how-economic-sanctions-work",
+      "type": "news",
+      "title": "Sanctions: The Weapon States Reach For Before They Reach For Weapons",
+      "hook": "Cutting a country off from money and markets sits between a strongly-worded letter and a war — which is exactly why governments use it so often, and why it so often disappoints.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_2a2d81",
+      "slug": "sanctions-aimed-at-the-buyers",
+      "type": "news",
+      "title": "Sanctions That Target the Customers",
+      "hook": "If you can't stop a country from selling oil, you can raise the price of buying it. Secondary measures aim at third countries that keep trading with the target.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_888a76",
+      "slug": "industrial-policy",
+      "type": "news",
+      "title": "Industrial Policy: When the State Picks Sectors",
+      "hook": "Subsidies, state investment funds, and equity stakes aimed at chosen industries are associated with East Asia's rise. They began, by many accounts, with Alexander Hamilton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-10"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_a31ea5",
+      "slug": "how-economic-sanctions-work",
+      "type": "news",
+      "title": "Sanctions: The Weapon States Reach For Before They Reach For Weapons",
+      "hook": "Cutting a country off from money and markets sits between a strongly-worded letter and a war — which is exactly why governments use it so often, and why it so often disappoints.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_17542f#0",
+      "format": "flip",
+      "prompt": "What gap did the remote-access rule close in U.S. AI chip export controls?",
+      "back_html": "\u003cp\u003eLicensing covered selling chips to China, but Chinese firms could still\nrent the chips' computing power from data centers in other countries.\u003c/p\u003e"
+    },
+    {
+      "id": "card_17542f#1",
+      "format": "quiz",
+      "prompt": "Which agency writes U.S. export-control rules for advanced chips?",
+      "choices": [
+        {
+          "text": "The Commerce Department's Bureau of Industry and Security",
+          "correct": true
+        },
+        {
+          "text": "The Federal Communications Commission",
+          "correct": false
+        },
+        {
+          "text": "The Treasury Department's IRS",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBIS, part of the Commerce Department, issues the licenses and announced\nthe remote-access rule.\u003c/p\u003e"
+    },
+    {
+      "id": "card_17542f#2",
+      "format": "quiz",
+      "prompt": "Why do controls on physical shipments struggle to protect AI computing power?",
+      "choices": [
+        {
+          "text": "Cloud services let users reach chips remotely without ever receiving them",
+          "correct": true
+        },
+        {
+          "text": "AI chips are too small to inspect at customs",
+          "correct": false
+        },
+        {
+          "text": "Export licenses expire after one year",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eCloud computing lets someone use a chip's capability from anywhere, so a\nrule about where chips are shipped can leave access wide open.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "card_7fc51e",
+  "slug": "llms-discover-better-quantum-circuits",
+  "type": "paper",
+  "title": "Language Models Find Leaner Quantum Circuits",
+  "hook": "Pair an LLM that proposes circuit designs with an independent checker that scores them, and the loop beat state-of-the-art quantum circuits on seven of eight tasks.",
+  "key_points": [
+    "Useful quantum advantage needs efficient algorithms, and costs are dominated by a few circuit primitives.",
+    "Quantum circuits must be reversible, a constraint that makes classical tricks hard to reuse.",
+    "In an evolutionary loop, LLMs propose circuits and a separate evaluator verifies and scores them.",
+    "On seven of eight tasks, discovered circuits cut both Toffoli-gate and qubit counts versus the state of the art.",
+    "On the eighth it found a new reversible design for modular inversion, making the 'divsteps' algorithm viable."
+  ],
+  "content_html": "\u003cp\u003eBuilding bigger quantum computers is only half the problem; they also need efficient algorithms, and much of the cost of practical tasks sits in a handful of arithmetic primitives. Andi Gu, Mikhail Lukin and colleagues at Harvard set large language models loose on that problem inside an evolutionary framework: the LLM proposes circuit designs, and an independent evaluator verifies and scores them, so only correct, cheaper circuits survive.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAcross tasks spanning numerical computation, chemistry, optimization, quantum simulation and number theory, the discovered circuits significantly reduced both Toffoli-gate and qubit counts relative to the state of the art in seven of eight cases, the authors report. In the eighth, the search produced a new reversible architecture for prime-field modular inversion — a key step in cryptographic attacks — that makes \u0026quot;divsteps,\u0026quot; a classical algorithm previously impractical for reversible arithmetic, workable. The broader lesson is about method: an LLM can be a productive idea generator when a trustworthy checker, not the model, decides what counts.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Andi Gu",
+      "Alek H. Kemeny",
+      "Susanne F. Yelin",
+      "Mikhail D. Lukin"
+    ],
+    "url": "https://arxiv.org/abs/2610.22367",
+    "published_at": "2026-10-15",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-19",
+  "date": "2026-10-15",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b6cd84",
+      "slug": "ai-scientist-designs-error-correcting-codes",
+      "type": "paper",
+      "title": "An AI That Invents Quantum Error-Correcting Codes",
+      "hook": "Designing a good quantum code means balancing code structure, hardware layout, syndrome extraction and decoding at once. An LLM-driven search now beats the standard codes at equal qubit budgets.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-28"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_7fc51e#0",
+      "format": "quiz",
+      "prompt": "What keeps the LLM's circuit proposals honest in this framework?",
+      "choices": [
+        {
+          "text": "An independent evaluator verifies and scores every proposed circuit",
+          "correct": true
+        },
+        {
+          "text": "The LLM rates its own designs and keeps the best",
+          "correct": false
+        },
+        {
+          "text": "Human experts hand-check each circuit",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe LLM only proposes; a separate evaluator checks correctness and cost, and the evolutionary\nsearch keeps what scores well.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7fc51e#1",
+      "format": "flip",
+      "prompt": "Why is optimizing quantum circuits harder than optimizing ordinary classical code?",
+      "back_html": "\u003cp\u003eQuantum circuits must be reversible — a constraint absent from ordinary classical computation —\nso many classical algorithms can't be used directly.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7fc51e#2",
+      "format": "flip",
+      "prompt": "What did the search achieve on the modular-inversion task?",
+      "back_html": "\u003cp\u003eA new reversible architecture that handles reversibility differently, making the classical\n'divsteps' algorithm practical and improving the Toffoli-qubit trade-off.\u003c/p\u003e"
+    }
+  ]
+}

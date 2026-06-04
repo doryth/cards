@@ -1,0 +1,100 @@
+{
+  "id": "card_7fad4e",
+  "slug": "qkd-hardware-leaks-radio-signals",
+  "type": "paper",
+  "title": "Quantum Key Distribution Boxes Can Leak Through Radio Noise",
+  "hook": "Quantum key distribution is secure in theory because of physics. But the real box that prepares the quantum states also radiates electromagnetic noise, and that noise differs by state.",
+  "key_points": [
+    "QKD security proofs cover the quantum channel, but real devices can leak through side channels.",
+    "Researchers measured radio emissions from a prototype time-bin decoy-state BB84 system.",
+    "They measured at 0 m and 3 m from the transmitter and receiver inside an anechoic chamber.",
+    "The transmitter was the main source of electromagnetic leakage.",
+    "Different quantum states produced distinct emissions at the third harmonic of the 1241.6 MHz clock."
+  ],
+  "content_html": "\u003cp\u003eQuantum key distribution (QKD) lets two parties share a secret key whose security rests on\nquantum physics rather than on hard math problems. But security proofs describe idealized\ndevices. Real QKD nodes are electronic boxes with clocks, drivers and modulators, and those\nradiate. Mikio Fujiwara, Akihisa Tomita and colleagues checked whether that radiation gives\nanything away.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey measured electromagnetic emissions from a prototype QKD device running a time-bin\ndecoy-state BB84 protocol with Y and Z bases. They recorded spectra and waveforms at 0 m and 3 m\nfrom the transmitter and the receiver inside an anechoic chamber. The transmitter was the main\nleaker. More importantly, the emissions differed between quantum states at the third harmonic of\nthe 1241.6 MHz clock. Signals that depend on the prepared state are exactly what a side-channel\nattacker looks for. The lesson is familiar from classical cryptography: provable security on\npaper still needs careful shielding and testing of the physical hardware.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Mikio Fujiwara",
+      "Katsumi Fujii",
+      "Fumie Ono",
+      "Masakazu Ono",
+      "Akihisa Tomita"
+    ],
+    "url": "https://arxiv.org/abs/2610.01609",
+    "published_at": "2026-10-01",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-10-01",
+  "related": [
+    {
+      "id": "card_8d492c",
+      "slug": "quantum-secure-time-transfer-satellites",
+      "type": "paper",
+      "title": "Syncing Clocks in Orbit Without Trusting GPS",
+      "hook": "Everything from power grids to finance runs on GPS time, and GPS can be spoofed. An entanglement-based link now synchronises clocks and distributes keys at 30 times the Micius rate.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-25"
+    },
+    {
+      "id": "card_251b1c",
+      "slug": "unclonable-encryption",
+      "type": "paper",
+      "title": "Encryption a Thief Can't Even Copy",
+      "hook": "Classical ciphertext can be stolen now and cracked later. Quantum ciphertext can't be duplicated at all — and this construction gets that guarantee with no unproven assumptions.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7fad4e#0",
+      "format": "flip",
+      "prompt": "If QKD is secure by physics, how can a QKD system still leak information?",
+      "back_html": "\u003cp\u003eThrough side channels: the real hardware radiates electromagnetic noise, and that noise\ncan carry information about which quantum states are being prepared.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7fad4e#1",
+      "format": "quiz",
+      "prompt": "Which part of the tested QKD system leaked the most?",
+      "choices": [
+        {
+          "text": "The transmitter that prepares the quantum states",
+          "correct": true
+        },
+        {
+          "text": "The optical fiber carrying the photons",
+          "correct": false
+        },
+        {
+          "text": "The receiver's single-photon detectors",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMeasurements in an anechoic chamber showed the transmitter was the primary source, with\nstate-dependent differences at the third harmonic of its clock.\u003c/p\u003e"
+    }
+  ]
+}

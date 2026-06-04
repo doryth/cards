@@ -1,0 +1,111 @@
+{
+  "id": "card_a485ee",
+  "slug": "laser-phase-plate-cryo-em",
+  "type": "news",
+  "title": "A laser phase plate lets cryo-EM see smaller proteins",
+  "hook": "Trap 75 kilowatts of laser light in a few-micron spot, aim an electron beam through it, and proteins too small for cryo-EM start to come into view.",
+  "key_points": [
+    "Cryo-EM struggles below about 70 kDa, the size range that covers roughly 90% of human proteins.",
+    "The fix borrows Zernike's 1930 phase-contrast trick, which turns invisible phase shifts into brightness.",
+    "An intense laser shifts the electron wave's phase by 90 degrees without dimming the beam.",
+    "A mirrored cavity bounces the light more than 10,000 times to reach about 75 kW focused to a few microns.",
+    "In tests on six samples it consistently improved resolution and reached proteins as small as 50 kDa."
+  ],
+  "content_html": "\u003cp\u003ePhysicists at UC Berkeley, led by Holger Müller with Robert Glaeser, report in \u003cem\u003eScience\u003c/em\u003e that a\nlaser \u0026quot;phase plate\u0026quot; improves cryo-electron microscopy of small proteins. Cryo-EM has a blind spot\nbelow about 70 kilodaltons, and proteins in that range make up roughly 90% of the human proteome.\nTheir modified microscope made proteins as small as 50 kDa resolvable, although the authors say\nthat size is still challenging.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe physics goes back to Frits Zernike's phase-contrast microscope (1930, Nobel 1953). Thin,\nnearly transparent samples barely dim a wave but do shift its phase. Retard the unscattered part of\nthe wave by a quarter cycle and those phase shifts become brightness differences. Earlier electron\nversions of the trick used physical plates, which either weakened the beam or cost resolution.\nIn 2010 Müller and Glaeser proposed using light instead. An intense laser can shift an electron\nwave's phase by 90 degrees without absorbing any electrons. Getting there takes a mirrored\nspherical cavity in which the light reflects more than 10,000 times, reaching about 75 kW focused\nto a few microns.\u003c/p\u003e\n\u003cp\u003eOn six test samples the laser consistently improved resolution, and the biggest gain was for\nhemoglobin. Müller says the advantage is largest for \u0026quot;small particles, bad specimens,\u0026quot; while large\nproteins on good samples may not need it. The team's next target is myoglobin at about 17 kDa,\nwhich would depend on a focused-beam approach that hasn't been demonstrated yet. A Biohub group is\nbuilding a two-laser variant, described so far only in a preprint.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily (UC Berkeley)",
+    "authors": [
+      "Petar Petrov",
+      "Jessie Zhang",
+      "Robert Glaeser",
+      "Holger Müller"
+    ],
+    "url": "https://sciencedaily.com/releases/2026/10/261021231230.htm",
+    "published_at": "2026-10-22",
+    "license": "News summary; original paper in Science (doi:10.1126/science.aeh0665)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-22",
+  "date": "2026-10-22",
+  "related": [
+    {
+      "id": "card_65937b",
+      "slug": "how-lasers-work",
+      "type": "concept",
+      "title": "How Lasers Work",
+      "hook": "A flashlight sprays a jumble of colors every which way. A laser does the opposite: one pure color, marching in perfect step, in a beam so tight it can reach the Moon.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_3d6a44",
+      "slug": "is-light-a-wave-or-particle",
+      "type": "concept",
+      "title": "Is Light a Wave or a Particle?",
+      "hook": "Light behaves like a wave in some experiments and like a stream of particles in others — and the surprising answer is that it's both.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a485ee#0",
+      "format": "flip",
+      "prompt": "Why are small proteins hard to see in a conventional cryo-EM image?",
+      "back_html": "\u003cp\u003eThey barely absorb electrons. They mostly shift the electron wave's \u003cem\u003ephase\u003c/em\u003e,\nand a phase shift doesn't show up as contrast without help.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a485ee#1",
+      "format": "quiz",
+      "prompt": "What does the laser phase plate actually do to the electron beam?",
+      "choices": [
+        {
+          "text": "Shifts the phase of the unscattered beam by 90 degrees, converting phase shifts into contrast",
+          "correct": true
+        },
+        {
+          "text": "Accelerates the electrons to higher energy for sharper wavelengths",
+          "correct": false
+        },
+        {
+          "text": "Blocks most of the beam so only scattered electrons reach the detector",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLike Zernike's optical phase contrast, a 90-degree phase shift turns invisible\nphase differences into brightness differences, and it does so without weakening the beam.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a485ee#2",
+      "format": "quiz",
+      "prompt": "Why is the laser light held in a mirrored cavity?",
+      "choices": [
+        {
+          "text": "Bouncing it more than 10,000 times builds up enough intensity to shift the electrons' phase",
+          "correct": true
+        },
+        {
+          "text": "To cool the protein sample down to cryogenic temperatures",
+          "correct": false
+        },
+        {
+          "text": "To split the light into the two beams needed for holography",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLight only nudges electrons weakly. Recirculating it builds roughly 75 kW\nfocused to a few microns, which is strong enough for the 90-degree shift.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "card_2697d5",
+  "slug": "ai-agent-redoes-cms-analysis",
+  "type": "paper",
+  "title": "An AI Coding Agent Redoes a CMS Measurement",
+  "hook": "Hand an AI agent public LHC data and a human supervisor, and it can rebuild a published particle-physics measurement — mostly. Where it slipped is the real lesson.",
+  "key_points": [
+    "Physicists had OpenAI Codex run a full J/ψ analysis on CMS Open Data, with human review at every stage.",
+    "The agent did event selection, mass and decay-length fits, detector simulation and systematic uncertainties.",
+    "In 7 TeV proton–proton data, its cross sections matched CMS's published ones: mean ratio 1.000 over 39 bins.",
+    "Bin-by-bin scatter was sizeable (RMS ~0.2), and in peripheral lead–lead data the mean ratio was 1.158.",
+    "The authors catalogue the agent's failure modes and argue structured human review is essential."
+  ],
+  "content_html": "\u003cp\u003eCan an AI coding agent do real collider physics? Zhipeng Cui, Ziyu Wang, Gerry Bauer and Kai Yi tested OpenAI Codex on CMS Open Data, letting it learn the physics and experimental details from published studies while physicists reviewed every step.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe agent selected dimuon events, ran two-dimensional fits in invariant mass and decay length, produced custom full-detector simulations for acceptance and efficiency, and estimated systematic uncertainties. Re-measuring prompt J/ψ cross sections in 7 TeV proton–proton collisions, its results averaged exactly to CMS's published numbers (mean ratio 1.000), though individual bins scattered by about 20%. In peripheral lead–lead collisions at 2.76 TeV, the mean ratio came out at 1.158.\u003c/p\u003e\n\u003cp\u003eThe authors' emphasis is less \u0026quot;AI can do physics\u0026quot; than \u0026quot;here is how it fails\u0026quot;: they document the agent's failure modes and conclude that structured human review is what makes such a workflow trustworthy.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Zhipeng Cui",
+      "Ziyu Wang",
+      "Gerry Bauer",
+      "Kai Yi"
+    ],
+    "url": "https://arxiv.org/abs/2611.22723",
+    "published_at": "2026-11-17",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-17",
+  "related": [
+    {
+      "id": "card_b2d4b1",
+      "slug": "ai-learns-standard-model-from-lhc-data",
+      "type": "paper",
+      "title": "Learning Standard Model structure from LHC data with Riemannian flow matching",
+      "hook": "Told nothing about particle physics except one energy rule, an AI trained on a billion real LHC collisions spontaneously rediscovered known particle masses and a constant of the weak force.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-17"
+    },
+    {
+      "id": "card_b6cd84",
+      "slug": "ai-scientist-designs-error-correcting-codes",
+      "type": "paper",
+      "title": "An AI That Invents Quantum Error-Correcting Codes",
+      "hook": "Designing a good quantum code means balancing code structure, hardware layout, syndrome extraction and decoding at once. An LLM-driven search now beats the standard codes at equal qubit budgets.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-28"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_2697d5#0",
+      "format": "quiz",
+      "prompt": "How did the AI agent's proton–proton J/ψ cross sections compare with CMS's published values?",
+      "choices": [
+        {
+          "text": "Matched on average (mean ratio 1.000) but with sizeable bin-to-bin scatter",
+          "correct": true
+        },
+        {
+          "text": "Agreed exactly in every bin",
+          "correct": false
+        },
+        {
+          "text": "Were systematically about twice as large",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAcross 39 bins the mean ratio was 1.000 with an RMS spread of about 0.2 — right on average,\nnoisy in detail.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2697d5#1",
+      "format": "flip",
+      "prompt": "What role did humans play in the AI-assisted CMS analysis, and why?",
+      "back_html": "\u003cp\u003ePhysicists reviewed the agent's work \u003cstrong\u003eat each stage\u003c/strong\u003e; the study's failure-mode catalogue\nshows that structured review is what kept the results reliable.\u003c/p\u003e"
+    }
+  ]
+}

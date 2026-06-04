@@ -1,0 +1,140 @@
+{
+  "id": "card_597c3a",
+  "slug": "quantum-correlations-are-not-semialgebraic",
+  "type": "paper",
+  "title": "The Set of Quantum Correlations Has No Finite Description",
+  "hook": "Tsirelson asked in 1993 whether the correlations quantum mechanics allows can be pinned down by finitely many polynomial inequalities. The answer, at last, is no.",
+  "key_points": [
+    "In a Bell test, the achievable outcome probabilities form the set of 'quantum behaviours'.",
+    "Tsirelson asked in 1993 whether that set is semialgebraic — cut out by finitely many polynomials.",
+    "With four binary measurements per party, the answer is no, for all three standard versions of the set.",
+    "Stronger still: near a particular classical behaviour, no finite real-analytic description exists even locally.",
+    "So no finite semidefinite program can represent the quantum set exactly.",
+    "The Navascues-Pironio-Acin hierarchy therefore never characterises it exactly at any finite level."
+  ],
+  "content_html": "\u003cp\u003eRun a Bell test and you get a table of probabilities: given these measurement settings, how often do Alice and Bob see each outcome. Some tables are reachable by classical shared randomness, some by quantum entanglement, and some by neither. The quantum ones form a set that Boris Tsirelson studied in the 1980s, and in 1993 he asked a sharp question about its shape: is it semialgebraic — can you describe it exactly with finitely many polynomial equations and inequalities? The question stayed open for over thirty years.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe answer is no. Working in a Bell scenario with four binary measurements per party, the authors show that the set of finite-dimensional quantum behaviours, its closure, and the commuting-operator set are all nonsemialgebraic. They prove something stronger too: near one particular classical behaviour, none of these sets admits a finite real-analytic description even locally. The boundary is not merely complicated, it is not the kind of object a finite formula reaches.\u003c/p\u003e\n\u003cp\u003eThe practical bite lands on how people actually compute with this set. Ruling out a finite semialgebraic description rules out any exact finite semidefinite representation — and that means no finite level of the Navascues-Pironio-Acin hierarchy, the standard tool for bounding quantum correlations, ever characterises these sets exactly. The hierarchy still converges and still gives valid outer bounds; it just never arrives. The frontier between quantum and classical correlations, it turns out, is permanently approximated rather than written down.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Minbo Gao",
+      "Zhengfeng Ji",
+      "Chenghua Liu"
+    ],
+    "url": "https://arxiv.org/abs/2609.18865",
+    "published_at": "2026-09-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-17",
+  "date": "2026-09-16",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d97533",
+      "slug": "loophole-free-bell-test-time-bin",
+      "type": "paper",
+      "title": "Closing the Last Loophole in a Fiber-Based Bell Test",
+      "hook": "Time-bin entanglement is how quantum signals travel down real optical fiber — but the standard measurement quietly throws away photons. This test finally plugs that hole.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_c45709",
+      "slug": "bell-test-when-the-photon-is-lost",
+      "type": "paper",
+      "title": "What Should You Say When the Photon Never Arrives?",
+      "hook": "In a Bell test, detectors miss photons — and what you report on those runs decides whether the experiment counts. It turns out the best fallback answer depends on how lossy your detectors are.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_597c3a#0",
+      "format": "flip",
+      "prompt": "What is the set of 'quantum behaviours' in a Bell scenario?",
+      "back_html": "\u003cp\u003eAll the conditional outcome probabilities you can get by making local measurements\non a shared quantum state. Its boundary is what separates quantum from classical.\u003c/p\u003e"
+    },
+    {
+      "id": "card_597c3a#1",
+      "format": "quiz",
+      "prompt": "What does 'not semialgebraic' mean for this set?",
+      "choices": [
+        {
+          "text": "No finite combination of polynomial equations and inequalities describes it",
+          "correct": true
+        },
+        {
+          "text": "It contains no algebraic numbers",
+          "correct": false
+        },
+        {
+          "text": "It is not a convex set",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSemialgebraic means cut out by finitely many polynomial equations and inequalities.\nTsirelson asked in 1993 whether the quantum set qualifies; it does not.\u003c/p\u003e"
+    },
+    {
+      "id": "card_597c3a#2",
+      "format": "quiz",
+      "prompt": "What does the result imply for the Navascues-Pironio-Acin hierarchy?",
+      "choices": [
+        {
+          "text": "No finite level of it characterises the quantum set exactly",
+          "correct": true
+        },
+        {
+          "text": "The hierarchy is wrong and gives incorrect bounds",
+          "correct": false
+        },
+        {
+          "text": "The hierarchy collapses at its second level",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe hierarchy gives a sequence of semidefinite relaxations. Since no finite exact\nsemidefinite representation exists, the approximation can never become exact.\u003c/p\u003e"
+    }
+  ]
+}

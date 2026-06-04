@@ -1,0 +1,116 @@
+{
+  "id": "card_a2160a",
+  "slug": "sidewall-poled-chip-makes-uv-light",
+  "type": "news",
+  "title": "A Chip That Turns Red Light Into Milliwatts of UV",
+  "hook": "Trapped-ion quantum computers and atomic clocks run on UV light from bulky lasers. A Harvard chip makes UV from red light, with about 120 times more output than earlier chips.",
+  "key_points": [
+    "Frequency upconversion: in thin-film lithium niobate, two red photons combine into one UV photon.",
+    "Efficient conversion needs 'poling': flipping the crystal's domains in a precise periodic pattern along the waveguide.",
+    "New trick: electrodes placed beside the etched waveguide flip domains through its whole cross-section.",
+    "Result: 4.2 milliwatts at 390 nm, about 120x the best comparable thin-film devices, which managed tens of microwatts.",
+    "Poling lands within about 50 nm, with sub-micron features over centimeter-long devices.",
+    "Targets: trapped-ion quantum computers, atomic clocks and greenhouse-gas sensors."
+  ],
+  "content_html": "\u003cp\u003eMany of the most precise quantum machines, including trapped-ion quantum computers and atomic clocks, run on ultraviolet light, and making that light usually takes bulky laser systems. Researchers in Marko Lončar's lab at Harvard SEAS, led by co-first authors Kees Franken and Soumya Ghosh, report in \u003cem\u003eNature Communications\u003c/em\u003e a chip that produces 4.2 milliwatts of UV at 390 nm. That is about 120 times more than the best comparable thin-film devices.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe chip converts red laser light inside a thin film of lithium niobate: two red photons merge into one UV photon. For this to happen efficiently, the crystal's internal domains must be flipped (\u0026quot;poled\u0026quot;) in a precise repeating pattern so the generated light keeps adding up along the waveguide. Previously, engineers either poled the film and then etched waveguides into it, or etched first and poled afterward, and each order had drawbacks. The team's \u0026quot;sidewall poling\u0026quot; puts metal electrode fingers beside the already-etched waveguide, which flips the domains through its entire cross-section. They also adapt the pattern to variations in film thickness and waveguide shape. Placement is accurate to about 50 nanometers, with sub-micron features over centimeter-long devices. Earlier experiments of this kind produced only tens of microwatts, so reaching milliwatts makes on-chip UV sources look practical for quantum computers, clocks and greenhouse-gas sensors.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "authors": [
+      "Kees Franken",
+      "Soumya Ghosh",
+      "Marko Lončar"
+    ],
+    "url": "https://sciencedaily.com/releases/2026/11/261126063333.htm",
+    "published_at": "2026-11-26",
+    "license": "© ScienceDaily (summary; educational reference)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-30",
+  "date": "2026-11-26",
+  "related": [
+    {
+      "id": "card_81ea43",
+      "slug": "material-upconverts-sunlight-to-uv",
+      "type": "news",
+      "title": "A Material That Turns Sunlight Into UV Light",
+      "hook": "A new solid material soaks up ordinary visible sunlight and re-emits it as higher-energy ultraviolet — running uphill in energy, which light rarely does on its own.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-26"
+    },
+    {
+      "id": "card_65937b",
+      "slug": "how-lasers-work",
+      "type": "concept",
+      "title": "How Lasers Work",
+      "hook": "A flashlight sprays a jumble of colors every which way. A laser does the opposite: one pure color, marching in perfect step, in a beam so tight it can reach the Moon.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_80e637",
+      "slug": "electromagnetic-spectrum",
+      "type": "concept",
+      "title": "The Electromagnetic Spectrum",
+      "hook": "Radio, microwaves, the warmth of sunlight, the colors you see, and a hospital X-ray are all the same thing — electromagnetic waves, differing only in wavelength.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a2160a#0",
+      "format": "flip",
+      "prompt": "How does the chip make UV light from a red laser?",
+      "back_html": "\u003cp\u003eBy frequency upconversion in lithium niobate: two red photons combine into one photon of\ndouble the frequency. Here that photon is in the UV, at 390 nm.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a2160a#1",
+      "format": "quiz",
+      "prompt": "What did 'sidewall poling' fix?",
+      "choices": [
+        {
+          "text": "It flips crystal domains through the whole waveguide by putting electrodes beside it, after etching",
+          "correct": true
+        },
+        {
+          "text": "It replaces lithium niobate with a crystal that needs no poling at all",
+          "correct": false
+        },
+        {
+          "text": "It cools the waveguide so the red laser stops heating it",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBefore, you either poled the film first or etched the waveguides first, and both had drawbacks.\nElectrodes alongside the etched waveguide reverse the domains across its full cross-section.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a2160a#2",
+      "format": "flip",
+      "prompt": "Why does compact UV generation matter for quantum technology?",
+      "back_html": "\u003cp\u003eTrapped-ion quantum computers and atomic clocks need UV light. Making it on a chip, at\nmilliwatt power, could shrink the bulky laser setups those systems rely on today.\u003c/p\u003e"
+    }
+  ]
+}

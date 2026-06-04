@@ -1,0 +1,105 @@
+{
+  "id": "card_3fc87c",
+  "slug": "hera-flies-rectangles-not-orbits",
+  "type": "news",
+  "title": "Why Hera Flies Rectangles Around an Asteroid",
+  "hook": "Around asteroids this small, gravity is too feeble for a normal orbit. So ESA's Hera drifts in straight lines and turns every few days — tracing rectangles in space.",
+  "key_points": [
+    "Didymos (~780 m) has gravity ~40,000× weaker than Earth's; its moon Dimorphos (151 m) ~200,000× weaker.",
+    "Hera creeps along at about 12 cm/s, 25–30 km from the pair.",
+    "Instead of circling, it flies nearly straight legs and fires thrusters to turn 90° every three or four days.",
+    "The paths are designed so a missed burn makes Hera drift away from the asteroids, not into them.",
+    "Next it moves to ~20 km on bowtie-shaped hyperbolic passes, then deploys CubeSats Juventas and Milani closer in."
+  ],
+  "content_html": "\u003cp\u003ePicture an orbit and you probably imagine a smooth ellipse. Around Didymos and its moonlet Dimorphos — the pair NASA's DART spacecraft struck in 2022 — that picture breaks down. Didymos's gravity is roughly 40,000 times weaker than Earth's, and Dimorphos's about 200,000 times weaker, according to ESA.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eSo ESA's Hera, now 25–30 km from the pair in its early characterisation phase, doesn't really orbit. It moves at about 12 centimetres per second on nearly straight segments, firing its thrusters every three or four days to turn 90 degrees — tracing rectangles around the system's centre of gravity. The geometry is chosen so that if a burn fails, Hera drifts away rather than towards the asteroids, and each correction sips very little fuel.\u003c/p\u003e\n\u003cp\u003eNext month Hera should drop to about 20 km on bowtie-shaped hyperbolic passes, and its two shoebox-sized CubeSats, Juventas and Milani, will venture closer to Dimorphos. The goal: find out whether DART left a crater or reshaped the asteroid, and why it shifted Dimorphos's orbit more than simulations predicted.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/11/261115085545.htm",
+    "published_at": "2026-11-17",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "gravity-orbits",
+    "astrophysics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-19",
+  "date": "2026-11-17",
+  "related": [
+    {
+      "id": "card_14081f",
+      "slug": "hera-reaches-dart-asteroids",
+      "type": "news",
+      "title": "Hera Arrives to Inspect the Asteroid DART Hit",
+      "hook": "In 2022 NASA rammed a spacecraft into an asteroid moon and shifted its orbit more than predicted. Europe's Hera is now closing in to find out exactly what the punch did.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "card_e49be0",
+      "slug": "how-orbits-work",
+      "type": "concept",
+      "title": "How Orbits Work: Falling and Missing the Ground",
+      "hook": "A satellite in orbit is falling the whole time — it just moves sideways so fast that the Earth keeps curving away beneath it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e49be0",
+      "slug": "how-orbits-work",
+      "type": "concept",
+      "title": "How Orbits Work: Falling and Missing the Ground",
+      "hook": "A satellite in orbit is falling the whole time — it just moves sideways so fast that the Earth keeps curving away beneath it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_3fc87c#0",
+      "format": "flip",
+      "prompt": "Why doesn't Hera simply orbit the Didymos asteroids in a circle?",
+      "back_html": "\u003cp\u003eTheir gravity is tens of thousands of times weaker than Earth's, so a natural orbit would be\npainfully slow and fragile; instead Hera flies straight legs and steers with thrusters.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3fc87c#1",
+      "format": "quiz",
+      "prompt": "What safety feature is built into Hera's rectangular trajectory?",
+      "choices": [
+        {
+          "text": "If a thruster burn fails, Hera drifts away from the asteroids",
+          "correct": true
+        },
+        {
+          "text": "If a burn fails, the asteroids' gravity pulls Hera into a stable orbit",
+          "correct": false
+        },
+        {
+          "text": "Each turn uses enough fuel to land if needed",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe legs are planned so a missed 90° turn sends the spacecraft drifting outward rather than\ntoward a collision — and each correction costs very little propellant.\u003c/p\u003e"
+    }
+  ]
+}

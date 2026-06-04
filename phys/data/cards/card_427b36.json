@@ -1,0 +1,115 @@
+{
+  "id": "card_427b36",
+  "slug": "axions-brighten-rr-lyrae-stars",
+  "type": "paper",
+  "title": "Axions Could Make Pulsating Stars Look Brighter",
+  "hook": "If axions exist, they would quietly cool the cores of aging stars — and shift the brightness of RR Lyrae, one of astronomy's classic distance yardsticks.",
+  "key_points": [
+    "Axions coupling to electrons would carry energy out of red giant cores, cooling them.",
+    "A cooler core grows more massive before helium ignites, making later horizontal-branch stars more luminous.",
+    "That shifts the RR Lyrae period-luminosity relation toward brighter magnitudes.",
+    "The authors model RR Lyrae in globular cluster M3 with stellar evolution and pulsation codes.",
+    "For a benchmark axion coupling, the shift is comparable to today's calibration uncertainty for M3."
+  ],
+  "content_html": "\u003cp\u003eRR Lyrae stars pulse with a period tied to their brightness, which makes them a standard tool for measuring distances in our galaxy. Jeremy Sakstein and Djuna Croon ask what happens to that relation if axions — hypothetical light particles that also appear as dark matter candidates — exist and couple to electrons.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eDuring a star's red giant phase, axions would stream out of the dense core and carry energy away, cooling it. A cooler core accumulates more mass before helium finally ignites, and a heavier core makes the resulting horizontal-branch stars — the RR Lyrae stage — more luminous. The authors build a synthetic RR Lyrae population for the globular cluster M3, using stellar evolution and pulsation models tuned to its age and composition, and compare the predicted near-infrared period-luminosity relation with observations. For a benchmark coupling strength, the axion-driven brightening is about as big as the current uncertainty in M3's absolute calibration, so sharper calibrations could turn these stars into axion detectors. See \u003cem\u003eThe Life Cycle of Stars\u003c/em\u003e for background.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jeremy Sakstein",
+      "Djuna Croon"
+    ],
+    "url": "https://arxiv.org/abs/2609.27159",
+    "published_at": "2026-09-22",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-24",
+  "date": "2026-09-22",
+  "related": [
+    {
+      "id": "card_0656e4",
+      "slug": "life-cycle-of-stars",
+      "type": "concept",
+      "title": "The Life Cycle of Stars",
+      "hook": "Stars are born in collapsing gas clouds, spend their lives fusing hydrogen into helium, then die in ways that depend entirely on how heavy they are.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_6f4da8",
+      "slug": "status-of-the-strong-cp-problem",
+      "type": "paper",
+      "title": "Where the Strong CP Problem Stands",
+      "hook": "The strong force is allowed to violate CP symmetry and simply doesn't. A pedagogical review takes stock of the leading fix — the axion — and of the alternatives now getting a second look.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_28f014",
+      "slug": "res-nova-archaeological-lead-axions",
+      "type": "paper",
+      "title": "Hunting Solar Axions With Ancient Lead",
+      "hook": "A detector built from archaeological lead was designed to catch supernova neutrinos. It turns out the same crystals are a competitive net for axions streaming out of the Sun.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_0656e4",
+      "slug": "life-cycle-of-stars",
+      "type": "concept",
+      "title": "The Life Cycle of Stars",
+      "hook": "Stars are born in collapsing gas clouds, spend their lives fusing hydrogen into helium, then die in ways that depend entirely on how heavy they are.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_427b36#0",
+      "format": "flip",
+      "prompt": "How would axions change a red giant's core?",
+      "back_html": "\u003cp\u003eAxion emission through the electron coupling \u003cstrong\u003ecools the core\u003c/strong\u003e, so it grows more massive\nbefore helium ignites.\u003c/p\u003e"
+    },
+    {
+      "id": "card_427b36#1",
+      "format": "quiz",
+      "prompt": "What does a larger core at ignition do to RR Lyrae stars?",
+      "choices": [
+        {
+          "text": "Makes the resulting horizontal-branch stars more luminous",
+          "correct": true
+        },
+        {
+          "text": "Makes them pulsate so fast they stop being variable",
+          "correct": false
+        },
+        {
+          "text": "Makes them dimmer, shifting the relation fainter",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA heavier helium core yields brighter horizontal-branch stars, pushing the zero point of the\nperiod-luminosity relation toward brighter magnitudes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_427b36#2",
+      "format": "flip",
+      "prompt": "Why does this turn RR Lyrae into an axion probe?",
+      "back_html": "\u003cp\u003eTheir period-luminosity relation is a calibrated distance yardstick; for a benchmark coupling,\nthe axion-induced shift is \u003cstrong\u003eas large as the current calibration uncertainty\u003c/strong\u003e in M3.\u003c/p\u003e"
+    }
+  ]
+}

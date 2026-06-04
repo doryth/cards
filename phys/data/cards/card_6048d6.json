@@ -1,0 +1,104 @@
+{
+  "id": "card_6048d6",
+  "slug": "quantum-states-demand-quantum-dynamics",
+  "type": "paper",
+  "title": "Some Quantum States Only Make Sense with Quantum Dynamics",
+  "hook": "Bell tests check quantum theory's states, not how they change in time. A new argument shows certain states force the time evolution to be quantum too — and suggests how to test it.",
+  "key_points": [
+    "Model-independent tests like Bell inequalities probe static properties, leaving quantum dynamics largely untested.",
+    "The authors test consistency between which states exist and which dynamical laws a theory allows.",
+    "In generalized phase-space theories, some quantum states evolved non-quantumly would give negative probability marginals.",
+    "Just the existence of the harmonic oscillator's first excited state picks out quantum (Moyal) dynamics to leading order.",
+    "Theory-independent Wigner tomography of that state could experimentally exclude non-quantum dynamics."
+  ],
+  "content_html": "\u003cp\u003eMost clean tests of quantum theory — Bell inequality violations being the famous example — check what kinds of states and correlations nature allows. They say little about the other half of the theory: the rules for how those states change over time.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eJoel Huber and Matthias Kleinmann (arXiv, October 2026) close part of that gap by asking whether a set of states and a set of dynamical laws can coexist. Working in a broad family of phase-space theories, they show that some quantum states, if evolved by anything other than quantum dynamics in an anharmonic potential, would end up with negative probability distributions — which is impossible. So those states can only belong to a theory whose time evolution is quantum.\u003c/p\u003e\n\u003cp\u003eStrikingly, the first excited state of a harmonic oscillator is already enough to single out the quantum (Moyal) bracket to leading order. The authors sketch how measuring that state's Wigner function, without assuming quantum theory, could empirically rule out non-quantum dynamics.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Joel D. Huber",
+      "Matthias Kleinmann"
+    ],
+    "url": "https://arxiv.org/abs/2610.32937",
+    "published_at": "2026-10-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-26",
+  "date": "2026-10-23",
+  "related": [
+    {
+      "id": "card_605f12",
+      "slug": "does-quantum-theory-need-complex-numbers",
+      "type": "paper",
+      "title": "Does Quantum Theory Really Need Imaginary Numbers?",
+      "hook": "A 2021 Nature experiment claimed to prove quantum mechanics can't be written with real numbers alone. Two theorists argue no experiment could ever show that.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "card_e228f0",
+      "slug": "bell-test-with-matter-waves",
+      "type": "paper",
+      "title": "A Bell Test on Where Atoms Are Going",
+      "hook": "Bell's inequality has fallen for photons and atomic spins. Now for motion itself — entangled helium atoms that defy local realism about their own momentum.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_6048d6#0",
+      "format": "flip",
+      "prompt": "What part of quantum theory do Bell tests leave largely untested?",
+      "back_html": "\u003cp\u003eIts dynamics — how states evolve in time. Bell tests probe static correlations, not the\nlaws of time evolution.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6048d6#1",
+      "format": "quiz",
+      "prompt": "Why can't some quantum states coexist with non-quantum time evolution in this analysis?",
+      "choices": [
+        {
+          "text": "Evolving them in anharmonic potentials would produce negative marginal probabilities",
+          "correct": true
+        },
+        {
+          "text": "They would violate energy conservation in a harmonic potential",
+          "correct": false
+        },
+        {
+          "text": "They would require faster-than-light signalling between particles",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA probability distribution can't go negative. If a theory's dynamics would push these\nstates' marginals below zero, that theory can't contain them — so the dynamics must be quantum.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6048d6#2",
+      "format": "flip",
+      "prompt": "How could an experiment rule out non-quantum dynamics using this idea?",
+      "back_html": "\u003cp\u003ePrepare the harmonic oscillator's first excited state and confirm it via theory-independent\nWigner tomography; its existence alone singles out quantum dynamics to leading order.\u003c/p\u003e"
+    }
+  ]
+}

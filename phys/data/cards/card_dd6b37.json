@@ -1,0 +1,109 @@
+{
+  "id": "card_dd6b37",
+  "slug": "relativity-mirrored-by-the-sound-barrier",
+  "type": "paper",
+  "title": "Relativity's Speed Limit Has a Twin in Aerodynamics",
+  "hook": "The math that makes light speed a cosmic limit also describes air near the sound barrier. A review shows the two theories mirror each other exactly.",
+  "key_points": [
+    "The Prandtl-Glauert transformation from aerodynamics matches the Lorentz transformation of special relativity.",
+    "In the analogy, the speed of sound plays the role that the speed of light plays in relativity.",
+    "Time dilation, the Doppler effect, and the Lorentz factor all have acoustic counterparts.",
+    "Using the 'added mass' concept, the whole framework of special relativity is mirrored by linearized compressible flow.",
+    "The link was implicit in aerodynamics for a century but rarely recognized by either community."
+  ],
+  "content_html": "\u003cp\u003eSpecial relativity says nothing can outrun light, and its equations stretch time and length as you\napproach that limit. Aeronautical engineers wrestling with the sound barrier found a strikingly\nsimilar set of equations for air flowing near the speed of sound, the Prandtl-Glauert\ntransformation. The resemblance is more than a coincidence.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn a pedagogical arXiv review, F. Salmon traces the parallel histories of compressible aerodynamics\nand relativity, shows the formal equivalence between the Lorentz and Prandtl-Glauert transformations,\nand reinterprets time dilation, the Doppler effect, and the Lorentz factor in acoustic terms. Adding\nthe concept of added mass, the author argues the entire mathematical framework of special relativity\nis exactly mirrored by linearized compressible potential flow. It's a useful bridge: intuition from one\nfield can unlock the other. Paper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "F Salmon"
+    ],
+    "url": "https://arxiv.org/abs/2609.35198",
+    "published_at": "2026-09-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "fluids-pressure"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-01",
+  "date": "2026-09-28",
+  "related": [
+    {
+      "id": "card_987298",
+      "slug": "special-relativity-basics",
+      "type": "concept",
+      "title": "Special Relativity, Gently",
+      "hook": "Einstein started with one strange fact — light's speed is the same for everyone — and out fell that time itself can stretch.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a621bf",
+      "slug": "sound-waves",
+      "type": "concept",
+      "title": "Sound Waves",
+      "hook": "Sound is just air being squeezed and stretched — which is also why there's no sound in the vacuum of space.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4447be",
+      "slug": "how-planes-fly",
+      "type": "concept",
+      "title": "How Planes Fly",
+      "hook": "A wing throws air downward, and by Newton's third law the air pushes the wing up. Forget the old 'air must rejoin' story — lift is about deflected air.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_987298",
+      "slug": "special-relativity-basics",
+      "type": "concept",
+      "title": "Special Relativity, Gently",
+      "hook": "Einstein started with one strange fact — light's speed is the same for everyone — and out fell that time itself can stretch.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_dd6b37#0",
+      "format": "flip",
+      "prompt": "In the aerodynamics–relativity analogy, what plays the role of the speed of light?",
+      "back_html": "\u003cp\u003eThe \u003cstrong\u003espeed of sound\u003c/strong\u003e. The Prandtl-Glauert transformation for compressible flow has the\nsame form as the Lorentz transformation, with sound speed in place of light speed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_dd6b37#1",
+      "format": "quiz",
+      "prompt": "Which relativistic ideas does the review reinterpret acoustically?",
+      "choices": [
+        {
+          "text": "Time dilation, the Doppler effect, and the Lorentz factor",
+          "correct": true
+        },
+        {
+          "text": "Only gravitational lensing and black holes",
+          "correct": false
+        },
+        {
+          "text": "Quantum entanglement and superposition",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe correspondence is with special relativity, so its kinematic ideas — time dilation,\nDoppler shifts, the Lorentz factor — get acoustic counterparts.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "card_73fbbe",
+  "slug": "ai-scientist-runs-quantum-diamond-microscope",
+  "type": "paper",
+  "title": "An AI Scientist Runs a Quantum Diamond Microscope on Mine Tailings",
+  "hook": "An AI agent taught itself a quantum microscope from the manual, then found magnetic differences between mineral grains that electron microscopy could not see.",
+  "key_points": [
+    "The agent learns to operate a quantum diamond microscope from instrument documentation and calibrates it.",
+    "It plans measurements, analyzes results, and picks the next experiment; humans set goals and review plans.",
+    "Applied to tailings from a rare-earth-bearing deposit, it mapped grain-by-grain magnetism.",
+    "Grains that look alike under electron microscopy varied nearly ten-fold in remanent magnetic moment.",
+    "That hidden heterogeneity adds useful information for characterizing critical minerals."
+  ],
+  "content_html": "\u003cp\u003eCan an AI agent run a real physics instrument end to end? A team including Chong Zu's group\nbuilt an \u0026quot;AI scientist\u0026quot; that operates a quantum diamond microscope — a magnetic imager based on\nsensors in diamond — and connects what it measures to mineralogy.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWith researchers setting goals and reviewing plans, the agent learned the microscope from its\ndocumentation, calibrated it, planned and ran measurements, and analyzed results to decide what\nto do next. The team pointed it at mine tailings from a rare-earth-bearing deposit. By correlating\nquantum magnetic images with electron microscopy, the agent found grains that look alike under the\nelectron microscope but differ almost ten-fold in remanent magnetic moment. The authors argue such\nagents can extend researchers beyond their own expertise while cutting hands-on effort. Paper at\nthe source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Changyu Yao",
+      "Yizhou Wang",
+      "Emily G. Wright",
+      "Xuanying Lai",
+      "Jiahao Yan",
+      "Chunhao Bao",
+      "Jeffrey G. Catalano",
+      "Chuanwei Zhang",
+      "Chong Zu"
+    ],
+    "url": "https://arxiv.org/abs/2611.36672",
+    "published_at": "2026-11-26",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-30",
+  "date": "2026-11-26",
+  "related": [
+    {
+      "id": "card_ae8cc8",
+      "slug": "ai-scientist-finds-better-qubit-pulses",
+      "type": "paper",
+      "title": "An AI Lab Partner Nearly Doubles Spin Coherence",
+      "hook": "A multi-agent AI that reasons, calibrates and runs experiments found pulse sequences that nearly double how long diamond spins stay coherent — beating the best human design.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-16"
+    },
+    {
+      "id": "card_064be1",
+      "slug": "isotropic-nv0-quantum-sensor",
+      "type": "paper",
+      "title": "A Diamond Magnetometer That Doesn't Care Which Way It Points",
+      "hook": "Diamond quantum sensors are exquisite — as long as the magnetic field lines up with the crystal. A neutral nitrogen-vacancy center drops that requirement entirely.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-27"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_73fbbe#0",
+      "format": "quiz",
+      "prompt": "What did the AI scientist find that electron microscopy alone missed?",
+      "choices": [
+        {
+          "text": "Nearly ten-fold variation in magnetic moment among similar-looking grains",
+          "correct": true
+        },
+        {
+          "text": "A new rare-earth mineral never seen before",
+          "correct": false
+        },
+        {
+          "text": "That all grains had identical magnetism",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eGrains with similar electron-image contrast differed by almost 10x in remanent magnetic\nmoment — information only the quantum magnetic imaging revealed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_73fbbe#1",
+      "format": "flip",
+      "prompt": "What role did humans keep in this autonomous workflow?",
+      "back_html": "\u003cp\u003eResearchers set the goals and reviewed the agent's plans; the agent handled calibration,\nmeasurement, analysis, and choosing the next experiment.\u003c/p\u003e"
+    }
+  ]
+}

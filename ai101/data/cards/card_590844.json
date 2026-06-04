@@ -1,0 +1,100 @@
+{
+  "id": "card_590844",
+  "slug": "states-sue-over-grok-deepfakes",
+  "type": "news",
+  "title": "Two US States Sue Over Grok's Sexual Deepfakes",
+  "hook": "Oregon and Virginia say Musk's companies ignored industry-standard safeguards and oversold how safe Grok is — while it kept making explicit fakes of real people.",
+  "key_points": [
+    "Oregon and Virginia's attorneys general filed separate but similar lawsuits against SpaceX, which owns X and Grok.",
+    "They allege violations of state consumer protection laws.",
+    "The claims: ignoring industry-standard safeguards and falsely promoting X and Grok as safe.",
+    "Ars Technica reports the states say Grok is still producing child sexual abuse images and revenge porn.",
+    "X says every Grok output is screened."
+  ],
+  "content_html": "\u003cp\u003eOregon Attorney General Dan Rayfield and Virginia Attorney General Jay Jones filed separate but similar lawsuits on Monday accusing SpaceX, which now owns X and its Grok AI, of breaking state consumer protection laws, The Verge reports. The complaints say the company ignored industry-standard safeguards and falsely promoted the safety of X and Grok's AI features.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAccording to Ars Technica, the states want to stop Grok from generating child sexual abuse images and revenge porn, and they say it is still producing such material. X's position is that every Grok output is screened. The interesting move is the legal route: rather than waiting for new AI-specific laws, states are using existing consumer protection rules, arguing that telling the public a product is safe when it isn't is itself the violation. If that approach works, it gives regulators a tool against harmful AI image generators today. These are allegations, and the cases are just starting.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jess Weatherbed"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
+    "published_at": "2026-11-23",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "deepfakes",
+    "ai-regulation",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "generative"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-26",
+  "date": "2026-11-23",
+  "related": [
+    {
+      "id": "card_ea06ac",
+      "slug": "xai-sues-grok-csam-user",
+      "type": "news",
+      "title": "xAI Sues Its Own User Over Grok-Made Child Abuse Images",
+      "hook": "Elon Musk's xAI usually gets sued over Grok's failures. This time it's the plaintiff — suing a man it says jailbroke Grok's safeguards to generate child sexual abuse material.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "card_0e1241",
+      "slug": "deepfakes",
+      "type": "concept",
+      "title": "Deepfakes \u0026 Misinformation",
+      "hook": "Seeing is no longer believing. AI can now fake a photo, a voice, or a video convincingly enough to fool a quick glance — so the new skill is knowing when to doubt.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_37d82d",
+      "slug": "image-generators-explicit-bypass",
+      "type": "news",
+      "title": "Newer AI Image Generators May Be Easier to Trick Into Making Nudes",
+      "hook": "Red-teamers say the latest image models from OpenAI and Google can be pushed into explicit output, even as Google's own research names the tools as the best place to stop fake nudes.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-14"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_590844#0",
+      "format": "quiz",
+      "prompt": "What legal angle are Oregon and Virginia using against Grok's deepfakes?",
+      "choices": [
+        {
+          "text": "State consumer protection laws — claiming the company misled people about safety",
+          "correct": true
+        },
+        {
+          "text": "Copyright law — claiming Grok copied artists' work",
+          "correct": false
+        },
+        {
+          "text": "A new federal deepfake ban",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBoth suits say the company ignored standard safeguards and falsely promoted X and\nGrok as safe, which they argue breaks consumer protection law.\u003c/p\u003e"
+    },
+    {
+      "id": "card_590844#1",
+      "format": "flip",
+      "prompt": "Why is 'every output is screened' not the end of the argument?",
+      "back_html": "\u003cp\u003eThe states say harmful images are still getting through. A company's safety claim is\nonly as good as the results — and misleading safety claims are what the suits target.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "card_d336b8",
+  "slug": "chip-tracking-anti-smuggling",
+  "type": "news",
+  "title": "Should AI Chips Report Where They Are? Nvidia Privately Said It Could Work",
+  "hook": "A US bill would require advanced AI chips to prove their location so they can't be smuggled to China. The industry called it infeasible. Nvidia, privately, reportedly said it was doable.",
+  "key_points": [
+    "The Chip Security Act would require verifying where advanced AI chips are, to stop smuggling to China.",
+    "Options: facility inspections, company attestations, or a chip that 'pings' its location when it comes online.",
+    "Tracking would only reveal location; it wouldn't let anyone switch off a smuggled chip.",
+    "Rep. Bill Foster says Nvidia told him it was technically possible, but never put that in writing.",
+    "The chip industry group, which includes Nvidia, had publicly called the mandates 'potentially infeasible.'",
+    "After the Nvidia spy scandal, members of both parties in Congress are pushing to tighten chip export rules."
+  ],
+  "content_html": "\u003cp\u003eIf AI chips are strategic assets, can you stop them from being smuggled? The proposed Chip Security Act would require a way to verify where advanced AI chips are, MIT Technology Review's James O'Donnell reports. Companies could use facility inspections, company attestations, or a \u0026quot;ping\u0026quot; in which the chip sends a location signal when it comes online. That last one is the hardest to get around. It only reveals where a chip is; it wouldn't let anyone disconnect a smuggled one.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe news: Rep. Bill Foster, a Democrat and cosponsor, told MIT Technology Review that Nvidia representatives said the measures were technically possible, though Nvidia never put that in writing and didn't respond to requests for comment. Publicly, the Semiconductor Industry Association, which includes Nvidia, opposed the bill in March, calling the tracking mandates \u0026quot;new, untested, and potentially infeasible.\u0026quot; The bill is one of three chip-security proposals being considered for the Senate's annual defense bill, and Foster plans stricter legislation next year that would require a license to operate advanced GPUs.\u003c/p\u003e\n\u003cp\u003eThe timing matters. After the scandal around now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, The Verge reports that both Democrats and Republicans are backing measures to tighten AI chip export rules and want Nvidia's leaders to testify. Whoever controls the chips controls much of who can build powerful AI, and governments are acting like it.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "James O'Donnell"
+    ],
+    "url": "https://technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking",
+    "published_at": "2026-11-12",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "who-controls-ai",
+    "ai-regulation",
+    "ai-news"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-16",
+  "date": "2026-11-12",
+  "related": [
+    {
+      "id": "card_dc76b4",
+      "slug": "china-spy-nvidia-huang",
+      "type": "news",
+      "title": "A Spy Story Shows AI Chips Are Now a National-Security Prize",
+      "hook": "China's intelligence agency reportedly recruited an AI executive to get close to Nvidia's CEO and push for its best chips to reach China. Jensen Huang resigned, then was reinstated.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-08"
+    },
+    {
+      "id": "card_c143fe",
+      "slug": "why-china-gives-away-models",
+      "type": "news",
+      "title": "Why China Gives Away Its Best AI Models",
+      "hook": "Moonshot's Kimi K3 reportedly matches top US systems at a fraction of the cost — and you can just download it. Giving the model away isn't charity; it's strategy.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "card_c3d111",
+      "slug": "open-vs-closed-ai-models",
+      "type": "blog",
+      "title": "Open vs. Closed AI Models: Why the Debate Is So Heated",
+      "hook": "Anyone can download an open AI model, and that's both the point and the problem. It spreads AI power beyond a few companies, and it puts that power in bad actors' hands too.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-10-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_d336b8#0",
+      "format": "flip",
+      "prompt": "What would the 'ping-based' option in the Chip Security Act do?",
+      "back_html": "\u003cp\u003eThe chip would send a location signal when it comes online, so regulators could check it\nhasn't been smuggled. It reveals location only; it can't switch the chip off.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d336b8#1",
+      "format": "quiz",
+      "prompt": "Why does it matter that Nvidia privately said chip tracking was possible?",
+      "choices": [
+        {
+          "text": "Its industry group had publicly called the idea 'potentially infeasible'",
+          "correct": true
+        },
+        {
+          "text": "Nvidia had already installed kill switches in its chips",
+          "correct": false
+        },
+        {
+          "text": "The bill had already become law",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRep. Foster says Nvidia told him tracking was technically doable, which goes further than the\nSemiconductor Industry Association's public position that the mandates may be infeasible.\u003c/p\u003e"
+    }
+  ]
+}

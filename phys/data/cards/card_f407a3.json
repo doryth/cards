@@ -1,0 +1,118 @@
+{
+  "id": "card_f407a3",
+  "slug": "gravitational-wave-residuals-look-like-noise",
+  "type": "paper",
+  "title": "Subtract the Model, and Only Noise Is Left",
+  "hook": "Take each loud black-hole merger, subtract the best-fit waveform, and see what remains. Across LIGO-Virgo-KAGRA's latest catalogs, the leftovers look like plain noise.",
+  "key_points": [
+    "Residual tests subtract a waveform model from the data and check if anything structured is left.",
+    "The study covers GWTC-4 and GWTC-5 events with signal-to-noise above 12 in at least one detector.",
+    "Residuals from two leading waveform models are consistent with Gaussian noise across the catalog.",
+    "Even events where the two models give different parameters show no persistent leftover structure.",
+    "So modeling biases in parameters don't necessarily show up as visible residuals — the checks complement each other."
+  ],
+  "content_html": "\u003cp\u003eEvery gravitational-wave detection is interpreted by fitting a theoretical waveform — a prediction of how two merging black holes or neutron stars should ring the detectors. A natural sanity check is to subtract that best fit and inspect what remains. Junlin Qin and colleagues apply this test across the latest LIGO-Virgo-KAGRA catalogs, GWTC-4 and GWTC-5.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eFor events with signal-to-noise ratio above 12 in at least one detector, they subtract two widely used waveform models (IMRPhenomXPHM and SEOBNRv5PHM) and run three goodness-of-fit tests on the whitened residuals' time-frequency energy. The leftovers are consistent with Gaussian noise across the catalog, for multi-detector and valid single-detector events alike. Notably, events where the two models disagree on parameters still show no persistent residual structure, meaning modeling biases can hide from this kind of test. The result supports current waveform models within detector sensitivity, while showing residuals are a complementary check rather than the whole story. See \u003cem\u003eGravitational Waves\u003c/em\u003e for background.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Junlin Qin",
+      "Zhan-Feng Mai",
+      "Dicong Liang",
+      "Hai-Tian Wang",
+      "En-Wei Liang"
+    ],
+    "url": "https://arxiv.org/abs/2609.28146",
+    "published_at": "2026-09-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-24",
+  "date": "2026-09-23",
+  "related": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e9da69",
+      "slug": "gravitational-wave-catalog-390-detections",
+      "type": "news",
+      "title": "390 Gravitational Waves In, and Black Hole Astronomy Is Just Getting Started",
+      "hook": "The latest gravitational-wave catalog leaps to 390 confirmed detections — including the clearest signal ever caught and evidence some black holes are built from earlier mergers.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-01"
+    },
+    {
+      "id": "card_b01732",
+      "slug": "ringdown-test-of-black-hole-no-hair",
+      "type": "paper",
+      "title": "Precision Ringdown Measurements of Binary Black Hole Remnants",
+      "hook": "After two black holes merge, the remnant 'rings' like a struck bell — general relativity says that tone depends only on its mass and spin. A sharper measurement says: still true.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-14"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f407a3#0",
+      "format": "flip",
+      "prompt": "What is a residual test for a gravitational-wave event?",
+      "back_html": "\u003cp\u003eSubtract the best-fit \u003cstrong\u003ewaveform model\u003c/strong\u003e from the detector data and check whether the\nremainder is just noise or still contains structure the model missed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f407a3#1",
+      "format": "quiz",
+      "prompt": "What did the catalog-wide residual analysis find?",
+      "choices": [
+        {
+          "text": "Residuals consistent with Gaussian noise for both waveform models",
+          "correct": true
+        },
+        {
+          "text": "Persistent leftover signals pointing to a flaw in general relativity",
+          "correct": false
+        },
+        {
+          "text": "Clear residual structure wherever the two models disagreed on parameters",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAcross high-SNR GWTC-4 and GWTC-5 events, no systematic deviations appeared, even for events\nwith strong model dependence in parameter estimation.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f407a3#2",
+      "format": "flip",
+      "prompt": "Why doesn't clean residuals mean the parameters are unbiased?",
+      "back_html": "\u003cp\u003eThe study shows \u003cstrong\u003eparameter biases from waveform modeling need not leave detectable residuals\u003c/strong\u003e —\nso residual checks are a complementary diagnostic, not a replacement.\u003c/p\u003e"
+    }
+  ]
+}

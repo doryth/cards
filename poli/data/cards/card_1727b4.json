@@ -1,0 +1,140 @@
+{
+  "id": "card_1727b4",
+  "slug": "fake-local-news-and-chatbots",
+  "type": "news",
+  "title": "Fake Local News, Laundered Through a Chatbot",
+  "hook": "Sites dressed up as local papers are targeting key House races. ChatGPT has picked them up; Google's products avoid promoting them.",
+  "key_points": [
+    "Sites that look like local newspapers but come from unknown backers are aimed at competitive U.S. House races, NPR reports.",
+    "They borrow the trust people give local news, which tends to be higher than trust in national outlets.",
+    "NPR found the sites showing up in ChatGPT's responses, while Google's products avoid promoting them.",
+    "A chatbot answer strips away the cues — URL, masthead, design — a reader might use to judge a source.",
+    "Practical check: ask who owns the outlet, who funds it, and whether it has named local reporters."
+  ],
+  "content_html": "\u003cp\u003eLocal news is among the most trusted kinds of journalism, and that trust makes it worth imitating. NPR's Huo Jingnan reports that websites of unknown origin, built to look like local news outlets, are targeting key U.S. House races. NPR found they are being picked up in ChatGPT's responses, while Google's products avoid promoting them.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eImitation local news sites aren't new. What's new is the delivery route. When a chatbot summarizes \u0026quot;what the local paper says,\u0026quot; it removes the cues a reader might use to size up a source: the unfamiliar URL, the thin masthead, the lack of named reporters. That makes the AI tool an unwitting launderer, giving a partisan site the authority of a neutral answer. The difference between platforms matters too, because which tool a voter uses can change what \u0026quot;local news\u0026quot; they ever see. A simple check still works: who owns this outlet, who funds it, and does it have real local reporters? (U.S.-specific reporting; the tactic is used in many countries.)\u003c/p\u003e",
+  "source": {
+    "name": "NPR",
+    "authors": [
+      "Huo Jingnan"
+    ],
+    "url": "https://npr.org/2026/10/30/nx-s1-6014548/midterms-chatgpt-local-news-democrats",
+    "published_at": "2026-10-30",
+    "license": "© NPR (educational reference)"
+  },
+  "topic_ids": [
+    "media-civil-society",
+    "technology-and-politics",
+    "elections-voting-systems"
+  ],
+  "tags": [
+    "news",
+    "foundational"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-11-02",
+  "date": "2026-10-30",
+  "related": [
+    {
+      "id": "card_c16f42",
+      "slug": "disinformation-and-propaganda",
+      "type": "concept",
+      "title": "Disinformation \u0026 Propaganda",
+      "hook": "Democracy depends on citizens being informed — so deliberately polluting what they know is a direct attack on it. That's the threat of propaganda and disinformation.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_083334",
+      "slug": "rebuilding-trust-in-local-news",
+      "type": "news",
+      "title": "Media Trust Is Built Two Ways, Not One",
+      "hook": "Most fixes for distrust in the press ask journalists to try harder. Research on Black communities in Minneapolis found the overlooked half is whether the community engages back.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "card_faf658",
+      "slug": "chatbots-as-ballot-research-tools",
+      "type": "news",
+      "title": "Asking a Chatbot How to Vote",
+      "hook": "Voters are using AI chatbots to research their ballots. The catch: a model built to be agreeable can send you away more confident, not better informed.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-05"
+    },
+    {
+      "id": "card_50adc6",
+      "slug": "dont-trust-the-name-on-the-pac",
+      "type": "news",
+      "title": "Don't Trust the Name on the PAC",
+      "hook": "The cheapest way to disguise who is talking to voters isn't a lie in the ad — it's a reassuring name on the group paying for it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-12"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_c16f42",
+      "slug": "disinformation-and-propaganda",
+      "type": "concept",
+      "title": "Disinformation \u0026 Propaganda",
+      "hook": "Democracy depends on citizens being informed — so deliberately polluting what they know is a direct attack on it. That's the threat of propaganda and disinformation.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_1727b4#0",
+      "format": "flip",
+      "prompt": "Why do partisan sites dress up as local newspapers?",
+      "back_html": "\u003cp\u003eTo borrow the trust people give local news, which tends to be higher\nthan trust in national outlets.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1727b4#1",
+      "format": "quiz",
+      "prompt": "What did NPR find about how AI tools handled these sites?",
+      "choices": [
+        {
+          "text": "ChatGPT's responses picked them up, while Google's products avoided promoting them",
+          "correct": true
+        },
+        {
+          "text": "All major AI tools blocked them",
+          "correct": false
+        },
+        {
+          "text": "Only Google's products surfaced them",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDifferent platforms filtered these sites differently, so which tool a\nvoter uses can change what \u0026quot;local news\u0026quot; they see.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1727b4#2",
+      "format": "quiz",
+      "prompt": "Why does a chatbot answer make fake local news harder to spot?",
+      "choices": [
+        {
+          "text": "It strips out cues like the URL and masthead a reader would use to judge a source",
+          "correct": true
+        },
+        {
+          "text": "Chatbots are legally required to hide sources",
+          "correct": false
+        },
+        {
+          "text": "Chatbots only cite government websites",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA summarized answer hides where the claim came from, so readers can't\neasily tell a real paper from an imitation.\u003c/p\u003e"
+    }
+  ]
+}

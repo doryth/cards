@@ -1,0 +1,105 @@
+{
+  "id": "card_4b8e72",
+  "slug": "turbulence-in-a-cosmic-filament",
+  "type": "paper",
+  "title": "How a Cosmic Filament Learns to Be Turbulent",
+  "hook": "Half the ordinary matter in the universe hides in gas threading the cosmic web. A zoom simulation follows one filament and watches orderly infall break down into turbulence.",
+  "key_points": [
+    "The 'missing baryons' are thought to sit in a warm-hot intergalactic medium filling cosmic-web filaments — whose turbulent state controls whether we can ever see them.",
+    "WEFT's first run zooms on a single filament with the moving-mesh code AREPO, from redshift 63 to today, at ~8 kpc median gas cell size.",
+    "The filament assembles by hierarchical merging of several proto-filaments, not by smooth laminar accretion.",
+    "Vorticity is seeded baroclinically where rotating strands hit their accretion shocks at an angle.",
+    "The flow starts supersonic and shock-dominated, statistically near the bifractal Burgers limit.",
+    "By redshift 0 it is a developed, mildly supersonic, intermittent cascade closest to the sheet-like She-Leveque model."
+  ],
+  "content_html": "\u003cp\u003eRoughly half the ordinary matter in the present-day universe has never been directly detected. The leading suspect is a warm-hot intergalactic medium — diffuse gas strung through the filaments of the cosmic web, too thin and too lukewarm to shine obviously. Whether we can ever observe it depends on how that gas moves, which makes filament turbulence a practical question and not just a pretty one.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThéo Lebeau and Saleem Zaroubi's WEFT project (Web Evolution in Filament Targeted zoom simulations) takes the direct approach: pick one filament and simulate it properly. Their first run follows it with the moving-mesh code AREPO from redshift 63 to redshift 0, resolving gas cells down to a median of about 8 kpc.\u003c/p\u003e\n\u003cp\u003eWhat they find is a story about where disorder comes from. The filament does not grow by smooth inflow; it assembles by hierarchical merging of several proto-filaments. Where those rotating strands strike their accretion shocks obliquely, vorticity is generated baroclinically — misaligned pressure and density gradients twisting the flow. Early on the gas is supersonic and shock-dominated, statistically near the bifractal Burgers limit that describes shock-filled flows. By the present day, measured through high-order velocity structure functions and extended self-similarity, it has become a developed, mildly supersonic, intermittent cascade whose scaling exponents sit closest to the sheet-like She-Leveque model. Turbulence, the authors conclude, is an intrinsic and quantifiable property of filament gas — and this run supplies the input for forecasting whether the missing baryons can be seen.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Théo Lebeau",
+      "Saleem Zaroubi"
+    ],
+    "url": "https://arxiv.org/abs/2609.17205",
+    "published_at": "2026-09-15",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "fluids-pressure"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-17",
+  "date": "2026-09-15",
+  "related": [
+    {
+      "id": "card_254db9",
+      "slug": "missing-baryons-in-the-cosmic-web",
+      "type": "paper",
+      "title": "The Universe's Missing Ordinary Matter, Finally Located",
+      "hook": "Add up every star, galaxy, and gas cloud we can see and roughly half the ordinary matter is unaccounted for. Radio bursts and the CMB's warm shadow together say where it hides.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-10"
+    },
+    {
+      "id": "card_508f86",
+      "slug": "filaments-inside-filaments",
+      "type": "paper",
+      "title": "The Cosmic Web Has Filaments Inside Its Filaments",
+      "hook": "Dark matter halos are famously nested — halos inside halos inside halos. The vast filaments threading the universe turn out to have their own sub-structure, and it doesn't look like a smaller copy.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-26"
+    },
+    {
+      "id": "card_b6b43d",
+      "slug": "meerkat-hydrogen-intensity-mapping",
+      "type": "news",
+      "title": "Mapping the Universe by Its Faintest Radio Whisper",
+      "hook": "Instead of picking out galaxies one by one, MeerKAT measured the blended hydrogen glow of all of them at once — a shortcut to 3D maps of the cosmos far bigger than we can build galaxy-by-galaxy.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-08"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_4b8e72#0",
+      "format": "flip",
+      "prompt": "Why does the turbulent state of filament gas matter observationally?",
+      "back_html": "\u003cp\u003eThe warm-hot intergalactic medium in filaments is where the universe's \u003cstrong\u003emissing\nbaryons\u003c/strong\u003e are thought to hide. Its turbulent and thermal state sets how — and\nwhether — we can detect it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4b8e72#1",
+      "format": "quiz",
+      "prompt": "How does the simulated filament actually assemble?",
+      "choices": [
+        {
+          "text": "By hierarchical merging of several proto-filaments",
+          "correct": true
+        },
+        {
+          "text": "By smooth, laminar accretion of gas onto a single spine",
+          "correct": false
+        },
+        {
+          "text": "By fragmentation of a larger sheet into disconnected clumps",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe merging picture matters because it is where the vorticity comes from: rotating\nstrands meeting their accretion shocks obliquely seed it baroclinically.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4b8e72#2",
+      "format": "flip",
+      "prompt": "How does the character of the flow change from early times to today?",
+      "back_html": "\u003cp\u003eIt begins \u003cstrong\u003esupersonic and shock-dominated\u003c/strong\u003e, close to the bifractal Burgers limit,\nand evolves into a developed, mildly supersonic, intermittent cascade best matched by\nthe sheet-like She-Leveque model.\u003c/p\u003e"
+    }
+  ]
+}

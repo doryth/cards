@@ -1,0 +1,137 @@
+{
+  "id": "card_5147d6",
+  "slug": "glueballs-hadrons-without-quarks",
+  "type": "paper",
+  "title": "Glueballs: Particles Made of Pure Force",
+  "hook": "The strong force's carrier sticks to itself, so QCD says you can build a particle out of nothing but glue. Fifty years on, nobody has cleanly identified one.",
+  "key_points": [
+    "Gluons carry colour charge, so unlike photons they interact with each other — bound states of pure gluons are an unavoidable consequence of QCD.",
+    "In pure Yang-Mills theory (quarks removed), glueballs are the only physical excitations there are.",
+    "Predictions come from lattice QCD, constituent-gluon and Coulomb-gauge models, Dyson-Schwinger equations, holography, and QCD sum rules.",
+    "A key limitation: scale-setting ambiguity, which caps how precisely a quenched glueball mass converts into physical units.",
+    "In real QCD glueballs mix with quark-antiquark states, so no observed particle is purely glue — large-N_c counting underpins the mixing picture.",
+    "Candidates by sector: f0(1370)/f0(1500)/f0(1710) for scalars, eta(1405)/eta(1475) and X(2370) for pseudoscalars, a crowded tensor region, and a nearly unexplored C=-1 sector linked to the Odderon."
+  ],
+  "content_html": "\u003cp\u003eEvery other particle you have heard of contains quarks. Quantum chromodynamics says there should be one more kind that does not. The strong force is carried by gluons, and gluons — unlike photons — carry the charge they mediate, so they pull on each other. Follow that through and you get glueballs: colour-neutral particles built from glue alone. They are not an exotic add-on to QCD; they fall out of its structure. And in the pure Yang-Mills limit, where you delete the quarks entirely, glueballs are the \u003cem\u003eonly\u003c/em\u003e thing the theory contains.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eCyrille Chevalier and Vincent Mathieu's September 2026 review surveys where the hunt stands. On the theory side, the spectrum has been attacked from every direction — lattice QCD, constituent-gluon and Coulomb-gauge models, functional Dyson-Schwinger and Bethe-Salpeter equations, holographic models, QCD sum rules — and the authors give particular attention to the scale-setting ambiguity that limits how precisely a quenched glueball mass can be converted into physical units. The harder problem is experimental. Turn the quarks back on and glueballs mix with quark-antiquark states, so no real particle is pure glue; \u0026quot;identifying a glueball\u0026quot; becomes an argument about admixtures, organised by large-N_c counting, mass matrices, and effective Lagrangians.\u003c/p\u003e\n\u003cp\u003eThe candidate list runs sector by sector: the contested scalars f0(1370), f0(1500) and f0(1710); eta(1405)/eta(1475) and X(2370) among pseudoscalars; a tensor region crowded enough to be difficult; and a C=-1 sector that is essentially unexplored and connects to the Odderon. Decay selection rules and gluon-rich production mechanisms are the levers experiments have to pull. Read the review for the full accounting at arXiv.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Cyrille Chevalier",
+      "Vincent Mathieu"
+    ],
+    "url": "https://arxiv.org/abs/2609.16790",
+    "published_at": "2026-09-15",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-09-17",
+  "date": "2026-09-15",
+  "related": [
+    {
+      "id": "card_aaec2a",
+      "slug": "glueball-x2370",
+      "type": "paper",
+      "title": "Physics's Long-Sought 'Glueball' May Finally Be Here",
+      "hook": "The strong force's glue can bind to itself, making a particle with no quarks at all. Physicists hunted these 'glueballs' for 50 years — BESIII says the X(2370) is the strongest candidate yet.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-22"
+    },
+    {
+      "id": "card_13b1bf",
+      "slug": "the-force-on-a-quark",
+      "type": "paper",
+      "title": "Measuring the force that traps a quark inside the proton",
+      "hook": "Nobody has ever seen a free quark. A sharpened reconstruction of the actual force tugging on one inside the proton comes out looking like a string pulled at constant tension.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "card_cf2cf7",
+      "slug": "the-four-fundamental-forces",
+      "type": "concept",
+      "title": "The Four Fundamental Forces",
+      "hook": "Every push and pull in the universe — from falling apples to exploding stars — comes down to just four basic forces. Two you feel daily; two hide inside the atom.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cf2cf7",
+      "slug": "the-four-fundamental-forces",
+      "type": "concept",
+      "title": "The Four Fundamental Forces",
+      "hook": "Every push and pull in the universe — from falling apples to exploding stars — comes down to just four basic forces. Two you feel daily; two hide inside the atom.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_5147d6#0",
+      "format": "flip",
+      "prompt": "Why can gluons form bound states with each other when photons cannot?",
+      "back_html": "\u003cp\u003eGluons carry colour charge themselves — QCD is non-Abelian — so they interact\ndirectly with one another. Photons are electrically neutral, so light does not bind\nto light this way.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5147d6#1",
+      "format": "quiz",
+      "prompt": "Why has no observed particle been cleanly labelled 'the glueball'?",
+      "choices": [
+        {
+          "text": "In full QCD glueballs mix with quark-antiquark states, so real particles are blends",
+          "correct": true
+        },
+        {
+          "text": "Glueballs are predicted to be too light for current detectors to resolve",
+          "correct": false
+        },
+        {
+          "text": "QCD gives no prediction for glueball quantum numbers",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eUnquenching lets glue-like and quark-antiquark states mix, so assignment means\narguing about admixtures rather than pointing at a pure state.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5147d6#2",
+      "format": "flip",
+      "prompt": "What limits how precisely a lattice-computed glueball mass can be quoted in MeV?",
+      "back_html": "\u003cp\u003eThe \u003cstrong\u003escale-setting ambiguity\u003c/strong\u003e: converting a quenched (no-quark) lattice result into\nphysical units requires choosing a scale, and that choice bounds the precision.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5147d6#3",
+      "format": "quiz",
+      "prompt": "In pure Yang-Mills theory — QCD with the quarks removed — what particles exist?",
+      "choices": [
+        {
+          "text": "Only glueballs",
+          "correct": true
+        },
+        {
+          "text": "Glueballs and pions",
+          "correct": false
+        },
+        {
+          "text": "Nothing bound; gluons remain free",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eStrip out the quarks and glueballs are the theory's only physical excitations, which\nis why they are such a clean test of the gluon sector.\u003c/p\u003e"
+    }
+  ]
+}

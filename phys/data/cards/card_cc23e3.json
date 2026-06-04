@@ -1,0 +1,107 @@
+{
+  "id": "card_cc23e3",
+  "slug": "fast-radio-burst-repetition-population",
+  "type": "paper",
+  "title": "One Population to Explain Repeating and One-Off Radio Bursts",
+  "hook": "Most fast radio bursts flash once; a few repeat. Fitting data from six telescopes with a single population that allows repetition gives the sharpest repetition-rate limits yet.",
+  "key_points": [
+    "Fast radio bursts are millisecond radio pulses from other galaxies; most have been seen only once.",
+    "The study fits all FRBs as one intrinsic population with a power-law spread of repetition rates.",
+    "It combines data from ASKAP, Parkes, DSA, FAST, MeerKAT and CHIME's first catalog.",
+    "The fit constrains the minimum, maximum and slope of repetition rates; they don't correlate with other FRB parameters.",
+    "Results match CHIME's dispersion-measure distribution and observed repeater-to-non-repeater ratios."
+  ],
+  "content_html": "\u003cp\u003eFast radio bursts are millisecond flashes of radio waves from distant galaxies. Most have been caught only once, but a growing number repeat, raising the question of whether these are two kinds of source or one population seen differently. Jordan Hoffmann, Clancy James and colleagues take the single-population view and test it against data.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey run a full redshift and dispersion-measure analysis in which every FRB is drawn from the same intrinsic population, with repetition rates spread according to a simple power law. Fitting surveys from ASKAP, Murriyang (Parkes), DSA, FAST, MeerKAT and CHIME's first catalog, they constrain the minimum and maximum repetition rates and the slope of the distribution, improving on earlier results; these parameters show no significant correlation with other FRB properties. The fit is self-consistent with CHIME's dispersion-measure data and with the fraction of repeaters seen across the sky, and it updates estimates of the FRB energy function and host galaxies. CHIME's second catalog was left out until its repeaters can be robustly identified.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jordan L. Hoffmann",
+      "Clancy W. James",
+      "Jason X. Prochaska",
+      "Ines Pastor-Marazuela",
+      "Kritti Sharma",
+      "Liam Connor"
+    ],
+    "url": "https://arxiv.org/abs/2609.27282",
+    "published_at": "2026-09-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-24",
+  "date": "2026-09-23",
+  "related": [
+    {
+      "id": "card_9d6f94",
+      "slug": "fast-radio-bursts-track-star-formation",
+      "type": "paper",
+      "title": "Fast Radio Bursts Follow Star Formation Almost Instantly",
+      "hook": "Mysterious millisecond flashes from across the universe closely track where new stars are being born — with almost no time lag, ruling out one of the leading theories of what causes them.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-10"
+    },
+    {
+      "id": "card_3070ad",
+      "slug": "frb-121102-white-dwarf-merger",
+      "type": "paper",
+      "title": "The Famous Repeating Radio Burst May Not Be a Magnetar After All",
+      "hook": "FRB 121102's engine is only about 60 years old and far too powerful for magnetic decay. The gas around it looks nothing like supernova debris — pointing instead at a white dwarf merger.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "card_79b07a",
+      "slug": "untargeted-low-frequency-frb",
+      "type": "paper",
+      "title": "The First Fast Radio Burst Nobody Was Looking For Below 300 MHz",
+      "hook": "Every previous sub-300 MHz burst came from staring at a source already known to flash. A wide-field survey just caught one blind — and the rate matches high frequencies.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-15"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_cc23e3#0",
+      "format": "flip",
+      "prompt": "What key assumption does this FRB population fit make?",
+      "back_html": "\u003cp\u003eThat \u003cstrong\u003eall FRBs come from one intrinsic population\u003c/strong\u003e, with repetition rates following a power\nlaw — so one-off and repeating bursts are the same kind of source.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cc23e3#1",
+      "format": "quiz",
+      "prompt": "Why did the authors leave out CHIME's second catalog?",
+      "choices": [
+        {
+          "text": "They could not yet robustly identify all the repeaters in it",
+          "correct": true
+        },
+        {
+          "text": "It contained no bursts from other galaxies",
+          "correct": false
+        },
+        {
+          "text": "Its telescope observes at X-ray rather than radio wavelengths",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA repetition model needs to know which sources repeat; without robust repeater identification,\nthat catalog could bias the fit.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cc23e3#2",
+      "format": "flip",
+      "prompt": "What checks support the fitted repetition parameters?",
+      "back_html": "\u003cp\u003eThey're \u003cstrong\u003eself-consistent\u003c/strong\u003e with CHIME's dispersion-measure distribution and the observed\nratio of repeaters to non-repeaters across the sky.\u003c/p\u003e"
+    }
+  ]
+}

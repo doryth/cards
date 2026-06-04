@@ -1,0 +1,121 @@
+{
+  "id": "card_b11554",
+  "slug": "atom-entanglement-at-500-hz-over-fiber",
+  "type": "paper",
+  "title": "Entangling Distant Atoms 500 Times a Second Over City-Scale Fiber",
+  "hook": "Quantum repeaters stall on one step: entangling two distant memories fast and reliably. Arrays of 225 memories each just did it at 546 Hz over 20 km of fiber.",
+  "key_points": [
+    "Quantum repeaters need heralded entanglement between remote memories over long fiber links.",
+    "Single-photon schemes are efficient but fragile; two-photon schemes are robust but slow.",
+    "This experiment unifies both strengths using two 15 × 15 arrays of atomic quantum memories.",
+    "Result: 546 Hz matter-matter entanglement over 20 km of fiber, with no active phase stabilization.",
+    "That is ~76,000× the two-photon rate and 23× the single-photon rate, the authors report."
+  ],
+  "content_html": "\u003cp\u003eA quantum internet needs repeaters, and repeaters need one thing done well: heralded entanglement\nbetween two distant quantum memories. The two standard protocols force a trade-off —\nsingle-photon interference is efficient but fragile, two-photon interference is robust but slow.\nA team including Luming Duan and Yunfei Pu reports on arXiv a scheme that gets both.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eUsing two 15 × 15 arrays of atomic quantum memories, the group generated remote matter-matter\nentanglement at 546 Hz over 20 km of fiber, without active phase stabilization. They report this\nbeats two-photon and single-photon schemes by factors of 75,932 and 23 respectively, enough for\nwhat they call semi-deterministic entanglement distribution. Because the method is built on\nmultiplexing, it fits naturally into multiplexed repeater architectures — the authors pitch it as\na step toward high-performance distributed quantum systems. Paper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jixuan Shi",
+      "Yuedong Sun",
+      "Yibo Liang",
+      "Sheng Zhang",
+      "Pingyuan Liu",
+      "Zhaibin Cui",
+      "Luming Duan",
+      "Yunfei Pu"
+    ],
+    "url": "https://arxiv.org/abs/2611.30150",
+    "published_at": "2026-11-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-26",
+  "date": "2026-11-23",
+  "related": [
+    {
+      "id": "card_f331c8",
+      "slug": "ion-quantum-repeater-city-fiber",
+      "type": "paper",
+      "title": "A Quantum Repeater Node Goes Across a City",
+      "hook": "Quantum networks can't amplify signals, so they need repeaters that relay entanglement. A trapped-ion node just did it over 17 km of ordinary fiber running under a city.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-20"
+    },
+    {
+      "id": "card_bc3515",
+      "slug": "entanglement-swapping-shares-a-live-fibre",
+      "type": "paper",
+      "title": "Entanglement Swapping Down a Fibre Already Carrying 10 Gbps",
+      "hook": "The quantum internet won't get its own cables. This five-node relay swapped entanglement over 40km of fibre while ordinary 10 Gbps data ran through the very same strands.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_b11554#0",
+      "format": "quiz",
+      "prompt": "What trade-off has held back heralded entanglement over long fiber links?",
+      "choices": [
+        {
+          "text": "Single-photon schemes are efficient but fragile; two-photon schemes are robust but slow",
+          "correct": true
+        },
+        {
+          "text": "Atomic memories cannot store photons at telecom distances",
+          "correct": false
+        },
+        {
+          "text": "Entanglement cannot be heralded beyond a few meters",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNeither dominant protocol had both high efficiency and strong robustness. This experiment\ncombines the two using multiplexed memory arrays.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b11554#1",
+      "format": "flip",
+      "prompt": "How does using memory arrays (multiplexing) speed up entanglement distribution?",
+      "back_html": "\u003cp\u003eMany memories attempt in parallel, so a success somewhere in the 15 × 15 array is far more\nlikely each round — pushing the rate to 546 Hz over 20 km.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b11554#2",
+      "format": "flip",
+      "prompt": "Why does skipping active phase stabilization matter?",
+      "back_html": "\u003cp\u003eIt makes the link more robust and practical: the scheme works over deployed-scale fiber\nwithout constantly locking the optical phase.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "card_4526cb",
+  "slug": "metr-time-horizon-update",
+  "type": "news",
+  "title": "The 'AI Task Length' Graph Got an Update, With a Catch",
+  "hook": "METR's famous chart of how long a task AI can finish keeps climbing exponentially. The new version adds a caveat: models are weaker at tasks that need judgment than at coding.",
+  "key_points": [
+    "METR's time-horizon plot tracks how long a task, in human time, frontier models can complete.",
+    "The original plot found that task length doubled about every four months.",
+    "The update says some capabilities are still improving exponentially.",
+    "Models do worse on judgment-heavy, hard-to-verify tasks than on coding.",
+    "Caveat: many task durations are estimates, and judgment tasks are hard to grade."
+  ],
+  "content_html": "\u003cp\u003eThe AI evaluation nonprofit METR has updated its time-horizon plot, which MIT Technology Review calls the most misunderstood graph in AI. The plot tracks how long a task, measured in human time, frontier models can complete. The original showed that length doubling roughly every four months. Grace Huckins reported on November 20, 2026 that the new report finds some capabilities still rising exponentially, but models are noticeably weaker on tasks requiring judgment than on coding.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe judgment gap matters because coding is easy to grade: the program either passes its tests or it doesn't. Open-ended work like weighing an argument or designing an evaluation has no answer key. METR's Matt Putz notes that such tasks are \u0026quot;much harder to study.\u0026quot; The report has its own caveats too. Many task durations are estimates, and in one judgment task a single person rated most of the outputs.\u003c/p\u003e\n\u003cp\u003eExperts disagree about what this means. Some, like Sayash Kapoor, expect \u0026quot;research taste\u0026quot; to remain a bottleneck. Others think skills learned on checkable tasks will eventually carry over to open-ended ones. Either way, a steep line on one chart is not the same as AI being good at everything.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Grace Huckins"
+    ],
+    "url": "https://technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update",
+    "published_at": "2026-11-20",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "agi",
+    "ai-hype",
+    "ai-news"
+  ],
+  "tags": [
+    "benchmark",
+    "reasoning",
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-11-23",
+  "date": "2026-11-20",
+  "related": [
+    {
+      "id": "card_734685",
+      "slug": "metr-anthropic-ai-speeds-ai",
+      "type": "news",
+      "title": "An Outside Audit Finds AI Is Speeding Up Anthropic's Own AI Research",
+      "hook": "A watchdog spent 11 weeks inside Anthropic and found its models improving about twice as fast as a year ago, mostly because AI is now helping build AI. Much of the evidence was redacted.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-11-07"
+    },
+    {
+      "id": "card_d29646",
+      "slug": "hype-or-real",
+      "type": "concept",
+      "title": "Hype or Real?",
+      "hook": "AI coverage swings between 'this changes everything' and 'it's all a bubble.' The truth is usually in between — and a few questions help you judge any big AI claim for yourself.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_102f69",
+      "slug": "what-ai-cant-do",
+      "type": "concept",
+      "title": "What AI Can't Do",
+      "hook": "Today's AI can write a sonnet and flunk a question a child gets right. Knowing its hard edges — no real understanding, no live truth, no common sense — is what makes you good at using it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_4526cb#0",
+      "format": "flip",
+      "prompt": "What does METR's 'time horizon' measure?",
+      "back_html": "\u003cp\u003eHow long a task, measured in the time a human would need, frontier AI\nmodels can successfully complete.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4526cb#1",
+      "format": "quiz",
+      "prompt": "What's the key new nuance in METR's updated report?",
+      "choices": [
+        {
+          "text": "Models are weaker at judgment-heavy tasks than at coding",
+          "correct": true
+        },
+        {
+          "text": "AI progress has completely stopped",
+          "correct": false
+        },
+        {
+          "text": "Models now do every kind of task equally well",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSome capabilities are still on an exponential curve, but models trail on\ntasks that need judgment and are hard to verify.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4526cb#2",
+      "format": "quiz",
+      "prompt": "Why are judgment-laden tasks harder to track on this kind of graph?",
+      "choices": [
+        {
+          "text": "There's no clear right answer, so success is hard to check",
+          "correct": true
+        },
+        {
+          "text": "They always take less than a minute",
+          "correct": false
+        },
+        {
+          "text": "Labs refuse to test them",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eCoding tasks can be checked automatically. A philosophical argument needs\na human to grade it, which makes the data thinner and noisier.\u003c/p\u003e"
+    }
+  ]
+}

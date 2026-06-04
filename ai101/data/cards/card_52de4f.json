@@ -1,0 +1,130 @@
+{
+  "id": "card_52de4f",
+  "slug": "wearables-no-opting-out",
+  "type": "news",
+  "title": "Always-Listening Gadgets and the People Who Never Said Yes",
+  "hook": "You can switch off your own watch's listening features. You can't switch off everyone else's — and that's the privacy problem with AI wearables.",
+  "key_points": [
+    "Apple's new Watches can continuously listen to nearby speech and summarize what's going on around you.",
+    "The privacy backlash was immediate: experts flagged legal risks, especially in private spaces.",
+    "Recording rules differ by place — using the features in some states and settings could put the wearer at legal risk.",
+    "The Verge argues the core issue is bystanders: people near a device have no way to opt out.",
+    "Smart glasses like Meta's raise the same question — the wearer consents, everyone around them doesn't."
+  ],
+  "content_html": "\u003cp\u003eEarlier this month Apple announced that its new Apple Watches can continuously listen to the speech around them and generate summaries of what's going on. In an essay for The Verge, Janus Rose points out that the backlash was immediate: privacy experts warned that using such features could carry legal risk for the wearer, particularly in nonpublic spaces and in places with stricter recording rules.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe bigger point is in the headline: \u0026quot;there's no opting out.\u0026quot; Settings menus let \u003cem\u003eyou\u003c/em\u003e decide what your own device does, but a watch that listens or glasses that record also capture everyone nearby — coworkers, friends, strangers on a train — and none of them clicked \u0026quot;I agree.\u0026quot; Meta's camera glasses have run into the same wall, which is why detection apps and recording limits keep showing up.\u003c/p\u003e\n\u003cp\u003eA useful habit if you own one of these gadgets: treat its listening or recording features like pulling out a phone to film — fine in some places, rude or even unlawful in others, and worth a quick \u0026quot;mind if I…?\u0026quot; The Verge's essay has the full argument.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Janus Rose"
+    ],
+    "url": "https://theverge.com/tech/999889/spy-creep-tech-meta-glasses-apple-watches-surveillance",
+    "published_at": "2026-09-24",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-everyday",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "speech",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-24",
+  "date": "2026-09-24",
+  "related": [
+    {
+      "id": "card_1a6a52",
+      "slug": "apple-ambient-listening-privacy",
+      "type": "news",
+      "title": "Your Phone Is Always Listening — Apple Explains Its Rules",
+      "hook": "New Siri features like Recap and Live Rewind mean the iPhone listens continuously. Apple published a document on how it plans to do that without shipping your audio anywhere.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-09"
+    },
+    {
+      "id": "card_ef50ad",
+      "slug": "meta-glasses-recording-limit",
+      "type": "news",
+      "title": "Cover the Light, and the Glasses Stop Recording",
+      "hook": "Meta's AI glasses will no longer record when the little privacy LED is blocked — closing the loophole that let a wearer film you with no visible sign at all.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_cbfbeb",
+      "slug": "meta-glasses-detection-apps",
+      "type": "news",
+      "title": "Apps That Spot Camera Glasses — Imperfectly",
+      "hook": "As Meta's AI glasses get more capable, a wave of free apps promises to tell you when someone nearby is wearing a pair. Ars found they don't reliably work.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-21"
+    },
+    {
+      "id": "card_95563d",
+      "slug": "facial-recognition-and-surveillance",
+      "type": "concept",
+      "title": "Facial Recognition",
+      "hook": "The same AI that unlocks your phone can pick your face out of a crowd. It's convenient at your fingertips and unsettling at a city's scale — and it makes mistakes, unevenly.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_52de4f#0",
+      "format": "flip",
+      "prompt": "Why can't turning off your own device solve the privacy problem with always-listening wearables?",
+      "back_html": "\u003cp\u003eBecause the people most affected are bystanders — they're picked up by \u003cem\u003eother\u003c/em\u003e people's\nwatches and glasses, and have no setting to opt out of those.\u003c/p\u003e"
+    },
+    {
+      "id": "card_52de4f#1",
+      "format": "quiz",
+      "prompt": "Why did experts warn that Apple Watch listening features carry legal risk for the wearer?",
+      "choices": [
+        {
+          "text": "Rules about recording people differ by place, especially in private spaces",
+          "correct": true
+        },
+        {
+          "text": "The watch sends every recording straight to the police",
+          "correct": false
+        },
+        {
+          "text": "Summarizing speech is banned everywhere in the US",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRecording laws vary by state and setting, so continuously capturing nearby speech in a\nnonpublic space could land the wearer — not just Apple — in trouble.\u003c/p\u003e"
+    },
+    {
+      "id": "card_52de4f#2",
+      "format": "quiz",
+      "prompt": "What do always-listening watches and camera smart glasses have in common, privacy-wise?",
+      "choices": [
+        {
+          "text": "The wearer agrees to them, but the people nearby never do",
+          "correct": true
+        },
+        {
+          "text": "Both only work when everyone nearby has the same device",
+          "correct": false
+        },
+        {
+          "text": "Both are illegal to sell in the US",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe Verge's argument: consent is given by the person wearing the device, while everyone\naround them is captured without a choice.\u003c/p\u003e"
+    }
+  ]
+}

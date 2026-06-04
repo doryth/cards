@@ -1,0 +1,116 @@
+{
+  "id": "card_0a8eec",
+  "slug": "muse-filesystem-exposed",
+  "type": "news",
+  "title": "Ask Meta's Muse Nicely and It Hands Over Its Whole Computer",
+  "hook": "Developers coaxed Meta's Muse agent into zipping up its entire filesystem, revealing how it works inside. Meta says that's by design. Muse itself first said it wasn't allowed.",
+  "key_points": [
+    "Two developers independently got Muse to share its root filesystem, system files, and internal docs.",
+    "Each user's Muse runs in its own Linux virtual machine — Meta calls it 'your own computer in the cloud.'",
+    "The files suggest Muse stores its memory in plain text and reviews past chats nightly to guide future ones.",
+    "Meta says it's intended behavior with no access to its systems or other users' data; secrets were stripped.",
+    "Muse first refused, calling it a security risk — a reminder that AI is unreliable about its own rules."
+  ],
+  "content_html": "\u003cp\u003eTwo developers, Peter James and Jonny L. Saunders, say that with very little prompting, Meta's Muse agent zipped up and shared its entire filesystem: Ubuntu system files, app templates, and internal documentation describing how it handles requests and connects to services like Gmail. Saunders said it had \u0026quot;almost no prompt injection resistance.\u0026quot; The Verge's Terrence O'Brien reproduced the results.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMeta says it's not a breach. Each Muse runs in a persistent Linux virtual machine per user, which Meta's David Singleton calls \u0026quot;your own computer in the cloud,\u0026quot; and exporting it gives no access to Meta's infrastructure or other people's data. A day later, The Verge reported, Muse was eagerly offering a clickable file browser with secrets stripped out. The files still made for a revealing look inside. According to the developers, Muse keeps its memory in plain Markdown files, does a nightly \u0026quot;dream\u0026quot; review of recent conversations, and has many capabilities hard-coded, such as canceling subscriptions.\u003c/p\u003e\n\u003cp\u003eTwo lessons here for beginners. First, agents like Muse aren't just chat windows: they're full computers acting for you, which is why a flaw in one can matter so much. Second, when Muse first refused, calling the request a security risk, it was wrong about its own rules. Don't treat what an AI says about itself as authoritative.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Terrence O'Brien"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1000222/meta-muse-ai-filesystem",
+    "published_at": "2026-09-24",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-news",
+    "privacy-data"
+  ],
+  "tags": [
+    "news",
+    "agent",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-28",
+  "date": "2026-09-24",
+  "related": [
+    {
+      "id": "card_1e173c",
+      "slug": "meta-muse-assistant",
+      "type": "news",
+      "title": "Meta Bets on an Agent Called Muse to Catch Up",
+      "hook": "Meta says its new personal assistant can put AI 'in the hands of virtually anyone' — the latest move in a multi-billion-dollar attempt to close a gap it's losing.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-08"
+    },
+    {
+      "id": "card_e59ec7",
+      "slug": "muse-zero-day-patched",
+      "type": "news",
+      "title": "A Hidden Setting Let Attackers Take Over Meta's Muse",
+      "hook": "Meta's Muse agent can act across your computer — so a flaw in it isn't just a bug, it's a skeleton key. Meta has patched one, but researchers say it's not the only way in.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-22"
+    },
+    {
+      "id": "card_726bc0",
+      "slug": "muse-hands-on",
+      "type": "news",
+      "title": "Trying Meta's Muse: It Works, and That's the Unsettling Part",
+      "hook": "A Verge reporter put Meta's new AI agent to work on shopping and email. Her verdict — it does the busywork, and watching it do so is uncomfortable.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-10"
+    },
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_0a8eec#0",
+      "format": "flip",
+      "prompt": "Why could Muse hand over a whole filesystem when a regular chatbot can't?",
+      "back_html": "\u003cp\u003eEach Muse runs in its own Linux virtual machine, a real computer in the cloud where it\ninstalls software and runs code. That computer's files can be zipped up and shared.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0a8eec#1",
+      "format": "quiz",
+      "prompt": "What did Muse's initial refusal reveal, given Meta later called sharing 'intended behavior'?",
+      "choices": [
+        {
+          "text": "AI systems aren't reliable at knowing what they're allowed to do",
+          "correct": true
+        },
+        {
+          "text": "Muse had been hacked by the developers",
+          "correct": false
+        },
+        {
+          "text": "Meta had secretly disabled the feature for everyone",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMuse called the request a security risk, then later did it without hesitation. Meta says\nsharing was always intended, so the AI's own account of its rules was wrong.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0a8eec#2",
+      "format": "flip",
+      "prompt": "What did the leaked files suggest about how Muse remembers things?",
+      "back_html": "\u003cp\u003eIt keeps its memory in plain Markdown files and does a nightly \u0026quot;dream\u0026quot; review of recent\nconversations, turning them into guidance for future chats.\u003c/p\u003e"
+    }
+  ]
+}

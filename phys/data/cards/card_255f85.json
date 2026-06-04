@@ -1,0 +1,106 @@
+{
+  "id": "card_255f85",
+  "slug": "neutron-star-size-from-three-probes",
+  "type": "paper",
+  "title": "Sizing Up Neutron Stars With Three Kinds of Evidence",
+  "hook": "Gravitational waves, X-ray hot spots and heavyweight pulsars each see a different slice of neutron-star matter. Combined, they put a typical neutron star's radius at about 12 km.",
+  "key_points": [
+    "No single observation pins down the neutron-star equation of state: each probe tests a different density range.",
+    "Merger gravitational waves and NICER X-ray radii constrain low-to-intermediate densities.",
+    "The heaviest radio pulsars constrain high densities: the matter must be stiff enough to hold them up.",
+    "The joint fit gives a 1.4-solar-mass radius of about 11.9 km and a maximum mass near 2.3 solar masses.",
+    "A stiffer equation of state is not simply favoured or disfavoured, because each probe tests pressure at different densities."
+  ],
+  "content_html": "\u003cp\u003eWhat is the matter inside a neutron star actually like? Nobody can recreate it in a lab, so\nphysicists infer its equation of state (how pressure rises with density) from how big and how\nheavy neutron stars turn out to be. Each kind of observation sees only part of the picture, so\nthe real power comes from combining them.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eRoyChowdhury, Ray, Creighton and Ghosh fold three channels into one Bayesian analysis:\ngravitational waves from merging neutron stars, NICER's X-ray measurements of pulsar masses and\nradii, and radio timing of the most massive known pulsars. The first two constrain matter at low\nto intermediate densities; the heavy pulsars constrain the high-density end, since any viable\nequation of state must be stiff enough to support them. Together they give a radius of about\n11.9 km for a canonical 1.4-solar-mass star (90% interval roughly 11.1 to 13.0 km) and a maximum\nnon-rotating mass of about 2.3 solar masses. The authors also rank candidate nuclear-matter\nmodels and note that the evidence does not simply track stiffness, because each probe tests the\npressure at different densities.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Tamal RoyChowdhury",
+      "Anarya Ray",
+      "Jolien Creighton",
+      "Shaon Ghosh"
+    ],
+    "url": "https://arxiv.org/abs/2611.24664",
+    "published_at": "2026-11-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-18",
+  "related": [
+    {
+      "id": "card_1a6b3f",
+      "slug": "nicer-neutron-star-radius",
+      "type": "paper",
+      "title": "Measuring a Neutron Star With X-ray Hot Spots",
+      "hook": "How big is a neutron star? NICER reads the answer off the X-ray flicker of hot patches sweeping across its surface — for PSR J0614-3329, somewhere between 9.9 and 12.8 km.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_8869c9",
+      "slug": "supernovae-and-neutron-stars",
+      "type": "concept",
+      "title": "Supernovae \u0026 Neutron Stars",
+      "hook": "When a giant star dies, its core collapses and its outer layers blast away in a supernova that can briefly outshine an entire galaxy — leaving behind something extraordinary.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_48d4c5",
+      "slug": "quantum-computers-neutron-star-matter",
+      "type": "paper",
+      "title": "Why Neutron Star Interiors May Need a Quantum Computer",
+      "hook": "Nobody can calculate what matter does at neutron-star densities, because the standard trick for solving QCD breaks down there. Quantum computers may be the way around it.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-06"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_255f85#0",
+      "format": "quiz",
+      "prompt": "Why does a joint analysis need massive-pulsar observations in addition to gravitational waves and NICER?",
+      "choices": [
+        {
+          "text": "Massive pulsars test the highest densities, where the matter must be stiff enough to support them",
+          "correct": true
+        },
+        {
+          "text": "Massive pulsars are the only way to measure a neutron star's radius",
+          "correct": false
+        },
+        {
+          "text": "Gravitational waves cannot detect neutron stars at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eGravitational waves and NICER mostly probe low-to-intermediate densities. The heaviest\npulsars force the equation of state to be stiff enough at high density to hold them up.\u003c/p\u003e"
+    },
+    {
+      "id": "card_255f85#1",
+      "format": "flip",
+      "prompt": "What did the combined analysis find for a typical 1.4-solar-mass neutron star and the maximum mass?",
+      "back_html": "\u003cp\u003eA radius of about 11.9 km, and a maximum non-rotating mass of about 2.3 solar masses.\u003c/p\u003e"
+    },
+    {
+      "id": "card_255f85#2",
+      "format": "flip",
+      "prompt": "Why is there no simple link between how 'stiff' an equation of state is and how well the data favour it?",
+      "back_html": "\u003cp\u003eThe different observations probe the pressure in different density regimes, so one model\ncan be stiff where one probe looks and soft where another does.\u003c/p\u003e"
+    }
+  ]
+}

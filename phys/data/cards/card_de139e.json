@@ -1,0 +1,92 @@
+{
+  "id": "card_de139e",
+  "slug": "atlas-first-instanton-search",
+  "type": "paper",
+  "title": "ATLAS Goes Hunting for QCD Instantons",
+  "hook": "Instantons — tunnelling events between distinct vacua of the strong force — have long been theory only. The first LHC search for them turned up a 3.5σ excess.",
+  "key_points": [
+    "Instantons are semi-classical solutions of QCD describing tunnelling between topologically distinct vacuum sectors.",
+    "Low-mass instanton events should spray particles isotropically in their rest frame, unlike ordinary collisions.",
+    "ATLAS searched 1.6 nb⁻¹ of very-low-luminosity 13 TeV proton–proton data using track-based angular variables.",
+    "Background came from a data-driven method plus reweighted Monte Carlo models.",
+    "The fit found an excess of low-mass isotropic events at 3.5σ — interesting, but well short of discovery."
+  ],
+  "content_html": "\u003cp\u003eThe strong force has a strange vacuum structure: there are distinct \u0026quot;sectors\u0026quot; that can't be smoothly deformed into each other, and instantons describe quantum tunnelling between them. They're central to puzzles like the strong-CP problem, yet direct evidence for instanton-induced processes in collisions has been missing. The ATLAS Collaboration now reports the first dedicated search at the LHC.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eInstanton events at low mass are expected to emit particles isotropically in their rest frame, while ordinary \u0026quot;minimum-bias\u0026quot; collisions are not. Using 1.6 nb⁻¹ of 13 TeV proton–proton data taken at very low luminosity, ATLAS built angular variables from charged-particle tracks and fit a two-dimensional classifier, with backgrounds predicted from data and reweighted simulations.\u003c/p\u003e\n\u003cp\u003eThe fit returns an excess of low-mass isotropic events with an observed significance of 3.5σ. That's a tantalising first look, not a discovery — the result will need more data and scrutiny of how well the background models capture soft QCD.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "ATLAS Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2611.22092",
+    "published_at": "2026-11-17",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-11-19",
+  "date": "2026-11-17",
+  "related": [
+    {
+      "id": "card_6f4da8",
+      "slug": "status-of-the-strong-cp-problem",
+      "type": "paper",
+      "title": "Where the Strong CP Problem Stands",
+      "hook": "The strong force is allowed to violate CP symmetry and simply doesn't. A pedagogical review takes stock of the leading fix — the axion — and of the alternatives now getting a second look.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_883b8d",
+      "slug": "lattice-qcd-confirms-strong-cp-problem",
+      "type": "paper",
+      "title": "Lattice QCD Confirms the Strong CP Problem Is Real",
+      "hook": "The strong force is allowed to violate CP symmetry, but the neutron refuses to show it. A lattice calculation pins how unnaturally small that knob must be: one part in 100 billion.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_de139e#0",
+      "format": "flip",
+      "prompt": "What is a QCD instanton, in one line?",
+      "back_html": "\u003cp\u003eA semi-classical solution of the strong-force equations describing \u003cstrong\u003etunnelling\u003c/strong\u003e between\ntopologically distinct vacuum sectors.\u003c/p\u003e"
+    },
+    {
+      "id": "card_de139e#1",
+      "format": "quiz",
+      "prompt": "What signature did ATLAS use to separate instanton candidates from ordinary collisions?",
+      "choices": [
+        {
+          "text": "Particles spread isotropically in the event's rest frame",
+          "correct": true
+        },
+        {
+          "text": "A narrow peak in the two-photon mass spectrum",
+          "correct": false
+        },
+        {
+          "text": "Large missing transverse energy",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLow-mass instanton events are expected to be isotropic in their rest frame, so the search\nused angular variables built from charged-particle tracks.\u003c/p\u003e"
+    },
+    {
+      "id": "card_de139e#2",
+      "format": "flip",
+      "prompt": "How strong is the ATLAS instanton excess?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003e3.5σ\u003c/strong\u003e — notable for a first search, but below the 5σ discovery standard.\u003c/p\u003e"
+    }
+  ]
+}

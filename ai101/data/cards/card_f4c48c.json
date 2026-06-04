@@ -1,0 +1,119 @@
+{
+  "id": "card_f4c48c",
+  "slug": "ai-overviews-antitrust-dismissed",
+  "type": "news",
+  "title": "Judge Tosses Publishers' Antitrust Suits Over Google's AI Overviews",
+  "hook": "Chegg and Rolling Stone's parent sued Google for siphoning their traffic with AI summaries. A US judge dismissed both cases: AI search may hurt publishers, but that's not an antitrust violation.",
+  "key_points": [
+    "Chegg and Penske Media sued Google, saying AI Overviews drive traffic away from their sites.",
+    "US District Judge Amit Mehta dismissed both antitrust suits, siding with Google.",
+    "Core reasoning, per coverage: expecting search traffic isn't an agreement Google owes you.",
+    "The court acknowledged AI search has real consequences for publishers — just not antitrust ones.",
+    "Contrast: a German court earlier ruled against AI Overviews on different legal grounds."
+  ],
+  "content_html": "\u003cp\u003eA federal judge has dismissed a pair of antitrust lawsuits from Chegg and Penske Media Corporation, the parent of Rolling Stone, which accused Google of draining their web traffic with its AI-powered search summaries. The Verge's Emma Roth reports (following Reuters) that US District Judge Amit Mehta sided with Google in a ruling issued Wednesday.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAI Overviews answer your question at the top of the results page, so fewer people click through to the sites the answer came from. Publishers say that's starving them. As Ars Technica's Ryan Whitwam summarizes the ruling, the court acknowledged AI search comes with consequences but said it isn't an antitrust issue. Coverage of the opinion highlights Mehta's line that \u0026quot;an expectation is not an agreement\u0026quot;: Google never promised publishers a steady flow of visitors.\u003c/p\u003e\n\u003cp\u003eSo the fight over who pays when AI summarizes the web moves elsewhere: licensing deals, other kinds of lawsuits, and lawmakers. A German court \u003ca href=\"https://arstechnica.com/tech-policy/2026/06/nobody-needs-ai-to-search-the-internet-court-says-in-ruling-against-google\"\u003eruled against\u003c/a\u003e AI Overviews earlier this year on different grounds. Also see \u003ca href=\"https://arstechnica.com/google/2026/10/antitrust-lawsuits-targeting-google-ai-search-dismissed-by-federal-judge\"\u003eArs Technica's coverage\u003c/a\u003e.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/tech/1003589/google-ai-overviews-chegg-penske-lawsuits-dismissed",
+    "published_at": "2026-10-01",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-search",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "rag"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-05",
+  "date": "2026-10-01",
+  "related": [
+    {
+      "id": "card_a92eaf",
+      "slug": "ai-search-overviews",
+      "type": "concept",
+      "title": "AI in Search",
+      "hook": "Search engines now answer in sentences, not just links. Convenient — but the AI summary can be wrong or miss context, and the links underneath are still where the truth lives.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_05a983",
+      "slug": "ai-search-court-ruling",
+      "type": "news",
+      "title": "A Court Just Pushed Back on AI Search",
+      "hook": "A German court ruled against Google's AI Overviews — the AI summaries atop search results — in a decision that could reshape AI search and back publishers who don't want their work summarized away.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-10"
+    },
+    {
+      "id": "card_6a8700",
+      "slug": "google-zero-traffic-collapse",
+      "type": "news",
+      "title": "'Google Zero' and the End of the Web's Old Deal",
+      "hook": "For decades the bargain was simple: Google indexed your website and sent you visitors. AI answers are quietly ending that trade — and the web you search is built on it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "card_0b31af",
+      "slug": "google-pays-publishers-ai-overviews",
+      "type": "news",
+      "title": "Google Starts Paying Websites for Its AI Answers — a Little",
+      "hook": "Google is piloting payments to around 100 publishers whose work feeds its AI search answers. For many, the checks are a rounding error next to their ad revenue.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-30"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_a92eaf",
+      "slug": "ai-search-overviews",
+      "type": "concept",
+      "title": "AI in Search",
+      "hook": "Search engines now answer in sentences, not just links. Convenient — but the AI summary can be wrong or miss context, and the links underneath are still where the truth lives.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f4c48c#0",
+      "format": "flip",
+      "prompt": "What did Chegg and Penske Media accuse Google's AI Overviews of doing?",
+      "back_html": "\u003cp\u003eDriving web traffic away from their sites: people read Google's AI summary at the top of\nsearch instead of clicking through to the publishers.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f4c48c#1",
+      "format": "quiz",
+      "prompt": "Why did the judge dismiss the publishers' antitrust cases?",
+      "choices": [
+        {
+          "text": "Expecting search traffic from Google isn't an agreement it's legally bound to keep",
+          "correct": true
+        },
+        {
+          "text": "He found AI Overviews send publishers more traffic than before",
+          "correct": false
+        },
+        {
+          "text": "He ruled AI summaries are protected free speech",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe court accepted that AI search has consequences for publishers, but held that losing\nexpected traffic isn't an antitrust problem.\u003c/p\u003e"
+    }
+  ]
+}

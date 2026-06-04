@@ -1,0 +1,106 @@
+{
+  "id": "card_14081f",
+  "slug": "hera-reaches-dart-asteroids",
+  "type": "news",
+  "title": "Hera Arrives to Inspect the Asteroid DART Hit",
+  "hook": "In 2022 NASA rammed a spacecraft into an asteroid moon and shifted its orbit more than predicted. Europe's Hera is now closing in to find out exactly what the punch did.",
+  "key_points": [
+    "DART hit Dimorphos (~151 m) at about 6.1 km/s in 2022, shortening its orbit around Didymos (~780 m) by ~33 minutes.",
+    "The orbital change was substantially greater than simulations had predicted.",
+    "ESA's Hera imaged the two asteroids as separate objects for the first time on October 18, from ~1,280 km.",
+    "Hera will check for a crater or reshaping and measure Dimorphos's mass, composition and interior.",
+    "Knowing the mass and structure turns DART's push into a calibrated planetary-defense test."
+  ],
+  "content_html": "\u003cp\u003eIn September 2022 NASA's DART spacecraft slammed into Dimorphos, a small moon orbiting the asteroid Didymos, at about 6.1 km/s. The impact threw debris up to 10,000 km into space and shortened Dimorphos's orbit by about 33 minutes — substantially more than simulations predicted. It was humanity's first test of nudging an asteroid. Now Europe's Hera mission is arriving to do the forensics.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOn October 18 Hera's Asteroid Framing Camera captured the pair as separate objects for the first time, from about 1,280 km away and roughly 197 million km from Earth; two thruster burns slowed the spacecraft to about 20 m/s relative to the asteroids. Hera will check whether DART left a crater or reshaped Dimorphos (about 151 m across, circling 780-meter Didymos at an average 1.15 km), and measure its mass, composition and internal structure, helped by two CubeSats that will fly closer. Those numbers matter: an orbit change gives the velocity shift, but only with the mass and structure can planners say how much momentum an impactor really delivers. ESA says the first detailed images of Dimorphos are due November 25. On its approach Hera has already returned views of a previously unseen, crater-covered side of Didymos itself, ahead of its close look at the impact site.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/11/261103003154.htm",
+    "published_at": "2026-11-03",
+    "license": "ScienceDaily (press summary)"
+  },
+  "topic_ids": [
+    "gravity-orbits",
+    "momentum-collisions",
+    "astrophysics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-05",
+  "date": "2026-11-03",
+  "related": [
+    {
+      "id": "card_e49be0",
+      "slug": "how-orbits-work",
+      "type": "concept",
+      "title": "How Orbits Work: Falling and Missing the Ground",
+      "hook": "A satellite in orbit is falling the whole time — it just moves sideways so fast that the Earth keeps curving away beneath it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_3776ab",
+      "slug": "conservation-of-momentum",
+      "type": "concept",
+      "title": "Conservation of Momentum",
+      "hook": "Fire a gun and it kicks back; push off a friend on skates and you both glide apart. Total momentum never changes unless an outside force interferes.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_5aa8ad",
+      "slug": "psyche-mars-gravity-assist",
+      "type": "news",
+      "title": "Psyche Stole Speed From Mars on Its Way to a Metal Asteroid",
+      "hook": "NASA's Psyche flew past Mars not to study it but to borrow its motion — the gravity-assist trick that lets a spacecraft gain speed for free.",
+      "importance": 2,
+      "difficulty": "intro",
+      "date": "2026-07-28"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e49be0",
+      "slug": "how-orbits-work",
+      "type": "concept",
+      "title": "How Orbits Work: Falling and Missing the Ground",
+      "hook": "A satellite in orbit is falling the whole time — it just moves sideways so fast that the Earth keeps curving away beneath it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_14081f#0",
+      "format": "flip",
+      "prompt": "How did DART's impact show it had deflected Dimorphos?",
+      "back_html": "\u003cp\u003eDimorphos orbits the larger asteroid Didymos; after the hit, its orbital period around Didymos was\nabout 33 minutes shorter.\u003c/p\u003e"
+    },
+    {
+      "id": "card_14081f#1",
+      "format": "quiz",
+      "prompt": "Why does Hera need to measure Dimorphos's mass?",
+      "choices": [
+        {
+          "text": "To know how much momentum the impact actually delivered, calibrating the deflection test",
+          "correct": true
+        },
+        {
+          "text": "To decide whether to hit it a second time",
+          "correct": false
+        },
+        {
+          "text": "Because mass sets the asteroid's brightness",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAn orbit change only tells you the velocity shift; with the mass you get the momentum transfer —\nthe number a real planetary-defense mission needs.\u003c/p\u003e"
+    }
+  ]
+}

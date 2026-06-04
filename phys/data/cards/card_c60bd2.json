@@ -1,0 +1,130 @@
+{
+  "id": "card_c60bd2",
+  "slug": "quantum-arrival-time-measured",
+  "type": "paper",
+  "title": "When Does a Quantum Particle Arrive? A Quantum Computer Measures It",
+  "hook": "Quantum mechanics has no simple answer for when a particle reaches a detector. Measuring arrival times on a quantum processor shows a sweet spot: watch too often and the particle never arrives.",
+  "key_points": [
+    "The arrival-time problem, when a quantum particle reaches a detector, has been debated since the theory's birth.",
+    "Here the detector checks periodically, and the monitoring period controls what arrival times look like.",
+    "Checking too often triggers the quantum Zeno effect: frequent measurement suppresses arrival.",
+    "Between too-frequent and too-sparse checks sits an optimal monitoring period, set by the particle's bandwidth.",
+    "On superconducting quantum hardware, measured distributions matched theory, including for interacting particles and 2D circuits."
+  ],
+  "content_html": "\u003cp\u003eAsk when a ball reaches a wall and physics gives you a number. Ask when a quantum particle reaches a\ndetector and there is no single accepted answer: quantum mechanics has no built-in \u0026quot;time of arrival\u0026quot;\nobservable, and the question has been argued over for nearly a century. In a paper posted to arXiv on\n6 November 2026, Yousef Mafi, Teemu Ojanen and colleagues tackle it with a detector that checks\nperiodically, and then measure the result on a quantum computer.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn spin chains and quantum circuits, they find two regimes. Check too often and the quantum Zeno\neffect takes over: frequent measurement suppresses the particle's spread, so it barely arrives. Check\nrarely and you simply miss it. Between the two sits an optimal monitoring period, set by the\nsingle-particle bandwidth.\u003c/p\u003e\n\u003cp\u003eOn superconducting quantum hardware, the team measured arrival-time distributions for one and several\ninteracting particles, in 1D and 2D circuits. The data resolved both regimes and closely matched\nquantum-trajectory theory. With many particles, the optimal point survived while many-body\ninterference reshaped the distributions. The authors say this is, to their knowledge, the first\nexperimental measurement of arrival-time distributions in monitored quantum transport.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yousef Mafi",
+      "K. G. S. H. Gunawardana",
+      "Kim Pöyhönen",
+      "Teemu Ojanen"
+    ],
+    "url": "https://arxiv.org/abs/2611.09814",
+    "published_at": "2026-11-06",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-09",
+  "date": "2026-11-06",
+  "related": [
+    {
+      "id": "card_fe53ef",
+      "slug": "quantum-zeno-amplifies-macroscopic-weirdness",
+      "type": "paper",
+      "title": "Watching a Heavy Object Harder to Make It More Quantum",
+      "hook": "Decoherence erases quantum behaviour in anything massive. A proposal turns the quantum Zeno effect around: repeated measurements pile up their own disturbance until the weirdness is visible.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_c60bd2#0",
+      "format": "flip",
+      "prompt": "Why can checking for a quantum particle too often stop it from arriving?",
+      "back_html": "\u003cp\u003eThat's the quantum Zeno effect: frequent measurements keep resetting the particle's evolution,\nsuppressing its spread toward the detector. Arrival is fastest at an intermediate monitoring period.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c60bd2#1",
+      "format": "quiz",
+      "prompt": "What sets the optimal monitoring period between the two regimes?",
+      "choices": [
+        {
+          "text": "The single-particle bandwidth of the system",
+          "correct": true
+        },
+        {
+          "text": "The temperature of the superconducting chip",
+          "correct": false
+        },
+        {
+          "text": "The number of particles in the chain",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors find the Zeno and low-monitoring regimes are separated by an optimal period set by the\nsingle-particle bandwidth. Adding interacting particles reshapes the distributions but keeps that point.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c60bd2#2",
+      "format": "quiz",
+      "prompt": "What did the multi-particle and 2D experiments show?",
+      "choices": [
+        {
+          "text": "The two regimes are generic to monitored propagation, not just a single-particle effect",
+          "correct": true
+        },
+        {
+          "text": "Interactions erase the Zeno regime entirely",
+          "correct": false
+        },
+        {
+          "text": "Arrival times become the same as in classical physics",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWith interacting particles the optimal monitoring point survives, and Zeno suppression persists in 2D.\nMany-body interference only reshapes the distributions.\u003c/p\u003e"
+    }
+  ]
+}

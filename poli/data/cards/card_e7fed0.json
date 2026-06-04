@@ -1,0 +1,115 @@
+{
+  "id": "card_e7fed0",
+  "slug": "operational-technology-as-a-target",
+  "type": "news",
+  "title": "When Hackers Go After the Machines, Not the Data",
+  "hook": "Most cyberattacks steal information. Attacks on 'operational technology' — the controllers that run physical equipment — can break things in the real world.",
+  "key_points": [
+    "Operational technology (OT) means the digital controllers that run physical equipment: pumps, valves, refrigeration, power.",
+    "Many OT devices were built for reliability, not security, and are increasingly connected to the internet.",
+    "NPR investigated cyberattacks on controllers for industrial refrigerators around the world.",
+    "Its findings show how exposed OT is to damage and disruption, a front in what NPR calls a new cold war.",
+    "Because OT attacks can spoil food or halt services, they blur the line between cybercrime and security threats."
+  ],
+  "content_html": "\u003cp\u003eWhen people think of cyberattacks they usually picture stolen data or ransomed files. NPR investigated a different kind: attacks on the digital devices that control industrial refrigerators around the world. Its reporting shows how exposed this \u0026quot;operational technology\u0026quot; is to damage and disruption, part of what it describes as a new cold war online.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOperational technology covers the controllers that run physical processes, from water pumps and power grids to the cooling systems that keep food and medicine safe. Much of it was built to run reliably for years, not to fend off attackers, and connecting it to the internet for remote monitoring opened new doors. Because a successful attack can spoil goods or halt services, OT intrusions sit at the boundary between cybercrime and national security, and they can make an adversary's reach felt without a shot fired.\u003c/p\u003e",
+  "source": {
+    "name": "NPR",
+    "url": "https://npr.org/2026/11/03/nx-s1-6026676/cold-war-hackers-fridges",
+    "published_at": "2026-11-03",
+    "license": "© NPR (educational reference)"
+  },
+  "topic_ids": [
+    "conflict-and-security",
+    "technology-and-politics"
+  ],
+  "tags": [
+    "news",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-05",
+  "date": "2026-11-03",
+  "related": [
+    {
+      "id": "card_94e772",
+      "slug": "technology-and-democracy",
+      "type": "concept",
+      "title": "Technology \u0026 Democracy",
+      "hook": "The internet promised to supercharge democracy — more voice, more information, more connection. It delivered that, and a tangle of new threats alongside it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1726f4",
+      "slug": "war-and-peace",
+      "type": "concept",
+      "title": "War \u0026 Peace",
+      "hook": "War is politics at its most extreme — organized violence between groups. Understanding why it happens, and how peace is kept, is central to the study of states.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_838dd6",
+      "slug": "terrorism",
+      "type": "concept",
+      "title": "Terrorism",
+      "hook": "Terrorism is violence aimed less at its victims than at an audience — using fear as a political weapon to force change a group cannot win by other means.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_e7fed0#0",
+      "format": "flip",
+      "prompt": "What is operational technology (OT)?",
+      "back_html": "\u003cp\u003eThe digital controllers that run physical equipment, such as pumps, valves,\npower systems and industrial refrigeration.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e7fed0#1",
+      "format": "quiz",
+      "prompt": "What makes attacks on operational technology different from typical data breaches?",
+      "choices": [
+        {
+          "text": "They can cause physical damage or disruption, not just stolen information",
+          "correct": true
+        },
+        {
+          "text": "They only target personal email accounts",
+          "correct": false
+        },
+        {
+          "text": "They are legal under international law",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOT runs real machines, so compromising it can spoil goods or stop services.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e7fed0#2",
+      "format": "quiz",
+      "prompt": "Why are many OT devices vulnerable?",
+      "choices": [
+        {
+          "text": "They were designed for reliability, not security, yet are now connected to networks",
+          "correct": true
+        },
+        {
+          "text": "They are replaced too often to secure",
+          "correct": false
+        },
+        {
+          "text": "They run only on paper-based records",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEquipment built to run for years without changes was rarely designed to\nresist attackers once linked to the internet.\u003c/p\u003e"
+    }
+  ]
+}

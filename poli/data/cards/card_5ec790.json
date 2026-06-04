@@ -1,0 +1,115 @@
+{
+  "id": "card_5ec790",
+  "slug": "who-approves-congress-own-tools",
+  "type": "news",
+  "title": "Who Decides What Tech Congress Can Use?",
+  "hook": "Lawmakers are being asked to regulate AI agents. Whether they can actually try one is decided not by a vote, but by the Senate's security officer.",
+  "key_points": [
+    "Each chamber runs its own IT: the Senate sergeant at arms oversees cybersecurity; in the House it's the Chief Administrative Officer.",
+    "NPR reports Senate staff may use three chat tools — Copilot Chat, Gemini, and ChatGPT Enterprise — but no advanced agentic tools.",
+    "House rules, per a staffer, approve tools from Microsoft, OpenAI, Google, and Anthropic for specific use cases.",
+    "The Senate Rules Committee, which oversees the sergeant at arms, says the policy protects Senate data.",
+    "Analyst Daniel Schuman argues gatekeepers have an incentive to say no: they get blamed if something goes wrong.",
+    "The trade-off: data security vs. lawmakers writing rules for technology they have never used."
+  ],
+  "content_html": "\u003cp\u003eCongress is a workplace as well as a legislature, and each chamber runs its own technology. In the Senate, the sergeant at arms — an officer overseen by the Committee on Rules and Administration — sets cybersecurity policy, including which software staff may use. In the House, a separate Office of the Chief Administrative Officer makes those calls. That administrative detail now shapes how informed lawmakers are about one of the biggest regulatory questions in front of them.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eNPR's Eric McDaniel reports, based on an internal communication, that Senate staff can use three AI chat interfaces — Microsoft Copilot Chat, Gemini for Google Workspace, and ChatGPT Enterprise — but no more advanced agentic tools, such as OpenAI's Codex or Anthropic's Claude Code, which can act autonomously on a user's files; the rules bar platforms from independently accessing Senate drives, email, or chats. A House staffer told NPR the House approves tools from Microsoft, OpenAI, Google, and Anthropic for defined use cases. A Rules Committee spokesperson said the Senate policy is meant to protect \u0026quot;constitutionally protected data.\u0026quot; Daniel Schuman of the American Governance Institute acknowledged real data-exfiltration risks but argued the gatekeeper's incentive is to \u0026quot;put the brakes on most things,\u0026quot; since it is blamed if anything goes wrong; tech-industry advocate Adam Kovacevich warned that lawmakers are \u0026quot;writing rules for technology they, in many cases, never even used.\u0026quot; The general lesson: in any institution, whoever owns the risk decision shapes what its members can learn. (This card describes the U.S. Congress.)\u003c/p\u003e",
+  "source": {
+    "name": "NPR",
+    "authors": [
+      "Eric McDaniel"
+    ],
+    "url": "https://npr.org/2026/09/23/nx-s1-5978055/congress-ai-regulation",
+    "published_at": "2026-09-23",
+    "license": "© NPR (educational reference)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "branches-separation-of-powers"
+  ],
+  "tags": [
+    "foundational",
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-24",
+  "date": "2026-09-23",
+  "related": [
+    {
+      "id": "card_fcb0fe",
+      "slug": "why-congress-is-slow-on-ai",
+      "type": "news",
+      "title": "Willing to Regulate AI, Unable to Agree How",
+      "hook": "Lawmakers increasingly say artificial intelligence needs rules. Agreeing that something should be regulated is the easy part — and it is where most technology legislation stalls.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_63346f",
+      "slug": "the-legislature",
+      "type": "concept",
+      "title": "The Legislature",
+      "hook": "The branch that makes the law is also where a society argues out loud — the legislature turns competing interests into binding rules through debate and votes.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_94e772",
+      "slug": "technology-and-democracy",
+      "type": "concept",
+      "title": "Technology \u0026 Democracy",
+      "hook": "The internet promised to supercharge democracy — more voice, more information, more connection. It delivered that, and a tangle of new threats alongside it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1cbc0b",
+      "slug": "state-ai-law-and-federal-preemption",
+      "type": "news",
+      "title": "States Are Writing AI Law First — and Federal Preemption Looms Over All of It",
+      "hook": "With no comprehensive federal AI law yet, states have become the testing ground for regulating artificial intelligence. That leaves every state AI law exposed to a preemption fight.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-09"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5ec790#0",
+      "format": "flip",
+      "prompt": "Who controls which AI tools Senate offices may use?",
+      "back_html": "\u003cp\u003eThe Senate sergeant at arms, who oversees the chamber's cybersecurity\nand answers to the Senate Rules Committee. The House uses a separate\noffice, the Chief Administrative Officer.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5ec790#1",
+      "format": "quiz",
+      "prompt": "Why might an institutional IT gatekeeper be slow to approve new tools, according to Daniel Schuman?",
+      "choices": [
+        {
+          "text": "It bears the blame if something goes wrong, so it has an incentive to brake",
+          "correct": true
+        },
+        {
+          "text": "Federal law bans Congress from using commercial software",
+          "correct": false
+        },
+        {
+          "text": "Each tool must be approved by a floor vote of the full Senate",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSchuman says the sergeant at arms doesn't want the finger pointed at\nit if things go wrong — a structural bias toward caution.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5ec790#2",
+      "format": "flip",
+      "prompt": "What trade-off does the Senate's AI policy illustrate?",
+      "back_html": "\u003cp\u003eProtecting sensitive legislative data versus letting lawmakers gain\nfirst-hand experience with the technology they are trying to regulate.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "card_945e2d",
+  "slug": "piezoelectricity-curie-quartz",
+  "type": "paper",
+  "title": "Why Squeezing Quartz Makes Electricity",
+  "hook": "Press a quartz crystal and a voltage appears; apply a voltage and it flexes. The Curie brothers found the effect in 1880 — and the reason lies in how silicon and oxygen ions shift inside the lattice.",
+  "key_points": [
+    "Piezoelectricity: mechanical stress on certain crystals produces electric polarization.",
+    "Jacques and Pierre Curie discovered it in 1880–1882 while studying pyroelectricity in crystals like tourmaline and quartz.",
+    "Only crystals lacking a center of symmetry can do it — squeezing them shifts charges unevenly.",
+    "In quartz, stress displaces silicon and oxygen ions asymmetrically, leaving uncompensated dipoles that add up.",
+    "The effect runs both ways: the reciprocal effect makes a crystal deform when a voltage is applied."
+  ],
+  "content_html": "\u003cp\u003eSqueeze a quartz crystal and a voltage appears across it; apply a voltage and the crystal changes shape. That two-way coupling between mechanics and electricity — piezoelectricity — runs quartz watches, ultrasound probes and countless sensors. In a tutorial review on arXiv, Ruediger Ballas and Nataliya Koev tell the story of its discovery and explain where it comes from inside the crystal.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eJacques and Pierre Curie found the effect between 1880 and 1882 while investigating pyroelectricity, the polarization some crystals develop when heated. Their work on asymmetric crystals such as tourmaline and quartz showed that mechanical compression alone could induce polarization, and they moved from qualitative demonstrations to the first quantitative piezoelectric constants. Using low quartz as the worked example, the authors trace the microscopic cause: stress displaces silicon and oxygen ions within the network of tetrahedra asymmetrically, so their dipole moments no longer cancel, and the uncompensated dipoles add up to a polarization of the whole crystal. The same coupling run in reverse — the reciprocal effect — makes the crystal deform under an applied field.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Ruediger G. Ballas",
+      "Nataliya Koev"
+    ],
+    "url": "https://arxiv.org/abs/2609.29810",
+    "published_at": "2026-09-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "electricity-magnetism"
+  ],
+  "tags": [
+    "tutorial",
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-28",
+  "date": "2026-09-24",
+  "related": [
+    {
+      "id": "card_2b87f5",
+      "slug": "electric-charge-and-current",
+      "type": "concept",
+      "title": "Electric Charge \u0026 Current",
+      "hook": "Everything electrical comes down to charge — and an electric current is simply charge on the move.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_275a24",
+      "slug": "electric-and-magnetic-fields",
+      "type": "concept",
+      "title": "Electric and Magnetic Fields",
+      "hook": "How does a magnet pull a paperclip it isn't touching? Through a field — an invisible region of influence that tells other charges and magnets how to feel a force.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b123c0",
+      "slug": "semiconductors-and-transistors",
+      "type": "concept",
+      "title": "Semiconductors and the Transistor",
+      "hook": "The entire digital world rests on a tiny switch with no moving parts. The transistor — made from carefully tuned silicon — is the on/off building block behind every chip.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_945e2d#0",
+      "format": "flip",
+      "prompt": "At the atomic level, why does squeezing quartz create a voltage?",
+      "back_html": "\u003cp\u003eStress shifts the silicon and oxygen ions asymmetrically, so their dipole moments no longer\ncancel — the leftover dipoles add up to a macroscopic polarization.\u003c/p\u003e"
+    },
+    {
+      "id": "card_945e2d#1",
+      "format": "quiz",
+      "prompt": "What is the 'reciprocal' piezoelectric effect?",
+      "choices": [
+        {
+          "text": "Applying a voltage makes the crystal deform",
+          "correct": true
+        },
+        {
+          "text": "Heating the crystal makes it produce a voltage",
+          "correct": false
+        },
+        {
+          "text": "Squeezing the crystal makes it magnetic",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe direct effect turns mechanical stress into polarization; the reciprocal effect turns an\napplied electric field into mechanical deformation. Heat-driven polarization is pyroelectricity.\u003c/p\u003e"
+    },
+    {
+      "id": "card_945e2d#2",
+      "format": "flip",
+      "prompt": "What were the Curie brothers studying when they found piezoelectricity?",
+      "back_html": "\u003cp\u003ePyroelectricity — polarization caused by heating — in crystals like tourmaline and quartz.\nThat led them to try mechanical compression instead.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "card_a317d7",
+  "slug": "superbit-balloon-weak-lensing-maps",
+  "type": "paper",
+  "title": "Mapping Dark Mass From a Balloon in the Stratosphere",
+  "hook": "A telescope hanging from a giant balloon has made the first weak-lensing mass maps from above most of the atmosphere — no rocket required.",
+  "key_points": [
+    "Weak lensing: a cluster's mass subtly distorts the shapes of galaxies behind it.",
+    "Averaging those distortions reconstructs a map of the cluster's total mass, dark matter included.",
+    "SuperBIT, a balloon-borne telescope, imaged 30 galaxy clusters on a 2023 science flight.",
+    "The first mass maps, for six clusters, line up with X-ray emission and cluster-galaxy density.",
+    "It's the first successful weak-lensing mass mapping from a sub-orbital observatory."
+  ],
+  "content_html": "\u003cp\u003eWhen a massive galaxy cluster sits in front of more distant galaxies, its gravity subtly stretches their images. Measure enough of those distortions and you can reconstruct a map of the cluster's total mass — dark matter included. That's weak gravitational lensing, normally done from big ground telescopes or space.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eSuperBIT, a telescope carried into the stratosphere by a super-pressure balloon, imaged 30 galaxy clusters during its April 2023 science flight. In an arXiv preprint, Sayan Saha and colleagues present the first mass maps from that data for six clusters, separating foreground from background galaxies by color and reconstructing the mass field. The maps line up with independent tracers such as X-ray emission and the density of cluster galaxies — the first successful weak-lensing mass mapping from a sub-orbital observatory.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Sayan Saha",
+      "Maya Amit",
+      "Jacqueline E. McCleary",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2610.07244",
+    "published_at": "2026-10-05",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 2,
+  "difficulty": "core",
+  "created_at": "2026-10-08",
+  "date": "2026-10-05",
+  "related": [
+    {
+      "id": "card_3dea3c",
+      "slug": "merging-clusters-probe-dark-matter",
+      "type": "paper",
+      "title": "Cluster Collisions as Dark Matter Labs",
+      "hook": "Smash two galaxy clusters together and the gas gets stuck while the dark matter sails through. How far it sails is a direct measurement of whether dark matter interacts with itself.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-17"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a317d7#0",
+      "format": "flip",
+      "prompt": "How does weak lensing reveal a galaxy cluster's mass?",
+      "back_html": "\u003cp\u003eThe cluster's gravity slightly distorts the shapes of background galaxies; reconstructing the\npattern of those distortions maps the total mass, visible or not.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a317d7#1",
+      "format": "quiz",
+      "prompt": "How did the team check that SuperBIT's mass maps were real?",
+      "choices": [
+        {
+          "text": "They compared them to independent tracers like X-ray emission and cluster-member galaxy density",
+          "correct": true
+        },
+        {
+          "text": "They flew the balloon over the clusters a second time",
+          "correct": false
+        },
+        {
+          "text": "They measured each cluster's temperature with a thermometer probe",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe convergence maps were compared with X-ray and red-sequence member density maps.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "card_47540e",
+  "slug": "ai-fixes-weather-forecast-bias",
+  "type": "news",
+  "title": "Microsoft's AI Makes Weather Forecasts Weeks Ahead More Accurate",
+  "hook": "Forecasts get unreliable beyond two weeks. Microsoft's new open-source tool doesn't replace weather models; it learns their consistent mistakes and corrects them, and it runs on ordinary computers.",
+  "key_points": [
+    "Forecasts two to six weeks out matter for farmers and emergency planners, but are usually unreliable.",
+    "Microsoft's Probabilistic Bias Correction uses machine learning to fix existing models' systematic errors.",
+    "Example: models trained on the past can run too cold for today's warming climate.",
+    "It improved a leading European model on 98% of rainfall and 92% of temperature targets in the study.",
+    "Published in Nature and open source, it runs on plain CPUs, not supercomputers."
+  ],
+  "content_html": "\u003cp\u003eWeather forecasts, whether from physics simulations or AI, become unreliable more than two weeks out. Microsoft researchers say they've found a cheap way to improve forecasts two to six weeks ahead, The Verge's Justine Calma reported on October 14, 2026. The work was published in Nature, and the tool is open source.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eInstead of building yet another weather model, the method, called Probabilistic Bias Correction, uses machine learning to find and fix the consistent errors existing models make. One example from Microsoft's Lester Mackey: a model leaning on historical records may forecast colder temperatures than today's warming world actually delivers. In the study, the tool improved a leading forecast from the European Centre for Medium-Range Weather Forecasts on 98% of precipitation and 92% of temperature targets.\u003c/p\u003e\n\u003cp\u003eBecause it runs on ordinary processors rather than supercomputers, under-resourced weather agencies can use it. A nonprofit is already testing it with Kenya's weather service for early rainfall warnings. As an ECMWF scientist cautions, turning research into daily operational forecasts is the hard part.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Justine Calma"
+    ],
+    "url": "https://theverge.com/science/1011127/ai-weather-forecast-microsoft",
+    "published_at": "2026-10-14",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-everyday",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "efficiency",
+    "open-source"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-15",
+  "date": "2026-10-14",
+  "related": [
+    {
+      "id": "card_6943b7",
+      "slug": "weathernext-3-forecasts",
+      "type": "news",
+      "title": "Google's AI Weather Model Gets Sharper on Rain and Snow",
+      "hook": "WeatherNext 3 is Google's updated forecasting model, and the claimed gains land where forecasts most often disappoint you: precipitation.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-03"
+    },
+    {
+      "id": "card_8415d3",
+      "slug": "deepmind-hurricane-forecast",
+      "type": "news",
+      "title": "An AI Weather Model Bought Forecasters an Extra Day",
+      "hook": "DeepMind's hurricane forecasts surprised weather scientists by earning roughly a day of extra warning — and the open-source model works from lower-resolution data than traditional forecasting needs.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-08"
+    },
+    {
+      "id": "card_2475ca",
+      "slug": "flash-flood-ai-warnings",
+      "type": "news",
+      "title": "Flash Floods Arrive Before the Warning. Satellites and ML Might Fix That.",
+      "hook": "Flash floods can go from heavy rain to a flooded yard faster than any alert system reacts. A new satellite-plus-machine-learning approach is trying to buy people minutes.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-18"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_47540e#0",
+      "format": "flip",
+      "prompt": "How does Microsoft's tool improve forecasts without building a new weather model?",
+      "back_html": "\u003cp\u003eIt uses machine learning to spot the consistent mistakes an existing model makes,\nits systematic bias, and corrects them.\u003c/p\u003e"
+    },
+    {
+      "id": "card_47540e#1",
+      "format": "quiz",
+      "prompt": "Why could a weather model trained on historical records be biased?",
+      "choices": [
+        {
+          "text": "The climate has warmed, so past data can skew it toward colder temperatures",
+          "correct": true
+        },
+        {
+          "text": "Historical records are usually faked",
+          "correct": false
+        },
+        {
+          "text": "Old models can't process rainfall data",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eGreenhouse gases are heating the planet, so a model leaning on older records may\npredict colder weather than today's world actually has.\u003c/p\u003e"
+    },
+    {
+      "id": "card_47540e#2",
+      "format": "flip",
+      "prompt": "Why does it matter that this tool runs on ordinary CPUs?",
+      "back_html": "\u003cp\u003eWeather agencies without supercomputers or big budgets, such as in developing\ncountries, can use and tune it for their own regions.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "card_27a852",
+  "slug": "learning-from-ai-alphazero",
+  "type": "news",
+  "title": "AI Learns From Us. Can We Learn From AI?",
+  "hook": "AI may soon solve science problems in ways no human can follow. One researcher's fix: teach us its ideas the way a good teacher would, starting with chess grandmasters.",
+  "key_points": [
+    "Neural networks may find solutions that make no sense to us. One physicist calls this the 'dystopia of future science'.",
+    "Google DeepMind's Been Kim stopped trying to explain a whole network and set out to pass on a few of its ideas.",
+    "She pulled new, teachable concepts out of AlphaZero, a chess AI far stronger than any human.",
+    "Grandmasters saw them as puzzles, with no words, and their scores on those puzzles improved.",
+    "Science has no obvious version of chess puzzles, so it's unclear whether the approach will carry over."
+  ],
+  "content_html": "\u003cp\u003eIn an excerpt from their new book \u003cem\u003eThe Prediction Revolution: AI and the Future of Science\u003c/em\u003e (out December 3), published in MIT Technology Review, Grace Huckins asks a hard question. If neural networks start solving science problems in ways that look alien to us, can we still learn anything from them? Physicist Mario Krenn says that future is coming soon. He thinks we'll be fine only if we build tools, possibly AI-based ones, that break those solutions into pieces humans can follow.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe main example is Google DeepMind researcher Been Kim. She had spent years on interpretability, the field that tries to explain what goes on inside AI, and came to doubt it would ever explain a whole network. So she borrowed an idea from teaching. Instead of explaining all of AlphaZero, the chess system that far outplays any human, she found a few of its concepts that were new to human players and could be taught. She then gave grandmasters puzzles built from positions where AlphaZero used those concepts. After a few examples, the players did better on the puzzles and seemed to pick up some of the ideas behind the moves. How much they really understood is hard to measure.\u003c/p\u003e\n\u003cp\u003eHuckins notes the limits. Science has no clear version of chess puzzles. And a scientist who could use an AI's concept without being able to explain it to colleagues probably wouldn't be satisfied. Still, the work suggests that people can learn from an AI even when its ideas don't fit neatly into words.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Grace Huckins"
+    ],
+    "url": "https://technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+    "published_at": "2026-11-30",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-limits",
+    "ai-news",
+    "how-ai-learns"
+  ],
+  "tags": [
+    "news",
+    "interpretability"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-30",
+  "date": "2026-11-30",
+  "related": [
+    {
+      "id": "card_9cc1fa",
+      "slug": "neural-networks-readable-claim",
+      "type": "news",
+      "title": "A Viral Claim Says AI Is Easier to Understand Than We Thought",
+      "hook": "A researcher's 26,000-word blog post argues neural networks are far more readable than the field believed. Social media called it historic. Many experts are much less sure.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-19"
+    },
+    {
+      "id": "card_496fc9",
+      "slug": "when-ai-makes-discovery",
+      "type": "news",
+      "title": "When Can We Say AI Made a Scientific Discovery?",
+      "hook": "Anthropic now runs a biology lab where Claude agents come up with ideas and humans run the experiments. So who made the discovery?",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-28"
+    },
+    {
+      "id": "card_23d59e",
+      "slug": "openai-science-shepherds",
+      "type": "news",
+      "title": "OpenAI Claims Three New Science Breakthroughs, and Brings In Outside 'Shepherds'",
+      "hook": "OpenAI says its AI made 'major' discoveries in math, computer science, and physics, this time with outside experts guiding the results. Some researchers are still frustrated.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-26"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_27a852#0",
+      "format": "flip",
+      "prompt": "What is the 'dystopia of future science' that worries some physicists?",
+      "back_html": "\u003cp\u003eAI finds working solutions that humans can't understand. Physics aims to\nunderstand things from first principles, so that would be a real loss.\u003c/p\u003e"
+    },
+    {
+      "id": "card_27a852#1",
+      "format": "quiz",
+      "prompt": "How did Been Kim pass AlphaZero's chess ideas on to grandmasters?",
+      "choices": [
+        {
+          "text": "She showed them board positions where AlphaZero used a concept, as puzzles",
+          "correct": true
+        },
+        {
+          "text": "She had AlphaZero write plain-English explanations of its strategy",
+          "correct": false
+        },
+        {
+          "text": "She fully mapped how the network works, then summarized it",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eKim used no words. She found positions where AlphaZero used a new concept and\ngave them to players as puzzles. After a few examples, the players did better.\u003c/p\u003e"
+    },
+    {
+      "id": "card_27a852#2",
+      "format": "flip",
+      "prompt": "Why did Kim choose concepts that were neither too hard nor too easy?",
+      "back_html": "\u003cp\u003eLike a good teacher, she aimed for the \u0026quot;zone of proximal development\u0026quot;: ideas\nlearners can't reach alone but can reach with guidance.\u003c/p\u003e"
+    }
+  ]
+}

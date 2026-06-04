@@ -1,0 +1,116 @@
+{
+  "id": "card_43551e",
+  "slug": "fermi-halo-glow-is-fermi-bubbles",
+  "type": "paper",
+  "title": "That Gamma-Ray Halo Is Real — But Probably Not Dark Matter",
+  "hook": "A recently reported gamma-ray glow around the Milky Way was pitched as a dark matter signal. A careful refit finds the glow is real, but the Fermi Bubbles can explain it.",
+  "key_points": [
+    "Totani (2025) reported a halo-like gamma-ray glow, raising hopes of dark matter annihilating in the Galactic halo.",
+    "This team refit Fermi-LAT data from 0.3 to 900 GeV across many sky regions and background models.",
+    "They confirm the halo-like emission is real, not an artifact of the analysis.",
+    "But new, more detailed templates of the Fermi Bubbles account for it — no dark matter needed.",
+    "The bubbles' substructures, the 'Cocoons' and 'Inner Bubbles', are key to explaining the glow."
+  ],
+  "content_html": "\u003cp\u003eWhen Totani reported in 2025 a halo-like glow of gamma rays around the Milky Way, it was read as possible evidence of dark matter particles annihilating in the Galaxy's halo. Ilias Cholis, Leo Qiyuan Hu and Yi-Ming Zhong revisited the high-latitude gamma-ray sky between 0.3 and 900 GeV using Fermi-LAT data, and conclude the glow is real — but likely comes from the Fermi Bubbles, not dark matter.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe team ran a sequence of template fits over different sky regions, with a large set of alternative models for the Galaxy's diffuse emission and increasingly complex fitting schemes, subtracting known contributions: diffuse emission, the isotropic background, Loop I, the Galactic Center Excess, catalogued sources and the Fermi Bubbles. They then built new templates for the Bubbles — an updated \u0026quot;Flat Bubbles\u0026quot; model plus detailed substructures they call the Cocoons and the Inner Bubbles — which together account for the reported halo-like emission. It is a textbook case of how a claimed signal depends on how well the backgrounds are modeled. A separate debate concerns the Galactic Center Excess itself (see \u003cem\u003eThe Milky Way's Mystery Glow Might Really Be Dark Matter\u003c/em\u003e).\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Ilias Cholis",
+      "Leo Qiyuan Hu",
+      "Yi-Ming Zhong"
+    ],
+    "url": "https://arxiv.org/abs/2610.10695",
+    "published_at": "2026-10-07",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-12",
+  "date": "2026-10-07",
+  "related": [
+    {
+      "id": "card_cb7f47",
+      "slug": "milky-way-gamma-ray-glow-dark-matter",
+      "type": "news",
+      "title": "The Milky Way's Mystery Glow Might Really Be Dark Matter",
+      "hook": "A gamma-ray haze at the galaxy's center has split scientists for years between 'hidden neutron stars' and 'dark matter.' Machine learning just tipped the scales.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-30"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_80e637",
+      "slug": "electromagnetic-spectrum",
+      "type": "concept",
+      "title": "The Electromagnetic Spectrum",
+      "hook": "Radio, microwaves, the warmth of sunlight, the colors you see, and a hospital X-ray are all the same thing — electromagnetic waves, differing only in wavelength.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_43551e#0",
+      "format": "flip",
+      "prompt": "Why would a gamma-ray glow in the Milky Way's halo excite dark matter hunters?",
+      "back_html": "\u003cp\u003eDark matter particles \u003cstrong\u003eannihilating\u003c/strong\u003e in the Galactic halo could produce gamma rays, so an\nunexplained halo-shaped glow is a candidate dark matter signal.\u003c/p\u003e"
+    },
+    {
+      "id": "card_43551e#1",
+      "format": "quiz",
+      "prompt": "What did Cholis, Hu and Zhong conclude about the halo-like emission?",
+      "choices": [
+        {
+          "text": "It is real, but better explained by the Fermi Bubbles than by dark matter",
+          "correct": true
+        },
+        {
+          "text": "It is an instrumental artifact and not real",
+          "correct": false
+        },
+        {
+          "text": "It confirms dark matter annihilation in the Galactic halo",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTheir fits keep the emission, but updated templates for the Fermi Bubbles and their substructures\naccount for it without invoking dark matter.\u003c/p\u003e"
+    },
+    {
+      "id": "card_43551e#2",
+      "format": "flip",
+      "prompt": "Why do the background models matter so much in this kind of analysis?",
+      "back_html": "\u003cp\u003eA \u0026quot;new\u0026quot; signal is whatever is left after subtracting known emission. Better templates for known\nsources — here the Fermi Bubbles — can absorb an apparent excess entirely.\u003c/p\u003e"
+    }
+  ]
+}

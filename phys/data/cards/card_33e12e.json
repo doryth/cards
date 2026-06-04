@@ -1,0 +1,110 @@
+{
+  "id": "card_33e12e",
+  "slug": "is-the-universe-infinite",
+  "type": "concept",
+  "title": "Flat Doesn't Mean Infinite: The Shape of the Universe",
+  "hook": "The cosmic microwave background says space is remarkably flat. That still doesn't tell us whether the universe goes on forever — and the loopholes get strange.",
+  "key_points": [
+    "Measurements of the cosmic microwave background (CMB) show space is remarkably flat on the largest scales we can see.",
+    "Flatness is a local property of geometry; it does not by itself prove space is infinite.",
+    "Our observable patch could be a small, nearly flat piece of a much larger, gently curved universe.",
+    "Space can be flat and still finite if it wraps around on itself, like a video-game screen that exits one side and re-enters the other."
+  ],
+  "content_html": "\u003cp\u003eMeasurements of ancient light from the cosmic microwave background suggest the universe is\nremarkably flat — parallel lines stay parallel, and triangles add up to 180 degrees, even\nacross billions of light-years. It's tempting to read that as \u0026quot;space goes on forever.\u0026quot; As a\nrecent ScienceDaily feature explains, it doesn't follow.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTwo loopholes keep the question open. First, we only see the observable universe, the region\nlight has had time to cross since the Big Bang. If the whole cosmos is far larger, it could be\ngently curved and closed, with our patch looking flat for the same reason a field looks flat\non a round Earth. Second, geometry and topology are different things: space can be perfectly\nflat and still finite if it wraps around on itself, so heading far enough in one direction\nwould bring you back. So \u0026quot;flat\u0026quot; is a measured fact, and \u0026quot;infinite\u0026quot; is still an open question.\nThe full piece is at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260927225041.htm",
+    "published_at": "2026-09-27",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "news",
+    "foundational"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-28",
+  "date": "2026-09-27",
+  "related": [
+    {
+      "id": "card_461ffa",
+      "slug": "cosmic-microwave-background",
+      "type": "concept",
+      "title": "The Cosmic Microwave Background",
+      "hook": "The oldest light we can see is a faint glow filling all of space — released when the infant universe first cooled enough to become transparent, about 380,000 years after the Big Bang.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_760b0f",
+      "slug": "the-expanding-universe",
+      "type": "concept",
+      "title": "The Expanding Universe",
+      "hook": "Distant galaxies are rushing away from us, and the farther one is, the faster it flees — not because they're moving through space, but because space itself is stretching.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_461ffa",
+      "slug": "cosmic-microwave-background",
+      "type": "concept",
+      "title": "The Cosmic Microwave Background",
+      "hook": "The oldest light we can see is a faint glow filling all of space — released when the infant universe first cooled enough to become transparent, about 380,000 years after the Big Bang.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_33e12e#0",
+      "format": "flip",
+      "prompt": "If the CMB shows space is flat, why can't we conclude the universe is infinite?",
+      "back_html": "\u003cp\u003eFlatness describes local geometry. A flat-looking observable patch could be a tiny\npiece of a larger \u003cstrong\u003ecurved\u003c/strong\u003e universe, or flat space could \u003cstrong\u003ewrap around\u003c/strong\u003e on itself\nand still be finite.\u003c/p\u003e"
+    },
+    {
+      "id": "card_33e12e#1",
+      "format": "quiz",
+      "prompt": "Which scenario is consistent with a flat but finite universe?",
+      "choices": [
+        {
+          "text": "Space wraps around, so travelling far enough in one direction brings you back",
+          "correct": true
+        },
+        {
+          "text": "Space has a hard edge beyond which nothing exists",
+          "correct": false
+        },
+        {
+          "text": "Space is sharply curved like a small sphere on the scales we can observe",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eFlat space can have an exotic topology that loops back on itself. A sharply curved\nobservable universe would contradict the CMB's measured flatness.\u003c/p\u003e"
+    },
+    {
+      "id": "card_33e12e#2",
+      "format": "flip",
+      "prompt": "What does it mean that our observable universe could be a 'small patch'?",
+      "back_html": "\u003cp\u003eWe only see as far as light has had time to travel. If the whole universe is much\nlarger, gentle curvature could be too slight to detect in our patch, the way a\nsmall field looks flat on a round Earth.\u003c/p\u003e"
+    }
+  ]
+}

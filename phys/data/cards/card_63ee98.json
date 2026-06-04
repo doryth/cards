@@ -1,0 +1,115 @@
+{
+  "id": "card_63ee98",
+  "slug": "symbolic-regression-dark-energy",
+  "type": "paper",
+  "title": "Letting the Data Write Dark Energy's Equation",
+  "hook": "Instead of guessing a formula for how dark energy changes, search every simple formula and let the data choose. The winner is the plainest one: constant.",
+  "key_points": [
+    "Recent surveys hinted dark energy may evolve, but most tests assume a particular formula for that evolution.",
+    "Exhaustive symbolic regression searches all expressions up to a set complexity for dark-energy density versus redshift.",
+    "Candidates were fit to supernovae, baryon acoustic oscillation and CMB data.",
+    "Ranked by Minimum Description Length, which rewards a good fit and penalizes complexity, the constant solution wins.",
+    "Several evolving formulas also fit, which shows how weakly current data pin down dark energy's history."
+  ],
+  "content_html": "\u003cp\u003eRecent cosmological data have hinted that dark energy may change over cosmic time, but most analyses test that by assuming a specific formula for the change. In a paper on arXiv, Andressa Mouta, Agripino Sousa-Neto and Jailson Alcaniz take a different approach: search systematically through formulas and let the data pick.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey used Exhaustive Symbolic Regression to explore every expression, within a set of allowed mathematical operators and a maximum complexity, for the dark-energy density relative to today as a function of redshift, with physically motivated constraints. Each candidate was fit to Type Ia supernovae, baryon acoustic oscillations and the cosmic microwave background, then ranked by the Minimum Description Length principle, which weighs how well a formula fits against how complicated it is. Within that search space the constant density, a cosmological constant, comes out on top. Several evolving expressions also remain consistent with observations. The authors read this as a sign of how limited current data are for pinning down how dark energy evolves.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Andressa Mouta",
+      "Agripino Sousa-Neto",
+      "Jailson Alcaniz"
+    ],
+    "url": "https://arxiv.org/abs/2611.41500",
+    "published_at": "2026-11-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-04",
+  "date": "2026-11-30",
+  "related": [
+    {
+      "id": "card_1d07ca",
+      "slug": "is-dark-energy-evolving",
+      "type": "paper",
+      "title": "Is Dark Energy Changing Over Time?",
+      "hook": "For decades dark energy looked like a constant. New galaxy-survey data hints it may evolve — and that would shift even our measured value of the cosmic expansion rate.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-03"
+    },
+    {
+      "id": "card_aa1b5e",
+      "slug": "evolving-dark-energy-prior-sensitivity",
+      "type": "paper",
+      "title": "Evolving Dark Energy Depends on Your Prior",
+      "hook": "Recent data seemed to favor dark energy that changes over time. Swap the default flat prior for a principled 'uninformative' one, and the model comparison flips back to a cosmological constant.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-19"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1d07ca",
+      "slug": "is-dark-energy-evolving",
+      "type": "paper",
+      "title": "Is Dark Energy Changing Over Time?",
+      "hook": "For decades dark energy looked like a constant. New galaxy-survey data hints it may evolve — and that would shift even our measured value of the cosmic expansion rate.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-03"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_63ee98#0",
+      "format": "flip",
+      "prompt": "What does symbolic regression avoid that most dark-energy tests do not?",
+      "back_html": "\u003cp\u003ePicking a functional form in advance. It searches the space of simple formulas and lets the\ndata decide which one describes dark energy's density best.\u003c/p\u003e"
+    },
+    {
+      "id": "card_63ee98#1",
+      "format": "quiz",
+      "prompt": "Why use Minimum Description Length to rank candidate formulas?",
+      "choices": [
+        {
+          "text": "It balances goodness of fit against complexity, so extra terms must earn their place",
+          "correct": true
+        },
+        {
+          "text": "It always picks the formula with the smallest residuals",
+          "correct": false
+        },
+        {
+          "text": "It favors the formula that predicts the strongest evolution",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMDL penalizes complexity. Under it the constant density wins, though several evolving formulas\nremain consistent with the data.\u003c/p\u003e"
+    },
+    {
+      "id": "card_63ee98#2",
+      "format": "flip",
+      "prompt": "Does this study rule out evolving dark energy?",
+      "back_html": "\u003cp\u003eNo. A constant is preferred, but several nonconstant expressions remain viable. The main lesson\nis how little current data constrain dark energy's evolution.\u003c/p\u003e"
+    }
+  ]
+}

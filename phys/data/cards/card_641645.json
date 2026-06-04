@@ -1,0 +1,97 @@
+{
+  "id": "card_641645",
+  "slug": "aubry-andre-lattice-clock",
+  "type": "paper",
+  "title": "Disorder by Design Keeps Atoms Still in a Clock Built for Space",
+  "hook": "In free fall, atoms in an optical lattice clock tunnel between sites and blur the ticking. Adding a second, mismatched lattice pins them in place, with up to 100 times longer coherence.",
+  "key_points": [
+    "Optical lattice clocks in space could aid navigation and test relativity, but microgravity lets atoms tunnel between sites.",
+    "Tunneling broadens the clock transition and shortens coherence time.",
+    "A second lattice at an incommensurate wavelength creates Aubry-André localization, which suppresses tunneling.",
+    "Both lasers are at magic wavelengths, so the localizing lattice doesn't shift the clock frequency.",
+    "In a horizontal lattice emulating free fall, Ramsey coherence reached 2 s, up to 100 times better than the delocalized case."
+  ],
+  "content_html": "\u003cp\u003eOptical lattice clocks hold atoms in a standing wave of light and measure an atomic transition with extraordinary precision. Put one in orbit and it could improve satellite navigation and test general relativity, even help detect gravitational waves. But on Earth, gravity tilts a vertical lattice so neighboring sites sit at different energies, which keeps atoms from hopping. In free fall that tilt vanishes, atoms tunnel between equal-energy sites, and the clock line broadens. Shimon Kolkowitz and colleagues show a fix based on a classic idea from condensed-matter physics.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey overlay a second lattice whose wavelength is mismatched (incommensurate) with the first. The combined light gives each site a slightly different, quasi-random energy, and in this Aubry-André model atoms become localized once the second lattice is strong enough. Both lasers are at magic wavelengths, where trapping light shifts the two clock states equally, so the extra lattice doesn't spoil the clock frequency.\u003c/p\u003e\n\u003cp\u003eUsing a horizontal lattice to emulate free fall, the team recovered a Fourier-limited clock spectrum and measured Ramsey coherence times of up to 2 seconds in shallow lattices, up to 100 times better than in the delocalized regime. Beyond space clocks, the authors note it could let ground-based clocks run at shallower lattice depths.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Shuo Ma",
+      "Anke Stölzel",
+      "Bennett Christensen",
+      "Zhuoli Ding",
+      "Shimon Kolkowitz"
+    ],
+    "url": "https://arxiv.org/abs/2610.17499",
+    "published_at": "2026-10-12",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "atomic-nuclear",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-15",
+  "date": "2026-10-12",
+  "related": [
+    {
+      "id": "card_302533",
+      "slug": "nuclear-clock-thorium-229",
+      "type": "paper",
+      "title": "The First Clock That Ticks With a Nucleus",
+      "hook": "Atomic clocks keep time with jumps in an atom's electrons. Physicists just ran a clock that ticks on a jump inside the atom's nucleus instead — a far more shielded, stabler reference.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-07"
+    },
+    {
+      "id": "card_c48964",
+      "slug": "thousand-ion-3d-crystal-qubits",
+      "type": "paper",
+      "title": "A 3D Crystal of 1,200 Ions Becomes an Optical Qubit Register",
+      "hook": "Trapped ions naturally stack into dense 3D crystals, but their jiggling had made them impossible to control with light. Cooling 3,600 vibration modes at once changed that.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_641645#0",
+      "format": "flip",
+      "prompt": "Why is atom tunneling a bigger problem for lattice clocks in space?",
+      "back_html": "\u003cp\u003eOn Earth, gravity tilts a vertical lattice so neighboring sites differ in energy. In free\nfall the sites are degenerate, so atoms tunnel freely and broaden the clock transition.\u003c/p\u003e"
+    },
+    {
+      "id": "card_641645#1",
+      "format": "quiz",
+      "prompt": "How does the Aubry-André lattice stop atoms from tunneling?",
+      "choices": [
+        {
+          "text": "A second, incommensurate lattice makes site energies quasi-random, localizing the atoms",
+          "correct": true
+        },
+        {
+          "text": "It makes the lattice much deeper so atoms cannot escape",
+          "correct": false
+        },
+        {
+          "text": "It adds an artificial gravitational field",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOverlaying two lattices with mismatched wavelengths gives each site a different energy.\nThat quasi-disorder localizes atoms even in shallow lattices.\u003c/p\u003e"
+    },
+    {
+      "id": "card_641645#2",
+      "format": "flip",
+      "prompt": "Why do both lattice lasers need to be at 'magic' wavelengths?",
+      "back_html": "\u003cp\u003eAt a magic wavelength, the light shifts both clock states equally, so trapping the atoms\ndoesn't change the clock frequency being measured.\u003c/p\u003e"
+    }
+  ]
+}

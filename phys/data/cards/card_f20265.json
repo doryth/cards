@@ -1,0 +1,114 @@
+{
+  "id": "card_f20265",
+  "slug": "gibbs-and-einstein-1902",
+  "type": "paper",
+  "title": "Gibbs and Einstein Built the Same Theory in 1902",
+  "hook": "In the same year, Gibbs and a young patent clerk independently derived the canonical distribution. One became a classic; the other was forgotten for half a century.",
+  "key_points": [
+    "Gibbs's Elementary Principles and Einstein's first statistical mechanics paper both arrive at the canonical distribution.",
+    "Both define temperature as what equalises when systems exchange energy — no kinetic theory needed.",
+    "Both rest on energy conservation and Liouville's theorem plus probability, deliberately setting Boltzmann's kinetic approach aside.",
+    "Paul Hertz's 1910 critiques pointed out the close affinity, and Einstein then drifted away from his early statistical programme.",
+    "New archival evidence on how fast Gibbs's book spread in 1902 tests Einstein's later claim he hadn't known of it."
+  ],
+  "content_html": "\u003cp\u003eIn 1902 Josiah Willard Gibbs published \u003cem\u003eElementary Principles in Statistical Mechanics\u003c/em\u003e, and Albert Einstein, then a patent clerk, published his first paper on the subject. A new historical study by Hector Giacomini lays the two side by side: by different routes, both reach the canonical distribution — the rule for how likely a system in contact with a heat bath is to be in each energy state — and both build a framework for thermal equilibrium on top of it.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe parallels run deep. Each gives a mechanical grounding for the second law, and each defines temperature as the thing that equalises when systems trade energy. Both lean on general principles — energy conservation and Liouville's theorem — combined with probability, and both deliberately sidestep Boltzmann's kinetic theory of colliding molecules.\u003c/p\u003e\n\u003cp\u003eTheir fates diverged. Gibbs's treatise quickly became canonical; Einstein's paper stayed marginal for more than fifty years. Giacomini highlights Paul Hertz's two critical articles of 1910, which spotted the affinity between the approaches and helped push Einstein away from this line of work — after a private meeting in Basel that Einstein preferred to a public dispute. Drawing on new archival evidence that Gibbs's book circulated quickly in Europe in spring 1902, the paper also reassesses how plausible Einstein's later claim was that he hadn't known of Gibbs's work at the time.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Hector Giacomini"
+    ],
+    "url": "https://arxiv.org/abs/2610.28764",
+    "published_at": "2026-10-20",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "heat-thermo"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-22",
+  "date": "2026-10-20",
+  "related": [
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_eff6e4",
+      "slug": "heat-vs-temperature",
+      "type": "concept",
+      "title": "Heat vs. Temperature",
+      "hook": "A sparkler can hit thousands of degrees yet barely burn you — because temperature and heat are not the same thing.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_cab29c",
+      "slug": "okinawa-lectures-on-entropy",
+      "type": "resource",
+      "title": "Lecture Notes: Entropy, from Boltzmann to von Neumann Algebras",
+      "hook": "One free set of lecture notes that walks the whole arc of entropy — historical origins, large deviation theory, quantum relative entropy, and the modular theory needed for infinite systems.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-14"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_eff6e4",
+      "slug": "heat-vs-temperature",
+      "type": "concept",
+      "title": "Heat vs. Temperature",
+      "hook": "A sparkler can hit thousands of degrees yet barely burn you — because temperature and heat are not the same thing.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f20265#0",
+      "format": "flip",
+      "prompt": "How did both Gibbs and Einstein define temperature in their 1902 frameworks?",
+      "back_html": "\u003cp\u003eAs the quantity that becomes equal when two systems exchange energy — characterising\nthermal equilibrium without relying on kinetic theory.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f20265#1",
+      "format": "quiz",
+      "prompt": "Which approach did both Gibbs and Einstein deliberately set aside?",
+      "choices": [
+        {
+          "text": "Boltzmann's kinetic approach",
+          "correct": true
+        },
+        {
+          "text": "Energy conservation",
+          "correct": false
+        },
+        {
+          "text": "Liouville's theorem",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBoth built on general mechanical principles — energy conservation and Liouville's\ntheorem — plus probabilistic reasoning, rather than Boltzmann's kinetic theory.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f20265#2",
+      "format": "flip",
+      "prompt": "What role did Paul Hertz's 1910 articles play in this story?",
+      "back_html": "\u003cp\u003eThey identified the close affinity between Gibbs's and Einstein's approaches and\ncontributed to Einstein distancing himself from his early statistical programme.\u003c/p\u003e"
+    }
+  ]
+}

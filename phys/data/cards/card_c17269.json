@@ -1,0 +1,97 @@
+{
+  "id": "card_c17269",
+  "slug": "lossy-boson-sampling-is-classically-easy",
+  "type": "paper",
+  "title": "Any Fixed Photon Loss Makes Boson Sampling Classically Easy",
+  "hook": "Boson sampling is a flagship route to quantum advantage. A new proof says that for any fixed nonzero loss rate, a classical computer can efficiently fake the output — under typical conditions.",
+  "key_points": [
+    "Sampling experiments with photons (or fermions) are leading candidates for demonstrating quantum advantage.",
+    "The authors build one framework for simulating boson and fermion sampling under thermal loss.",
+    "For any fixed nonzero overall loss, sampling becomes polynomial-time, with high probability over random interferometers.",
+    "This covers Fock-state and fixed-squeezing Gaussian boson sampling and fermion sampling with magic inputs.",
+    "With nearly full input filling, noisy outputs converge to a distribution independent of the interferometer."
+  ],
+  "content_html": "\u003cp\u003eBoson sampling — sending photons through a large random optical network and sampling where they come out — is one of the main ways experimentalists try to show quantum computers can beat classical ones. Whether that advantage survives realistic noise has been less clear. Armando Angrisani and Hela Mhiri give a sobering answer on arXiv.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe authors develop a common framework for classically simulating boson and fermion sampling under thermal loss, including pure loss. For Fock-state boson sampling, Gaussian boson sampling with fixed uniform squeezing, and fermion sampling with magic inputs, they get polynomial-time classical sampling (to inverse-polynomial error) for any fixed nonzero overall loss rate, with high probability over Haar-random interferometers. A weaker flatness assumption yields quasipolynomial-time simulation without the randomness requirement, and constant loss per layer gives polynomial time at logarithmic depth. Strikingly, near full input filling the noisy output converges to a distribution that doesn't depend on the interferometer at all. The upshot for experiments: loss has to fall as devices scale, or the claimed advantage evaporates.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Armando Angrisani",
+      "Hela Mhiri"
+    ],
+    "url": "https://arxiv.org/abs/2611.08444",
+    "published_at": "2026-11-05",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-09",
+  "date": "2026-11-05",
+  "related": [
+    {
+      "id": "card_52dbf5",
+      "slug": "boson-sampling-on-a-chip",
+      "type": "paper",
+      "title": "Eleven Thousand Photons on a Single Chip",
+      "hook": "Gaussian boson sampling usually means a room of mirrors that drifts out of alignment. This one fits on a lithium niobate chip and logged 11,059 photons in a millisecond.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-10"
+    },
+    {
+      "id": "card_9fd05a",
+      "slug": "noisy-circuits-sampled-classically",
+      "type": "paper",
+      "title": "Noise Caps Quantum Advantage at Constant Depth",
+      "hook": "Noisy quantum circuits were thought to stay hard to simulate until noise scrambled the whole chip. A new proof says local noise at a fixed depth is already enough for a classical laptop to catch up.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "card_a53c6c",
+      "slug": "optical-quantum-computing-review",
+      "type": "paper",
+      "title": "Computing With Light: The State of Optical Quantum Computing",
+      "hook": "Photons don't need a dilution refrigerator and barely talk to their environment. That makes them wonderful qubits — and awkward ones, because they barely talk to each other either.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_c17269#0",
+      "format": "flip",
+      "prompt": "What does this result imply for boson-sampling quantum advantage claims?",
+      "back_html": "\u003cp\u003eWith any fixed nonzero photon loss, typical (Haar-random) instances can be simulated classically in\npolynomial time — so loss must shrink as experiments scale.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c17269#1",
+      "format": "quiz",
+      "prompt": "What happens to noisy Fock-state boson sampling when nearly all input modes are filled?",
+      "choices": [
+        {
+          "text": "The output converges to a distribution independent of the interferometer",
+          "correct": true
+        },
+        {
+          "text": "It becomes exponentially harder to simulate than the dilute case",
+          "correct": false
+        },
+        {
+          "text": "Loss stops affecting the output entirely",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe bounds strengthen near full input filling: with only a bounded number of empty input modes,\nthe noisy output stops depending on the interferometer as modes grow.\u003c/p\u003e"
+    }
+  ]
+}

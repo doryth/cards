@@ -1,0 +1,116 @@
+{
+  "id": "card_8a8b48",
+  "slug": "is-gravity-instantaneous-at-megahertz",
+  "type": "paper",
+  "title": "Spinning Magnets Could Test Whether Nearby Gravity Acts Instantly",
+  "hook": "We assume the gravitational pull between nearby masses responds instantly, but it's only been checked up to 1.7 kHz. Two levitated rotors could push that test to megahertz.",
+  "key_points": [
+    "Near-field gravity between masses is assumed instantaneous, yet tested only up to 1.7 kHz, at the 10^-5 s level.",
+    "Proposal: one levitated microrotor spins a mass quadrupole; a second rotor feels its tidal field as a torque.",
+    "The detector rotor acts as a mechanical local oscillator, down-converting a MHz signal to a few hertz.",
+    "At fixed geometry, torque and integration time don't depend on spin rate, so higher frequencies cost no sensitivity.",
+    "With NdFeB rotors at 10 mK, a 2 MHz signal would be detectable in under an hour.",
+    "That could bound any gravitational delay at about 10^-8 s, over 1000 times tighter than today."
+  ],
+  "content_html": "\u003cp\u003eWhen two masses sit near each other, physics treats their gravitational pull as responding instantly to any change. That is a reasonable assumption, but experiments have only checked it for changes up to 1.7 kHz, constraining any delay to about 10 microseconds.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMatteo Fadel and Andrea Vinante propose on arXiv a tabletop test reaching megahertz frequencies. A magnetically levitated microrotor spins an uneven mass distribution (a quadrupole), producing a rapidly changing tidal field; a second levitated rotor nearby feels that field as a minute torque. Because the detector rotor itself spins, it acts as a mechanical local oscillator, shifting the MHz signal down to a few hertz where it is easy to measure, and at fixed geometry neither the torque nor the required integration time depends on how fast the rotors turn. With realistic NdFeB rotors at 10 millikelvin, the authors estimate a 2 MHz signal producing a torque of 2×10^-25 N·m would be detectable in under an hour, which would constrain any gravitational \u0026quot;relaxation time\u0026quot; to roughly 10^-8 s, more than three orders of magnitude beyond current bounds. As a bonus, they find the same rotor could serve as a tunable high-frequency gravitational-wave detector. This is a proposal; the experiment has not yet been built.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Matteo Fadel",
+      "Andrea Vinante"
+    ],
+    "url": "https://arxiv.org/abs/2611.06893",
+    "published_at": "2026-11-04",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "gravity-orbits",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-05",
+  "date": "2026-11-04",
+  "related": [
+    {
+      "id": "card_cedba6",
+      "slug": "big-g-measurement-disagreement",
+      "type": "news",
+      "title": "We Still Can't Agree on How Strong Gravity Is",
+      "hook": "Gravity is the force we've known longest and measure worst. A decade-long NIST experiment, unsealed after ten years, disagrees with the other leading result — and nobody knows why.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-20"
+    },
+    {
+      "id": "card_e60e1b",
+      "slug": "milligram-rotor-free-particle-control",
+      "type": "paper",
+      "title": "Quantum Measurement Tames a Free-Floating Milligram",
+      "hook": "Textbook quantum mechanics starts with the free particle, yet controlling a massive one has eluded labs. A 1-milligram rotor, watched continuously, was localized to an effective 140 nanokelvin.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-02"
+    },
+    {
+      "id": "card_c3a98e",
+      "slug": "why-the-moon-causes-tides",
+      "type": "concept",
+      "title": "Why the Moon Causes Tides",
+      "hook": "The Moon doesn't lift the oceans so much as stretch them. Tides come from the difference in its pull across the width of the Earth.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_8a8b48#0",
+      "format": "flip",
+      "prompt": "What assumption about nearby gravity does this experiment aim to test?",
+      "back_html": "\u003cp\u003eThat the near-field gravitational interaction between masses is instantaneous — a fact checked\nonly up to 1.7 kHz so far.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8a8b48#1",
+      "format": "quiz",
+      "prompt": "Why can the setup reach MHz frequencies without losing sensitivity?",
+      "choices": [
+        {
+          "text": "The detector rotor down-converts the signal, and torque and integration time don't depend on spin rate",
+          "correct": true
+        },
+        {
+          "text": "Gravity gets stronger at higher frequencies, boosting the torque",
+          "correct": false
+        },
+        {
+          "text": "Faster rotors are colder, so thermal noise drops as frequency rises",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eActing as a mechanical local oscillator, the second rotor shifts the MHz signal to a few hertz,\nand at fixed geometry the signal doesn't weaken with rotation rate.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8a8b48#2",
+      "format": "flip",
+      "prompt": "How does the second rotor 'feel' the first rotor's gravity?",
+      "back_html": "\u003cp\u003eThe spinning rotor's mass quadrupole creates a changing tidal field, which exerts a tiny torque\non the detector rotor.\u003c/p\u003e"
+    }
+  ]
+}

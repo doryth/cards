@@ -1,0 +1,119 @@
+{
+  "id": "card_bb69b3",
+  "slug": "ai-ad-disclaimers-rarely-used",
+  "type": "news",
+  "title": "The AI Ad Label That Mostly Isn't There",
+  "hook": "Researchers tracked almost 170 AI-made political ads worth $80 million this year. Fewer than a third carried a disclaimer — and state disclosure laws barely predicted which ones did.",
+  "key_points": [
+    "The Wesleyan Media Project counted almost 170 unique AI-using ads backed by about $80 million in spending.",
+    "Only 31% of those ads, representing 22% of the spending, included an AI disclosure.",
+    "Having a state law requiring AI disclaimers showed very little relationship with whether ads actually carried one.",
+    "Uses ranged from hyperrealistic deepfakes of opponents to subtler touches like AI-generated crowds or constituents.",
+    "Republican candidates and allied groups were behind 80% of the tracked ads and 83% of the spending.",
+    "The authors frame transparency and enforcement, not just rule-writing, as the central policy problem."
+  ],
+  "content_html": "\u003cp\u003eHow much AI is actually in this year's U.S. political advertising, and how often are viewers told? Writing in The Conversation, Travis Ridout, Erika Franklin Fowler, and Michael Franz of the Wesleyan Media Project pieced together an answer from media reports, student coders, and ad-tracking firm AdImpact: almost 170 unique ads using AI, backed by roughly $80 million — and only 31% of them, covering 22% of the spending, carried an AI disclosure.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe uses span a wide range. Some are hyperrealistic deepfakes putting opponents in invented, compromising scenes; others are quieter, like AI-generated crowds or constituents filling out a shot. The researchers' most pointed finding is about the law: whether a state requires AI disclaimers had very little relationship with whether ads there actually used them. That shifts the debate from what disclosure rules should say to whether anyone enforces them.\u003c/p\u003e\n\u003cp\u003eThe authors also flag a partisan asymmetry they call weird — Republican candidates and allied groups sponsored 80% of the tracked ads and 83% of the spending, despite Democrats tending to be the more regulation-minded party on campaign rules. (U.S. 2026 midterm context; the gap between disclosure laws on paper and in practice is a general lesson.)\u003c/p\u003e",
+  "source": {
+    "name": "The Conversation",
+    "authors": [
+      "Travis N. Ridout",
+      "Erika Franklin Fowler",
+      "Michael Franz"
+    ],
+    "url": "https://theconversation.com/weve-tracked-80m-of-spending-on-almost-170-ai-generated-political-ads-this-year-its-weird-292105",
+    "published_at": "2026-10-05",
+    "license": "© The Conversation (CC BY-ND)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "elections-voting-systems"
+  ],
+  "tags": [
+    "news",
+    "generative",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-10-05",
+  "related": [
+    {
+      "id": "card_b66f76",
+      "slug": "ai-made-campaign-ads",
+      "type": "news",
+      "title": "The Ad Is Cheap Now. Does It Still Work?",
+      "hook": "Generative tools have collapsed the cost of producing a political ad, and candidates are using them at scale. Whether cheaper persuasion actually moves voters is a separate question.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_2fa31e",
+      "slug": "disclose-or-ban-election-deepfakes",
+      "type": "blog",
+      "title": "Label It or Ban It: Two Ways States Police Election Deepfakes",
+      "hook": "Most states answer political deepfakes with a warning label. Research suggests labels make people doubt a post — but barely change whether they share it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "card_039a77",
+      "slug": "deepfakes-that-borrow-a-format",
+      "type": "news",
+      "title": "The Deepfake That Doesn't Have to Fool You Twice",
+      "hook": "The most effective synthetic video isn't the most realistic one. It's the one that looks like something you already scroll past every day — a talk-show clip about yesterday's news.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-30"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_94e772",
+      "slug": "technology-and-democracy",
+      "type": "concept",
+      "title": "Technology \u0026 Democracy",
+      "hook": "The internet promised to supercharge democracy — more voice, more information, more connection. It delivered that, and a tangle of new threats alongside it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_bb69b3#0",
+      "format": "quiz",
+      "prompt": "What did the researchers find about state laws requiring AI disclaimers on political ads?",
+      "choices": [
+        {
+          "text": "Having such a law had very little relationship with whether ads carried a disclaimer",
+          "correct": true
+        },
+        {
+          "text": "Ads in states with such laws almost always carried a disclaimer",
+          "correct": false
+        },
+        {
+          "text": "Such laws caused campaigns to stop using AI entirely",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOnly 31% of tracked ads were labelled, and the presence of a state\ndisclaimer law barely predicted which ones — a gap between rules and enforcement.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bb69b3#1",
+      "format": "flip",
+      "prompt": "Why does the share of spending with a disclaimer (22%) matter alongside the share of ads (31%)?",
+      "back_html": "\u003cp\u003eLabelled ads account for less spending than their count suggests, so the\n\u003cstrong\u003ebigger buys\u003c/strong\u003e are disproportionately the unlabelled ones.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bb69b3#2",
+      "format": "flip",
+      "prompt": "Why do the authors call the partisan pattern in AI ad use 'weird'?",
+      "back_html": "\u003cp\u003eRepublicans, who tend to favour a free-market approach to campaign rules,\nran 80% of the tracked AI ads — while Democrats, more regulation-minded, used AI far less.\u003c/p\u003e"
+    }
+  ]
+}

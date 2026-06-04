@@ -1,0 +1,128 @@
+{
+  "id": "card_f8f692",
+  "slug": "lz-higgsino-sideband-tension",
+  "type": "paper",
+  "title": "Check the Sideband Before You Believe the Signal",
+  "hook": "If a TeV Higgsino caused LZ's odd recoil, it should have left companions at higher energies. LZ reports none there — which strains the tidiest explanation.",
+  "key_points": [
+    "LZ reported one 248 keV nuclear recoil in a 2.84 ton-year xenon exposure.",
+    "Inelastic dark matter explains the absence of low-energy recoils by shifting the whole spectrum upward.",
+    "A thermal 1.1 TeV Higgsino with a 370-490 keV mass splitting fits the observed rate and spectrum.",
+    "But such a Higgsino should also produce events in a higher-energy sideband along LZ's S1c axis.",
+    "LZ reports no events in that bin, suggesting a possible tension with the Higgsino reading.",
+    "A non-thermal Higgsino near 500 GeV could evade the sideband constraint; heavy-target experiments could settle it."
+  ],
+  "content_html": "\u003cp\u003eLZ's single unexplained 248 keV nuclear recoil has attracted a lot of theoretical attention, and the neatest explanation on offer is inelastic dark matter: because the scatter has to pay for a heavier partner state, the recoil spectrum shifts upward, which accounts for a hard event with no soft companions. A thermal 1.1 TeV Higgsino does this with essentially no tuning — the electroweak coupling fixes the cross section, and a mass splitting of about 370 to 490 keV reproduces the observed rate and spectrum.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eRodd, Safdi, Slatyer and Xu apply a simple discipline to that story: if the model predicts events at 248 keV, what does it predict \u003cem\u003eabove\u003c/em\u003e 248 keV? Their answer is that a Higgsino with these properties should generically produce additional recoils in a higher-energy sideband along LZ's S1c energy axis. LZ reports no events in that bin.\u003c/p\u003e\n\u003cp\u003eThey are careful about how strong a statement this is. The acceptance in the sideband bin has not been published, so quantifying the tension is something only the LZ collaboration can do. They also note an escape route: a non-thermal Higgsino around 500 GeV may sit low enough to evade the constraint, at the cost of giving up the thermal freeze-out story. Either way, future experiments with heavy targets should be able to test the interpretation directly — which is the useful outcome of a paper like this.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Nicholas L. Rodd",
+      "Benjamin R. Safdi",
+      "Tracy R. Slatyer",
+      "Weishuang Linda Xu"
+    ],
+    "url": "https://arxiv.org/abs/2609.04175",
+    "published_at": "2026-09-03",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-07",
+  "date": "2026-09-03",
+  "related": [
+    {
+      "id": "card_449869",
+      "slug": "higgsino-dark-matter-lz-event",
+      "type": "paper",
+      "title": "Could One Odd Recoil Be a Higgsino?",
+      "hook": "LUX-ZEPLIN saw a single 248 keV nuclear recoil it couldn't explain away. Two theorists point out that a TeV-mass Higgsino would produce exactly that kind of event — with no free parameters to tune.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_6f5fce",
+      "slug": "lz-high-energy-recoil-event",
+      "type": "paper",
+      "title": "LZ's One Unexplained Recoil",
+      "hook": "The world's most sensitive dark matter detector widened its search window and found exactly one hard nuclear recoil where almost no background should be. Not a discovery — but not nothing either.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "card_d3bea2",
+      "slug": "higgsino-excluded-by-solar-capture",
+      "type": "paper",
+      "title": "The Sun Says No to the Higgsino Explanation",
+      "hook": "If a Higgsino caused LZ's odd recoil, the Sun would have been quietly hoovering up dark matter for billions of years — and IceCube would see the neutrinos. It doesn't.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "card_71d6d8",
+      "slug": "exothermic-dark-matter-at-lz",
+      "type": "paper",
+      "title": "Dark Matter That Pays You to Scatter",
+      "hook": "Most explanations of LZ's odd recoil have dark matter climbing uphill into a heavier state. Flip it around — let it fall downhill and release energy — and a much lighter, lighter-touch candidate fits.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_6f5fce",
+      "slug": "lz-high-energy-recoil-event",
+      "type": "paper",
+      "title": "LZ's One Unexplained Recoil",
+      "hook": "The world's most sensitive dark matter detector widened its search window and found exactly one hard nuclear recoil where almost no background should be. Not a discovery — but not nothing either.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-02"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f8f692#0",
+      "format": "quiz",
+      "prompt": "What is the argument this paper uses against the Higgsino interpretation of LZ's event?",
+      "choices": [
+        {
+          "text": "A Higgsino producing that event should also produce recoils in a higher-energy sideband, where LZ sees none",
+          "correct": true
+        },
+        {
+          "text": "The Higgsino mass is already excluded by the LHC",
+          "correct": false
+        },
+        {
+          "text": "LZ's detector cannot record nuclear recoils at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe signal region is only part of the story. The model's spectrum extends above the\n248 keV event, and the emptiness of that higher bin is the constraint.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f8f692#1",
+      "format": "flip",
+      "prompt": "Why does inelastic dark matter naturally explain seeing *no* low-energy recoils?",
+      "back_html": "\u003cp\u003eThe scatter costs energy to make a heavier partner state, so the recoil spectrum is pushed\nupward away from zero — high-energy events without a pile-up of soft ones.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f8f692#2",
+      "format": "flip",
+      "prompt": "What caveat do the authors attach to their tension claim?",
+      "back_html": "\u003cp\u003eLZ's \u003cstrong\u003eacceptance in that sideband bin is not public\u003c/strong\u003e, so the strength of the tension is\nsomething only the collaboration can pin down.\u003c/p\u003e"
+    }
+  ]
+}

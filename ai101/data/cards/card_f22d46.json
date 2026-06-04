@@ -1,0 +1,118 @@
+{
+  "id": "card_f22d46",
+  "slug": "ai-canary-data-leak",
+  "type": "news",
+  "title": "Planting Fake Secrets to See Where Your AI Prompts Go",
+  "hook": "A researcher hid trackable fake secrets in AI prompts, about 2 million of them, and watched for them to show up elsewhere. The result, per Ars Technica: prompt data doesn't stay private.",
+  "key_points": [
+    "A 'canary' is a unique fake secret that you plant and watch for. If it shows up anywhere else, something leaked.",
+    "The researcher put roughly 2 million canaries into prompts sent through the AI supply chain.",
+    "Ars Technica reports the test shows user data is leaking at an alarming rate.",
+    "The 'supply chain' means the layers of apps, tools and services between you and the AI model.",
+    "Practical rule: treat anything you type into an AI tool as data that might travel."
+  ],
+  "content_html": "\u003cp\u003eAs Dan Goodin reported for Ars Technica on November 20, 2026, a security researcher seeded about 2 million \u0026quot;canaries\u0026quot; into prompts sent through the AI supply chain. Canaries are unique, trackable fake secrets. The point of the test was to see whether any of them surfaced where they shouldn't. Ars's verdict is blunt: data doesn't stay private, and the leaks amount to a privacy disaster.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe canary trick is an old security technique. You plant something that belongs nowhere else, then watch for it. If it appears in a log, a dataset or a stranger's results, it must have leaked somewhere along the way. It works well for AI because a prompt rarely goes straight to a model. It passes through apps, plug-ins, proxies and other services, and any of them might store it, share it or reuse it.\u003c/p\u003e\n\u003cp\u003eFor the details of which services leaked and how, read the full article. The everyday lesson doesn't depend on those details. Treat a prompt like an email to an unknown number of recipients, and keep passwords, API keys and anything you would hate to see published out of it.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Dan Goodin"
+    ],
+    "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
+    "published_at": "2026-11-20",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "safety",
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-23",
+  "date": "2026-11-20",
+  "related": [
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_7cea50",
+      "slug": "ai-coding-tools-leak-secrets",
+      "type": "news",
+      "title": "AI Coding Tools Are Spilling Passwords and Keys Onto the Internet",
+      "hook": "Click 'Do not ask again' in Claude Code and you may save more than a preference. Passwords and API keys are turning up on GitHub, and 35,000 Grok Build apps were left open to anyone.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-09"
+    },
+    {
+      "id": "card_8d6659",
+      "slug": "ai-agent-privacy-promises",
+      "type": "news",
+      "title": "Every AI Agent Promises Privacy. Can They Keep It?",
+      "hook": "Meta pitched Muse as the safe agent. Now OpenAI pitches Dots as safer than Muse. Agents need far more of your data than chatbots, so the promise matters, and so does the track record.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_f22d46#0",
+      "format": "flip",
+      "prompt": "What is a 'canary' in a data-leak test?",
+      "back_html": "\u003cp\u003eA unique, trackable fake secret you plant on purpose. If it turns up\nsomewhere it shouldn't, you know the data leaked.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f22d46#1",
+      "format": "quiz",
+      "prompt": "What does the 'AI supply chain' refer to here?",
+      "choices": [
+        {
+          "text": "The layers of apps, tools and services that handle your prompt on its way to and from a model",
+          "correct": true
+        },
+        {
+          "text": "The factories that build AI chips",
+          "correct": false
+        },
+        {
+          "text": "The datasets a model was originally trained on",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eYour prompt often passes through several intermediaries before it reaches a\nmodel. Each one is a place it can leak from.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f22d46#2",
+      "format": "quiz",
+      "prompt": "What's the sensible takeaway for everyday users?",
+      "choices": [
+        {
+          "text": "Assume what you type into AI tools may travel beyond the app you're using",
+          "correct": true
+        },
+        {
+          "text": "Only paid AI apps can leak data",
+          "correct": false
+        },
+        {
+          "text": "Deleting a chat guarantees the prompt was never stored elsewhere",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe canary test suggests prompt data doesn't stay private. Keep real\nsecrets, like passwords and keys, out of prompts.\u003c/p\u003e"
+    }
+  ]
+}

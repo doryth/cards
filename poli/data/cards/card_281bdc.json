@@ -1,0 +1,120 @@
+{
+  "id": "card_281bdc",
+  "slug": "ai-written-police-reports",
+  "type": "news",
+  "title": "When AI Drafts the Police Report",
+  "hook": "Police departments are using AI to write incident reports. Studies find it doesn't save time — and can slip in errors that survive an officer's review.",
+  "key_points": [
+    "Some police departments now use AI tools to draft incident reports, which officers then review.",
+    "Studies cited by two criminologists find the tools don't save officers time.",
+    "They can also introduce false details, even when officers review the draft.",
+    "Police reports shape what happens next in a case, so a mistake in the report can carry forward.",
+    "The core worry is accountability: whose account is the report when a machine wrote the first draft?"
+  ],
+  "content_html": "\u003cp\u003ePolice departments have begun using AI tools to draft incident reports from officers' inputs, with officers reviewing the result. Two Arizona State University criminologists who study courtroom evidence, Henry Fradella and Michael White, write in The Conversation that studies find these tools don't actually save time — and can introduce errors even after an officer has checked the draft.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe stakes come from the report's role. A police report is often the first official account of what happened, and it shapes the decisions that follow in a case. If an AI tool slips a false detail into that account and the officer's review misses it, the error can travel downstream wrapped in the authority of an official record. That raises an accountability question familiar from other police technology: when a machine writes the first draft, whose account is it? Read the authors' piece for the studies behind these findings.\u003c/p\u003e",
+  "source": {
+    "name": "The Conversation",
+    "authors": [
+      "Henry F. Fradella",
+      "Michael D. White"
+    ],
+    "url": "https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389",
+    "published_at": "2026-12-01",
+    "license": "© The Conversation (CC BY-ND)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "rights-civil-liberties"
+  ],
+  "tags": [
+    "news",
+    "generative",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-04",
+  "date": "2026-12-01",
+  "related": [
+    {
+      "id": "card_874704",
+      "slug": "what-ai-gets-wrong-about-the-court",
+      "type": "blog",
+      "title": "What AI Gets Wrong About the Supreme Court",
+      "hook": "Ask a chatbot about the Supreme Court and you get a confident answer drawn from the loudest writing about it — which is commentary, not the Court's actual work.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-18"
+    },
+    {
+      "id": "card_2a6bac",
+      "slug": "gunshot-detection-technology",
+      "type": "blog",
+      "title": "Gunshot Detection Tech",
+      "hook": "Cities pay millions for microphones that promise to pinpoint gunfire and speed up police. The evidence that it actually works is surprisingly thin.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "card_d5569e",
+      "slug": "junk-science-and-wrongful-conviction",
+      "type": "news",
+      "title": "Junk Science \u0026 Wrongful Conviction",
+      "hook": "A courtroom isn't a lab — but it has to rely on forensic science anyway. When that science turns out to be unreliable, the wrong person can spend years, or a life, on death row.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-29"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_281bdc#0",
+      "format": "flip",
+      "prompt": "What did studies find about AI-drafted police reports?",
+      "back_html": "\u003cp\u003eThey \u003cstrong\u003edon't save officers time\u003c/strong\u003e, and they can introduce false details —\neven when an officer reviews the draft.\u003c/p\u003e"
+    },
+    {
+      "id": "card_281bdc#1",
+      "format": "quiz",
+      "prompt": "Why is officer review not a full safeguard against AI errors in reports?",
+      "choices": [
+        {
+          "text": "Studies find false details can still slip through after review",
+          "correct": true
+        },
+        {
+          "text": "Officers are legally barred from editing AI drafts",
+          "correct": false
+        },
+        {
+          "text": "AI drafts are filed directly with courts before review",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe criminologists' point is that review doesn't reliably catch what the\ntool got wrong.\u003c/p\u003e"
+    },
+    {
+      "id": "card_281bdc#2",
+      "format": "quiz",
+      "prompt": "Why does an error in a police report matter so much?",
+      "choices": [
+        {
+          "text": "The report shapes what happens next in the case, so the error carries forward",
+          "correct": true
+        },
+        {
+          "text": "Police reports are the final verdict in most cases",
+          "correct": false
+        },
+        {
+          "text": "Reports are published and cannot be corrected",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA report is an early, influential record; a false detail in it can\nfollow the case downstream.\u003c/p\u003e"
+    }
+  ]
+}

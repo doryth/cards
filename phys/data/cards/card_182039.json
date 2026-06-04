@@ -1,0 +1,96 @@
+{
+  "id": "card_182039",
+  "slug": "electric-aharonov-bohm-effect-with-light",
+  "type": "paper",
+  "title": "A Light Pulse Could Finally Test the Electric Aharonov-Bohm Effect",
+  "hook": "An electric potential should shift electrons even when they feel almost no electric force. The prediction is nearly 70 years old and untested. A new proposal uses a laser pulse to try.",
+  "key_points": [
+    "The Aharonov-Bohm effect: a potential can shift a charged particle's quantum phase even where there is almost no field to push it.",
+    "The magnetic version has been observed, but the electric version, proposed almost 70 years ago, has never been demonstrated.",
+    "Proposal: an electron double-slit interferometer with the slits cut into a nonlinear crystal.",
+    "A light pulse makes a brief, nearly constant (quasi-DC) electric field in the crystal through optical rectification while the electron is in both slits.",
+    "With feasible parameters, the authors predict a shifted interference pattern even though the electrons feel negligible electric fields."
+  ],
+  "content_html": "\u003cp\u003eIn the Aharonov-Bohm (AB) effect, a charged particle's quantum phase shifts because of\npotentials in regions where it feels essentially no field. The magnetic version is a\nwell-established result. The electric version, in which a time-dependent electric potential\ndoes the shifting, was proposed almost 70 years ago and has never been demonstrated.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eGabriel Martins, Herman Batelaan, and Pablo Saldanha propose a way to test it, in a paper posted to arXiv. Their\ndesign is an electron double-slit interferometer whose slits are carved into a nonlinear\ncrystal. While each electron is in a superposition of both slits, a light pulse passes through\nthe crystal and, through optical rectification, produces a brief quasi-DC electric field. This\nfield creates the AB phase.\u003c/p\u003e\n\u003cp\u003eThe authors calculate that, with feasible parameters, an ensemble of electrons would show a\nchanged interference pattern even though they feel negligible electric fields along their\npaths. This is a proposal, not a measurement. If it works, it would complete a basic test of\nthe claim that quantum phase responds to potentials and not only to forces. See also the\ngravitational version of the effect.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Gabriel P. Martins",
+      "Herman Batelaan",
+      "Pablo L. Saldanha"
+    ],
+    "url": "https://arxiv.org/abs/2611.17435",
+    "published_at": "2026-11-12",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "electricity-magnetism"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-16",
+  "date": "2026-11-12",
+  "related": [
+    {
+      "id": "card_224ba8",
+      "slug": "gravitational-aharonov-bohm-effect",
+      "type": "paper",
+      "title": "A Field You Can't Reach Still Shifts Your Phase",
+      "hook": "Spin a hollow cylinder and the gravitomagnetic field it makes exists only inside — where no particle goes. It still changes the interference pattern outside. Gravity's Aharonov-Bohm effect.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-16"
+    },
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_182039#0",
+      "format": "flip",
+      "prompt": "What makes the electric Aharonov-Bohm effect surprising?",
+      "back_html": "\u003cp\u003eElectric fields that don't act locally on the electrons can still shift their quantum\nphase and change the interference pattern. What matters is the potential, not a force.\u003c/p\u003e"
+    },
+    {
+      "id": "card_182039#1",
+      "format": "quiz",
+      "prompt": "What role does the light pulse play in the proposed experiment?",
+      "choices": [
+        {
+          "text": "Through optical rectification in the nonlinear crystal, it creates a brief quasi-DC electric field while the electron is in both slits",
+          "correct": true
+        },
+        {
+          "text": "It knocks the electrons out of the crystal so they can interfere",
+          "correct": false
+        },
+        {
+          "text": "It measures which slit each electron went through",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOptical rectification turns the light pulse into a quasi-DC electric field inside the\ncrystal. The field is switched on only while the electron is in a superposition of the\ntwo slits, which produces the AB phase.\u003c/p\u003e"
+    },
+    {
+      "id": "card_182039#2",
+      "format": "flip",
+      "prompt": "Why does this matter if the magnetic Aharonov-Bohm effect has already been observed?",
+      "back_html": "\u003cp\u003eThe electric version, proposed almost 70 years ago, has never been demonstrated. This\nproposal gives a feasible way to complete that experimental test.\u003c/p\u003e"
+    }
+  ]
+}

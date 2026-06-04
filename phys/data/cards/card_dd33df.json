@@ -1,0 +1,97 @@
+{
+  "id": "card_dd33df",
+  "slug": "besiii-sigma-to-proton-electron-pair",
+  "type": "paper",
+  "title": "BESIII Spots a Rare Sigma-Hyperon Decay to a Proton and an Electron Pair",
+  "hook": "Out of ten billion J/ψ events, BESIII caught a Sigma particle turning into a proton plus an electron-positron pair — about 2 decays in 100,000.",
+  "key_points": [
+    "The Σ⁺ hyperon is a baryon containing a strange quark; this decay changes flavor without changing charge.",
+    "BESIII used about 10 billion J/ψ events from an electron-positron collider.",
+    "The branching fraction is about 2 × 10⁻⁵, observed with 6.3σ significance.",
+    "Like similar hyperon decays, it is dominated by long-distance (hadronic) effects.",
+    "Together with Σ⁺ → pγ and Σ⁺ → pμμ, it constrains Standard Model calculations and new-physics searches."
+  ],
+  "content_html": "\u003cp\u003eThe BESIII collaboration in China reports the first observation of the rare decay Σ⁺ → pe⁺e⁻ at\nan electron-positron collider. The Σ⁺ is a hyperon — a proton-like baryon that carries a strange\nquark — and this decay swaps the strange quark for a down quark while emitting an\nelectron-positron pair, a so-called flavor-changing neutral current.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eUsing roughly 10 billion J/ψ events, the team measures a branching fraction of about\n2.07 × 10⁻⁵ with a statistical significance of 6.3σ. Such decays are suppressed in the Standard\nModel and, for hyperons, dominated by long-distance hadronic effects that are hard to compute.\nCombining this rate with the already-measured Σ⁺ → pγ and Σ⁺ → pμ⁺μ⁻ modes gives theorists a\ntighter handle on Standard Model predictions and on room for new physics. Paper at the source\nlink.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "BESIII Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2611.36215",
+    "published_at": "2026-11-26",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-30",
+  "date": "2026-11-26",
+  "related": [
+    {
+      "id": "card_072a22",
+      "slug": "na62-rarest-kaon-decay",
+      "type": "paper",
+      "title": "NA62 Doubles Its Hunt for One of Physics' Rarest Decays",
+      "hook": "Fewer than one in ten billion charged kaons decays into a pion and two neutrinos. That tiny, precisely predicted number is a sharp probe for new physics — and NA62 just doubled its data.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-12"
+    },
+    {
+      "id": "card_3391db",
+      "slug": "lhcb-b0-to-mu-mu-evidence",
+      "type": "paper",
+      "title": "LHCb Glimpses One of the Rarest Decays in Physics",
+      "hook": "A B meson turning into just two muons is one of the rarest decays physicists can see. LHCb now has single-experiment evidence for it — and the Standard Model still holds.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-30"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_dd33df#0",
+      "format": "flip",
+      "prompt": "Why are rare flavor-changing neutral-current decays like Σ⁺ → pe⁺e⁻ interesting?",
+      "back_html": "\u003cp\u003eThey are suppressed in the Standard Model, so precise rates constrain SM calculations and\nleave room to spot new physics if measurements disagree.\u003c/p\u003e"
+    },
+    {
+      "id": "card_dd33df#1",
+      "format": "quiz",
+      "prompt": "What dominates the Σ⁺ → pe⁺e⁻ decay, according to BESIII?",
+      "choices": [
+        {
+          "text": "Long-distance (hadronic) contributions",
+          "correct": true
+        },
+        {
+          "text": "Direct short-distance quark transitions",
+          "correct": false
+        },
+        {
+          "text": "Contributions from a new heavy particle",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAs is typical for these hyperon decays, long-distance effects dominate, which is why\ncombining several related decay modes is needed to pin down the Standard Model prediction.\u003c/p\u003e"
+    }
+  ]
+}

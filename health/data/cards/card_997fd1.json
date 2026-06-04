@@ -1,0 +1,109 @@
+{
+  "id": "card_997fd1",
+  "slug": "immune-false-alarm-aging",
+  "type": "news",
+  "title": "The Immune \"False Alarm\" That May Drive Rapid Aging",
+  "hook": "In some genetic rapid-aging disorders, the damage may come less from broken DNA than from the body mistaking those fragments for a virus.",
+  "key_points": [
+    "Severe genetic disorders that speed up aging have long been blamed on DNA damage itself.",
+    "New work suggests the body's overreaction to that damage does much of the harm.",
+    "Broken DNA fragments can leak into the wrong compartment of a cell.",
+    "A sensor called cGAS reads stray DNA as a sign of viral infection.",
+    "The resulting chronic inflammation can even interfere with DNA repair itself.",
+    "That feedback loop makes the immune response a possible treatment target."
+  ],
+  "content_html": "\u003cp\u003eSome rare genetic disorders age the body at brutal speed, and the explanation has always seemed obvious: the DNA repair machinery is broken, so damage piles up. New work complicates that. Much of the harm may come not from the broken DNA but from how loudly the body reacts to it.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWhen DNA fragments leak into the wrong compartment of a cell, an immune sensor called cGAS reads them the way it was built to read a virus — stray DNA where none belongs — and sets off an inflammatory response. Because the source is internal and never goes away, the alarm never switches off, and researchers found the resulting chronic inflammation can itself interfere with DNA repair. That turns a one-time insult into a self-sustaining loop, and it suggests something useful: calming the immune reaction, not just fixing the DNA, may be a place to intervene. Reported by ScienceDaily.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260915232130.htm",
+    "published_at": "2026-09-16",
+    "license": "© ScienceDaily (educational use)"
+  },
+  "topic_ids": [
+    "healthy-aging",
+    "health-news"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-17",
+  "date": "2026-09-16",
+  "related": [
+    {
+      "id": "card_21d7ff",
+      "slug": "zombie-cells-mitochondria-inflammation",
+      "type": "news",
+      "title": "How \"Zombie\" Cells Keep Inflammation Switched On",
+      "hook": "Senescent cells don't die and don't divide — they smoulder. Researchers traced how their broken mitochondria pry open inflammatory genes and hold the immune system on permanent alert.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-13"
+    },
+    {
+      "id": "card_60762e",
+      "slug": "calorie-restriction-c3-inflammation",
+      "type": "news",
+      "title": "A Possible Shortcut Around Calorie Restriction",
+      "hook": "Moderate calorie restriction lowered an immune protein called C3 that helps drive the slow inflammation of aging — and blocking C3 directly reproduced part of the benefit in mice.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-26"
+    },
+    {
+      "id": "card_44a617",
+      "slug": "aging-isnt-all-decline",
+      "type": "news",
+      "title": "Aging Isn't Only Decline",
+      "hook": "A long-term Yale study found nearly half of adults over 65 actually improved — physically, mentally, or both — and a more positive view of aging tracked with those gains.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-21"
+    },
+    {
+      "id": "card_b417c8",
+      "slug": "kcl-286-alzheimers-dna-repair",
+      "type": "news",
+      "title": "A Spinal-Injury Drug Repairs DNA Damage in Alzheimer's",
+      "hook": "A drug originally developed for spinal cord injury repaired DNA damage and cut brain inflammation in mouse Alzheimer's studies — and it's already cleared a human safety trial.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-17"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_997fd1#0",
+      "format": "quiz",
+      "prompt": "What does the cGAS sensor normally detect?",
+      "choices": [
+        {
+          "text": "DNA sitting where it shouldn't be — a signature of viral infection",
+          "correct": true
+        },
+        {
+          "text": "Rising blood sugar inside the cell",
+          "correct": false
+        },
+        {
+          "text": "Damaged proteins on the cell surface",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ecGAS watches for DNA in the wrong part of the cell. That usually means a virus — but\nleaked fragments of the cell's own broken DNA can set it off too.\u003c/p\u003e"
+    },
+    {
+      "id": "card_997fd1#1",
+      "format": "flip",
+      "prompt": "Why is this described as a \"false alarm\"?",
+      "back_html": "\u003cp\u003eThe stray DNA comes from the cell's own damaged genome, not an invader. cGAS reads it\nas infection anyway and triggers chronic inflammation.\u003c/p\u003e"
+    },
+    {
+      "id": "card_997fd1#2",
+      "format": "flip",
+      "prompt": "What makes the response a vicious cycle?",
+      "back_html": "\u003cp\u003eThe inflammation it sets off can interfere with DNA repair — so the reaction to damage\nhelps keep the damage going.\u003c/p\u003e"
+    }
+  ]
+}

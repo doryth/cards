@@ -1,0 +1,109 @@
+{
+  "id": "card_b8f69f",
+  "slug": "anthropic-reasoning-life-elsewhere",
+  "type": "paper",
+  "title": "Can Earth Alone Tell Us If Life Is Common?",
+  "hook": "Life appeared on Earth early, so it must be easy — right? A careful Bayesian treatment of observer selection says that inference is much weaker than it looks.",
+  "key_points": [
+    "With one known example of life, observer selection effects (the anthropic principle) distort naive inferences.",
+    "Full Indexical Conditioning (FIC) conditions on all evidence while accounting for the fact it could have been otherwise.",
+    "Conclusions don't depend on the chosen reference class, as long as it is large enough.",
+    "Life's early start on Earth does not rule out pessimistic scenarios where life is rare.",
+    "Life around M-dwarf stars may be uncommon now, yet could stretch far into the future."
+  ],
+  "content_html": "\u003cp\u003eEarth is our only confirmed example of life, and that creates a trap: we can only\never observe a planet where observers arose. Brendon Brewer, Geraint Lewis and Jesse\nGoodman propose a Bayesian framework called Full Indexical Conditioning (FIC) for\nreasoning under that selection effect. It conditions on all of the evidence the reasoner\nhas while explicitly considering that the evidence could have turned out differently.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey apply FIC to classic anthropic puzzles: the Doomsday argument, life's early start\non Earth, and the fact that we orbit a G-type star rather than an\nM dwarf. Their conclusions are deliberately cautious. The early abiogenesis time does\nnot rule out pessimistic scenarios for how common life is, and while life around\nM stars may be uncommon, its distribution in time could extend far into the future.\u003c/p\u003e\n\u003cp\u003eThey also tackle the reference class problem, a standard objection to anthropic\narguments, and show the substantive conclusions hold for any sufficiently large class.\nThe pitch is that anthropic reasoning needs no special principles, just straightforward\nprobability theory applied carefully. See the arXiv paper for the full argument.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Brendon J. Brewer",
+      "Geraint F. Lewis",
+      "Jesse Goodman"
+    ],
+    "url": "https://arxiv.org/abs/2610.22896",
+    "published_at": "2026-10-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-19",
+  "date": "2026-10-16",
+  "related": [
+    {
+      "id": "card_983cfd",
+      "slug": "why-we-might-miss-alien-life",
+      "type": "news",
+      "title": "We Might Already Be Overlooking Signs of Alien Life",
+      "hook": "It's not just that we haven't found alien life — researchers warn we might be looking right at evidence of it and not recognizing it, because we mostly search for signs that look like Earth's own.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-29"
+    },
+    {
+      "id": "card_68e152",
+      "slug": "constants-tuned-for-liquid-life",
+      "type": "news",
+      "title": "Are the Constants of Nature Tuned for Runny Liquids?",
+      "hook": "Life runs on liquids that flow just right. A new study argues the fundamental constants set that runniness — and small changes could make cellular fluids too thick or too thin.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-11"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b8f69f#0",
+      "format": "flip",
+      "prompt": "Why is it hard to infer how common life is from Earth's history?",
+      "back_html": "\u003cp\u003eWe have a sample of one, and it is not a random sample: we could only be asking the\nquestion on a world where life arose. That observer selection effect biases naive\nextrapolation.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b8f69f#1",
+      "format": "quiz",
+      "prompt": "What does the FIC analysis say about life appearing early on Earth?",
+      "choices": [
+        {
+          "text": "It does not rule out scenarios where life is rare in the universe",
+          "correct": true
+        },
+        {
+          "text": "It proves life arises easily wherever conditions allow",
+          "correct": false
+        },
+        {
+          "text": "It proves Earth's life must have come from elsewhere",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOnce observer selection is accounted for, an early abiogenesis time is compatible\nwith pessimistic possibilities for life's abundance, so it is weak evidence that\nlife is common.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b8f69f#2",
+      "format": "quiz",
+      "prompt": "How sensitive are FIC's conclusions to the choice of reference class?",
+      "choices": [
+        {
+          "text": "Insensitive, provided the reference class is sufficiently large",
+          "correct": true
+        },
+        {
+          "text": "Entirely determined by it, so no conclusion is possible",
+          "correct": false
+        },
+        {
+          "text": "Only valid if the reference class is restricted to humans",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe reference class problem is a classic objection to anthropic arguments. The\nauthors show substantive conclusions are unaffected as long as the class is large.\u003c/p\u003e"
+    }
+  ]
+}

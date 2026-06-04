@@ -1,0 +1,113 @@
+{
+  "id": "card_2e1f8f",
+  "slug": "t2k-gadolinium-normal-ordering",
+  "type": "paper",
+  "title": "T2K Adds Gadolinium — and Still Leans Normal, Near-Maximal CP Violation",
+  "hook": "Neutrinos may break the symmetry between matter and antimatter. T2K's first data from a gadolinium-boosted Super-Kamiokande keep pointing to nearly maximal CP violation.",
+  "key_points": [
+    "T2K fires neutrino and antineutrino beams across Japan to the Super-Kamiokande far detector.",
+    "This update adds new data, including the first taken with Super-K doped with gadolinium.",
+    "Both frequentist and Bayesian analyses favor the normal neutrino mass ordering.",
+    "The CP-violating phase δ_CP comes out nearly maximal — a hint neutrinos and antineutrinos behave differently.",
+    "Mixing stays compatible with maximal, with a slight preference for the upper θ₂₃ octant."
+  ],
+  "content_html": "\u003cp\u003eNeutrinos change flavor as they travel, and the way they do it could reveal whether nature treats\nmatter and antimatter differently. The T2K experiment in Japan sends neutrino and antineutrino\nbeams to the Super-Kamiokande detector to measure exactly that. Its latest update, posted on arXiv,\nfolds in the first data taken after Super-K was doped with gadolinium.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe collaboration analyzed more protons on target than before, plus improved far-detector event\nselection and systematic error handling, and ran both semi-frequentist and Bayesian analyses. Both\nfavor the normal neutrino mass ordering and a nearly maximal CP-violating phase, remain compatible\nwith maximal mixing, and slightly prefer the upper octant of the mixing angle θ₂₃. These remain\npreferences, not discoveries, but they line up with hints from reactor and atmospheric experiments.\nPaper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "The T2K Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2611.32106",
+    "published_at": "2026-11-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-26",
+  "date": "2026-11-24",
+  "related": [
+    {
+      "id": "card_706bda",
+      "slug": "juno-hints-normal-neutrino-mass-ordering",
+      "type": "paper",
+      "title": "JUNO Leans Toward the 'Normal' Neutrino Mass Order",
+      "hook": "Which neutrino is heaviest is one of particle physics' big unknowns. JUNO's sharpest measurements yet now tilt the odds toward the 'normal' ordering.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-29"
+    },
+    {
+      "id": "card_b98f68",
+      "slug": "atmospheric-neutrinos-favor-normal-ordering",
+      "type": "paper",
+      "title": "Three Neutrino Telescopes Together Lean Hard Toward 'Normal' Ordering",
+      "hook": "Pool the atmospheric-neutrino data from Super-Kamiokande, IceCube-DeepCore and KM3NeT/ORCA, and the 'inverted' neutrino mass order is disfavored at 3.3 sigma.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-10-08"
+    },
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_2e1f8f#0",
+      "format": "quiz",
+      "prompt": "Why do accelerator experiments like T2K run both neutrino and antineutrino beams?",
+      "choices": [
+        {
+          "text": "Comparing their oscillations probes CP violation, the matter-antimatter difference",
+          "correct": true
+        },
+        {
+          "text": "Antineutrinos are needed to calibrate the detector's energy scale",
+          "correct": false
+        },
+        {
+          "text": "Only antineutrinos can reach Super-Kamiokande",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIf neutrinos and antineutrinos oscillate differently, the CP-violating phase δ_CP is\nnon-zero. T2K's data point to a nearly maximal value.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2e1f8f#1",
+      "format": "flip",
+      "prompt": "What does T2K's update say about the neutrino mass ordering?",
+      "back_html": "\u003cp\u003eBoth of its analyses \u003cstrong\u003efavor the normal ordering\u003c/strong\u003e — the same direction other recent\nexperiments lean.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2e1f8f#2",
+      "format": "flip",
+      "prompt": "What new ingredient appears in this T2K analysis for the first time?",
+      "back_html": "\u003cp\u003eData from Super-Kamiokande \u003cstrong\u003edoped with gadolinium\u003c/strong\u003e, alongside improved event selection\nand systematic-error treatment.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "card_2f64c0",
+  "slug": "ghost-fields-can-be-stable",
+  "type": "paper",
+  "title": "Can Negative Kinetic Energy Be Tamed?",
+  "hook": "Theories with 'ghosts' — states with negative energy — are usually written off as unstable. A toy-model study finds the would-be vacuum can stay put for a long time.",
+  "key_points": [
+    "Higher-derivative and some quantum-gravity theories bring in 'ghosts': states with negative kinetic energy.",
+    "With no lowest energy, the usual fear is that a ghost and a normal field run away together.",
+    "The authors couple a normal and a ghost quantum system and evolve a 'would-be ground state'.",
+    "Across a broad range of couplings, that state does not decay and stays stable over long times.",
+    "They argue this is evidence that unbounded-below Hamiltonians need not be fatal."
+  ],
+  "content_html": "\u003cp\u003ePhysicists sometimes add extra derivative terms to a theory to tame its behaviour at high energies, and some approaches to quantum gravity do the same. The catch is that these terms tend to bring in \u0026quot;ghosts\u0026quot;: states carrying negative kinetic energy. Couple a ghost to an ordinary field and the total energy has no floor, so the textbook expectation is disaster — the vacuum should spontaneously spew out ever more positive and negative energy. Alessio Maiezza and Fabrizio Nesti ask whether that disaster actually happens.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey study simplified quantum-mechanical models: one normal subsystem and one ghost subsystem, coupled together. Because the full spectrum is unbounded below there's no true ground state, so they follow a \u0026quot;would-be ground state\u0026quot; — the zero-energy state of the two systems before they're coupled — and watch how it evolves once the interaction is switched on.\u003c/p\u003e\n\u003cp\u003eAgainst the standard paradigm, they find that across a broad range of couplings this state does not decay; it stays dynamically stable over long times. They also compare with classical and semiclassical versions of the same dynamics. These are toy models rather than full field theories, but the authors present them as evidence that Hamiltonians unbounded from below may not be the dead end they're usually taken to be.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Alessio Maiezza",
+      "Fabrizio Nesti"
+    ],
+    "url": "https://arxiv.org/abs/2610.10040",
+    "published_at": "2026-10-07",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-08",
+  "date": "2026-10-07",
+  "related": [
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_2f64c0#0",
+      "format": "flip",
+      "prompt": "What is a 'ghost' in quantum field theory?",
+      "back_html": "\u003cp\u003eA state with negative kinetic energy. Ghosts appear in theories with higher-derivative\nterms or in some attempts at unified descriptions of gravity.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2f64c0#1",
+      "format": "quiz",
+      "prompt": "Why are ghosts traditionally considered a fatal problem?",
+      "choices": [
+        {
+          "text": "The energy is unbounded below, so there is no true ground state and the system could run away",
+          "correct": true
+        },
+        {
+          "text": "They travel faster than light and violate causality",
+          "correct": false
+        },
+        {
+          "text": "They carry fractional electric charge",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eCoupling a ghost to a normal system makes the spectrum unbounded below, raising the\nworry that the vacuum decays by producing both without limit.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2f64c0#2",
+      "format": "quiz",
+      "prompt": "What did the authors find for the 'would-be ground state' in their toy models?",
+      "choices": [
+        {
+          "text": "It stayed dynamically stable over long times for a broad range of couplings",
+          "correct": true
+        },
+        {
+          "text": "It decayed rapidly for any nonzero coupling",
+          "correct": false
+        },
+        {
+          "text": "It was stable only when the coupling was exactly zero",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eContrary to the standard paradigm, the zero-energy state of the decoupled system did\nnot decay across a wide range of couplings.\u003c/p\u003e"
+    }
+  ]
+}
