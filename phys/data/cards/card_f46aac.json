@@ -1,0 +1,103 @@
+{
+  "id": "card_f46aac",
+  "slug": "lhc-error-bars-replication-check",
+  "type": "paper",
+  "title": "Do LHC Error Bars Mean What They Say?",
+  "hook": "Every LHC search that finds nothing draws green and yellow bands that should catch the result 68% and 95% of the time. Two physicists checked nearly 400 plots to see if they do.",
+  "key_points": [
+    "Null-result LHC searches show expected limits with 1σ and 2σ bands, read as containing the observed limit 68.3% and 95.4% of the time.",
+    "The authors digitized nearly 400 exclusion plots from 55 ATLAS and CMS papers published 2020–2025.",
+    "CMS matches the textbook reading closely: about 66% inside 1σ and 95% inside 2σ.",
+    "ATLAS lands inside its 2σ band about 99% of the time — more often than chance allows.",
+    "Likely causes: conservative uncertainties, low event counts, or expected limits computed after fitting the data."
+  ],
+  "content_html": "\u003cp\u003eMost searches for new particles at the Large Hadron Collider find nothing and publish an exclusion plot: the observed limit, the limit expected with no signal, and green and yellow bands for 1σ and 2σ. Readers take those bands to contain the observed curve 68.3% and 95.4% of the time. Ece Şahin and Veysi Erkcan Özcan treat that as a testable claim — a small-scale version of the replication question other sciences have faced.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eExtending a 2019 pilot study, they pulled limits straight from the vector graphics of nearly 400 plots in 55 ATLAS and CMS papers from 2020 to 2025, estimating their own uncertainties with a bootstrap over publications. CMS results agree with the standard reading: about 66% of points inside 1σ and 95% inside 2σ. ATLAS is compatible at 1σ but puts about 99% of points inside its 2σ band, more often than the band implies.\u003c/p\u003e\n\u003cp\u003eThat is not a sign of fraud or missed discoveries; overly wide bands make results look \u003cem\u003eless\u003c/em\u003e surprising, not more. Simulated experiments show it can come from conservative uncertainties, low-count searches, or computing expected limits after fitting the data, the default in common statistics tools. The authors' practical ask: papers should state how their expected limits were computed.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Ece Şahin",
+      "Veysi Erkcan Özcan"
+    ],
+    "url": "https://arxiv.org/abs/2611.24065",
+    "published_at": "2026-11-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-18",
+  "related": [
+    {
+      "id": "card_a7332e",
+      "slug": "galactic-center-excess-look-elsewhere",
+      "type": "paper",
+      "title": "Maybe the Galactic Center Glow Is Just Bad Timing",
+      "hook": "For nearly two decades a gamma-ray excess at the Milky Way's heart has been pinned on dark matter or hidden pulsars. A new simulation suggests a third option: we caught a passing fluctuation.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "card_2697d5",
+      "slug": "ai-agent-redoes-cms-analysis",
+      "type": "paper",
+      "title": "An AI Coding Agent Redoes a CMS Measurement",
+      "hook": "Hand an AI agent public LHC data and a human supervisor, and it can rebuild a published particle-physics measurement — mostly. Where it slipped is the real lesson.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-17"
+    },
+    {
+      "id": "card_4af21a",
+      "slug": "lhc-rules-out-quantum-black-holes",
+      "type": "news",
+      "title": "The LHC Isn't Making Tiny Black Holes — and That's Informative",
+      "hook": "If gravity grows strong at tiny scales thanks to hidden extra dimensions, the LHC could be making microscopic black holes. A new search found none, squeezing where that idea can still hide.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-22"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_f46aac#0",
+      "format": "flip",
+      "prompt": "What should the 1σ and 2σ bands on an LHC exclusion plot contain, if read literally?",
+      "back_html": "\u003cp\u003eThe observed limit should fall inside the 1σ band about \u003cstrong\u003e68%\u003c/strong\u003e of the time and inside the 2σ\nband about \u003cstrong\u003e95%\u003c/strong\u003e of the time.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f46aac#1",
+      "format": "quiz",
+      "prompt": "What did the meta-analysis find for ATLAS's 2σ bands?",
+      "choices": [
+        {
+          "text": "Observed limits fell inside them about 99% of the time — too often",
+          "correct": true
+        },
+        {
+          "text": "Observed limits fell outside them far more than 5% of the time",
+          "correct": false
+        },
+        {
+          "text": "They matched the expected 95% almost exactly",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eToo many points inside the band suggests the stated uncertainty is broader than the real\nscatter. CMS, by contrast, matched the expected rates.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f46aac#2",
+      "format": "flip",
+      "prompt": "Why might observed limits land inside the bands too often?",
+      "back_html": "\u003cp\u003eConservative uncertainties, searches with very few events, or expected limits computed \u003cstrong\u003eafter\u003c/strong\u003e\na fit to the data — a common tool default the plots don't disclose.\u003c/p\u003e"
+    }
+  ]
+}

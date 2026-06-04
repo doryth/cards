@@ -1,0 +1,90 @@
+{
+  "id": "card_509c92",
+  "slug": "heisenbergs-reactor-was-far-from-critical",
+  "type": "news",
+  "title": "Heisenberg's Last Reactor Was Nowhere Near Working",
+  "hook": "Two surviving uranium cubes and a pile of wartime paperwork show Nazi Germany's final reactor needed about twice the uranium and more than twice the heavy water to sustain a chain reaction.",
+  "key_points": [
+    "The B8 pile, built in 1945 under Werner Heisenberg, never reached criticality before US forces dismantled it.",
+    "A new analysis finds it needed roughly twice the uranium and more than twice the heavy water it had.",
+    "Heisenberg believed only a modest uranium increase was needed; the authors say he badly underestimated it.",
+    "Graphite was no rescue: boron impurities in German graphite soaked up the neutrons a chain reaction needs.",
+    "With heavy-water supply from Norway disrupted, Germany lacked the resources for either reactor design."
+  ],
+  "content_html": "\u003cp\u003eIn 1945, a team under Werner Heisenberg built an experimental reactor — the B8 pile — from cubes of natural uranium suspended in heavy water. It never sustained a chain reaction before American forces took it apart, and a lingering question has been how close it came. Not very, according to Patrick Park, Timothy Koeth and colleagues, writing in \u003cem\u003ePNAS Nexus\u003c/em\u003e. Studying two surviving uranium cubes alongside archival technical reports and correspondence, they conclude the pile would have needed roughly twice as much uranium and more than twice as much heavy water to go critical.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eHeisenberg had argued that only a modest increase in uranium would do the trick; the authors say he significantly underestimated what was required. Graphite, the moderator that worked for the US program, was not a fallback either: boron impurities in the German graphite absorbed the neutrons a chain reaction depends on. And the program's only European heavy-water source, the Norsk Hydro plant at Vemork in Norway, was hit by a major American bombing raid in November 1943. The upshot, in the authors' reading: Germany simply lacked the materials to make either reactor design work — a neat case study in why critical mass and moderator purity are unforgiving.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/10/261015073218.htm",
+    "published_at": "2026-10-16",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-19",
+  "date": "2026-10-16",
+  "related": [
+    {
+      "id": "card_fea6ef",
+      "slug": "nuclear-fission",
+      "type": "concept",
+      "title": "Nuclear Fission",
+      "hook": "Split one heavy nucleus and it releases neutrons that split more — a chain reaction that, tamed, lights cities, and unleashed, levels them.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_fea6ef",
+      "slug": "nuclear-fission",
+      "type": "concept",
+      "title": "Nuclear Fission",
+      "hook": "Split one heavy nucleus and it releases neutrons that split more — a chain reaction that, tamed, lights cities, and unleashed, levels them.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_509c92#0",
+      "format": "flip",
+      "prompt": "What does it mean for a reactor to 'reach criticality'?",
+      "back_html": "\u003cp\u003eEach fission releases enough neutrons that, on average, one goes on to cause another fission —\na self-sustaining chain reaction. Heisenberg's B8 pile never got there.\u003c/p\u003e"
+    },
+    {
+      "id": "card_509c92#1",
+      "format": "quiz",
+      "prompt": "Why couldn't German scientists simply switch to graphite instead of heavy water?",
+      "choices": [
+        {
+          "text": "Boron impurities in their graphite absorbed the neutrons needed to sustain the reaction",
+          "correct": true
+        },
+        {
+          "text": "Graphite speeds neutrons up instead of slowing them down",
+          "correct": false
+        },
+        {
+          "text": "Graphite reacts chemically with uranium and destroys it",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA moderator must slow neutrons without swallowing them. Boron is a strong neutron absorber,\nso the contaminated German graphite killed the chain reaction.\u003c/p\u003e"
+    },
+    {
+      "id": "card_509c92#2",
+      "format": "flip",
+      "prompt": "How far short of working was the B8 reactor, according to the new analysis?",
+      "back_html": "\u003cp\u003eIt needed approximately twice as much uranium and more than twice as much heavy water —\nfar more than the modest increase Heisenberg claimed.\u003c/p\u003e"
+    }
+  ]
+}

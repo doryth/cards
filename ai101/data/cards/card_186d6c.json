@@ -1,0 +1,119 @@
+{
+  "id": "card_186d6c",
+  "slug": "wikimedia-training-vs-regurgitation",
+  "type": "news",
+  "title": "Wikipedia's Middle Ground: Let AI Learn, Don't Let It Copy",
+  "hook": "In the big AI copyright cases, Wikipedia's operator argues for a split ruling: training models on copyrighted work should be legal, but chatbots repeating that work back to users should not.",
+  "key_points": [
+    "The Wikimedia Foundation weighed in on landmark AI copyright cases, including OpenAI vs. The New York Times.",
+    "Its position: protect training LLMs on copyrighted work, but not chatbots regurgitating it.",
+    "It warns an all-or-nothing ruling could hurt the open web either way.",
+    "Too strict, and Wikipedians could lose useful AI-based tools.",
+    "The key idea: learning from a work and reproducing it are different acts."
+  ],
+  "content_html": "\u003cp\u003eThe Wikimedia Foundation, which runs Wikipedia, is taking a middle position in a group of landmark AI copyright cases. The Verge's Lauren Feiner reports that it's asking courts to protect training large language models on copyrighted work, but not chatbots that regurgitate that work to users.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMost of the debate treats AI and copyright as one yes-or-no question. Wikimedia separates it into two. Learning patterns from millions of texts is one thing. Spitting out a recognizable chunk of a specific article is another. Its argument is that an overly black-and-white ruling could either take useful AI-based tools away from Wikipedia's volunteer editors or put the open web's content at risk.\u003c/p\u003e\n\u003cp\u003eWikipedia has a stake on both sides: its articles are among the most heavily used AI training text, and its editors use AI tools. Whether courts draw the line it proposes is still open.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Lauren Feiner"
+    ],
+    "url": "https://theverge.com/policy/1022880/wikipedia-openai-new-york-times-copyright",
+    "published_at": "2026-10-30",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-ownership",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "dataset"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-02",
+  "date": "2026-10-30",
+  "related": [
+    {
+      "id": "card_efe310",
+      "slug": "who-owns-ai-output",
+      "type": "concept",
+      "title": "Who Owns AI's Output?",
+      "hook": "You typed the prompt, the AI made the image — so who owns it? The law is genuinely unsettled, and the answer depends on where you are and how much was really you.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_9882eb",
+      "slug": "openai-nyt-copyright-logs",
+      "type": "news",
+      "title": "OpenAI's Copyright Fight Takes a Turn Over Missing Logs",
+      "hook": "In its copyright fight with news organizations, OpenAI reportedly claimed it couldn't search its training data — while allegedly hiding and deleting billions of ChatGPT logs. That gap could cost it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "card_c4c553",
+      "slug": "copilot-rarely-reproduces-articles",
+      "type": "news",
+      "title": "Microsoft's Defense: Almost Nobody Was Pulling Articles Out of Copilot",
+      "hook": "Facing publishers in court, Microsoft turned over 8.2 million Copilot conversations to argue the chatbot barely reproduces the news it was accused of stealing.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-04"
+    },
+    {
+      "id": "card_af14fa",
+      "slug": "ai-scraping-opt-out-standard",
+      "type": "news",
+      "title": "Big AI Labs Back One Shared Way to Say \"Don't Train on Me\"",
+      "hook": "OpenAI, Google, Microsoft, and Anthropic say they'll honor a new shared signal that lets publishers opt out of AI scraping once, for every company at the same time.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-10-30"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_efe310",
+      "slug": "who-owns-ai-output",
+      "type": "concept",
+      "title": "Who Owns AI's Output?",
+      "hook": "You typed the prompt, the AI made the image — so who owns it? The law is genuinely unsettled, and the answer depends on where you are and how much was really you.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_186d6c#0",
+      "format": "flip",
+      "prompt": "What two activities does the Wikimedia Foundation want courts to treat differently?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eTraining\u003c/strong\u003e a model on copyrighted work, which it wants legally protected, and a chatbot\n\u003cstrong\u003eregurgitating\u003c/strong\u003e that work to users, which it doesn't.\u003c/p\u003e"
+    },
+    {
+      "id": "card_186d6c#1",
+      "format": "quiz",
+      "prompt": "Why does Wikimedia worry about a black-and-white ruling?",
+      "choices": [
+        {
+          "text": "Either extreme could hurt the open web: lost AI tools or endangered content",
+          "correct": true
+        },
+        {
+          "text": "It wants AI companies to pay Wikipedia directly",
+          "correct": false
+        },
+        {
+          "text": "It thinks copyright law shouldn't apply to the internet",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBan all training and Wikipedians lose useful AI tools. Allow everything and the open web's\ncontent is put at risk. Wikimedia is arguing for a line between the two.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "card_ee0bea",
+  "slug": "meta-terms-news-scraping",
+  "type": "news",
+  "title": "Meta's Fine Print Could Let It Train AI on News Sites",
+  "hook": "A quiet rewrite of Meta's business terms appeared to let it scrape publishers' websites to train AI for free. After weeks of backlash, Meta abandoned the update.",
+  "key_points": [
+    "Meta's new commercial terms appeared to let it crawl websites 'associated' with businesses that use its platforms.",
+    "The terms said Meta could use that content to 'develop, improve, research,' and 'train' its AI.",
+    "Legal experts told Ars Technica it looked like an AI power grab that could dodge millions in licensing fees.",
+    "After the backlash, Meta removed the scraping language, The Verge reported a day later.",
+    "Meta dropped the word 'train' but, per Ars, won't add language promising to respect robots.txt.",
+    "On Nov 6, Ars reported Meta abandoned the update: it won't force page owners to allow AI training on linked content."
+  ],
+  "content_html": "\u003cp\u003eMeta rewrote its commercial terms of service, the rules businesses agree to when they use Facebook, Instagram, and its other platforms. As The Verge reported (citing Nieman Lab), the new version, originally due to take effect October 30th, appeared to give Meta permission to crawl and scrape websites \u0026quot;associated\u0026quot; with those businesses, including news publishers, and to use that content to \u0026quot;develop, improve, research,\u0026quot; and \u0026quot;train\u0026quot; its AI.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eArs Technica's Ashley Belanger reported that legal experts saw the \u0026quot;streamlined\u0026quot; terms as an AI power grab: by treating a business's presence on Meta as consent, Meta could avoid paying the millions in licensing fees other AI companies have agreed to pay publishers. A day later, The Verge's Terrence O'Brien reported that Meta, after the backlash, was updating its terms again to remove the scraping language. Ars followed up: Meta dropped the word \u0026quot;train\u0026quot; from the terms that take effect October 30, but wouldn't add language promising to respect robots.txt, the file websites use to tell crawlers to stay out, and a spokesperson confirmed Meta didn't alert users to the change. That wasn't the end of it. Legal experts told The Verge's Emma Roth the edits weren't enough: language covering sites \u0026quot;associated with your products or services\u0026quot; could still let Meta scrape. After publishers pushed back, Meta delayed enforcing the new terms to November 20th, a spokesperson told The Verge. Then Meta said it may push them past that date too, The Verge reported, with communications head Andy Stone posting on X that the company does \u0026quot;not plan to make policy changes without a full consultation with industry groups and leaders.\u0026quot; On November 6, Ars Technica's Ashley Belanger reported that Meta had abandoned the update: it won't force Facebook page owners to allow AI training on linked content. The bigger lesson for everyone else: permission to train AI often lives in terms of service most people never read, and those terms can change quietly. Sometimes, as here, people only learn their content was in scope because someone noticed and objected.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/tech/1012846/meta-business-terms-scrape-news-publishers",
+    "published_at": "2026-10-16",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-ownership",
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "training"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-19",
+  "date": "2026-10-16",
+  "related": [
+    {
+      "id": "card_efe310",
+      "slug": "who-owns-ai-output",
+      "type": "concept",
+      "title": "Who Owns AI's Output?",
+      "hook": "You typed the prompt, the AI made the image — so who owns it? The law is genuinely unsettled, and the answer depends on where you are and how much was really you.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_78574d",
+      "slug": "web-scraper-court-win",
+      "type": "news",
+      "title": "A Web Scraper Beat Google and Reddit in Court",
+      "hook": "\"Google and Reddit do not own the Internet,\" the winner said — after a court rejected their attempt to use copyright takedown law to stop a company from collecting public web pages.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "card_98e80e",
+      "slug": "google-search-history-ai-training",
+      "type": "news",
+      "title": "Google Will Save Your Searches to Train AI",
+      "hook": "Google is adding a setting that saves the photos, audio, and video you use to search — Lens snaps, voice queries, Translate clips — and that data can help train its AI. Worth a look.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_ee0bea#0",
+      "format": "quiz",
+      "prompt": "Why did critics call Meta's new business terms an AI power grab?",
+      "choices": [
+        {
+          "text": "They seemed to let Meta train AI on publishers' sites without paying licensing fees",
+          "correct": true
+        },
+        {
+          "text": "They required businesses to buy Meta's AI tools",
+          "correct": false
+        },
+        {
+          "text": "They banned other companies from using AI on Meta's platforms",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eUsing a business's Meta account as permission to scrape its whole website\ncould let Meta skip the licensing deals other AI companies pay publishers for.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ee0bea#1",
+      "format": "flip",
+      "prompt": "How did the terms reach beyond Meta's own platforms?",
+      "back_html": "\u003cp\u003eThey covered websites \u0026quot;associated\u0026quot; with businesses using Meta's platforms —\nso a news outlet with a Facebook page could find its own site in scope.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ee0bea#2",
+      "format": "flip",
+      "prompt": "What happened after the backlash?",
+      "back_html": "\u003cp\u003eMeta first edited and delayed the terms. After continued pushback, it abandoned the\nupdate and won't force Facebook page owners to allow AI training on linked content.\u003c/p\u003e"
+    }
+  ]
+}

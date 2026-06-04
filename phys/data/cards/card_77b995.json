@@ -1,0 +1,118 @@
+{
+  "id": "card_77b995",
+  "slug": "milky-way-outer-disc-ridge",
+  "type": "paper",
+  "title": "A Hidden Stellar Ridge Made the Milky Way Look Too Light",
+  "hook": "Some measurements made the Milky Way look several times lighter than others did. A huge, slow-rotating structure in the outer disc may explain much of the gap.",
+  "key_points": [
+    "Outer-disc rotation curves that fall off steeply imply a Milky Way several times lighter than distant halo stars suggest.",
+    "Using APOGEE, LAMOST and Gaia data, the team found a kinematic ridge from 14.5 to 25 kpc out, with stars drifting inward.",
+    "The ridge links the Monoceros Ring and Triangulum-Andromeda overdensity into one perturbed structure over 20 kpc across.",
+    "Beyond 18 kpc the ridge rotates more slowly than the disc. Mixing it in made the rotation curve look like it was falling.",
+    "Removing it flattens the curve and raises the circular speed by up to 20 km/s, easing the case for a very light dark matter halo."
+  ],
+  "content_html": "\u003cp\u003eHow heavy is the Milky Way? Distant halo stars point to a fairly massive galaxy, but recent rotation curves of the outer disc, which seem to fall steeply with distance, imply a mass several times smaller. In a paper on arXiv, Zheng-Long Wang and colleagues argue that a large, previously unrecognized structure has been skewing the disc measurements.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eCombining APOGEE, LAMOST and Gaia data, the team found a \u0026quot;kinematic ridge\u0026quot; of stars from about 14.5 to 25 kiloparsecs from the Galactic center, moving coherently inward and making up more than half of the local stellar sample. Its positions, motions and chemistry tie it to two known features, the Monoceros Ring and the Triangulum-Andromeda overdensity. The authors say they are parts of one disturbed outer-disc structure more than 20 kpc across in every direction. Beyond 18 kpc the ridge rotates more slowly than the rest of the disc. Treating its stars as ordinary disc stars made the rotation curve look as if it were dropping. With the ridge separated out, the curve is nearly flat and the circular speed is up to 20 km/s higher, so heavier dark matter halos fit again.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Zheng-Long Wang",
+      "Yang Huang",
+      "Jie Wang",
+      "Wenda Li",
+      "Yi-Zhong Fan"
+    ],
+    "url": "https://arxiv.org/abs/2612.01379",
+    "published_at": "2026-12-01",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-04",
+  "date": "2026-12-01",
+  "related": [
+    {
+      "id": "card_096ee8",
+      "slug": "desi-weighs-the-milky-way",
+      "type": "paper",
+      "title": "Weighing the Milky Way With 10,000 Halo Stars",
+      "hook": "You can't put a galaxy on a scale, but you can watch how fast its outermost stars move. DESI tracked 10,000 of them out to 95 kiloparsecs to weigh our own.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "card_2082d8",
+      "slug": "mond-vs-dark-matter-rotation-curves",
+      "type": "paper",
+      "title": "Dark Matter vs. MOND: Galaxy Rotation Curves Still Can't Decide",
+      "hook": "Fit 147 spiral galaxies with five dark matter models and MOND, then stretch their rotation curves out to a million light-years with lensing. The answer depends on the scale you look at.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_2082d8",
+      "slug": "mond-vs-dark-matter-rotation-curves",
+      "type": "paper",
+      "title": "Dark Matter vs. MOND: Galaxy Rotation Curves Still Can't Decide",
+      "hook": "Fit 147 spiral galaxies with five dark matter models and MOND, then stretch their rotation curves out to a million light-years with lensing. The answer depends on the scale you look at.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-23"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_77b995#0",
+      "format": "flip",
+      "prompt": "Why does a falling outer rotation curve imply a lighter galaxy?",
+      "back_html": "\u003cp\u003eOrbital speed far out is set by the mass enclosed. If stars there orbit more slowly, there\nseems to be less mass, including less dark matter, holding them in.\u003c/p\u003e"
+    },
+    {
+      "id": "card_77b995#1",
+      "format": "quiz",
+      "prompt": "How did the outer-disc ridge bias the Milky Way's rotation curve?",
+      "choices": [
+        {
+          "text": "It rotates more slowly than the disc, so mixing it in dragged the measured speeds down",
+          "correct": true
+        },
+        {
+          "text": "It added extra mass, making the galaxy look heavier than it is",
+          "correct": false
+        },
+        {
+          "text": "It blocked starlight, hiding the fastest-moving stars",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBeyond 18 kpc the ridge is a large share of the stars and rotates slower. Correcting for it\nturns a steeply falling curve into a nearly flat one.\u003c/p\u003e"
+    },
+    {
+      "id": "card_77b995#2",
+      "format": "flip",
+      "prompt": "What does this result mean for the debate over the Milky Way's mass?",
+      "back_html": "\u003cp\u003eIt weakens the evidence for an unusually low-mass dark matter halo, letting heavier halo\nmodels fit both the disc and distant halo-star measurements.\u003c/p\u003e"
+    }
+  ]
+}

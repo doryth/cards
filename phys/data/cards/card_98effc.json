@@ -1,0 +1,134 @@
+{
+  "id": "card_98effc",
+  "slug": "gravitational-waves-constrain-inflation-black-holes",
+  "type": "paper",
+  "title": "Hunting Inflation's Fingerprints in LIGO's Noise",
+  "hook": "If inflation made primordial black holes, it also had to make a background hum of gravitational waves. Four LIGO-Virgo-KAGRA runs found no hum — ruling out more than black hole searches do.",
+  "key_points": [
+    "Making primordial black holes requires unusually large primordial curvature perturbations on small scales.",
+    "Those same perturbations inevitably source a scalar-induced stochastic gravitational-wave background when they re-enter the horizon.",
+    "The team searched LVK O1–O4a data for that background under two inflationary mechanisms: ultra-slow-roll inflation and an inflationary phase transition.",
+    "No evidence for either; they set 95% credible upper limits on the curvature-spectrum amplitude at frequencies ground-based detectors can reach.",
+    "Translated into black hole terms, the limits already beat conventional constraints, reaching abundance fractions far below unity.",
+    "The argument survives even if the black holes are too rare to spot directly or have already evaporated."
+  ],
+  "content_html": "\u003cp\u003ePrimordial black holes are an attractive idea — a dark matter candidate you can make from gravity alone — but they need a violent early universe. To collapse a horizon-sized patch you need curvature perturbations on small scales far larger than the gentle ripples the CMB shows us on large ones. The useful consequence is that you cannot hide those perturbations. When they re-enter the horizon, second-order gravity converts them into a stochastic background of gravitational waves whether or not any black holes actually form.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAn, Guo, Wang and colleagues turn that into a search. They combine LIGO–Virgo–KAGRA data from O1 through O4a and look for the scalar-induced background predicted by two representative ways inflation might spike the small-scale power: an ultra-slow-roll phase, and a phase transition during inflation. They see nothing, and convert the non-detection into 95% credible upper limits on the curvature-spectrum amplitude across the band ground-based interferometers cover.\u003c/p\u003e\n\u003cp\u003eThe payoff is that these limits, read back into the primordial black hole picture, already exceed conventional constraints and probe abundance fractions well below unity. Crucially the bound does not care whether the black holes are still around: it constrains the \u003cem\u003eperturbations\u003c/em\u003e, so it applies even to populations too sparse to detect directly or light enough to have evaporated already. The authors frame stochastic gravitational-wave observation as a complementary probe of small-scale inflationary physics — one that upcoming detectors will extend to more inflationary epochs and a wider mass range.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Haipeng An",
+      "Huai-Ke Guo",
+      "Mai Qiao",
+      "Lian-Tao Wang",
+      "Chen Yang",
+      "Yue Zhao"
+    ],
+    "url": "https://arxiv.org/abs/2609.12867",
+    "published_at": "2026-09-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper",
+    "benchmark"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-14",
+  "date": "2026-09-11",
+  "related": [
+    {
+      "id": "card_3c0997",
+      "slug": "ligo-signal-primordial-black-holes-dark-matter",
+      "type": "news",
+      "title": "Could This Odd LIGO Signal Be the Missing Dark Matter?",
+      "hook": "An unusual gravitational-wave signal has revived a long-shot idea: that primordial black holes born moments after the Big Bang could be the universe's missing dark matter.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "card_7b1e60",
+      "slug": "primordial-black-holes-little-red-dots",
+      "type": "paper",
+      "title": "Did Clusters of Primordial Black Holes Seed JWST's Puzzling 'Little Red Dots'?",
+      "hook": "JWST found overweight black holes far too early in the universe for standard theories to explain. One proposal: they were seeded by swarms of black holes born moments after the Big Bang.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-10"
+    },
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e9da69",
+      "slug": "gravitational-wave-catalog-390-detections",
+      "type": "news",
+      "title": "390 Gravitational Waves In, and Black Hole Astronomy Is Just Getting Started",
+      "hook": "The latest gravitational-wave catalog leaps to 390 confirmed detections — including the clearest signal ever caught and evidence some black holes are built from earlier mergers.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-01"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_98effc#0",
+      "format": "quiz",
+      "prompt": "Why does a primordial-black-hole scenario predict gravitational waves even if no black holes are seen?",
+      "choices": [
+        {
+          "text": "The large curvature perturbations needed to form them also source a gravitational-wave background at horizon re-entry",
+          "correct": true
+        },
+        {
+          "text": "Primordial black holes always merge immediately after forming",
+          "correct": false
+        },
+        {
+          "text": "Inflation directly emits detectable gravitational waves at LIGO frequencies",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe waves come from the perturbations themselves, not from the black holes — which is why\nthe constraint holds even for black holes too rare to detect or long since evaporated.\u003c/p\u003e"
+    },
+    {
+      "id": "card_98effc#1",
+      "format": "flip",
+      "prompt": "What did the O1–O4a search actually find?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eNo evidence\u003c/strong\u003e for either ultra-slow-roll inflation or an inflationary phase transition —\nso the result is a set of 95% credible upper limits on the curvature-spectrum amplitude.\u003c/p\u003e"
+    },
+    {
+      "id": "card_98effc#2",
+      "format": "quiz",
+      "prompt": "How do these gravitational-wave limits compare with conventional PBH constraints?",
+      "choices": [
+        {
+          "text": "They already exceed them, probing abundance fractions far below unity",
+          "correct": true
+        },
+        {
+          "text": "They are weaker, and only useful as a consistency check",
+          "correct": false
+        },
+        {
+          "text": "They apply only to black holes heavier than the Sun",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors report that translating the curvature limits into the PBH context beats\nconventional constraints on the abundance fraction.\u003c/p\u003e"
+    }
+  ]
+}

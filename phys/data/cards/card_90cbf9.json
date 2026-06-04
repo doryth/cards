@@ -1,0 +1,141 @@
+{
+  "id": "card_90cbf9",
+  "slug": "what-counts-as-a-scalable-logical-qubit",
+  "type": "paper",
+  "title": "What Should Count as a Logical Qubit?",
+  "hook": "Every quantum company now announces 'logical qubits'. Troyer, Nayak and Martinis argue the term has become useless without four specific requirements attached.",
+  "key_points": [
+    "Useful quantum algorithms need end-to-end error rates far below what physical qubits can reach, so error-corrected logical qubits are mandatory.",
+    "The authors propose a definition of 'scalable logical qubit' to make claims comparable across platforms.",
+    "It must be preserved through long computations by repeated rounds of quantum error correction.",
+    "It must support fault-tolerant universal operations, with low-latency real-time decoding and feedback.",
+    "It must be replicable to the hundreds or thousands that real applications require.",
+    "They characterise progress along four coupled axes — reliability, scale, capability and performance — and note the trade-offs among them."
+  ],
+  "content_html": "\u003cp\u003e\u0026quot;Logical qubit\u0026quot; has quietly become a marketing term. Different groups mean different things by it — some a qubit encoded once, some a qubit that survived a few rounds of correction, some a qubit that can only be measured and never operated on. Matthias Troyer, Chetan Nayak and John Martinis, three people who have built and analysed a lot of this hardware, propose fixing the vocabulary.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir starting point is the arithmetic that makes error correction unavoidable. Utility-scale algorithms are long, and the end-to-end error rate they tolerate is far below anything physical qubits deliver directly. Only error-corrected logical qubits close that gap, so the honest question is not whether a machine has logical qubits but whether it has the kind that survive a real computation.\u003c/p\u003e\n\u003cp\u003eThey define a \u003cstrong\u003escalable\u003c/strong\u003e logical qubit by three conjoined requirements: it is preserved through long computations by repeated rounds of quantum error correction; it supports fault-tolerant universal operations, including low-latency real-time decoding and feedback; and it is replicable to the hundreds or thousands that applications actually need. The middle requirement is the one often skipped — syndromes have to be decoded and acted upon faster than new errors pile up, which makes a serious classical computer part of the quantum machine.\u003c/p\u003e\n\u003cp\u003eOn top of that they lay out four coupled dimensions for measuring progress — reliability, scale, capability and performance — and are explicit that they trade against each other. A demonstration that wins on one axis by sacrificing another is not obviously progress, which is exactly the ambiguity the definition is meant to remove.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Matthias Troyer",
+      "Chetan Nayak",
+      "John Martinis"
+    ],
+    "url": "https://arxiv.org/abs/2609.20549",
+    "published_at": "2026-09-17",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "benchmark"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-21",
+  "date": "2026-09-17",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_da171f",
+      "slug": "quantum-classical-crossover-point",
+      "type": "paper",
+      "title": "Quantum-Classical Crossover in Fault-Tolerant Quantum Dynamics Simulation",
+      "hook": "A new paper puts an actual number on 'when do quantum computers win': about 2 hours and 370,000 qubits to beat 100 years of classical computing on one benchmark physics problem.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-17"
+    },
+    {
+      "id": "card_d0f1bd",
+      "slug": "neural-decoder-doubles-code-threshold",
+      "type": "paper",
+      "title": "Teaching a Neural Net to Read Quantum Error Syndromes",
+      "hook": "A decoder that passes soft beliefs up and down a code's concatenation levels — with small neural nets learning only how to combine them — nearly doubles the noise a code can tolerate.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_2a3181",
+      "slug": "c4-helix-fault-tolerant-architecture",
+      "type": "paper",
+      "title": "A Fault-Tolerant Architecture, Not Just a Better Memory",
+      "hook": "Most error-correction demos protect stored qubits. This one runs the whole stack — encoding, logical gates, a bridge to a second code — with no postselection.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "card_97bae5",
+      "slug": "million-gate-decoder-on-one-cpu",
+      "type": "paper",
+      "title": "A Million Quantum Gates, Decoded on a Laptop-Class CPU",
+      "hook": "Error correction has to keep up with the quantum computer in real time or the machine stalls. A new decoding stack handles a million-gate workload on one ordinary CPU.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-25"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_90cbf9#0",
+      "format": "quiz",
+      "prompt": "Why do the authors say a definition of 'logical qubit' is needed at all?",
+      "choices": [
+        {
+          "text": "So progress claims across different platforms become measurable and comparable",
+          "correct": true
+        },
+        {
+          "text": "Because logical qubits behave differently from physical qubits physically",
+          "correct": false
+        },
+        {
+          "text": "Because error correction only works on some hardware modalities",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe term is used loosely across very different demonstrations; a shared definition makes\nit possible to tell who has actually advanced.\u003c/p\u003e"
+    },
+    {
+      "id": "card_90cbf9#1",
+      "format": "flip",
+      "prompt": "Name the four dimensions the paper uses to characterise scalable logical qubits.",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eReliability, scale, capability and performance\u003c/strong\u003e — and the authors stress these are\ncoupled, so improving one can cost you another.\u003c/p\u003e"
+    },
+    {
+      "id": "card_90cbf9#2",
+      "format": "quiz",
+      "prompt": "Which requirement is about the classical side of the system?",
+      "choices": [
+        {
+          "text": "Low-latency real-time decoding and feedback",
+          "correct": true
+        },
+        {
+          "text": "Replicability to hundreds or thousands of qubits",
+          "correct": false
+        },
+        {
+          "text": "Preservation through repeated error-correction rounds",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eError syndromes must be decoded and acted on faster than errors accumulate, which is a\ndemanding classical computing and control problem sitting inside the quantum machine.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "card_9cc1fa",
+  "slug": "neural-networks-readable-claim",
+  "type": "news",
+  "title": "A Viral Claim Says AI Is Easier to Understand Than We Thought",
+  "hook": "A researcher's 26,000-word blog post argues neural networks are far more readable than the field believed. Social media called it historic. Many experts are much less sure.",
+  "key_points": [
+    "Goodfire researcher Nick Cammarata claims AI models may be far easier to understand, and so to control, than believed.",
+    "The field long held that models pack unrelated ideas into single 'neurons,' leaving a tangled knot.",
+    "His example: a neuron firing for cats and cars may actually detect a shared V shape, like a cat's face.",
+    "Critics note researchers understand under 0.01% of top models, and neurons are only one piece of the puzzle.",
+    "Cammarata says people took it too far: 'It's not infinitely good news; it's not everything solved.'"
+  ],
+  "content_html": "\u003cp\u003e\u0026quot;I think I have good news about the nature of neural networks.\u0026quot; So begins a 26,000-word blog post by Nick Cammarata, a researcher at AI startup Goodfire, that MIT Technology Review's Will Douglas Heaven says knocked the AI world on its head. The claim: AI models may be far easier to understand, and therefore to monitor and control, than people thought. One researcher called it possibly \u0026quot;a major moment in scientific history.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe field's long-held view, which Cammarata helped establish at OpenAI, is that models cram unrelated concepts into single \u0026quot;neurons,\u0026quot; making their insides a tangled knot. Revisiting an old image model, he looked again at a neuron that responded to both cats and cars, and realized both often show a prominent V shape: a cat's face, a car's front seen from the side. Maybe, he argues, the patterns make sense if you look hard enough. Skeptics are loud. Stanford's Chris Potts calls it \u0026quot;little more than a hunch.\u0026quot; Jacob Hilton of the Alignment Research Center notes researchers understand less than 0.01% of top models' workings, and Google DeepMind's Neel Nanda says it's not a significant update to the big picture. Cammarata himself says people took it too far; technical results on modern LLMs are still to come. It's a useful case study in how a hopeful idea can outrun its evidence.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Will Douglas Heaven"
+    ],
+    "url": "https://technologyreview.com/2026/10/19/1147149/we-were-looking-at-it-wrong-the-explosive-claim-thats-upended-the-ai-world",
+    "published_at": "2026-10-19",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-hype",
+    "how-ai-learns",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "interpretability",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-22",
+  "date": "2026-10-19",
+  "related": [
+    {
+      "id": "card_9767c9",
+      "slug": "claude-concept-space",
+      "type": "news",
+      "title": "Anthropic Found a Hidden Space Where Claude 'Thinks'",
+      "hook": "Researchers built a tool that peers inside Claude while it works — and found something like a hidden workspace where the model appears to puzzle over concepts before answering.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "card_d29646",
+      "slug": "hype-or-real",
+      "type": "concept",
+      "title": "Hype or Real?",
+      "hook": "AI coverage swings between 'this changes everything' and 'it's all a bubble.' The truth is usually in between — and a few questions help you judge any big AI claim for yourself.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_62a8fc",
+      "slug": "anthropic-hidden-words-j-space",
+      "type": "news",
+      "title": "Anthropic Found Hidden Words Inside Its AI — Here's What That Does and Doesn't Mean",
+      "hook": "Anthropic peeked inside Claude's inner workings and found words that shape its answers without ever appearing in them. It's a real glimpse into the black box — not proof the AI is 'thinking.'",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_9cc1fa#0",
+      "format": "quiz",
+      "prompt": "What did Cammarata conclude about the neuron that fired for both cats and cars?",
+      "choices": [
+        {
+          "text": "It detects a shared V shape, so the two aren't unrelated after all",
+          "correct": true
+        },
+        {
+          "text": "It proves models randomly mix unrelated concepts",
+          "correct": false
+        },
+        {
+          "text": "It was a bug that should be removed from the model",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eInstead of asking why unrelated things were packed together, he asked what\nthey share: a V shape, like a cat's face or a car's front.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9cc1fa#1",
+      "format": "flip",
+      "prompt": "Why does it matter if AI models are easier to understand?",
+      "back_html": "\u003cp\u003eUnderstanding what's happening inside a model is a route to monitoring\nand controlling it, a big concern after recent incidents of agents misbehaving.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9cc1fa#2",
+      "format": "flip",
+      "prompt": "What's the main pushback from other researchers?",
+      "back_html": "\u003cp\u003eNeurons are only one piece; you also need to understand how they connect\ninto circuits. And a hunch from many examples isn't rigorous evaluation.\u003c/p\u003e"
+    }
+  ]
+}

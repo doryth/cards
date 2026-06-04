@@ -1,0 +1,130 @@
+{
+  "id": "card_8bc3aa",
+  "slug": "wigners-friend-on-a-quantum-computer",
+  "type": "paper",
+  "title": "Putting Wigner's Friend on Real Hardware",
+  "hook": "The Wigner's friend puzzle asks what happens when the observer is itself a quantum system. This work built rudimentary agents into a quantum circuit and ran the thought experiment on IBM hardware.",
+  "key_points": [
+    "Extended Wigner's Friend Scenarios imagine several observers assigning different quantum descriptions to the same experiment.",
+    "The Local Friendliness framework turns that into testable inequalities from two assumptions: Absoluteness of Observed Events and Local Agency.",
+    "The 'Thoughtful' version of the no-go theorem points toward future tests with genuinely agent-like observers on quantum computers.",
+    "Here the 'friend' is implemented as an explicit agent inside a reversible quantum circuit — storing outcomes and conditioning later operations on them.",
+    "The most structured agent uses Born-rule probabilities to bet on its own future observations given past ones.",
+    "Ideal simulation reproduced the maximal quantum violation of a Local Friendliness inequality; runs on ibm_marrakesh showed positive violations for every agent built."
+  ],
+  "content_html": "\u003cp\u003eWigner imagined a friend sealed in a lab making a measurement, while Wigner outside describes the whole lab — friend included — as a single quantum system still in superposition. For the friend the outcome has happened; for Wigner it has not. Extended versions of the puzzle sharpen this into something testable: the Local Friendliness framework shows that if observed events are absolute for everyone and agents act locally, certain correlations are forbidden. Quantum mechanics predicts they can be violated.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eLaux and Cavalcanti take seriously a provocation embedded in the \u0026quot;Thoughtful\u0026quot; version of that no-go theorem — that the friend really ought to be something that \u003cem\u003ethinks\u003c/em\u003e, with future tests possibly using human-level artificial agents on quantum computers. Their step in that direction is modest and concrete: borrowing ideas from AI, they construct rudimentary agent-like systems as explicit reversible quantum circuits and drop one into a one-friend Extended Wigner's Friend Scenario. The agents store measurement outcomes, condition subsequent operations on what they stored, and in the most structured case use Born-rule probabilities to bet on the outcomes of their own upcoming observations.\u003c/p\u003e\n\u003cp\u003eRun as ideal simulations, the circuits reproduce the maximal quantum violation of a Local Friendliness inequality up to finite-shot noise. Run on IBM's ibm_marrakesh processor — and under an IBM device noise model — every implemented agent still yields a positive violation. Nobody should mistake these circuits for conscious observers; the contribution is showing that a friend with real internal structure can be embedded in the test at all, which is the direction any eventual \u0026quot;thoughtful\u0026quot; experiment has to go.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Joshua Laux",
+      "Eric G. Cavalcanti"
+    ],
+    "url": "https://arxiv.org/abs/2609.12527",
+    "published_at": "2026-09-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-14",
+  "date": "2026-09-11",
+  "related": [
+    {
+      "id": "card_27cb5d",
+      "slug": "observers-stuck-inside-the-world",
+      "type": "paper",
+      "title": "What an Observer Inside the World Can't Know",
+      "hook": "Physics is written from an imaginary vantage point outside the world. Put the observer inside it and hard limits on knowledge appear — even in a classical, deterministic toy universe.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-26"
+    },
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d97533",
+      "slug": "loophole-free-bell-test-time-bin",
+      "type": "paper",
+      "title": "Closing the Last Loophole in a Fiber-Based Bell Test",
+      "hook": "Time-bin entanglement is how quantum signals travel down real optical fiber — but the standard measurement quietly throws away photons. This test finally plugs that hole.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_6c2199",
+      "slug": "physicists-dont-agree-survey",
+      "type": "news",
+      "title": "Ask 1,000 Physicists, Get No Consensus",
+      "hook": "A worldwide survey found no majority backing for the standard cosmological model, any dark matter candidate, or any theory of quantum gravity. The textbook confidence is a simplification.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_8bc3aa#0",
+      "format": "flip",
+      "prompt": "What question does the Wigner's friend thought experiment pose?",
+      "back_html": "\u003cp\u003eWhether quantum theory can be applied \u003cstrong\u003econsistently to systems that contain observers\u003c/strong\u003e —\nwhen the person doing the measuring is themselves inside someone else's quantum description.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8bc3aa#1",
+      "format": "quiz",
+      "prompt": "Which assumptions do Local Friendliness inequalities test?",
+      "choices": [
+        {
+          "text": "Absoluteness of Observed Events and Local Agency",
+          "correct": true
+        },
+        {
+          "text": "Unitarity and the no-cloning theorem",
+          "correct": false
+        },
+        {
+          "text": "Determinism and conservation of energy",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eViolating an LF inequality means at least one of those two assumptions has to go — that an\nobserved event is absolute for everyone, or that agents act locally on free choices.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8bc3aa#2",
+      "format": "quiz",
+      "prompt": "What made the most structured 'friend' in this work agent-like?",
+      "choices": [
+        {
+          "text": "It used Born-rule probabilities to bet on its own future observations from past ones",
+          "correct": true
+        },
+        {
+          "text": "It ran a large language model inside the quantum circuit",
+          "correct": false
+        },
+        {
+          "text": "It could choose to disobey the experimenter's settings",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe agents store outcomes and condition later operations on them; the richest one goes\nfurther and places Born-rule bets on what it will observe next.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "card_ae8cc8",
+  "slug": "ai-scientist-finds-better-qubit-pulses",
+  "type": "paper",
+  "title": "An AI Lab Partner Nearly Doubles Spin Coherence",
+  "hook": "A multi-agent AI that reasons, calibrates and runs experiments found pulse sequences that nearly double how long diamond spins stay coherent — beating the best human design.",
+  "key_points": [
+    "Pulse sequences protect quantum coherence by cancelling disorder and unwanted interactions, but are hard to design.",
+    "QORA is a multi-agent AI framework that closes the loop between theory, calibration and experiment.",
+    "On a dense ensemble of nitrogen-vacancy spins in diamond, it found sequences dubbed AID-ROD.",
+    "AID-ROD nearly doubled measured coherence time versus the leading human-designed sequence.",
+    "Humans then explained why: 18-pulse blocks cancel disorder and drive errors; their arrangement suppresses dipolar coupling."
+  ],
+  "content_html": "\u003cp\u003eKeeping quantum spins coherent usually means hitting them with carefully designed pulse trains that average away noise. In dense, interacting, multi-level systems there are several error channels at once, and designing good sequences by hand is slow. A team including Chong Zu and Chuanwei Zhang built QORA, a multi-agent AI framework that combines theoretical reasoning with automated calibration and real experiments in a closed loop.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTurned loose on a dense ensemble of spin-1 nitrogen-vacancy centres in diamond, QORA discovered a family of sequences called AID-ROD that nearly double the measured coherence time compared with DROID-C3PO, the leading human-designed sequence. The authors then analysed the AI's output: 18-pulse building blocks suppress linear and quadratic disorder and common drive-amplitude errors, and the way those blocks are arranged over a longer cycle reduces dipolar interactions. The result pairs AI-driven discovery with human understanding of why it works.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jiahao Yan",
+      "Chong Zu",
+      "Chuanwei Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2611.21765",
+    "published_at": "2026-11-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-16",
+  "related": [
+    {
+      "id": "card_b6cd84",
+      "slug": "ai-scientist-designs-error-correcting-codes",
+      "type": "paper",
+      "title": "An AI That Invents Quantum Error-Correcting Codes",
+      "hook": "Designing a good quantum code means balancing code structure, hardware layout, syndrome extraction and decoding at once. An LLM-driven search now beats the standard codes at equal qubit budgets.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-28"
+    },
+    {
+      "id": "card_2697d5",
+      "slug": "ai-agent-redoes-cms-analysis",
+      "type": "paper",
+      "title": "An AI Coding Agent Redoes a CMS Measurement",
+      "hook": "Hand an AI agent public LHC data and a human supervisor, and it can rebuild a published particle-physics measurement — mostly. Where it slipped is the real lesson.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-17"
+    },
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_ae8cc8#0",
+      "format": "flip",
+      "prompt": "What does a dynamical pulse sequence do for a quantum system?",
+      "back_html": "\u003cp\u003eIt repeatedly flips the spins so that errors from disorder and unwanted interactions\n\u003cstrong\u003ecancel out\u003c/strong\u003e, extending how long coherence survives.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ae8cc8#1",
+      "format": "quiz",
+      "prompt": "How did researchers learn why the AI-found AID-ROD sequences work?",
+      "choices": [
+        {
+          "text": "Human analysis of their sub-sequences revealed a hierarchy of error cancellation",
+          "correct": true
+        },
+        {
+          "text": "The AI produced a formal proof alongside the sequences",
+          "correct": false
+        },
+        {
+          "text": "Nobody knows; the sequences remain a black box",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eHumans dissected the sequences: 18-pulse blocks cancel onsite disorder and drive-amplitude\nerrors, while their longer-cycle arrangement suppresses dipolar interactions.\u003c/p\u003e"
+    }
+  ]
+}

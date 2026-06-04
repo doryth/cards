@@ -1,0 +1,111 @@
+{
+  "id": "card_48a0fb",
+  "slug": "black-hole-lightring-in-optical-fiber",
+  "type": "paper",
+  "title": "A Black Hole's Ring of Light, Rebuilt in an Optical Fiber",
+  "hook": "Around a black hole, light can circle on an unstable ring that rings like a bell when disturbed. Physicists recreated that ringing with a light pulse in 5 km of optical fiber.",
+  "key_points": [
+    "A black hole's lightring (photon sphere) has resonances with a frequency and a decay rate.",
+    "Here an optical soliton in a fiber acts as an analogue black-hole potential for probe light.",
+    "The authors link the lightring to a spatiotemporal caustic, extending it to changing systems.",
+    "Predicted signature: a spectral plateau whose edges and decay give the two parts of the frequency.",
+    "A pump-probe test in a 5 km fiber matched simulations at two pump wavelengths."
+  ],
+  "content_html": "\u003cp\u003eClose to a black hole there is a \u0026quot;lightring\u0026quot;, or photon sphere, where light can orbit on an\nunstable circular path. When a black hole is disturbed, that ring helps set its ringing tones,\nthe quasinormal modes that gravitational-wave detectors hear. Each tone has an oscillation\nfrequency and a decay rate. R. Terrier, J. Fatome, B. Kibler and T. Torres report what they call\nthe complete observation of a lightring resonance in a laboratory analogue.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir \u0026quot;black hole\u0026quot; is an optical soliton, a stable pulse of light traveling through a\ndispersion-shifted fiber, which acts as an effective potential for a weaker probe beam. The\nauthors generalize the photon sphere to systems that change in time. They show that the\nlightring corresponds to a spatiotemporal caustic, a place where light rays bunch up. Its complex\nfrequency is set by how that caustic propagates and spreads. That predicts a spectral plateau.\nIts edges come from the real part of the frequency, and its fall-off from the imaginary part. A\npump-probe experiment in 5 km of fiber found these signatures for two different pump\nwavelengths, in agreement with simulations. That gives direct lab access to both the ringing and\nthe damping of a black-hole-like resonance.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "R. Terrier",
+      "J. Fatome",
+      "B. Kibler",
+      "T. Torres"
+    ],
+    "url": "https://arxiv.org/abs/2610.01706",
+    "published_at": "2026-10-01",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "light-optics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-10-01",
+  "related": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b01732",
+      "slug": "ringdown-test-of-black-hole-no-hair",
+      "type": "paper",
+      "title": "Precision Ringdown Measurements of Binary Black Hole Remnants",
+      "hook": "After two black holes merge, the remnant 'rings' like a struck bell — general relativity says that tone depends only on its mass and spin. A sharper measurement says: still true.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_dd6b37",
+      "slug": "relativity-mirrored-by-the-sound-barrier",
+      "type": "paper",
+      "title": "Relativity's Speed Limit Has a Twin in Aerodynamics",
+      "hook": "The math that makes light speed a cosmic limit also describes air near the sound barrier. A review shows the two theories mirror each other exactly.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-28"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_48a0fb#0",
+      "format": "flip",
+      "prompt": "What plays the role of the black hole in this optical analogue?",
+      "back_html": "\u003cp\u003eAn optical soliton, a self-sustaining light pulse in the fiber. It creates an effective\nblack-hole-like potential that probe light scatters off.\u003c/p\u003e"
+    },
+    {
+      "id": "card_48a0fb#1",
+      "format": "quiz",
+      "prompt": "What did the measured spectral plateau reveal about the lightring resonance?",
+      "choices": [
+        {
+          "text": "Its oscillation (from the plateau edges) and its decay (from the fall-off)",
+          "correct": true
+        },
+        {
+          "text": "The mass of a real astrophysical black hole",
+          "correct": false
+        },
+        {
+          "text": "The fiber's temperature",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe plateau's boundaries are set by the real part of the lightring frequency (the\noscillation), and its spectral decay by the imaginary part (the damping).\u003c/p\u003e"
+    }
+  ]
+}

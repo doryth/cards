@@ -1,0 +1,132 @@
+{
+  "id": "card_dde9a8",
+  "slug": "chiral-anomaly-in-tellurium",
+  "type": "paper",
+  "title": "A Particle-Physics Anomaly Makes Tellurium Conduct Better in a Magnetic Field",
+  "hook": "In doped tellurium, a magnetic field along the current lowers the resistance instead of raising it, a sign of the chiral anomaly that survives up to room temperature.",
+  "key_points": [
+    "In Weyl materials, electrons act like massless particles of fixed handedness (chirality).",
+    "Parallel electric and magnetic fields pump electrons between handedness types: the chiral anomaly.",
+    "Its signature is negative longitudinal magnetoresistance, meaning resistance drops as the field grows.",
+    "In doped tellurium the effect grows as the Fermi level nears the Weyl point and persists to ambient temperature.",
+    "At very high fields and low temperature it reverses to positive, hinting at a new collective electron state."
+  ],
+  "content_html": "\u003cp\u003eNormally a magnetic field makes a conductor resist current more. In Weyl materials, where electrons behave like massless particles of fixed handedness, a field along the current can do the opposite: parallel electric and magnetic fields pump electrons from one handedness to the other, the \u0026quot;chiral anomaly\u0026quot; borrowed from particle physics, and resistance drops. Huichao Wang and colleagues show that doped tellurium, a Weyl semiconductor, is an unusually tunable stage for the effect.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eBy shifting the Fermi level toward the Weyl point, the team saw a giant negative longitudinal magnetoresistance that persists up to ambient temperature. Beyond the quantum limit, where electrons occupy only the lowest Landau level, conductance rises linearly with field, another expected signature of the anomaly. Then, at the highest fields and cryogenic temperatures, the magnetoresistance flips from negative to positive. The authors read this as a possible field-induced transition into a collective electronic state driven by enhanced electron-electron interactions, a claim future work will need to pin down.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Zhifeng Xue",
+      "Jiaji Zhao",
+      "Yi Ji",
+      "Fuyang Chen",
+      "Nannan Tang",
+      "Gangjian Jin",
+      "Bing Shen",
+      "Bin Wang",
+      "Yang Wang",
+      "Mingxi Chi",
+      "Jin-Zhu Zhao",
+      "Ruiqiang Wang",
+      "Qizhong Zhu",
+      "He Wang",
+      "Huakun Zuo",
+      "Donghui Guo",
+      "Dingyong Zhong",
+      "Mingxun Deng",
+      "Huichao Wang"
+    ],
+    "url": "https://arxiv.org/abs/2610.13084",
+    "published_at": "2026-10-09",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "electricity-magnetism"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-12",
+  "date": "2026-10-09",
+  "related": [
+    {
+      "id": "card_75d333",
+      "slug": "chiral-domain-walls-in-a-topological-magnet",
+      "type": "paper",
+      "title": "A New Kind of Magnetic Texture, Stubbornly Refusing to Flip",
+      "hook": "In a twisted MoTe2 magnet, researchers found an excitation that survives magnetic fields several times stronger than should erase it — a domain wall with a built-in twist.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-06"
+    },
+    {
+      "id": "card_600c7c",
+      "slug": "zrte5-quantum-oscillations-persist",
+      "type": "news",
+      "title": "Quantum Oscillations That Refuse to Stop",
+      "hook": "Push a material into a strong enough magnetic field and its quantum oscillations are supposed to switch off. In zirconium pentatelluride at 60 tesla, they kept going.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-05"
+    },
+    {
+      "id": "card_b123c0",
+      "slug": "semiconductors-and-transistors",
+      "type": "concept",
+      "title": "Semiconductors and the Transistor",
+      "hook": "The entire digital world rests on a tiny switch with no moving parts. The transistor — made from carefully tuned silicon — is the on/off building block behind every chip.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_b123c0",
+      "slug": "semiconductors-and-transistors",
+      "type": "concept",
+      "title": "Semiconductors and the Transistor",
+      "hook": "The entire digital world rests on a tiny switch with no moving parts. The transistor — made from carefully tuned silicon — is the on/off building block behind every chip.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_dde9a8#0",
+      "format": "flip",
+      "prompt": "What is the transport fingerprint of the chiral anomaly in a Weyl material?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eNegative longitudinal magnetoresistance\u003c/strong\u003e: with the magnetic field parallel to the current,\nresistance falls as the field increases.\u003c/p\u003e"
+    },
+    {
+      "id": "card_dde9a8#1",
+      "format": "quiz",
+      "prompt": "How did moving tellurium's Fermi level toward the Weyl point affect the negative magnetoresistance?",
+      "choices": [
+        {
+          "text": "It strongly enhanced it",
+          "correct": true
+        },
+        {
+          "text": "It made it vanish completely",
+          "correct": false
+        },
+        {
+          "text": "It turned it positive at room temperature",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBringing the Fermi level closer to the Weyl point made the chiral-anomaly signal much stronger,\nand it persisted up to ambient temperature.\u003c/p\u003e"
+    },
+    {
+      "id": "card_dde9a8#2",
+      "format": "flip",
+      "prompt": "What might the reversal to positive magnetoresistance in the extreme quantum limit signal?",
+      "back_html": "\u003cp\u003eA possible \u003cstrong\u003efield-induced phase transition\u003c/strong\u003e into a collective electronic state driven by\nstronger electron-electron interactions.\u003c/p\u003e"
+    }
+  ]
+}

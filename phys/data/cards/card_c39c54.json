@@ -1,0 +1,131 @@
+{
+  "id": "card_c39c54",
+  "slug": "dark-subhalos-fake-galaxy-rotation",
+  "type": "paper",
+  "title": "Dark Matter Clumps Can Fake a Spinning Galaxy",
+  "hook": "Simulated dwarf galaxies with no rotation built in start looking like they rotate — after an invisible dark matter clump barrels through them.",
+  "key_points": [
+    "Dwarf spheroidal galaxies are dark-matter-dominated, making them sensitive probes of substructure.",
+    "Controlled N-body runs track what a passing dark subhalo does to the stars' velocity field.",
+    "Encounters produce rotation-like signals even though the stars start with no intrinsic rotation.",
+    "In line-of-sight velocity alone, snapshots mimic the classic blueshift-redshift rotation pattern.",
+    "Plane-of-sky motions reveal the difference: alternating expansion, contraction and opposing streaming.",
+    "Recovering the full signature needs of order 10,000 stellar tracers; a rotation signal needs far fewer."
+  ],
+  "content_html": "\u003cp\u003eDwarf spheroidal galaxies are the best small-scale dark matter laboratories we have: a few thousand old stars floating in a halo that outweighs them enormously. If dark matter is clumpy on small scales, the clumps should be here, and one way to notice them is to watch what they do to the stars as they pass.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eEduardo Vitral, Jorge Penarrubia, Roeland van der Marel and Matthew Walker run controlled N-body simulations of exactly that encounter, then treat the output the way an observer would: fit a velocity distribution function to line-of-sight velocities and proper motions, build residual maps of the velocity field, and take their power spectra. Subhalo passes leave a whole zoo of kinematic features behind, and the most striking one is a false positive. Their model galaxies are set up with no intrinsic rotation at all, yet after an encounter several snapshots show the classic blueshift-on-one-side, redshift-on-the-other pattern that astronomers read as rotation.\u003c/p\u003e\n\u003cp\u003eThe plane-of-sky velocities are what give the game away. Instead of clean circulation, they show alternating regions of expansion and contraction and patches streaming clockwise next to patches streaming anticlockwise — coherent, but not the configuration an equilibrium rotating system settles into. Heavier subhaloes make the signal stronger. The catch is sample size: pulling out the full velocity-space signature reliably takes of order 10,000 tracer stars, while the misleading rotation signal alone shows up with far fewer. The authors argue that better spectroscopy, improved Gaia astrometry and chemical information could turn these residual patterns from a hazard into a population-level probe of dark matter substructure.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Eduardo Vitral",
+      "Jorge Penarrubia",
+      "Roeland P. van der Marel",
+      "Matthew G. Walker"
+    ],
+    "url": "https://arxiv.org/abs/2609.18552",
+    "published_at": "2026-09-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-17",
+  "date": "2026-09-16",
+  "related": [
+    {
+      "id": "card_dceadc",
+      "slug": "stellar-aberration-hunts-dark-matter-subhalos",
+      "type": "paper",
+      "title": "Using Wobbling Starlight to Find Dark Matter Clumps",
+      "hook": "A passing dark matter clump would nudge the Earth, and that nudge would tilt every star's apparent position at once. TESS has the sky coverage to look for that shared tilt.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b3f9f3",
+      "slug": "supermagnified-stars-dark-matter-clumps",
+      "type": "paper",
+      "title": "A Single Star, Magnified a Thousandfold, Maps Invisible Dark Matter",
+      "hook": "Gravity can magnify one ordinary star a thousandfold — and the flicker pattern as it drifts behind a galaxy cluster's lens encodes clues about dark matter clumps invisible any other way.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-15"
+    },
+    {
+      "id": "card_3dea3c",
+      "slug": "merging-clusters-probe-dark-matter",
+      "type": "paper",
+      "title": "Cluster Collisions as Dark Matter Labs",
+      "hook": "Smash two galaxy clusters together and the gas gets stuck while the dark matter sails through. How far it sails is a direct measurement of whether dark matter interacts with itself.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-17"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_c39c54#0",
+      "format": "quiz",
+      "prompt": "What surprising signal do subhalo encounters produce in these simulations?",
+      "choices": [
+        {
+          "text": "Rotation-like streaming, in galaxies started with no intrinsic rotation",
+          "correct": true
+        },
+        {
+          "text": "A sudden burst of star formation",
+          "correct": false
+        },
+        {
+          "text": "Complete disruption of the dwarf galaxy within one orbit",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe stellar component is initialised without rotation, yet encounters generate\ncoherent streaming that can look like the real thing.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c39c54#1",
+      "format": "flip",
+      "prompt": "What distinguishes a fake rotation signal from genuine rotation?",
+      "back_html": "\u003cp\u003eThe plane-of-sky motions. They show alternating expansion and contraction and\nopposing streaming directions — patterns that depart from equilibrium rotation.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c39c54#2",
+      "format": "quiz",
+      "prompt": "Why is the full velocity-space signature hard to measure in practice?",
+      "choices": [
+        {
+          "text": "Robust power-spectrum recovery typically needs around 10,000 stellar tracers",
+          "correct": true
+        },
+        {
+          "text": "Dwarf spheroidals are too far away to resolve individual stars at all",
+          "correct": false
+        },
+        {
+          "text": "The signal fades within a few years",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSmall stellar samples wash out the residual power spectrum. A rotation signal alone\nsurvives with far fewer stars, which is part of the confusion risk.\u003c/p\u003e"
+    }
+  ]
+}

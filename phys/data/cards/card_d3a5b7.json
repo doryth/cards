@@ -1,0 +1,116 @@
+{
+  "id": "card_d3a5b7",
+  "slug": "two-modes-measured-together",
+  "type": "paper",
+  "title": "Two Light Beams Are Better Measured Together",
+  "hook": "Quantum theory says independent probes are best read one at a time. With ordinary linear optics, that rule breaks: reading two modes together can extract up to about 17% more information.",
+  "key_points": [
+    "Quantum Fisher information adds up over independent probes, so measuring each probe separately is optimal in principle.",
+    "Gaussian measurements (linear optics plus homodyne detection) can only access half of phase space.",
+    "For two modes, choosing which half becomes a resource, so a joint readout can beat separate ones.",
+    "Bell homodyne, a beam splitter plus two homodyne detectors, sends the second mode into the port heterodyne leaves empty.",
+    "The gain is capped at about 17.2%; for two thermal modes at one temperature it peaks at about 12.7%."
+  ],
+  "content_html": "\u003cp\u003eIf you want to estimate one parameter from several independent probes, quantum theory has a\nreassuring answer: the information simply adds up, so you can measure each probe on its own.\nLiu, Wang, and Ma show in a new arXiv paper that the rule breaks once you limit yourself to\nGaussian measurements, the linear optics and homodyne detection used in most optical and\nmicrowave labs.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe reason is the uncertainty principle. A linear detector can only ever access half of phase\nspace, and with two modes, the choice of which half becomes a resource. Their \u0026quot;Bell homodyne\u0026quot;\nscheme combines the modes on a balanced beam splitter and reads both outputs with homodyne\ndetectors. Ordinary heterodyne detection pays a unit of vacuum noise through an empty input port.\nBell homodyne puts the second mode in that port, so the noise becomes signal.\u003c/p\u003e\n\u003cp\u003eThe authors prove the advantage stays below (sqrt2 - 1)^2, about 17.2%, for any parameter carried\nby quadrature widths. For two thermal modes at the same temperature, a case where a gain had been\nconjectured impossible, they show any frequency difference opens a temperature window with a\ngain. It peaks at about 12.7%, at a frequency ratio of about 3.3. They also say standard hardware\ncan reach it.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jiaxin Liu",
+      "Zuoxian Wang",
+      "Danyue Ma"
+    ],
+    "url": "https://arxiv.org/abs/2610.02625",
+    "published_at": "2026-10-02",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "light-optics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-05",
+  "date": "2026-10-02",
+  "related": [
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_dc491e",
+      "slug": "squeezing-a-levitated-nanoparticle",
+      "type": "paper",
+      "title": "Squeezing a Speck of Glass at Room Temperature",
+      "hook": "Quantum-squeezed mechanical motion normally demands a dilution fridge. This team squeezed a levitated nanoparticle 11 dB below vacuum noise in 250 nanoseconds — in a room-temperature vacuum chamber.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_b7f136",
+      "slug": "quantum-back-action-on-a-40-kilogram-mirror",
+      "type": "paper",
+      "title": "Dodging Heisenberg on a 40-Kilogram Mirror",
+      "hook": "Watching something precisely enough kicks it — that's quantum back-action, and in LIGO it kicks 40 kilograms of glass. The team just cancelled almost half of that kick.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d3a5b7#0",
+      "format": "flip",
+      "prompt": "Why can a joint Gaussian measurement of two independent modes beat measuring them separately?",
+      "back_html": "\u003cp\u003eA linear detector only accesses half of phase space. With two modes, which half you pick\nbecomes a resource, and a joint readout can make a better choice than two separate ones.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d3a5b7#1",
+      "format": "quiz",
+      "prompt": "How does Bell homodyne avoid the noise penalty of heterodyne detection?",
+      "choices": [
+        {
+          "text": "It sends the second mode into the beam-splitter port that would otherwise let in vacuum noise",
+          "correct": true
+        },
+        {
+          "text": "It cools the detectors to absolute zero",
+          "correct": false
+        },
+        {
+          "text": "It measures only one quadrature of one mode",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eHeterodyne pays one unit of vacuum noise from its empty port. Bell homodyne fills that port\nwith the second mode, so that noise turns into signal.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d3a5b7#2",
+      "format": "flip",
+      "prompt": "Does this joint-measurement gain require exotic hardware?",
+      "back_html": "\u003cp\u003eNo. The authors say standard setups reach it, such as two coupled resonators with two\nhomodyne detectors.\u003c/p\u003e"
+    }
+  ]
+}

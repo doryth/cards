@@ -1,0 +1,103 @@
+{
+  "id": "card_096ee8",
+  "slug": "desi-weighs-the-milky-way",
+  "type": "paper",
+  "title": "Weighing the Milky Way With 10,000 Halo Stars",
+  "hook": "You can't put a galaxy on a scale, but you can watch how fast its outermost stars move. DESI tracked 10,000 of them out to 95 kiloparsecs to weigh our own.",
+  "key_points": [
+    "A galaxy's mass sets how fast stars in its outer halo can move while staying bound; their motions act as a scale.",
+    "DESI DR2 supplied 10,036 RR Lyrae and blue horizontal branch stars with full 3D positions and velocities, 10 to 95 kpc out.",
+    "Four modeling methods were first run on mock surveys from simulations to measure and correct each method's biases.",
+    "Mass within 80 kpc: about 6.4 × 10^11 suns. Total (virial) mass: about 1.2 × 10^12 suns.",
+    "One correction targets 'disequilibrium': the halo isn't fully settled, which can bias simple dynamical models."
+  ],
+  "content_html": "\u003cp\u003eYou can't put a galaxy on a scale, but gravity gives you the next best thing: stars far out in the halo move at speeds set by how much mass lies inside their orbits. The DESI Collaboration used its second data release to do exactly that, assembling 10,036 RR Lyrae and blue horizontal branch stars with full 3D positions and velocities between about 10 and 95 kiloparsecs from the Galactic center. It is the largest sample of its kind.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe headline numbers: about 6.4 × 10^11 solar masses within 80 kpc, and a virial mass of about 1.2 × 10^12 solar masses. The care that went into those numbers matters as much as the numbers themselves. The team applied four different dynamical modeling methods, and first ran each one on mock surveys built from cosmological simulations, with DESI- and Gaia-like errors and DESI's selection effects included. That showed how each method is biased, including by the fact that the Milky Way's halo is still not fully settled. The biases were corrected before the estimates were combined. The authors present the analysis as a roadmap for weighing galaxies with future spectroscopic surveys.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "DESI Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2611.05518",
+    "published_at": "2026-11-03",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-05",
+  "date": "2026-11-03",
+  "related": [
+    {
+      "id": "card_079340",
+      "slug": "star-orbiting-milky-ways-black-hole-spin",
+      "type": "paper",
+      "title": "A Star Fast Enough to Reveal Our Black Hole's Spin",
+      "hook": "A faint star discovered orbiting Sgr A*, the Milky Way's central black hole, whips around at 25,000 km/s — fast enough that its motion could finally reveal whether the black hole is spinning.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_2082d8",
+      "slug": "mond-vs-dark-matter-rotation-curves",
+      "type": "paper",
+      "title": "Dark Matter vs. MOND: Galaxy Rotation Curves Still Can't Decide",
+      "hook": "Fit 147 spiral galaxies with five dark matter models and MOND, then stretch their rotation curves out to a million light-years with lensing. The answer depends on the scale you look at.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_096ee8#0",
+      "format": "flip",
+      "prompt": "How do you measure a galaxy's mass using its stars?",
+      "back_html": "\u003cp\u003eThrough dynamics: the mass inside a radius sets how fast stars there can move and still stay\nbound, so their positions and velocities reveal the enclosed mass.\u003c/p\u003e"
+    },
+    {
+      "id": "card_096ee8#1",
+      "format": "quiz",
+      "prompt": "Why did DESI run its four mass-modeling methods on simulated mock surveys first?",
+      "choices": [
+        {
+          "text": "To measure each method's systematic bias and correct the real estimates",
+          "correct": true
+        },
+        {
+          "text": "To replace the real stars, which lacked velocity measurements",
+          "correct": false
+        },
+        {
+          "text": "To choose one method and discard the other three",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe mocks mimic DESI's uncertainties and selection, so they show how each method goes wrong,\nincluding from the halo not being in equilibrium. Those biases were then corrected before combining.\u003c/p\u003e"
+    },
+    {
+      "id": "card_096ee8#2",
+      "format": "flip",
+      "prompt": "Why use stars far out in the halo instead of nearby disk stars to weigh the Milky Way?",
+      "back_html": "\u003cp\u003eTheir motions respond to all the mass enclosed within their orbits. Stars 10 to 95 kpc out\nprobe the galaxy's total mass, out to about 1.2 trillion suns.\u003c/p\u003e"
+    }
+  ]
+}

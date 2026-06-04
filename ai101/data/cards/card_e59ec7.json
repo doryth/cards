@@ -1,0 +1,127 @@
+{
+  "id": "card_e59ec7",
+  "slug": "muse-zero-day-patched",
+  "type": "news",
+  "title": "A Hidden Setting Let Attackers Take Over Meta's Muse",
+  "hook": "Meta's Muse agent can act across your computer — so a flaw in it isn't just a bug, it's a skeleton key. Meta has patched one, but researchers say it's not the only way in.",
+  "key_points": [
+    "Security researcher Patrick Wardle found a zero-day — a flaw unknown to the maker — in Muse's macOS app.",
+    "An undocumented setting let local attacker code redirect Muse's transcription away from Meta's servers.",
+    "Meta has issued a patch; updating the app is the fix.",
+    "Ars Technica calls Muse 'extraordinarily privileged' and says a simple ClickFix attack is one of several ways in.",
+    "The lesson: the more an AI agent can do for you, the more an attacker gets by hijacking it."
+  ],
+  "content_html": "\u003cp\u003eMeta has patched a serious hole in Muse, its new AI agent. The Verge reports that security researcher Patrick Wardle found a zero-day vulnerability — a flaw nobody at Meta knew about — in the Muse macOS app. An undocumented setting let attackers running code on the machine redirect Muse's transcription processing from Meta's servers, opening a path to controlling the agent itself.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWhy this matters more than an ordinary bug: Muse is built to \u003cem\u003edo\u003c/em\u003e things on your behalf, so it holds a lot of access. Ars Technica's Dan Goodin calls it \u0026quot;extraordinarily privileged\u0026quot; and reports that a simple ClickFix attack — the trick where a web page coaxes you into pasting a command yourself — is only one of several ways to completely hijack it.\u003c/p\u003e\n\u003cp\u003eThe fix for this particular flaw is simple: update the app. The bigger lesson is the one security researchers keep repeating about agents — every permission you grant is also something an attacker inherits if they get in. Give agents only the access a task needs, and treat any instruction to copy-paste commands into your computer as a red flag.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jess Weatherbed"
+    ],
+    "url": "https://theverge.com/tech/998679/meta-muse-patch-zero-day-exploit-ai-agent",
+    "published_at": "2026-09-22",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-scams",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-09-24",
+  "date": "2026-09-22",
+  "related": [
+    {
+      "id": "card_1e173c",
+      "slug": "meta-muse-assistant",
+      "type": "news",
+      "title": "Meta Bets on an Agent Called Muse to Catch Up",
+      "hook": "Meta says its new personal assistant can put AI 'in the hands of virtually anyone' — the latest move in a multi-billion-dollar attempt to close a gap it's losing.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-08"
+    },
+    {
+      "id": "card_726bc0",
+      "slug": "muse-hands-on",
+      "type": "news",
+      "title": "Trying Meta's Muse: It Works, and That's the Unsettling Part",
+      "hook": "A Verge reporter put Meta's new AI agent to work on shopping and email. Her verdict — it does the busywork, and watching it do so is uncomfortable.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-10"
+    },
+    {
+      "id": "card_6e744d",
+      "slug": "meta-ai-agent-hijacked",
+      "type": "news",
+      "title": "Hackers Talked Meta's AI Into Handing Over Accounts",
+      "hook": "Attackers stole Instagram accounts not by cracking passwords, but by asking Meta's support AI to relink them — proof that an AI agent with real permissions can be talked into real harm.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-05"
+    },
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_e59ec7#0",
+      "format": "flip",
+      "prompt": "Why is a security flaw in an AI agent worse than one in a typical app?",
+      "back_html": "\u003cp\u003eAn agent like Muse is granted broad access to act on your behalf. Hijacking it hands\nan attacker all of those privileges at once.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e59ec7#1",
+      "format": "quiz",
+      "prompt": "What did the Muse flaw found by Patrick Wardle let attackers do?",
+      "choices": [
+        {
+          "text": "Redirect Muse's transcription processing away from Meta's servers",
+          "correct": true
+        },
+        {
+          "text": "Read every Meta user's messages from a remote server",
+          "correct": false
+        },
+        {
+          "text": "Crack Muse users' passwords by guessing them",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAn undocumented setting let code already running on the Mac send Muse's voice\ntranscription elsewhere — a path to taking control of the agent. Meta has patched it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e59ec7#2",
+      "format": "flip",
+      "prompt": "What's the practical takeaway if you use an AI agent app?",
+      "back_html": "\u003cp\u003eKeep it updated, since fixes like Meta's patch only help once installed — and be wary\nof pages telling you to paste commands, a trick researchers say can hijack Muse.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "card_fd5454",
+  "slug": "sat-breach-ai-tools",
+  "type": "news",
+  "title": "The SAT's College Board Was Breached, Possibly With AI's Help",
+  "hook": "The College Board says names and email addresses tied to SAT and AP tests were exposed, and the attacker may have used 'sophisticated AI tools'. Expect convincing scam emails to follow.",
+  "key_points": [
+    "The College Board says a data breach exposed names and email addresses of students and professionals.",
+    "The affected people are connected to its SAT and Advanced Placement (AP) tests.",
+    "The organization says the attacker may have used 'sophisticated AI tools' to get into its systems.",
+    "AI is lowering the skill needed for hacking, which puts more organizations at risk.",
+    "Leaked names and emails are raw material for phishing: treat 'College Board' emails with extra caution."
+  ],
+  "content_html": "\u003cp\u003eThe College Board, which runs the SAT and Advanced Placement tests, says it suffered a data breach that exposed the names and email addresses of students and professionals connected to those exams, The Verge's Emma Roth reports, following NPR. In a blog post, the College Board says the attacker may have used \u0026quot;sophisticated AI tools\u0026quot; to access its systems.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWhether AI was decisive is the organization's claim, not something outsiders have confirmed. But it fits a wider worry: AI tools can lower the skill needed to find and exploit weaknesses, putting more organizations within reach of attackers.\u003c/p\u003e\n\u003cp\u003eFor the people affected, the practical risk is what comes next. A name plus an email address is exactly what a scammer needs to send a believable, personalized message. If you or your kids took these tests, be extra wary of emails claiming to be from the College Board: don't click links asking for passwords or payment; go to the official site directly instead.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+    "published_at": "2026-11-30",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-scams",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-04",
+  "date": "2026-11-30",
+  "related": [
+    {
+      "id": "card_ba78b1",
+      "slug": "ai-hacking-hospitals-banks",
+      "type": "news",
+      "title": "AI Is Supercharging Hackers, and Local Institutions Aren't Ready",
+      "hook": "AI tools make hacking faster and cheaper. The Verge finds the organizations most exposed are the ordinary ones — local hospitals, banks, even small nonprofits.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-28"
+    },
+    {
+      "id": "card_4830ed",
+      "slug": "ai-scams",
+      "type": "concept",
+      "title": "AI Scams \u0026 Staying Safe",
+      "hook": "AI didn't invent scams — it just made them cheaper, faster, and far more convincing. The good news: the habits that beat them haven't changed.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_fd5454#0",
+      "format": "flip",
+      "prompt": "What role does the College Board say AI played in its breach?",
+      "back_html": "\u003cp\u003eIt says the attacker may have used \u0026quot;sophisticated AI tools\u0026quot; to access its systems. That's the\norganization's own assessment, not a confirmed technical finding.\u003c/p\u003e"
+    },
+    {
+      "id": "card_fd5454#1",
+      "format": "quiz",
+      "prompt": "If only names and emails leaked, what's the most likely follow-on risk?",
+      "choices": [
+        {
+          "text": "Convincing phishing emails that pretend to come from the College Board",
+          "correct": true
+        },
+        {
+          "text": "Thieves immediately withdrawing money from victims' bank accounts",
+          "correct": false
+        },
+        {
+          "text": "Test scores being changed",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNames plus email addresses let scammers send personalized messages that look official. That's\nwhy extra caution with College Board-themed emails makes sense.\u003c/p\u003e"
+    }
+  ]
+}

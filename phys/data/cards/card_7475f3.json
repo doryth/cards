@@ -1,0 +1,119 @@
+{
+  "id": "card_7475f3",
+  "slug": "bound-dineutron-hint",
+  "type": "paper",
+  "title": "A Medical-Isotope Reaction Hints at a Bound Pair of Neutrons",
+  "hook": "Two neutrons alone are not supposed to stick together. A reaction that shouldn't have run below its energy threshold suggests that sometimes they do.",
+  "key_points": [
+    "A 'dineutron', two neutrons bound with no proton, is usually thought not to exist as a stable bound state.",
+    "The test: the reaction Mo-100 + proton → Tc-99m + 2 neutrons normally needs at least 7.8 MeV of proton energy.",
+    "If the two neutrons leave as one bound dineutron, their binding energy lowers that threshold.",
+    "The team fired protons below 7.8 MeV and still saw significant Tc-99m after subtracting all known background reactions.",
+    "Combined with Big Bang nucleosynthesis limits, they estimate a binding energy of roughly 1.5 to 2.5 MeV.",
+    "It is one group's claim from a single reaction. Independent checks are needed before it rewrites textbooks."
+  ],
+  "content_html": "\u003cp\u003eNuclei hold together because protons and neutrons attract through the strong force, but two neutrons on their own are generally thought to fall just short of binding. A team led by Lars Eggimann reports, in a paper posted to arXiv, evidence that a bound \u0026quot;dineutron\u0026quot; may form after all.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir test uses the reaction that makes technetium-99m, the workhorse isotope of medical imaging. Hitting molybdenum-100 with a proton can knock out two neutrons and leave Tc-99m, but only if the proton carries at least 7.8 MeV. If the two neutrons instead escape as a single bound particle, the binding energy pays part of the cost, and the reaction can run a bit below threshold. The researchers irradiated highly enriched Mo-100 targets with sub-threshold protons and still found significant Tc-99m activity after accounting for every known proton- and neutron-induced background. Combining this with earlier upper limits from Big Bang nucleosynthesis, they put the dineutron's binding energy at about 1.5 to 2.5 MeV. The authors present this as a suggestion, not a discovery. A claim this surprising needs other labs and other reactions to reproduce it.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Lars Eggimann",
+      "Borys Bondar",
+      "Gaia Dellepiane",
+      "Alexander Leonard Gottstein",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2612.01361",
+    "published_at": "2026-12-01",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "atomic-nuclear",
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-04",
+  "date": "2026-12-01",
+  "related": [
+    {
+      "id": "card_d6127d",
+      "slug": "inside-the-atom",
+      "type": "concept",
+      "title": "Inside the Atom",
+      "hook": "An atom is almost entirely empty space wrapped around a tiny, dense nucleus — and the number of protons in that nucleus is what makes an atom gold instead of oxygen.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e0f89a",
+      "slug": "isotopes-for-medicine-and-physics",
+      "type": "paper",
+      "title": "Why Separating Isotopes Matters, From Cancer to Quantum Tests",
+      "hook": "Isotopes — same element, different neutron count — power cancer therapy and medical tracers, yet supplies are in crisis. A review traces how new separation tech could fix that.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-18"
+    },
+    {
+      "id": "card_bf0062",
+      "slug": "primordial-deuterium-thirty-years",
+      "type": "paper",
+      "title": "957 Deuterium Measurements, Only a Handful of Clouds",
+      "hook": "Primordial deuterium is one of the Big Bang's sharpest tests. An audit of thirty years of papers finds most values are reused — yet the consensus number survives.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-01"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_d6127d",
+      "slug": "inside-the-atom",
+      "type": "concept",
+      "title": "Inside the Atom",
+      "hook": "An atom is almost entirely empty space wrapped around a tiny, dense nucleus — and the number of protons in that nucleus is what makes an atom gold instead of oxygen.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_7475f3#0",
+      "format": "flip",
+      "prompt": "How could a bound dineutron let a nuclear reaction run below its energy threshold?",
+      "back_html": "\u003cp\u003eIf the two outgoing neutrons leave bound together, their binding energy is released, so the\nincoming proton needs less energy than the 7.8 MeV threshold for two free neutrons.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7475f3#1",
+      "format": "quiz",
+      "prompt": "What did the experiment actually observe?",
+      "choices": [
+        {
+          "text": "Tc-99m produced by protons below the 7.8 MeV threshold, beyond known backgrounds",
+          "correct": true
+        },
+        {
+          "text": "A dineutron detected directly as it left the target",
+          "correct": false
+        },
+        {
+          "text": "Tc-99m production stopping exactly at 7.8 MeV",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe dineutron is inferred, not seen. The evidence is sub-threshold Tc-99m activity that known\nproton- and neutron-induced reactions could not account for.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7475f3#2",
+      "format": "flip",
+      "prompt": "Why should this dineutron result be treated with caution?",
+      "back_html": "\u003cp\u003eIt is an inference from one reaction by one group, and it contradicts the standard view that\ntwo neutrons do not bind. It needs independent confirmation.\u003c/p\u003e"
+    }
+  ]
+}

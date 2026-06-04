@@ -1,0 +1,134 @@
+{
+  "id": "card_a7bd76",
+  "slug": "brain-sees-hidden-objects-whole",
+  "type": "paper",
+  "title": "How the Brain Sees a Half-Hidden Object as Whole",
+  "hook": "You see a cup behind a book as a whole cup, not a fragment. Monkey recordings show the visual system builds that 'complete' code step by step.",
+  "key_points": [
+    "Amodal completion: we perceive partly hidden (occluded) objects as complete, even though only fragments are visible.",
+    "Researchers recorded neurons in three stages of the macaque visual pathway as monkeys viewed overlapping objects.",
+    "Earlier stages (V4, TEO1) mainly encoded the visible part of the back object.",
+    "The latest stage studied (TEO2) represented the hidden object more like the same object seen unblocked.",
+    "Network models with lateral recurrence — connections within a layer — best matched the brain's dynamics."
+  ],
+  "content_html": "\u003cp\u003eWhen one object partly hides another, you still see the back object as whole, a trick called amodal completion. Guo, Kriegeskorte and colleagues recorded neural populations in three stages of the macaque ventral visual pathway (V4 and two parts of posterior inferotemporal cortex, TEO1 and TEO2) while monkeys viewed pairs of overlapping objects, and posted the results to arXiv.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe front object was decoded more accurately and stably than the back object. But representations of the back object grew increasingly \u0026quot;amodal\u0026quot; along the pathway: V4 and TEO1 mostly encoded its visible part, while TEO2 encoded it more like the same object shown without occlusion, without discarding information about the visible fragments. Among recurrent neural network models tested, those with lateral recurrence best captured the dynamics, suggesting the visual system uses successive transformations and recurrent computation to work out which objects are present, their depth order, and which parts are visible.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv (q-bio.NC)",
+    "authors": [
+      "Wenxuan Guo",
+      "Matthew Ainsworth",
+      "Tim C. Kietzmann",
+      "Marieke Mur",
+      "Heiko H. Schütt",
+      "Fan L. Cheng",
+      "Mark J. Buckley",
+      "John Duncan",
+      "Andrew H. Bell",
+      "Nikolaus Kriegeskorte"
+    ],
+    "url": "https://arxiv.org/abs/2612.17160",
+    "published_at": "2026-12-10",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "nervous-system"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-14",
+  "date": "2026-12-10",
+  "related": [
+    {
+      "id": "card_bb8f8a",
+      "slug": "the-senses",
+      "type": "concept",
+      "title": "The Senses",
+      "hook": "Light, sound, chemicals, and pressure can't enter your brain directly — your senses translate all of them into the one language your neurons understand: electrical signals.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_f21e0c",
+      "slug": "the-brain",
+      "type": "concept",
+      "title": "The Brain",
+      "hook": "Three pounds of folded tissue runs the whole show — thinking, balance, breathing, memory — divided into regions that each handle a different part of the job.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_945f3f",
+      "slug": "neurons-and-signals",
+      "type": "concept",
+      "title": "Neurons and Signals",
+      "hook": "Your every thought, twitch, and feeling rides on tiny electrical pulses fired by neurons — and leaps the gaps between them as bursts of chemicals.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_bb8f8a",
+      "slug": "the-senses",
+      "type": "concept",
+      "title": "The Senses",
+      "hook": "Light, sound, chemicals, and pressure can't enter your brain directly — your senses translate all of them into the one language your neurons understand: electrical signals.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_a7bd76#0",
+      "format": "flip",
+      "prompt": "What is amodal completion?",
+      "back_html": "\u003cp\u003ePerceiving a \u003cstrong\u003epartly hidden object as complete\u003c/strong\u003e, even though only fragments of it are\nactually visible.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a7bd76#1",
+      "format": "quiz",
+      "prompt": "Along the visual pathway studied, where did the hidden object get represented most like the unblocked object?",
+      "choices": [
+        {
+          "text": "In the later stage, TEO2",
+          "correct": true
+        },
+        {
+          "text": "In the earliest stage, V4",
+          "correct": false
+        },
+        {
+          "text": "Equally in all stages from the start",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eV4 and TEO1 mostly encoded the visible fragment; \u003cstrong\u003eTEO2\u003c/strong\u003e encoded the occluded object more\nlike the same object shown alone — the code becomes amodal step by step.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a7bd76#2",
+      "format": "quiz",
+      "prompt": "Did TEO2's 'whole object' code replace information about the visible fragments?",
+      "choices": [
+        {
+          "text": "No — it coexisted with fragment information",
+          "correct": true
+        },
+        {
+          "text": "Yes — fragment information was discarded",
+          "correct": false
+        },
+        {
+          "text": "TEO2 encoded only the front object",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe amodal code sat alongside information about which parts were actually visible.\u003c/p\u003e"
+    }
+  ]
+}

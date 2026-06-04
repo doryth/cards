@@ -1,0 +1,103 @@
+{
+  "id": "card_3957d3",
+  "slug": "milligram-mirror-hunts-collapse-noise",
+  "type": "paper",
+  "title": "A Milligram Mirror Out-Tests LIGO on Wavefunction Collapse",
+  "hook": "If superpositions collapse on their own, all matter should feel a faint random shaking. A 7.7 mg hanging mirror, watched for just 10 seconds, sets a tighter limit on it than LIGO.",
+  "key_points": [
+    "Collapse models add a universal noise to quantum mechanics that kills big superpositions and jiggles all matter with a random force.",
+    "A physical noise source can't be perfectly flat across frequencies, so the force has to be hunted over many frequency bands.",
+    "This search used a 10-second displacement record of a 7.71 mg suspended mirror, covering 362 Hz to 2 kHz.",
+    "In the 659–718 Hz band, LIGO's own strain data give limits more than 20 times weaker than this tabletop result.",
+    "The author projects future milligram mirrors could push the limit three orders of magnitude lower."
+  ],
+  "content_html": "\u003cp\u003eQuantum mechanics lets anything be in two places at once, yet we never see a chair do it. Collapse models offer a drastic fix: a universal, always-on noise that destroys superpositions of large objects. The catch — and the reason they are testable — is that this same noise must shake every piece of matter with a tiny random force.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn a paper posted to arXiv in November 2026, Nobuyuki Matsumoto looks for that shaking with a 7.71-milligram suspended mirror. Because a noise with a real physical origin can't be perfectly flat across all frequencies, the author argues the force has to be searched for band by band; this experiment covers 362 Hz to 2 kHz using just a 10-second record of the mirror's motion.\u003c/p\u003e\n\u003cp\u003eFor the standard mass-proportional version of the model, the resulting upper limit in the 659–718 Hz band is more than 20 times tighter than what LIGO's strain records give in the same band. It's a nice example of a small, carefully isolated tabletop system competing with a kilometre-scale observatory — and the author projects that future milligram mirrors could improve the limit by three orders of magnitude. Like the underground radiation searches, it is a null result that squeezes the room left for spontaneous collapse.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Nobuyuki Matsumoto"
+    ],
+    "url": "https://arxiv.org/abs/2611.37853",
+    "published_at": "2026-11-27",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-30",
+  "date": "2026-11-27",
+  "related": [
+    {
+      "id": "card_564986",
+      "slug": "gravity-collapse-test-comes-up-empty",
+      "type": "news",
+      "title": "What Kills Schrödinger's Cat? Probably Not Gravity",
+      "hook": "A germanium detector a kilometre under an Italian mountain watched for 62 days for the faint glow gravity-driven wavefunction collapse should emit. It saw nothing.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-21"
+    },
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_6eb871",
+      "slug": "milligram-gravity-quantum-sensor",
+      "type": "paper",
+      "title": "Measuring Gravity Between Milligram Masses at Millikelvin",
+      "hook": "To ever see gravity act between quantum objects, you first have to sense it between tiny masses in a quantum-ready setup. This experiment does that with milligram masses near absolute zero.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-11-05"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_3957d3#0",
+      "format": "flip",
+      "prompt": "Why would collapse models make an ordinary mirror move?",
+      "back_html": "\u003cp\u003eThe universal noise that destroys large superpositions also acts as a random force on all\nmatter, so a free-hanging object should be gently and continually shaken.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3957d3#1",
+      "format": "quiz",
+      "prompt": "Why must the collapse force be tested across a broad range of frequencies?",
+      "choices": [
+        {
+          "text": "Noise with a physical source can't be exactly white, so its strength may differ by frequency",
+          "correct": true
+        },
+        {
+          "text": "The mirror only responds to forces at its single resonance frequency",
+          "correct": false
+        },
+        {
+          "text": "LIGO already ruled out the effect at every frequency but audio ones",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eStandard collapse models assume perfectly flat (white) noise, but any real noise source has\na spectrum. A limit at one frequency doesn't cover the others, so each band needs its own test.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3957d3#2",
+      "format": "flip",
+      "prompt": "How can a 7.7 mg mirror beat LIGO at this particular test?",
+      "back_html": "\u003cp\u003eIn the 659–718 Hz band LIGO's strain data only constrain the noise to a level more than 20\ntimes weaker than the tabletop mirror does — the small, quiet setup is simply more sensitive\nto this kind of force there.\u003c/p\u003e"
+    }
+  ]
+}

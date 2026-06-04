@@ -1,0 +1,106 @@
+{
+  "id": "card_b96914",
+  "slug": "llm-agent-runs-neutral-atom-lab",
+  "type": "paper",
+  "title": "An AI agent spent 90 days keeping a quantum computer tuned",
+  "hook": "Neutral-atom quantum processors need constant recalibration across lasers and instruments. An LLM agent with expert-written 'skills' handled that routine work for three months under human supervision.",
+  "key_points": [
+    "Neutral-atom processors need recurrent calibration of many interdependent optical and atomic parameters.",
+    "A general-purpose LLM agent sits behind one interface linking the control stack and all instruments.",
+    "It works from a modular library of expert-distilled 'skills', invoked on demand for each calibration task.",
+    "Laser safety limits are enforced by deterministic checks outside the language model, not by the model.",
+    "Tasks spanned instrument checks to single-qubit gate calibration, Rydberg beam alignment and two-qubit gates.",
+    "On a rubidium Rydberg platform it ran over 90 days with more than 850 experimental engagements."
+  ],
+  "content_html": "\u003cp\u003eKeeping a neutral-atom quantum processor running is a chore: lasers drift, beams misalign, and the many interdependent optical and atomic parameters need recurring recalibration across a zoo of instruments. Yichao Guo, Pan Zhang and colleagues hand that chore to an agent built on a general-purpose large language model, which sits behind a single interface connected to the experiment's control stack and every peripheral instrument.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe agent works from a modular library of \u0026quot;skills\u0026quot; distilled from the lab's experts: self-contained calibration modules invoked when a maintenance task comes up, and coordination modules that record how each family of instruments should be operated. Crucially, the safety boundaries for high-power laser operation are not left to the model — they live in the library and are enforced by deterministic checks outside it. On a rubidium-87 Rydberg platform, the system handled the full range of routine operations, from verifying instruments and preparing clock states through single-qubit gate calibration, Rydberg beam alignment and two-qubit gate optimization, over a 90-day deployment with more than 850 experimental engagements. The authors frame it as autonomous maintenance under experimentalist supervision rather than a fully unattended lab.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yichao Guo",
+      "Cheng Ye",
+      "Ruiyi Wang",
+      "Yuanjiang Tang",
+      "Linyuan Jiang",
+      "Shun Jiang",
+      "Yi-Quan Zou",
+      "Li You",
+      "Pan Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2611.36787",
+    "published_at": "2026-11-27",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-30",
+  "date": "2026-11-27",
+  "related": [
+    {
+      "id": "card_80786e",
+      "slug": "neutral-atom-quantum-roadmap",
+      "type": "paper",
+      "title": "The Neutral-Atom Roadmap to a Useful Quantum Computer",
+      "hook": "Fifty-plus researchers from the atom-array world lay out what it would actually take to get practical quantum advantage — and how you'd prove you had it.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_293b43",
+      "slug": "kiloqubit-neutral-atom-register",
+      "type": "paper",
+      "title": "A Defect-Free Array of 1024 Atoms, Held by Light",
+      "hook": "Atoms are trapped one per laser spot, then shuffled by moving tweezers until every site in a 32x32 grid is filled — pushing neutral-atom qubits past the kiloqubit mark.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-12"
+    },
+    {
+      "id": "card_ae8cc8",
+      "slug": "ai-scientist-finds-better-qubit-pulses",
+      "type": "paper",
+      "title": "An AI Lab Partner Nearly Doubles Spin Coherence",
+      "hook": "A multi-agent AI that reasons, calibrates and runs experiments found pulse sequences that nearly double how long diamond spins stay coherent — beating the best human design.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b96914#0",
+      "format": "quiz",
+      "prompt": "How does the system keep the LLM agent from operating high-power lasers unsafely?",
+      "choices": [
+        {
+          "text": "Safety boundaries are enforced by deterministic checks outside the language model",
+          "correct": true
+        },
+        {
+          "text": "The model is fine-tuned until it never proposes unsafe settings",
+          "correct": false
+        },
+        {
+          "text": "Lasers are disabled whenever the agent is running",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSafety rules are encoded in the skill library and enforced by deterministic code, so they hold\nregardless of what the model outputs.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b96914#1",
+      "format": "flip",
+      "prompt": "What are the agent's 'skills' and why are they modular?",
+      "back_html": "\u003cp\u003eExpert-distilled lab knowledge: self-contained calibration modules called on demand for\nrecurring tasks, plus coordination modules recording each instrument family's conventions.\u003c/p\u003e"
+    }
+  ]
+}

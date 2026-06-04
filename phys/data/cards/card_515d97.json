@@ -1,0 +1,114 @@
+{
+  "id": "card_515d97",
+  "slug": "plain-adiabatic-quantum-speedup",
+  "type": "paper",
+  "title": "The Simplest Quantum Optimizer Can Beat Every Classical Algorithm — on the Right Problem",
+  "hook": "Adiabatic quantum optimization slowly morphs an easy quantum state into a problem's answer. A new proof shows even its plainest form can be hugely faster than any classical method.",
+  "key_points": [
+    "Adiabatic optimization starts in an easy ground state and slowly turns on the problem, ending in its solution.",
+    "The 'vanilla' version uses the simplest starting term: a transverse field on each qubit independently.",
+    "Zheng builds a family of problems this vanilla version solves in polynomial time.",
+    "In the black-box model, any classical algorithm needs time exponential in a power of n for the same problems.",
+    "An earlier result needed a more complex Ising-type starting term; this one removes that ingredient."
+  ],
+  "content_html": "\u003cp\u003eAdiabatic quantum optimization is one of the oldest ideas for using a quantum computer to solve hard problems: prepare qubits in the easy ground state of a simple Hamiltonian, then slowly morph it into one whose ground state encodes the answer. Whether this ever beats classical computers by a large margin has been debated for decades. A new paper by Yufan Zheng proves that even the plainest \u0026quot;vanilla\u0026quot; version can.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eZheng constructs a family of objective functions on n bits that vanilla adiabatic optimization — mixing with a simple transverse field on each qubit — minimizes in polynomial time. In the black-box model, where an algorithm can only query the function, any classical method needs time exponential in a power of n. That is a subexponential, but still enormous, separation.\u003c/p\u003e\n\u003cp\u003eAn earlier result by Leng and colleagues showed a similar speedup but required a more complicated transverse-field Ising mixer. Zheng removes that need by replacing a key technical step. The problems are purpose-built, so it says nothing direct about practical optimization — but it settles that the textbook algorithm is not inherently limited to modest gains.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yufan Zheng"
+    ],
+    "url": "https://arxiv.org/abs/2611.24035",
+    "published_at": "2026-11-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-19",
+  "date": "2026-11-18",
+  "related": [
+    {
+      "id": "card_03b2ab",
+      "slug": "where-quantum-computing-helps-science",
+      "type": "paper",
+      "title": "Where Quantum Computers Will Actually Help",
+      "hook": "A sober audit of quantum computing's scientific promise: the bottleneck isn't qubit count, it's whether anyone can show a chemically meaningful gain after paying all the costs.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-17"
+    },
+    {
+      "id": "card_984952",
+      "slug": "annealer-reservoir-computing-4500-qubits",
+      "type": "paper",
+      "title": "Machine Learning With 4,500 Qubits You Never Train",
+      "hook": "Most quantum machine learning stalls on expensive training loops. This one skips training entirely — it feeds data into a 4,500-qubit annealer and lets the messy physics do the work.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_27b72b",
+      "slug": "factoring-without-entanglement",
+      "type": "paper",
+      "title": "Factoring Six-Digit Numbers Without Entanglement",
+      "hook": "A superconducting circuit factored six-digit integers using no two-qubit gates and no entanglement at all. That is the interesting part — and also the reason it is not a threat to your encryption.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-11"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_515d97#0",
+      "format": "flip",
+      "prompt": "How does adiabatic quantum optimization find an answer?",
+      "back_html": "\u003cp\u003eIt starts in the easy ground state of a simple Hamiltonian and \u003cstrong\u003eslowly\u003c/strong\u003e shifts to one encoding\nthe problem, so the system ends in the problem's lowest-cost state.\u003c/p\u003e"
+    },
+    {
+      "id": "card_515d97#1",
+      "format": "quiz",
+      "prompt": "What is new compared with the earlier speedup result this paper builds on?",
+      "choices": [
+        {
+          "text": "It works with the plain transverse-field starting term, not an Ising-type mixer",
+          "correct": true
+        },
+        {
+          "text": "It demonstrates the speedup experimentally on a quantum annealer",
+          "correct": false
+        },
+        {
+          "text": "It shows a speedup for all optimization problems",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLeng et al. needed a transverse-field Ising mixer; this proof gets a similar subexponential\nadvantage from the vanilla version, for a constructed family of problems.\u003c/p\u003e"
+    },
+    {
+      "id": "card_515d97#2",
+      "format": "flip",
+      "prompt": "What is the main caveat on this quantum advantage?",
+      "back_html": "\u003cp\u003eIt holds for a specially built family of problems in the \u003cstrong\u003eblack-box\u003c/strong\u003e model, not for\noptimization problems in general.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "card_8f88da",
+  "slug": "icecube-unstable-sterile-neutrino",
+  "type": "paper",
+  "title": "Closing the Escape Hatch for Sterile Neutrinos",
+  "hook": "The simple sterile neutrino is in trouble, so theorists made it decay to dodge the constraints. Ten years of IceCube data just excluded most of that escape route too.",
+  "key_points": [
+    "LSND, MiniBooNE and the gallium experiments all saw anomalies that a fourth, sterile neutrino could explain.",
+    "But the minimal 3+1 sterile model clashes badly with other oscillation experiments and with cosmology.",
+    "One way out: make the heavy fourth mass state unstable, so it decays before cosmology or long baselines can notice.",
+    "This analysis searches 10.67 years of high-energy atmospheric neutrinos in IceCube for ν₄ decaying to two invisible particles.",
+    "No preference for sterile decay over plain 3+1; most of the parameter space favoured by global short-baseline fits is excluded at 90% confidence.",
+    "It also builds tools for a future search — DIS cross-section calculations, machine-learning reconstruction, and an event selection with twice the signal efficiency."
+  ],
+  "content_html": "\u003cp\u003eFor decades a handful of short-baseline experiments — LSND, MiniBooNE, and the gallium source measurements — have seen neutrino event rates that the three known neutrino flavours struggle to explain. A fourth, \u0026quot;sterile\u0026quot; neutrino that mixes with the others but feels no Standard Model force is the classic fix. The trouble is that the minimal version of that fix, the 3+1 model, is sharply contradicted by other oscillation experiments and by cosmological limits on how many light species the early universe carried.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eSo the model got more elaborate. If the heavy fourth mass eigenstate ν₄ is \u003cem\u003eunstable\u003c/em\u003e — decaying into invisible particles — it can still produce the short-baseline effects while leaving less of a trace where the null results live. Weigel tests exactly that using 10.67 years of high-energy atmospheric neutrino data from the IceCube Neutrino Observatory at the South Pole, where neutrinos crossing the Earth give a long baseline and a wide energy range.\u003c/p\u003e\n\u003cp\u003eThe data show no preference for sterile decay over the no-decay 3+1 hypothesis, and the analysis excludes most of the parameter space that global fits to short-baseline anomalies prefer, at 90% confidence. Alongside the null result, the work lays groundwork for the next search — a comprehensive calculation of neutrino–nucleon and neutrino–nucleus deep-inelastic cross sections, new machine-learning reconstruction, and an event selection with twice the previous signal efficiency — aimed at statistically separating neutrinos from antineutrinos to hunt resonant antineutrino disappearance.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Philip L. R. Weigel"
+    ],
+    "url": "https://arxiv.org/abs/2609.12941",
+    "published_at": "2026-09-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper",
+    "benchmark"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-14",
+  "date": "2026-09-11",
+  "related": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "card_28ad49",
+      "slug": "juno-neutrino-first-results",
+      "type": "news",
+      "title": "JUNO's First Look at Shape-Shifting Neutrinos",
+      "hook": "A giant detector buried under China caught neutrinos changing identity mid-flight — and in just 59 days made one of the sharpest measurements yet of the ghost particle's habits.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-12"
+    },
+    {
+      "id": "card_3206bb",
+      "slug": "how-many-elementary-particles",
+      "type": "news",
+      "title": "How Many Elementary Particles Are There, Really?",
+      "hook": "Count the Standard Model's particles and you might say 17 — but tweak the rules and the tally climbs past 900, with one rigorous answer that isn't even a whole number.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-15"
+    },
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_8f88da#0",
+      "format": "quiz",
+      "prompt": "Why did theorists propose making the sterile neutrino unstable?",
+      "choices": [
+        {
+          "text": "To keep explaining the short-baseline anomalies while escaping null results and cosmological bounds",
+          "correct": true
+        },
+        {
+          "text": "Because stable neutrinos are forbidden by the Standard Model",
+          "correct": false
+        },
+        {
+          "text": "To make the sterile neutrino heavy enough to be dark matter",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMinimal 3+1 is in significant tension with other oscillation experiments and cosmology; if\nthe heavy state decays away, those constraints lose their grip.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8f88da#1",
+      "format": "flip",
+      "prompt": "What did IceCube's 10.67-year atmospheric neutrino search conclude?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eNo preference\u003c/strong\u003e for the decaying-sterile model over plain 3+1 — excluding most of the\nparameter space that global fits to short-baseline data prefer, at 90% confidence.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8f88da#2",
+      "format": "quiz",
+      "prompt": "Why does the next IceCube search want to separate neutrinos from antineutrinos?",
+      "choices": [
+        {
+          "text": "To target resonant disappearance, which affects antineutrinos specifically",
+          "correct": true
+        },
+        {
+          "text": "Because antineutrinos cannot oscillate at all",
+          "correct": false
+        },
+        {
+          "text": "To measure the absolute neutrino mass scale",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe planned follow-up looks for resonant antineutrino disappearance, so statistically\nseparating the two — via cross sections, ML reconstruction and better selection — is essential.\u003c/p\u003e"
+    }
+  ]
+}

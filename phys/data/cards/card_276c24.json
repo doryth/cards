@@ -1,0 +1,114 @@
+{
+  "id": "card_276c24",
+  "slug": "geoneutrinos-test-neutrino-decay",
+  "type": "paper",
+  "title": "Neutrinos From Earth's Rocks Test Whether Neutrinos Decay",
+  "hook": "Antineutrinos from uranium and thorium deep inside the planet are slow and low-energy — the perfect probe of whether neutrinos fall apart in flight. They don't, visibly.",
+  "key_points": [
+    "A decaying neutrino would arrive depleted, most at low energy, where time dilation stretches its lifetime the least.",
+    "Geoneutrinos have energies of a few MeV and cross up to the Earth's whole diameter, ideal for spotting decay.",
+    "Bustamante compared predicted signals with published data from Borexino, KamLAND, SNO+ and JUNO.",
+    "No evidence of decay holds up across Earth models; the result is the first terrestrial limit on visible decay of the lightest-state neutrino.",
+    "Reactor antineutrinos seen by the same detectors matter as much as geoneutrinos when Earth's heat output is left free."
+  ],
+  "content_html": "\u003cp\u003eIf neutrinos can decay, a beam of them should thin out on the way to a detector — and the effect is strongest at low energies, where relativistic time dilation does the least to extend their lifetime. In a new paper, Mauricio Bustamante uses geoneutrinos, antineutrinos from radioactive uranium and thorium inside the Earth, to run this test for the first time.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eGeoneutrinos carry only a few MeV and can travel up to the full width of the planet, so they have both the low energy and the long baseline a decay search wants. Bustamante computed what Borexino, KamLAND, SNO+ and JUNO should see if neutrinos underwent \u0026quot;visible\u0026quot; decay, where the lighter daughter neutrinos are still detected, and compared it with the experiments' published data.\u003c/p\u003e\n\u003cp\u003eThere is no sign of decay that survives across different models of Earth's interior. Combining the four experiments gives the first Earth-based limits on visible decay of the lightest mass state in the inverted mass ordering. A side lesson: when the planet's radiogenic heat is left as a free parameter, the reactor antineutrinos that the same detectors pick up constrain decay as strongly as the geoneutrinos do.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Mauricio Bustamante"
+    ],
+    "url": "https://arxiv.org/abs/2611.23978",
+    "published_at": "2026-11-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-18",
+  "related": [
+    {
+      "id": "card_bb8286",
+      "slug": "geoneutrinos-map-earths-mantle",
+      "type": "news",
+      "title": "Neutrinos From Inside the Earth Are Mapping the Mantle",
+      "hook": "You can't drill to the mantle, but its radioactive decays leak neutrinos straight through the planet — and detectors are starting to read them.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-07"
+    },
+    {
+      "id": "card_28ad49",
+      "slug": "juno-neutrino-first-results",
+      "type": "news",
+      "title": "JUNO's First Look at Shape-Shifting Neutrinos",
+      "hook": "A giant detector buried under China caught neutrinos changing identity mid-flight — and in just 59 days made one of the sharpest measurements yet of the ghost particle's habits.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-12"
+    },
+    {
+      "id": "card_de1e09",
+      "slug": "super-k-sees-reactor-antineutrinos",
+      "type": "paper",
+      "title": "Super-Kamiokande Finally Hears the Reactors",
+      "hook": "A pinch of gadolinium in 50,000 tonnes of water let Super-Kamiokande catch antineutrinos from distant nuclear reactors for the first time, at about 6 sigma.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-02"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_276c24#0",
+      "format": "quiz",
+      "prompt": "Why are low-energy neutrinos the best place to look for neutrino decay?",
+      "choices": [
+        {
+          "text": "Time dilation stretches their lifetime the least, so decay shows up most",
+          "correct": true
+        },
+        {
+          "text": "Low-energy neutrinos interact more strongly, so decays are easier to detect directly",
+          "correct": false
+        },
+        {
+          "text": "Only low-energy neutrinos are massive enough to decay",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eFast neutrinos live longer in our frame thanks to time dilation. Slower, few-MeV geoneutrinos\nage more on the trip, so any decay would deplete them most.\u003c/p\u003e"
+    },
+    {
+      "id": "card_276c24#1",
+      "format": "flip",
+      "prompt": "What are geoneutrinos, and why are they handy for this test?",
+      "back_html": "\u003cp\u003eElectron antineutrinos from uranium and thorium decay inside the Earth. They are low-energy and\ntravel up to the planet's diameter, giving decay time to show.\u003c/p\u003e"
+    },
+    {
+      "id": "card_276c24#2",
+      "format": "flip",
+      "prompt": "What did combining four detectors' geoneutrino data find?",
+      "back_html": "\u003cp\u003eNo evidence of visible neutrino decay that holds across Earth models — setting the \u003cstrong\u003efirst\nterrestrial limits\u003c/strong\u003e on that decay.\u003c/p\u003e"
+    }
+  ]
+}

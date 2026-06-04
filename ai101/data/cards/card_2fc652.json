@@ -1,0 +1,105 @@
+{
+  "id": "card_2fc652",
+  "slug": "chrome-autofill-reads-gmail",
+  "type": "news",
+  "title": "Browsers Now Let AI Read Your Email and Tabs to Fill In Forms",
+  "hook": "Chrome's autofill can now use Gemini to pull details from your Gmail, and Firefox can fill forms from your open tabs. Convenient, but it means AI is reading more of your stuff.",
+  "key_points": [
+    "Chrome's enhanced autofill now uses Gemini with 'Personal Intelligence' to suggest info from your Gmail.",
+    "It builds on last year's autofill of names, passport numbers, and addresses from your Google account and Wallet.",
+    "Firefox's AI 'Smart Window' can now fill forms using your open tabs, like a LinkedIn page for a job application.",
+    "The tradeoff: less typing, in exchange for AI reading your inbox or browsing to find answers.",
+    "Check what you've allowed in browser settings, and review AI-filled forms before submitting."
+  ],
+  "content_html": "\u003cp\u003eChrome's enhanced autofill already filled in your name, passport number, email, and addresses from your Google account and Google Wallet. Now, as The Verge's Andrew Liszewski reports, it will use Gemini with Personal Intelligence to suggest information sourced from your Gmail as well.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMozilla is heading the same way. The Verge's Emma Roth reports that Firefox's AI-powered Smart Window can now help fill out forms based on your open tabs: Mozilla's example is pulling work history from your online portfolio or LinkedIn page into a job application. Both features save tedious typing, and both work the same way, by letting AI look through more of your personal information to find the answer. That's not automatically bad, but it's a choice worth making on purpose. Check which features are switched on in your browser settings, and glance over AI-filled forms before you hit submit, since the assistant may pick a wrong or outdated detail, or share more than you intended.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Andrew Liszewski"
+    ],
+    "url": "https://theverge.com/tech/1020626/chrome-enhanced-autofill-gmail-forms-gemini-personal-intelligence",
+    "published_at": "2026-10-28",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-everyday",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-29",
+  "date": "2026-10-28",
+  "related": [
+    {
+      "id": "card_8ea6ba",
+      "slug": "google-ai-data-ad-targeting",
+      "type": "news",
+      "title": "Google's AI Features Could Put Your Gmail and Photos to Work for Ads",
+      "hook": "Google used to promise your Gmail, Drive, and Photos stayed out of ad targeting. Its updated privacy policy carves out an exception if you turn on its personalized AI.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "card_b84272",
+      "slug": "chatgpt-chrome-tabs",
+      "type": "news",
+      "title": "ChatGPT Can Now See Your Open Chrome Tabs",
+      "hook": "OpenAI's own browser is gone, but ChatGPT's Chrome extension can now look at the tabs you already have open. Handy, as long as you know what you're sharing.",
+      "importance": 2,
+      "difficulty": "intro",
+      "date": "2026-10-15"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_2fc652#0",
+      "format": "flip",
+      "prompt": "What new source can Chrome's enhanced autofill draw on?",
+      "back_html": "\u003cp\u003eYour Gmail. Using Gemini with Personal Intelligence, it can suggest form details found in\nyour email.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2fc652#1",
+      "format": "quiz",
+      "prompt": "What's the core privacy tradeoff of AI-powered autofill?",
+      "choices": [
+        {
+          "text": "Saving typing means letting AI read your inbox or open tabs",
+          "correct": true
+        },
+        {
+          "text": "It shares your passwords publicly with websites",
+          "correct": false
+        },
+        {
+          "text": "It only works if you turn off all other privacy settings",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTo fill forms for you, the AI has to look through your email or browsing. Convenience\ncomes from wider access to your data.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2fc652#2",
+      "format": "flip",
+      "prompt": "Why review an AI-filled form before submitting it?",
+      "back_html": "\u003cp\u003eThe AI picks details from your email or tabs on its own, and it could grab the wrong or\noutdated info, or more than you meant to share.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "card_f8f28c",
+  "slug": "rammed-earth-radiation-shielding",
+  "type": "paper",
+  "title": "Can Packed Earth Shield Radiation Like Concrete?",
+  "hook": "Rammed earth could replace concrete as a greener radiation shield — you just need about 20% more of it for gamma rays.",
+  "key_points": [
+    "The SuShi project tests whether sustainable materials can shield against ionizing radiation.",
+    "Around 1 MeV, photons mostly Compton-scatter, so material composition barely matters.",
+    "What matters is density: earth needs about 20% more thickness than concrete for equal attenuation.",
+    "The same 20% holds at higher energies, where photons trigger electromagnetic showers.",
+    "Below 0.1 MeV, composition and moisture content matter, but attenuation is much stronger anyway."
+  ],
+  "content_html": "\u003cp\u003eConcrete is the default radiation shield, but it carries a large carbon footprint. The SuShi project asks whether sustainable materials could do the same job; in this contribution Julien Faivre compares concrete with rammed raw earth — compacted soil used in traditional building — for stopping photons.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe physics is reassuringly simple. Around 1 MeV, gamma rays lose energy mainly by Compton scattering off electrons, and that depends on how much mass lies in the way rather than on the exact chemistry, so swapping concrete for earth changes almost nothing except density. Because earth is lighter, it needs about 20% more thickness to attenuate the flux equally, and the same factor holds at higher energies where photons create electromagnetic showers. Only below about 0.1 MeV do composition and moisture start to matter, and there attenuation is much stronger anyway. See \u003cem\u003eRadioactivity\u003c/em\u003e for the kinds of radiation involved.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Julien Faivre"
+    ],
+    "url": "https://arxiv.org/abs/2609.28204",
+    "published_at": "2026-09-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "atomic-nuclear",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 2,
+  "difficulty": "intro",
+  "created_at": "2026-09-24",
+  "date": "2026-09-23",
+  "related": [
+    {
+      "id": "card_a1831a",
+      "slug": "radioactivity",
+      "type": "concept",
+      "title": "Radioactivity and Half-Life",
+      "hook": "You can't predict when a single unstable atom will decay, yet a huge sample decays on a clock so precise we use it to date rocks billions of years old.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_fea6ef",
+      "slug": "nuclear-fission",
+      "type": "concept",
+      "title": "Nuclear Fission",
+      "hook": "Split one heavy nucleus and it releases neutrons that split more — a chain reaction that, tamed, lights cities, and unleashed, levels them.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_a1831a",
+      "slug": "radioactivity",
+      "type": "concept",
+      "title": "Radioactivity and Half-Life",
+      "hook": "You can't predict when a single unstable atom will decay, yet a huge sample decays on a clock so precise we use it to date rocks billions of years old.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f8f28c#0",
+      "format": "flip",
+      "prompt": "Why does material composition barely matter for shielding MeV gamma rays?",
+      "back_html": "\u003cp\u003eAt those energies \u003cstrong\u003eCompton scattering\u003c/strong\u003e dominates, which depends mainly on how much matter\n(density) the photons pass through, not which elements it is made of.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f8f28c#1",
+      "format": "quiz",
+      "prompt": "How much thicker must rammed earth be than concrete for the same MeV photon attenuation?",
+      "choices": [
+        {
+          "text": "About 20% thicker",
+          "correct": true
+        },
+        {
+          "text": "About twice as thick",
+          "correct": false
+        },
+        {
+          "text": "The same thickness, since composition doesn't matter",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEarth is less dense than concrete, so it needs roughly 20% more thickness — a figure that also\nholds at higher energies where photons produce showers.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f8f28c#2",
+      "format": "flip",
+      "prompt": "When does moisture in the earth matter for shielding?",
+      "back_html": "\u003cp\u003eBelow about \u003cstrong\u003e0.1 MeV\u003c/strong\u003e, where composition and moisture affect attenuation — though low-energy\nphotons are stopped far more easily in any case.\u003c/p\u003e"
+    }
+  ]
+}

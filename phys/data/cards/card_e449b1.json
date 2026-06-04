@@ -1,0 +1,96 @@
+{
+  "id": "card_e449b1",
+  "slug": "dating-babylonian-sky-diaries",
+  "type": "paper",
+  "title": "Dating Broken Babylonian Tablets by the Sky They Describe",
+  "hook": "For six centuries, Babylonian scribes logged the night sky. A new pipeline reads the observations on damaged tablets and tests every year from 626 BCE to AD 75 to find which one matches.",
+  "key_points": [
+    "The Babylonian Astronomical Diaries record planets, the Moon and eclipses over nearly 600 years.",
+    "Many tablets are broken and have lost the line that gave their date.",
+    "A parser plus a language model turn observations into structured clauses; astronomy software tests them.",
+    "Each of 701 candidate years is ranked by how well its computed sky matches the text.",
+    "On 120 already-dated tablets, the top-ranked years contained the published year 96% of the time."
+  ],
+  "content_html": "\u003cp\u003eBabylonian scribes kept astronomical diaries for almost six centuries, recording where the Moon and planets were night after night. Many of the surviving tablets are broken and missing their dates. A team led by Lucas Pinheiro and Yuan-Sen Ting turns the sky itself into the clock.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA rule-based parser converts each recorded observation into a short structured clause. A language model checks those clauses against the text and adds any the parser missed. Astronomical software then tests the clauses against all 701 years from 626 BCE to AD 75 and ranks the years by agreement. Published dates are held back until the results are final, and every candidate year comes with the passages and computed positions behind it. On 120 tablets with known dates, the top-ranked group included the published year 96% of the time. For 56 undated entries, the system gives ranked candidate years and shows how far astronomy alone can narrow them down. It is the same celestial mechanics that predicts eclipses, run backwards.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Lucas Carrit Delgado Pinheiro",
+      "Yuan-Sen Ting",
+      "Jon Clindaniel",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2610.34297",
+    "published_at": "2026-10-25",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-29",
+  "date": "2026-10-25",
+  "related": [
+    {
+      "id": "card_a26cf1",
+      "slug": "ancient-eclipse-clocks-earths-spin",
+      "type": "news",
+      "title": "A 2,700-Year-Old Eclipse Clocks Earth's Slowing Spin",
+      "hook": "An eclipse seen in China in 709 BCE is a timestamp for Earth's rotation. Moving an ancient capital by 8 km made the record fit, and that tightened how fast Earth spun back then.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-26"
+    },
+    {
+      "id": "card_c3a98e",
+      "slug": "why-the-moon-causes-tides",
+      "type": "concept",
+      "title": "Why the Moon Causes Tides",
+      "hook": "The Moon doesn't lift the oceans so much as stretch them. Tides come from the difference in its pull across the width of the Earth.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_e449b1#0",
+      "format": "flip",
+      "prompt": "How can a tablet be dated from the astronomy it records?",
+      "back_html": "\u003cp\u003ePlanetary and lunar positions follow predictable orbits. Computing the sky for every candidate year and checking which matches the recorded observations narrows down when the tablet was written.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e449b1#1",
+      "format": "quiz",
+      "prompt": "What role does the language model play in the pipeline?",
+      "choices": [
+        {
+          "text": "It checks parsed observations against the text and adds ones the parser missed",
+          "correct": true
+        },
+        {
+          "text": "It decides the final date on its own",
+          "correct": false
+        },
+        {
+          "text": "It translates tablets with no astronomy on them",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA rule-based parser extracts structured clauses. The language model verifies them and fills gaps, and astronomical calculations do the actual year ranking.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e449b1#2",
+      "format": "flip",
+      "prompt": "How well does the method recover known dates?",
+      "back_html": "\u003cp\u003eOn 120 dated tablets, the published year was among the top-tied candidates in 96% of cases, and in 119 of 120 it appeared in the reported candidate set.\u003c/p\u003e"
+    }
+  ]
+}

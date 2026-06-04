@@ -1,0 +1,97 @@
+{
+  "id": "card_aec309",
+  "slug": "z-boson-found-inside-a-neural-network",
+  "type": "paper",
+  "title": "Finding the Z Boson Inside a Neural Network",
+  "hook": "A generative model trained on real LHC muon data was never told what a Z boson is. Interpretability tools found one inside it anyway — and could dial its mass up and down.",
+  "key_points": [
+    "ShellFlow, a generative model trained on real LHC data, learned to produce the kinematics of final-state muons.",
+    "It was never told which muons came from resonances like the Z, J/psi or Upsilon.",
+    "Interpretability methods uncovered internal features that represent those resonances anyway.",
+    "Editing the Z feature shifted the generated Z mass between about 80 and 105 GeV; removing it broadened the peak.",
+    "In both edits the rest of the invariant mass spectrum stayed mostly unchanged."
+  ],
+  "content_html": "\u003cp\u003eMechanistic interpretability — the art of finding human-understandable concepts inside neural networks — has mostly been applied to language and image models. Kevin Alberto Urquía Calderón and colleagues turned it on ShellFlow, a generative model trained on real LHC data to produce the kinematics of final-state muons, and went looking for physics.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey found features representing resonances like the Z, J/psi and Upsilon, even though the network was never told which muons came from a decaying particle. The features were built from the network's gradients and sharpened with pattern-recognition methods. Better still, they were causal handles: shifting the Z feature moved the generated Z mass anywhere between roughly 80 and 105 GeV, and deleting it produced a broader Z peak — in both cases leaving the rest of the mass spectrum mostly intact. The authors' takeaway: a generative physics model trained on unlabeled data can be edited from the inside to change a physical quantity.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Kevin Alberto Urquía Calderón",
+      "Midori Kato",
+      "Inar Timiryasov",
+      "Oleg Ruchayskiy"
+    ],
+    "url": "https://arxiv.org/abs/2611.26291",
+    "published_at": "2026-11-19",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper",
+    "interpretability",
+    "generative"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-23",
+  "date": "2026-11-19",
+  "related": [
+    {
+      "id": "card_b2d4b1",
+      "slug": "ai-learns-standard-model-from-lhc-data",
+      "type": "paper",
+      "title": "Learning Standard Model structure from LHC data with Riemannian flow matching",
+      "hook": "Told nothing about particle physics except one energy rule, an AI trained on a billion real LHC collisions spontaneously rediscovered known particle masses and a constant of the weak force.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-17"
+    },
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_aec309#0",
+      "format": "flip",
+      "prompt": "What did researchers find inside the ShellFlow generative model?",
+      "back_html": "\u003cp\u003eInternal features that represent particle resonances such as the Z, J/psi and Upsilon —\neven though the model was only trained to generate muon kinematics, with no labels.\u003c/p\u003e"
+    },
+    {
+      "id": "card_aec309#1",
+      "format": "quiz",
+      "prompt": "What happened when the researchers removed the Z feature from the network?",
+      "choices": [
+        {
+          "text": "The generated Z peak became broader, while the rest of the spectrum stayed mostly the same",
+          "correct": true
+        },
+        {
+          "text": "The model stopped generating any muons at all",
+          "correct": false
+        },
+        {
+          "text": "All resonance peaks in the spectrum disappeared together",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe edit was targeted: removing the feature broadened the Z peak but left the rest of the\ninvariant mass spectrum largely unchanged.\u003c/p\u003e"
+    },
+    {
+      "id": "card_aec309#2",
+      "format": "flip",
+      "prompt": "Why is this result notable for physics and for interpretability?",
+      "back_html": "\u003cp\u003eIt shows a model trained on unlabeled collider data discovers physical concepts on its own,\nand that those concepts can be located and edited to change a physical quantity.\u003c/p\u003e"
+    }
+  ]
+}

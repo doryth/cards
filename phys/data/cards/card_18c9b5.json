@@ -1,0 +1,130 @@
+{
+  "id": "card_18c9b5",
+  "slug": "pulsar-timing-background-prior-volume",
+  "type": "paper",
+  "title": "Is the Nanohertz Hum Too Loud — or Is It the Priors?",
+  "hook": "The gravitational-wave background in pulsar timing data looked louder than black hole binaries can explain. A new analysis says much of that excess comes from the statistics, not the sky.",
+  "key_points": [
+    "NANOGrav's nanohertz background has looked stronger than most supermassive black hole binary predictions, fuelling talk of new physics.",
+    "The amplitude is set mainly by each pulsar's auto-correlation, where the background is hard to tell apart from the pulsar's own red noise.",
+    "Averaging over the standard log-uniform red-noise priors adds a 'prior volume' term that favours a stronger background.",
+    "That term pulls the inferred amplitude more than 2 sigma above the maximum-likelihood estimate.",
+    "Profile likelihoods, cross-correlation-only estimators, or better-motivated priors lower the amplitude into agreement with black hole binaries.",
+    "The revised analysis also gives a steeper spectrum, stronger Hellings-Downs evidence, and less preference for exotic sources."
+  ],
+  "content_html": "\u003cp\u003ePulsar timing arrays have found evidence for a nanohertz gravitational-wave background — but its inferred loudness has been a puzzle. It sits above most predictions from supermassive black hole binaries, which has made room for more exotic explanations. Biwei Dai, Matias Zaldarriaga and Yacine Ali-Haïmoud argue, using NANOGrav's 15-year data, that a substantial part of that excess is a statistical artefact.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe amplitude is constrained mostly by each pulsar's auto-correlation, where the background is degenerate with the pulsar's own slow \u0026quot;red\u0026quot; noise. In a Bayesian analysis you average over every allowed red-noise level, and with the standard log-uniform priors there is simply more prior volume in configurations where the background does the work. The authors decompose the posterior and find this volume term drags the amplitude more than 2 sigma above the maximum-likelihood estimate. The Hellings-Downs cross-correlations between pulsars — the signature that measures the background alone — are not yet strong enough to push back.\u003c/p\u003e\n\u003cp\u003eSwap in a profile likelihood, a cross-correlation-only estimator, or priors that are uniform in power or informed by the pulsar population, and the amplitude drops into agreement with black hole binaries. As a bonus the spectrum steepens toward binary predictions, the Hellings-Downs evidence strengthens, and the case for new-physics sources weakens. It is a sharp reminder that in a weak-signal regime, the prior can quietly become part of the measurement.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Biwei Dai",
+      "Matias Zaldarriaga",
+      "Yacine Ali-Haïmoud"
+    ],
+    "url": "https://arxiv.org/abs/2610.28739",
+    "published_at": "2026-10-20",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-22",
+  "date": "2026-10-20",
+  "related": [
+    {
+      "id": "card_106f83",
+      "slug": "first-single-black-hole-binary-in-pulsar-timing",
+      "type": "paper",
+      "title": "Picking One Black Hole Binary Out of the Hum",
+      "hook": "Pulsar timing arrays hear a nanohertz hum from countless supermassive black hole pairs. The next milestone is resolving a single one — here is what it will look like.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-26"
+    },
+    {
+      "id": "card_67d2a9",
+      "slug": "stochastic-gravitational-wave-background-limits",
+      "type": "paper",
+      "title": "Closing In on the Gravitational-Wave Hum",
+      "hook": "Every merger the universe has ever had leaves a faint background rumble. LIGO-Virgo-KAGRA still can't hear it — but their new limit is now within a factor of a few of where it should be.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d28d24",
+      "slug": "big-bang-nucleosynthesis-tests-nanograv-phase-transitions",
+      "type": "paper",
+      "title": "Primordial Deuterium Pushes Back on a NANOGrav Explanation",
+      "hook": "A violent phase transition in the early universe could explain NANOGrav's gravitational-wave hum — but deuterium made minutes after the Big Bang may rule out the simplest version.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_18c9b5#0",
+      "format": "flip",
+      "prompt": "Why is the background amplitude hard to pin down from each pulsar's own timing data?",
+      "back_html": "\u003cp\u003eIn a pulsar's auto-correlation, the gravitational-wave background looks much like that\npulsar's intrinsic red noise, so the two are degenerate and trade off against each other.\u003c/p\u003e"
+    },
+    {
+      "id": "card_18c9b5#1",
+      "format": "quiz",
+      "prompt": "According to the authors, what mainly inflates the inferred background amplitude?",
+      "choices": [
+        {
+          "text": "A prior volume effect from marginalising over log-uniform red-noise priors",
+          "correct": true
+        },
+        {
+          "text": "An unexpectedly large population of nearby black hole binaries",
+          "correct": false
+        },
+        {
+          "text": "Timing errors in a handful of unusually noisy pulsars",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMarginalising over the standard red-noise priors adds a volume term favouring a stronger\nbackground, pushing the amplitude more than 2 sigma above the maximum-likelihood value.\u003c/p\u003e"
+    },
+    {
+      "id": "card_18c9b5#2",
+      "format": "quiz",
+      "prompt": "Why don't the Hellings-Downs cross-correlations fix the problem on their own?",
+      "choices": [
+        {
+          "text": "They isolate the background but are not yet strong enough to outweigh the volume term",
+          "correct": true
+        },
+        {
+          "text": "They are also dominated by each pulsar's intrinsic red noise",
+          "correct": false
+        },
+        {
+          "text": "They are excluded from the standard NANOGrav analysis",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eCross-correlations between pulsars measure the background alone, but in the 15-year data\nthey are too weak to counter the pull of the prior volume term.\u003c/p\u003e"
+    }
+  ]
+}

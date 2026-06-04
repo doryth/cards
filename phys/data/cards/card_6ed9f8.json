@@ -1,0 +1,105 @@
+{
+  "id": "card_6ed9f8",
+  "slug": "one-way-mirror-box-traps-sunlight",
+  "type": "paper",
+  "title": "A Maxwell's Demon for Light, Built From Mirrors",
+  "hook": "A box whose walls let visible light in but bounce infrared back acts like Maxwell's demon for photons — trapping sunlight's energy without any intelligence or measurement.",
+  "key_points": [
+    "The design pairs a mirror that passes short wavelengths but reflects longer ones with a material that converts light to longer wavelengths.",
+    "Light enters, gets converted, and can no longer escape the way it came: a self-acting one-way door.",
+    "A box of such walls around a blackbody absorber accumulates and stores thermal radiation.",
+    "Proposed uses: solar thermal energy and thermophotovoltaics with an ultra-low-bandgap cell inside.",
+    "In the ideal limit, efficiency could approach the 93.3% Landsberg limit for solar conversion."
+  ],
+  "content_html": "\u003cp\u003eMaxwell's demon is the thought experiment of a tiny being that sorts fast and slow molecules, seemingly beating the second law. Mark Raizen, Aaron Barr and Ahmed Helal propose a passive version for photons. The key ingredients are a multilayer dielectric mirror that transmits light in one wavelength band but reflects longer wavelengths, followed by a material that irreversibly shifts light to longer wavelengths — say blue to red.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eLight passes through the mirror, gets converted, and then can't return through the same door. Build a whole box from these walls and you have a self-acting demon. The authors' main case uses walls that pass visible light but reflect infrared, around a perfect blackbody: sunlight comes in, is absorbed and re-emitted as infrared, and stays trapped, accumulating thermal radiation.\u003c/p\u003e\n\u003cp\u003eThey suggest applications in solar thermal energy and thermophotovoltaics, with an ultra-low-bandgap cell inside the box. In the ideal optical limit, repeated photon recycling could push efficiency toward the Landsberg limit of 93.3% — the thermodynamic ceiling for solar conversion. The irreversible conversion step is what keeps the scheme consistent with the second law. It's a theoretical proposal; real mirrors and absorbers will fall short of ideal.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Mark G. Raizen",
+      "Aaron Barr",
+      "Ahmed Helal"
+    ],
+    "url": "https://arxiv.org/abs/2611.21972",
+    "published_at": "2026-11-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "heat-thermo",
+    "light-optics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-16",
+  "related": [
+    {
+      "id": "card_74d0f8",
+      "slug": "what-really-powers-a-quantum-demon",
+      "type": "paper",
+      "title": "The Quantum Demon Was Cheating in a Different Way Than We Thought",
+      "hook": "The story went: perfectly tell apart overlapping quantum states and you could break the second law. A new analysis says that operation makes things worse — the real culprit is its reverse.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_7150b9",
+      "slug": "heat-engines-and-efficiency",
+      "type": "concept",
+      "title": "Heat Engines and Why None Are Perfect",
+      "hook": "Every car engine and power plant turns heat into motion — but physics forbids turning all of it. Some heat must always be thrown away, which is why perpetual motion is impossible.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_6ed9f8#0",
+      "format": "flip",
+      "prompt": "Why can't light escape the proposed one-way mirror box once inside?",
+      "back_html": "\u003cp\u003eThe walls pass short-wavelength light but reflect long wavelengths; inside, the light is\n\u003cstrong\u003eirreversibly converted\u003c/strong\u003e to longer wavelengths, so it can't get back out through the entrance.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6ed9f8#1",
+      "format": "quiz",
+      "prompt": "What upper limit could the ideal photonic-demon solar converter approach?",
+      "choices": [
+        {
+          "text": "The Landsberg limit of 93.3%",
+          "correct": true
+        },
+        {
+          "text": "100% — the demon beats the second law",
+          "correct": false
+        },
+        {
+          "text": "The ~33% single-junction solar-cell limit",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNear-complete photon recycling could push conversion toward the thermodynamic Landsberg\nlimit, 93.3% — high, but still within thermodynamics.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6ed9f8#2",
+      "format": "flip",
+      "prompt": "What makes this a 'self-acting' Maxwell's demon?",
+      "back_html": "\u003cp\u003eNo measurement or decision-making: the sorting is done passively by wavelength-selective\nmirrors plus an \u003cstrong\u003eirreversible\u003c/strong\u003e wavelength conversion.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "card_aa1b5e",
+  "slug": "evolving-dark-energy-prior-sensitivity",
+  "type": "paper",
+  "title": "Evolving Dark Energy Depends on Your Prior",
+  "hook": "Recent data seemed to favor dark energy that changes over time. Swap the default flat prior for a principled 'uninformative' one, and the model comparison flips back to a cosmological constant.",
+  "key_points": [
+    "The re-analysis combines DESI DR2 BAO, Planck CMB, and several Type Ia supernova samples.",
+    "It replaces uniform priors with the Jeffreys prior, a standard choice meant to be uninformative.",
+    "Parameter estimates for evolving dark energy barely move — the constraints are robust to the prior.",
+    "But the Bayesian evidence flips: combinations that favored evolving dark energy now prefer plain ΛCDM.",
+    "The cause is a larger Occam penalty that punishes the extra parameters for overfitting the data."
+  ],
+  "content_html": "\u003cp\u003eGalaxy-survey results from DESI, combined with the cosmic microwave background and supernovae, have hinted that dark energy may weaken over time rather than staying a constant. Those hints usually rest on Bayesian model comparison, which weighs how well each model fits against how much freedom it has. Layton, Hall, and Robertson ask how much that verdict depends on the priors analysts assume.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey re-analyze DESI DR2 BAO, Planck 2018 CMB, and several supernova compilations using the Jeffreys prior, a standard choice designed to be uninformative, and build a JAX-accelerated pipeline to make it affordable. The parameter constraints on how dark energy evolves hardly change. The evidence does: in dataset combinations that favored evolving dark energy under uniform priors, the preference reverses, and existing preferences for the standard ΛCDM model get stronger. The authors trace this to the Jeffreys prior's larger Occam penalty against the extra parameters. It doesn't settle whether dark energy evolves, but it shows the claimed evidence is sensitive to an analysis choice that is often treated as a default.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Joshua Layton",
+      "Alex Hall",
+      "Naomi Clare Robertson"
+    ],
+    "url": "https://arxiv.org/abs/2610.26493",
+    "published_at": "2026-10-19",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-22",
+  "date": "2026-10-19",
+  "related": [
+    {
+      "id": "card_1d07ca",
+      "slug": "is-dark-energy-evolving",
+      "type": "paper",
+      "title": "Is Dark Energy Changing Over Time?",
+      "hook": "For decades dark energy looked like a constant. New galaxy-survey data hints it may evolve — and that would shift even our measured value of the cosmic expansion rate.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-03"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_897aa7",
+      "slug": "desi-dr2-unified-tracer-bao",
+      "type": "paper",
+      "title": "Merging DESI's Galaxy Catalogs Into One Cosmic Ruler",
+      "hook": "DESI surveys different galaxy types that overlap in space. Weighting them into a single catalog avoids double-counting the same volume — and the evolving-dark-energy hint survives.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-28"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_aa1b5e#0",
+      "format": "flip",
+      "prompt": "What changed when the analysis used the Jeffreys prior instead of uniform priors?",
+      "back_html": "\u003cp\u003eParameter constraints barely moved, but the \u003cstrong\u003eBayesian evidence\u003c/strong\u003e flipped —\ncombinations that had favored evolving dark energy now prefer ΛCDM.\u003c/p\u003e"
+    },
+    {
+      "id": "card_aa1b5e#1",
+      "format": "quiz",
+      "prompt": "Why does the Jeffreys prior penalize the evolving-dark-energy model more?",
+      "choices": [
+        {
+          "text": "It applies a larger Occam penalty against extra parameters that overfit the data",
+          "correct": true
+        },
+        {
+          "text": "It discards the supernova data entirely",
+          "correct": false
+        },
+        {
+          "text": "It forces the dark energy equation of state to be exactly constant",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eModel evidence rewards fit but charges for flexibility. Under the Jeffreys prior the\ncharge for the extra dark-energy parameters is bigger, so the simpler model wins.\u003c/p\u003e"
+    },
+    {
+      "id": "card_aa1b5e#2",
+      "format": "flip",
+      "prompt": "What's the transferable lesson about Bayesian model comparison here?",
+      "back_html": "\u003cp\u003eParameter estimates can be robust to the prior while the \u003cstrong\u003eevidence\u003c/strong\u003e for one model\nover another is not — so prior choice can decide which model \u0026quot;wins.\u0026quot;\u003c/p\u003e"
+    }
+  ]
+}

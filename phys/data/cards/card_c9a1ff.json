@@ -1,0 +1,116 @@
+{
+  "id": "card_c9a1ff",
+  "slug": "hidden-triples-mimic-mond",
+  "type": "paper",
+  "title": "Hidden Third Stars Can Fake a Gravity Anomaly",
+  "hook": "Wide binary stars are a clean test of whether gravity changes at low acceleration. But a pair that is secretly a trio can look exactly like modified gravity.",
+  "key_points": [
+    "Wide binaries test gravity at very low accelerations, where MOND predicts a boost over Newton.",
+    "Some apparent 'binaries' are really triples. A hidden third star changes the measured orbital speeds.",
+    "The model estimates about 6% of all triples will stay undetectable even with future data, so tests must account for them.",
+    "Two Gaia DR3 studies reached opposite verdicts. One modeled undetected triples; the one that found a MOND signal assumed none.",
+    "About 10% of that second sample is estimated to be triples, which mimic MOND at low acceleration but look Newtonian at high acceleration."
+  ],
+  "content_html": "\u003cp\u003eIf gravity really strengthens at very low accelerations, as Modified Newtonian Dynamics (MOND) proposes, wide binary stars should show it. They orbit so far apart that their mutual pull is tiny. The catch, according to P. Shepherd, W. Sutherland and C. Pittordis in a paper on arXiv, is that some of these \u0026quot;binaries\u0026quot; are actually triples, and hidden companions can imitate the very signal being sought.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe team updated their model of how many triple systems future surveys will detect, and described the motions of the roughly 6% that will remain invisible, which any wide-binary gravity test will have to model. They then applied it to two earlier studies that used only Gaia DR3 data to clean their samples and reached opposite conclusions. Pittordis et al. (2025) forward-modeled undetected triples and found no MOND signal. Hernandez (2023) assumed a pure binary sample. The new estimate is that about 18% of all triples passed Hernandez's cuts, leaving the final sample about 10% triples. Those triples look like MOND at low acceleration and like Newtonian binaries at high acceleration. The authors conclude that triple contamination has to be modeled, not assumed away. It is a direct challenge to analyses that report a MOND-like anomaly.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "P. Shepherd",
+      "W. Sutherland",
+      "C. Pittordis"
+    ],
+    "url": "https://arxiv.org/abs/2612.01848",
+    "published_at": "2026-12-01",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "gravity-orbits",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-04",
+  "date": "2026-12-01",
+  "related": [
+    {
+      "id": "card_9c3949",
+      "slug": "wide-binary-stars-confirm-mond-anomaly",
+      "type": "paper",
+      "title": "Revisiting Data Quality Control and Multiple-star Modeling in Wide Binary Gravity Tests: Confirmation of MOND-type Gravitational Anomaly at Low Acceleration",
+      "hook": "Pairs of stars orbiting each other from far apart keep showing gravity is stronger than Newton predicts — a careful re-check just failed to make the anomaly disappear.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "card_2082d8",
+      "slug": "mond-vs-dark-matter-rotation-curves",
+      "type": "paper",
+      "title": "Dark Matter vs. MOND: Galaxy Rotation Curves Still Can't Decide",
+      "hook": "Fit 147 spiral galaxies with five dark matter models and MOND, then stretch their rotation curves out to a million light-years with lensing. The answer depends on the scale you look at.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_9c3949",
+      "slug": "wide-binary-stars-confirm-mond-anomaly",
+      "type": "paper",
+      "title": "Revisiting Data Quality Control and Multiple-star Modeling in Wide Binary Gravity Tests: Confirmation of MOND-type Gravitational Anomaly at Low Acceleration",
+      "hook": "Pairs of stars orbiting each other from far apart keep showing gravity is stronger than Newton predicts — a careful re-check just failed to make the anomaly disappear.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-16"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_c9a1ff#0",
+      "format": "flip",
+      "prompt": "Why are wide binary stars used to test MOND?",
+      "back_html": "\u003cp\u003eStars that orbit far apart feel very low accelerations, exactly where MOND predicts gravity\nshould be stronger than Newton's law says.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c9a1ff#1",
+      "format": "quiz",
+      "prompt": "Why can an undetected triple system be mistaken for a MOND signal?",
+      "choices": [
+        {
+          "text": "The hidden third star alters the pair's motion, mimicking extra gravity at low acceleration",
+          "correct": true
+        },
+        {
+          "text": "Triples always orbit faster at every acceleration, so they inflate all tests equally",
+          "correct": false
+        },
+        {
+          "text": "The third star's light makes the pair look farther away than it is",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors find contaminating triples mimic MOND at low accelerations but look like ordinary\nNewtonian binaries at high accelerations, matching the pattern of a real anomaly.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c9a1ff#2",
+      "format": "flip",
+      "prompt": "What separates the two Gaia DR3 wide-binary studies that disagreed?",
+      "back_html": "\u003cp\u003eOne explicitly modeled undetected triples. The other assumed a pure binary sample, which this\npaper estimates was still about 10% triples.\u003c/p\u003e"
+    }
+  ]
+}

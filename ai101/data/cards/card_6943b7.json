@@ -1,0 +1,105 @@
+{
+  "id": "card_6943b7",
+  "slug": "weathernext-3-forecasts",
+  "type": "news",
+  "title": "Google's AI Weather Model Gets Sharper on Rain and Snow",
+  "hook": "WeatherNext 3 is Google's updated forecasting model, and the claimed gains land where forecasts most often disappoint you: precipitation.",
+  "key_points": [
+    "Google is rolling out WeatherNext 3, an updated AI weather model, per The Verge.",
+    "The company says it's more accurate, especially at predicting rain and snowfall.",
+    "Google claims forecasts at 'unprecedented resolution' for a global picture.",
+    "AI weather models learn patterns from decades of past observations instead of simulating physics equations.",
+    "That makes them far cheaper to run, so forecasts can be refreshed and re-run more often.",
+    "These are the company's own claims; forecast skill is judged over seasons, not at launch."
+  ],
+  "content_html": "\u003cp\u003eGoogle is rolling out WeatherNext 3, an update to its AI weather model, and says it forecasts more accurately — with the biggest gains in predicting rain and snowfall, at what the company describes to The Verge as \u0026quot;unprecedented resolution\u0026quot; for a global picture.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003ePrecipitation is a good place to claim progress, because it's where ordinary forecasts feel least trustworthy. Whether it will rain on your street, this afternoon, is a much harder question than tomorrow's high temperature.\u003c/p\u003e\n\u003cp\u003eThe reason AI keeps showing up in weather is a change in method. Conventional forecasting simulates the physics of the atmosphere, which takes enormous supercomputer time. An AI weather model instead learns statistical patterns from decades of recorded observations, and once trained, produces a forecast far more cheaply — which means it can be run more often, at finer detail, and on ordinary hardware.\u003c/p\u003e\n\u003cp\u003eWorth keeping in mind: these are Google's claims on launch day. Forecasting is one of the few fields where boasts get graded automatically — by the weather — so the honest verdict arrives over the coming seasons.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Justine Calma"
+    ],
+    "url": "https://theverge.com/tech/988921/weather-forecast-ai-model-google-satellite-update",
+    "published_at": "2026-09-03",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-everyday",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "inference"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-07",
+  "date": "2026-09-03",
+  "related": [
+    {
+      "id": "card_8415d3",
+      "slug": "deepmind-hurricane-forecast",
+      "type": "news",
+      "title": "An AI Weather Model Bought Forecasters an Extra Day",
+      "hook": "DeepMind's hurricane forecasts surprised weather scientists by earning roughly a day of extra warning — and the open-source model works from lower-resolution data than traditional forecasting needs.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-08"
+    },
+    {
+      "id": "card_6e9316",
+      "slug": "firesat-wildfire-satellites",
+      "type": "news",
+      "title": "Satellites Now Use AI to Catch Wildfires the Size of a Tennis Court",
+      "hook": "Three new satellites just launched with one job: spot a wildfire early enough to matter — using AI that checks every image against a thousand before it, to tell smoke from a false alarm.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-17"
+    },
+    {
+      "id": "card_af34d5",
+      "slug": "ai-in-everyday-tools",
+      "type": "concept",
+      "title": "AI in Everyday Tools",
+      "hook": "You've used AI for years without calling it that — every time your phone unlocks with your face, your maps reroute around traffic, or your inbox filters spam.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_6943b7#0",
+      "format": "quiz",
+      "prompt": "How does an AI weather model differ from a traditional forecast model?",
+      "choices": [
+        {
+          "text": "It learns patterns from decades of past observations instead of simulating physics equations",
+          "correct": true
+        },
+        {
+          "text": "It asks a chatbot what the weather will be",
+          "correct": false
+        },
+        {
+          "text": "It only works for a single city at a time",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTraditional forecasting crunches physics equations on supercomputers. AI models\ninstead learn from historical weather data, which makes them much cheaper to run.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6943b7#1",
+      "format": "flip",
+      "prompt": "Which part of the forecast does Google claim WeatherNext 3 improves most?",
+      "back_html": "\u003cp\u003ePrecipitation — it says the model is more accurate at predicting rain and snowfall,\nat what it calls unprecedented resolution for a global forecast.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6943b7#2",
+      "format": "flip",
+      "prompt": "Why treat launch-day accuracy claims about a weather model cautiously?",
+      "back_html": "\u003cp\u003eThey're the company's own numbers. Forecast skill is only really established by\ncomparing predictions against what actually happened, over many months.\u003c/p\u003e"
+    }
+  ]
+}

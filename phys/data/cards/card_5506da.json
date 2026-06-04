@@ -1,0 +1,115 @@
+{
+  "id": "card_5506da",
+  "slug": "galactic-center-maser-reference-frame",
+  "type": "paper",
+  "title": "A 30-Year Ruler for the Milky Way's Black Hole",
+  "hook": "To test gravity with stars orbiting Sgr A*, you first need a map that doesn't drift. Thirty years of radio masers now pin it down to under an astronomical unit.",
+  "key_points": [
+    "Star orbits around Sgr A* test gravity only if positions sit in a stable frame tied to the black hole itself.",
+    "The frame uses 15 SiO masers — stars that shine bright at radio wavelengths — plus Sgr A*'s own radio glow at 43 GHz.",
+    "Their mean offset from Sgr A* is known to 0.08 mas today, about 0.6 AU at the Galactic Center's 8.2 kpc distance.",
+    "The radio and infrared frames agree to about 10-15 microarcseconds per year, under 1 km/s of drift.",
+    "The masers themselves vary: IRS 7 brightened 30-fold in one component since 2022, which may cap future precision."
+  ],
+  "content_html": "\u003cp\u003eThe stars racing around Sgr A*, the Milky Way's central black hole, are a natural gravity laboratory — but only if you know exactly where the black hole sits on the images. Jeremy Darling and colleagues, including Nobel laureates Andrea Ghez and Reinhard Genzel, combine 30 years of radio observations into an updated reference frame for the inner parsec of the Galaxy.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe trick is a set of 15 SiO masers: evolved stars whose molecular envelopes emit strongly at radio wavelengths, while the stars also show up in infrared images. Measured with radio interferometry against Sgr A*'s own 43 GHz emission, they connect infrared star positions to the black hole. The mean maser offset from Sgr A* is now uncertain by only 0.08 milliarcseconds, about 0.6 AU at 8.2 kpc — comparable to the size of the masers' emitting regions. The radio and infrared frames stay aligned to roughly 10-15 microarcseconds per year.\u003c/p\u003e\n\u003cp\u003eThe masers are not perfectly steady, though. Their brightness and velocity structure change, and IRS 7 shows a 30-fold brightening in a blueshifted component since 2022. The authors suggest this variability may limit future improvements, especially for measuring stars' radial accelerations.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jeremy Darling",
+      "Jennie Paine",
+      "Matthew Hosek",
+      "Shoko Sakai",
+      "Stefan Gillessen",
+      "Tatsuya Akiba-Lewis",
+      "Andrea Ghez",
+      "Frank Eisenhauer",
+      "Reinhard Genzel"
+    ],
+    "url": "https://arxiv.org/abs/2610.31766",
+    "published_at": "2026-10-22",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-26",
+  "date": "2026-10-22",
+  "related": [
+    {
+      "id": "card_079340",
+      "slug": "star-orbiting-milky-ways-black-hole-spin",
+      "type": "paper",
+      "title": "A Star Fast Enough to Reveal Our Black Hole's Spin",
+      "hook": "A faint star discovered orbiting Sgr A*, the Milky Way's central black hole, whips around at 25,000 km/s — fast enough that its motion could finally reveal whether the black hole is spinning.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5506da#0",
+      "format": "flip",
+      "prompt": "Why do Galactic Center astronomers need a dedicated reference frame?",
+      "back_html": "\u003cp\u003eStellar orbits around Sgr A* probe its mass and test gravity, but only if star\npositions are measured in a frame that is precise, stable and tied to the black hole.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5506da#1",
+      "format": "quiz",
+      "prompt": "What links the infrared star images to Sgr A*'s radio position?",
+      "choices": [
+        {
+          "text": "SiO masers — stars visible in both radio and infrared",
+          "correct": true
+        },
+        {
+          "text": "Distant quasars in the same field of view",
+          "correct": false
+        },
+        {
+          "text": "Gravitational-wave sources near the black hole",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe masers are measured in radio relative to Sgr A* and also seen in infrared,\nso they tie the two maps together.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5506da#2",
+      "format": "quiz",
+      "prompt": "What may set a floor on how much better this frame can get?",
+      "choices": [
+        {
+          "text": "Variability of the masers themselves in brightness and velocity structure",
+          "correct": true
+        },
+        {
+          "text": "The black hole's event horizon blocking the masers",
+          "correct": false
+        },
+        {
+          "text": "The uncertainty in Earth's orbit around the Sun",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMasers like IRS 7, which brightened 30-fold in one component since 2022, change\nshape, limiting future astrometry and especially radial-acceleration measurements.\u003c/p\u003e"
+    }
+  ]
+}

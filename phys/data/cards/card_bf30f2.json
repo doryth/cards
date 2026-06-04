@@ -1,0 +1,126 @@
+{
+  "id": "card_bf30f2",
+  "slug": "starlink-leakage-and-radio-astronomy",
+  "type": "news",
+  "title": "Satellites Are Leaking Into Astronomy's Quiet Bands",
+  "hook": "Radio astronomy depends on a handful of legally protected frequencies. Satellite constellations don't transmit there — they leak there, and the rules were never written for that.",
+  "key_points": [
+    "Radio telescopes detect signals fantastically weaker than any human transmitter.",
+    "Certain bands are reserved by international agreement so astronomers have somewhere quiet to listen.",
+    "The concern is unintended electromagnetic leakage, not deliberate transmission inside those bands.",
+    "Leakage is far harder to regulate: spectrum rules govern what you broadcast, not what escapes.",
+    "Thousands of satellites in low Earth orbit mean the interference is overhead almost everywhere."
+  ],
+  "content_html": "\u003cp\u003eA radio telescope is an instrument for detecting almost nothing. The signals it chases — hydrogen in distant galaxies, pulsar ticks, fast radio bursts — arrive with power measured in fractions of a femtowatt, many orders of magnitude below anything a human transmitter puts out. That is why certain frequency bands are reserved by international agreement: astronomers need somewhere on the dial where nobody else is allowed to talk. Growing satellite constellations are complicating that arrangement, and the mechanism is an awkward one.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe issue raised here is not that satellites transmit inside the protected bands. It is that their electronics leak. Any powered system radiates energy it never intended to send, spilling across frequencies that have nothing to do with its actual downlink, and spectrum regulation is built almost entirely around intentional emission — what you broadcast, at what power, in which band. Unintended radiation falls into a gap. Geography, astronomy's usual defence, does not help either: radio observatories get built in deliberately remote places to escape terrestrial noise, but a constellation of thousands of satellites in low Earth orbit puts a source overhead at essentially every site on the planet. The discussion around the piece reflects the live tension between the two uses of the sky. Treat the specific figures as reporting rather than peer-reviewed measurement, and follow the link for the details.\u003c/p\u003e",
+  "source": {
+    "name": "Gadget Review",
+    "url": "https://gadgetreview.com/starlinks-signal-leakage-is-threatening-radio-astronomys-most-critical-frequencies",
+    "published_at": "2026-09-12",
+    "license": "Gadget Review (news article)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "light-optics"
+  ],
+  "tags": [
+    "news",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-14",
+  "date": "2026-09-12",
+  "related": [
+    {
+      "id": "card_80e637",
+      "slug": "electromagnetic-spectrum",
+      "type": "concept",
+      "title": "The Electromagnetic Spectrum",
+      "hook": "Radio, microwaves, the warmth of sunlight, the colors you see, and a hospital X-ray are all the same thing — electromagnetic waves, differing only in wavelength.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_bc9454",
+      "slug": "long-period-radio-transients",
+      "type": "news",
+      "title": "Cracking the Long-Period Radio Transient Mystery",
+      "hook": "Some cosmic signals pulse every hour or so — far too slow for the usual suspects. Astronomers traced one to a white dwarf feeding off its companion star.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-02"
+    },
+    {
+      "id": "card_9d6f94",
+      "slug": "fast-radio-bursts-track-star-formation",
+      "type": "paper",
+      "title": "Fast Radio Bursts Follow Star Formation Almost Instantly",
+      "hook": "Mysterious millisecond flashes from across the universe closely track where new stars are being born — with almost no time lag, ruling out one of the leading theories of what causes them.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-10"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_80e637",
+      "slug": "electromagnetic-spectrum",
+      "type": "concept",
+      "title": "The Electromagnetic Spectrum",
+      "hook": "Radio, microwaves, the warmth of sunlight, the colors you see, and a hospital X-ray are all the same thing — electromagnetic waves, differing only in wavelength.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_bf30f2#0",
+      "format": "quiz",
+      "prompt": "What distinguishes leakage from ordinary radio interference?",
+      "choices": [
+        {
+          "text": "It escapes as an unintended by-product rather than being deliberately broadcast",
+          "correct": true
+        },
+        {
+          "text": "It only occurs at optical wavelengths",
+          "correct": false
+        },
+        {
+          "text": "It comes from ground stations rather than satellites",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSpectrum regulations govern what a transmitter intentionally sends. Electronics also radiate\nas a side effect, and that escaping energy is much harder to legislate against.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bf30f2#1",
+      "format": "flip",
+      "prompt": "Why are some radio bands protected by international agreement?",
+      "back_html": "\u003cp\u003eAstronomical radio signals are vanishingly weak compared with human transmitters, so\nastronomers need reserved frequencies where nothing terrestrial is supposed to be shouting.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bf30f2#2",
+      "format": "quiz",
+      "prompt": "Why does a large low-Earth-orbit constellation make the problem harder to escape?",
+      "choices": [
+        {
+          "text": "With thousands of satellites, there is almost always one overhead wherever you build",
+          "correct": true
+        },
+        {
+          "text": "Low orbits make satellites transmit at higher power by regulation",
+          "correct": false
+        },
+        {
+          "text": "Satellites in low orbit emit visible light instead of radio",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRemote sites protect telescopes from ground-based interference. They offer no protection\nfrom a source that is directly above every site on Earth.\u003c/p\u003e"
+    }
+  ]
+}

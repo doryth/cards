@@ -1,0 +1,120 @@
+{
+  "id": "card_af14fa",
+  "slug": "ai-scraping-opt-out-standard",
+  "type": "news",
+  "title": "Big AI Labs Back One Shared Way to Say \"Don't Train on Me\"",
+  "hook": "OpenAI, Google, Microsoft, and Anthropic say they'll honor a new shared signal that lets publishers opt out of AI scraping once, for every company at the same time.",
+  "key_points": [
+    "OpenAI, Google, Microsoft, and Anthropic say they will adopt a shared opt-out standard for AI scraping.",
+    "Publishers set their AI training preferences once, instead of separately for each company.",
+    "The signal is a shared \"policy token\" that sites can publish, per The Verge.",
+    "Until now, opting out meant blocking each AI company's crawler one by one.",
+    "It's a voluntary standard: it works only as well as the companies honor it."
+  ],
+  "content_html": "\u003cp\u003eOpenAI, Google, Microsoft, and Anthropic say they'll adopt a new standard that publishers can use to opt out of having their content scraped for AI. The Verge's Emma Roth reports (following Search Engine Roundtable) that the shared \u0026quot;policy token\u0026quot; lets a site state its AI training preferences once and have them apply across all of those companies.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMost AI models learn from huge amounts of text collected from the web. Sites that didn't want their work used for training have had to track down and block each company's crawler separately, and the list keeps growing. A single shared signal makes saying no much simpler.\u003c/p\u003e\n\u003cp\u003eIt's still a promise, not a lock. A standard like this works only as long as the companies honor it, and it doesn't undo training that has already happened. The bigger fights over whether training on copyrighted work is allowed at all are still going through the courts.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
+    "published_at": "2026-10-30",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-ownership",
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "dataset"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-11-02",
+  "date": "2026-10-30",
+  "related": [
+    {
+      "id": "card_efe310",
+      "slug": "who-owns-ai-output",
+      "type": "concept",
+      "title": "Who Owns AI's Output?",
+      "hook": "You typed the prompt, the AI made the image — so who owns it? The law is genuinely unsettled, and the answer depends on where you are and how much was really you.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_78574d",
+      "slug": "web-scraper-court-win",
+      "type": "news",
+      "title": "A Web Scraper Beat Google and Reddit in Court",
+      "hook": "\"Google and Reddit do not own the Internet,\" the winner said — after a court rejected their attempt to use copyright takedown law to stop a company from collecting public web pages.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "card_ee0bea",
+      "slug": "meta-terms-news-scraping",
+      "type": "news",
+      "title": "Meta's Fine Print Could Let It Train AI on News Sites",
+      "hook": "A quiet rewrite of Meta's business terms appeared to let it scrape publishers' websites to train AI for free. After weeks of backlash, Meta abandoned the update.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-16"
+    },
+    {
+      "id": "card_6f1aff",
+      "slug": "twitch-ai-training-optout",
+      "type": "news",
+      "title": "Your Streams Trained Amazon's AI. Now There's a Switch.",
+      "hook": "Twitch content has fed Amazon's AI models for years. A new setting finally lets streamers opt out — of future training only, which is how these switches usually work.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-12"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_efe310",
+      "slug": "who-owns-ai-output",
+      "type": "concept",
+      "title": "Who Owns AI's Output?",
+      "hook": "You typed the prompt, the AI made the image — so who owns it? The law is genuinely unsettled, and the answer depends on where you are and how much was really you.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_af14fa#0",
+      "format": "flip",
+      "prompt": "What problem does the new shared AI opt-out standard solve for publishers?",
+      "back_html": "\u003cp\u003ePublishers used to opt out company by company. With the shared signal they state their\nAI training preferences once, and every participating company applies them.\u003c/p\u003e"
+    },
+    {
+      "id": "card_af14fa#1",
+      "format": "quiz",
+      "prompt": "What's the main limitation of an opt-out standard like this?",
+      "choices": [
+        {
+          "text": "It's voluntary, so it only works if AI companies actually honor it",
+          "correct": true
+        },
+        {
+          "text": "It deletes content that models have already been trained on",
+          "correct": false
+        },
+        {
+          "text": "It only works for sites that pay a licensing fee",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIt's a signal the companies have promised to respect. Nothing technically stops a crawler\nfrom ignoring it, so it depends on their commitment.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "card_52dbf5",
+  "slug": "boson-sampling-on-a-chip",
+  "type": "paper",
+  "title": "Eleven Thousand Photons on a Single Chip",
+  "hook": "Gaussian boson sampling usually means a room of mirrors that drifts out of alignment. This one fits on a lithium niobate chip and logged 11,059 photons in a millisecond.",
+  "key_points": [
+    "Gaussian boson sampling is the photonic route to demonstrating quantum computational advantage.",
+    "Table-top versions suffer from alignment demands, phase drift, and limited programmability.",
+    "The team integrated modulators, delay lines, and the interferometer onto one thin-film lithium niobate chip.",
+    "Running at a 4 GHz clock, it recorded detection events of up to 11,059 photons within one millisecond.",
+    "Reconfigured as a 'world model', it beat a classical echo state network with fewer trainable parameters."
+  ],
+  "content_html": "\u003cp\u003eGaussian boson sampling is the photonic bid for quantum computational advantage: send squeezed light through a big interferometer, measure where the photons land, and pose a sampling problem that classical computers struggle to reproduce. The demonstrations have been impressive and fragile in equal measure — benches of precisely aligned optics whose phases drift and whose configuration is hard to change. A team led by Xian-Min Jin reports squeezing the whole thing onto a chip.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe device is thin-film lithium niobate, a material that supports fast electro-optic modulation, and it monolithically integrates the high-speed modulators, the on-chip delay lines, and the interferometric network itself. The delay lines are what make the trick work: by multiplexing across time as well as space, one modest piece of hardware stands in for a far larger static interferometer. Running at a 4 GHz clock rate, the authors report detection events of up to 11,059 photons within a single millisecond. They then do something less expected — reconfigure the same photonic hardware as a \u0026quot;world model\u0026quot; for predicting physical dynamics, reporting lower prediction error than a classical echo state network baseline while training fewer readout parameters. Whether that second result holds up against stronger classical baselines is a question for follow-up work; the engineering milestone is the chip. See the preprint for the architecture and benchmarks.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yu-Xuan Fu",
+      "He-Yu Shen",
+      "Ke-Ming Hu",
+      "Xian-Min Jin"
+    ],
+    "url": "https://arxiv.org/abs/2609.11922",
+    "published_at": "2026-09-10",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "light-optics"
+  ],
+  "tags": [
+    "paper",
+    "benchmark"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-14",
+  "date": "2026-09-10",
+  "related": [
+    {
+      "id": "card_2a0bb3",
+      "slug": "programmable-photonic-chip-slow-light",
+      "type": "news",
+      "title": "A Photonic Chip That Slows Light on Command",
+      "hook": "Light usually races through a chip at a fixed clip. This programmable circuit dials that speed down on demand — the buffer and delay line that computing with light has been missing.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-21"
+    },
+    {
+      "id": "card_363e98",
+      "slug": "shallow-circuit-quantum-advantage",
+      "type": "paper",
+      "title": "Quantum Advantage From an Extremely Shallow Circuit",
+      "hook": "A proof of quantumness you can check on a laptop, run by a quantum circuit only log-log-deep — no mid-circuit measurements, no feed-forward, just run the circuit and sample.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_259dad",
+      "slug": "certified-fidelity-for-hard-quantum-circuits",
+      "type": "paper",
+      "title": "Proving You Really Ran the Hard Quantum Circuit",
+      "hook": "Quantum advantage demos have a credibility gap: the circuits are hard to check. This one carries its own error-detecting certificate.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-28"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_52dbf5#0",
+      "format": "quiz",
+      "prompt": "What problem does putting boson sampling on a chip solve?",
+      "choices": [
+        {
+          "text": "The alignment demands, phase instability, and limited programmability of bulk optics",
+          "correct": true
+        },
+        {
+          "text": "The need to cool the apparatus to millikelvin temperatures",
+          "correct": false
+        },
+        {
+          "text": "The fact that photons decohere faster than superconducting qubits",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThose three practical barriers are what the authors cite as blocking scalable deployment of\ntable-top Gaussian boson sampling setups.\u003c/p\u003e"
+    },
+    {
+      "id": "card_52dbf5#1",
+      "format": "flip",
+      "prompt": "What does 'space-time multiplexed' mean for this architecture?",
+      "back_html": "\u003cp\u003eThe chip reuses the same optical hardware across both spatial modes and time slots — on-chip\ndelay lines let one interferometric network stand in for a much larger static one.\u003c/p\u003e"
+    },
+    {
+      "id": "card_52dbf5#2",
+      "format": "quiz",
+      "prompt": "Besides benchmarking quantum advantage, what second use did the authors demonstrate?",
+      "choices": [
+        {
+          "text": "Reconfiguring the hardware to model physical dynamics, beating a classical echo state network",
+          "correct": true
+        },
+        {
+          "text": "Running Shor's algorithm to factor a large number",
+          "correct": false
+        },
+        {
+          "text": "Generating cryptographic keys for quantum key distribution",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThey report lower prediction error than an echo state network baseline while using fewer\ntrainable readout parameters.\u003c/p\u003e"
+    }
+  ]
+}

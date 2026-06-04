@@ -1,0 +1,109 @@
+{
+  "id": "card_babda3",
+  "slug": "pace-the-frontier",
+  "type": "news",
+  "title": "An AI CEO Says It's Time to Slow Down",
+  "hook": "Anthropic's Dario Amodei called for 'pacing the frontier' — slowing AI development and opening models to outside evaluators. Rival CEOs agreed; the White House did not.",
+  "key_points": [
+    "Amodei published an essay proposing a three-step plan to slow frontier AI development.",
+    "Anthropic says it will give third-party evaluators like METR access to its models.",
+    "The point of outside evaluators is that a lab shouldn't be its own only safety check.",
+    "Sam Altman, Elon Musk, and (tentatively) Demis Hassabis voiced support.",
+    "Trump and House Speaker Mike Johnson pushed back, saying the industry is overreacting."
+  ],
+  "content_html": "\u003cp\u003eIn September 2026 Anthropic CEO Dario Amodei published a long open letter arguing that the moment has come to slow AI development down. He called it \u0026quot;pacing the frontier,\u0026quot; laid out a three-step plan, and said Anthropic would let third-party evaluators such as METR test its models to verify the company's \u0026quot;adherence to safety practices and commitments.\u0026quot; Within a day, OpenAI's Sam Altman and Elon Musk publicly agreed on X, and Alphabet's Demis Hassabis offered tentative support.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe striking part is where the disagreement landed. You'd expect the companies to resist restraint and governments to demand it. Instead, as The Verge reported, Donald Trump and House Speaker Mike Johnson responded that the AI industry is overreacting — leaving the labs arguing for caution and Washington arguing for speed.\u003c/p\u003e\n\u003cp\u003eTwo ideas are worth taking away. \u0026quot;Pacing the frontier\u0026quot; is about the leading edge specifically: nobody is proposing to switch off the assistant on your phone. And third-party evaluation is the more concrete of Amodei's commitments — it's the difference between a company grading its own homework and someone else checking the answers. Whether any of it changes what actually ships is, for now, an open question.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Terrence O'Brien"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/994337/anthropic-ceo-slow-down-ai-development",
+    "published_at": "2026-09-12",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "who-controls-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "alignment"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-09-14",
+  "date": "2026-09-12",
+  "related": [
+    {
+      "id": "card_737672",
+      "slug": "who-controls-ai",
+      "type": "concept",
+      "title": "Who Controls AI?",
+      "hook": "The most powerful AI models are built by a handful of giant companies, because training them costs a fortune. Who holds that power — and whether 'open' AI can balance it — shapes everything.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_cb4d31",
+      "slug": "ai-guardrails-dangerous-topics",
+      "type": "news",
+      "title": "Why a Powerful New AI Refuses Some Questions",
+      "hook": "Anthropic's new Claude Fable 5 is its most capable model yet — and it's deliberately built to refuse cybersecurity, biology, and chemistry queries, even some a high schooler could answer.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-09"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_babda3#0",
+      "format": "flip",
+      "prompt": "What does 'pacing the frontier' mean in plain language?",
+      "back_html": "\u003cp\u003eDeliberately slowing down how fast the most advanced AI models are pushed\nforward, so safety work can keep up.\u003c/p\u003e"
+    },
+    {
+      "id": "card_babda3#1",
+      "format": "quiz",
+      "prompt": "Why does giving outside groups like METR access to a model matter?",
+      "choices": [
+        {
+          "text": "It means a lab isn't the only one checking whether its own model is safe",
+          "correct": true
+        },
+        {
+          "text": "It makes the model cheaper to run for everyone",
+          "correct": false
+        },
+        {
+          "text": "It legally transfers responsibility for the model to the evaluator",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThird-party evaluation is a check on self-assessment — an independent group\ntesting adherence to the safety commitments the lab has made.\u003c/p\u003e"
+    },
+    {
+      "id": "card_babda3#2",
+      "format": "quiz",
+      "prompt": "How did the political reaction differ from the industry reaction?",
+      "choices": [
+        {
+          "text": "Rival AI CEOs largely backed the idea; Trump and Mike Johnson said the industry is overreacting",
+          "correct": true
+        },
+        {
+          "text": "Politicians pushed for a slowdown while AI CEOs refused",
+          "correct": false
+        },
+        {
+          "text": "Both sides agreed development should pause immediately",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAltman, Musk, and Hassabis offered support, while Trump and Speaker Johnson\ndismissed the concern — a rare split with the labs on the cautious side.\u003c/p\u003e"
+    }
+  ]
+}

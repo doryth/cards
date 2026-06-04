@@ -1,0 +1,110 @@
+{
+  "id": "card_44b043",
+  "slug": "customers-trust-chatbot-over-staff",
+  "type": "news",
+  "title": "When Customers Trust ChatGPT Over the Expert in Front of Them",
+  "hook": "Servers, rangers, and shop staff say customers now arrive with chatbot answers and won't budge — even when the AI made it up, and even when it's about a food allergy.",
+  "key_points": [
+    "The Verge spoke with service workers whose customers overrule them with AI chatbot answers.",
+    "A New York server describes diners with shellfish allergies trusting AI over her warnings.",
+    "Workers report chatbots inventing products, wines, and plans that don't exist.",
+    "Hallucinations don't stay on the screen; frontline workers end up handling the fallout.",
+    "If an AI answer conflicts with someone who knows the situation, check before insisting."
+  ],
+  "content_html": "\u003cp\u003eMadison, a server in New York City, asks every table about allergies. Lately there have been close calls. The Verge's Gaby Del Valle reports on a growing frustration among service workers: customers who arrive with an AI chatbot's answer and treat it as more reliable than the person who actually knows.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe examples in the coverage range from annoying to dangerous: diners with shellfish allergies who don't ask follow-up questions, and customers seeking products, wines, or plans that a chatbot invented. The common thread is a hallucination, a confident answer the AI simply made up, colliding with someone who has real, local knowledge.\u003c/p\u003e\n\u003cp\u003eThe lesson is about where AI's knowledge ends. A chatbot doesn't know what's in this restaurant's broth or what this shop stocks. When its answer conflicts with someone who does, the chatbot is the one to doubt.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Gaby Del Valle"
+    ],
+    "url": "https://theverge.com/report/1002963/ai-hallucinations-customer-service-jobs-agents",
+    "published_at": "2026-10-02",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "over-reliance",
+    "hallucinations",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-05",
+  "date": "2026-10-02",
+  "related": [
+    {
+      "id": "card_eb9c92",
+      "slug": "over-relying-on-ai",
+      "type": "concept",
+      "title": "Over-Relying on AI",
+      "hook": "The subtle risk isn't that AI fails — it's that it usually works, so you stop checking. Trusting a confident machine over your own judgment is its own kind of mistake.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_80583f",
+      "slug": "why-ai-makes-things-up",
+      "type": "concept",
+      "title": "When AI Makes Things Up",
+      "hook": "AI 'hallucinations' aren't glitches — they're the technology working as designed. A model that always predicts a plausible next word will sometimes produce a plausible falsehood.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_74281d",
+      "slug": "fact-checking-ai",
+      "type": "concept",
+      "title": "How to Fact-Check AI",
+      "hook": "You can't tell a true AI answer from a made-up one by reading it — both sound equally sure. So build a habit: for anything that matters, verify it somewhere that isn't the AI.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_80583f",
+      "slug": "why-ai-makes-things-up",
+      "type": "concept",
+      "title": "When AI Makes Things Up",
+      "hook": "AI 'hallucinations' aren't glitches — they're the technology working as designed. A model that always predicts a plausible next word will sometimes produce a plausible falsehood.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_44b043#0",
+      "format": "flip",
+      "prompt": "How do AI hallucinations end up hurting people who never used the chatbot?",
+      "back_html": "\u003cp\u003eCustomers act on made-up answers, and service workers have to correct them, absorb the\nfrustration, or deal with risks like a diner ignoring an allergy warning.\u003c/p\u003e"
+    },
+    {
+      "id": "card_44b043#1",
+      "format": "quiz",
+      "prompt": "A chatbot says a dish is safe for your allergy, but your server says it isn't. What's the wise move?",
+      "choices": [
+        {
+          "text": "Trust the person who knows the actual dish, and ask questions",
+          "correct": true
+        },
+        {
+          "text": "Trust the chatbot, since it has read more recipes",
+          "correct": false
+        },
+        {
+          "text": "Ask the chatbot again until the answer feels certain",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA chatbot doesn't know what's in this kitchen's food and can confidently make things up.\nThe person in front of you has the real information.\u003c/p\u003e"
+    }
+  ]
+}

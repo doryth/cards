@@ -1,0 +1,111 @@
+{
+  "id": "card_3391db",
+  "slug": "lhcb-b0-to-mu-mu-evidence",
+  "type": "paper",
+  "title": "LHCb Glimpses One of the Rarest Decays in Physics",
+  "hook": "A B meson turning into just two muons is one of the rarest decays physicists can see. LHCb now has single-experiment evidence for it — and the Standard Model still holds.",
+  "key_points": [
+    "B0 → μ+μ- is extremely rare in the Standard Model, so any excess would point to new particles.",
+    "LHCb reports the first single-experiment evidence for B0 → μ+μ-, using Run 3 data from its upgraded detector.",
+    "It also gives the world's most precise Bs → μ+μ- branching fraction and effective lifetime.",
+    "The data: 18 fb⁻¹ of 13.6 TeV proton collisions recorded in 2024–2025, combined with Runs 1 and 2.",
+    "Every measurement agrees with Standard Model expectations.",
+    "Combined significance is about 3.2σ: 'evidence' (3σ) but short of the 5σ needed to claim an observation."
+  ],
+  "content_html": "\u003cp\u003eSome particle decays are so rare that simply seeing them is a test of the Standard Model. A neutral B meson decaying into a muon and an antimuon is one: it needs a quantum loop of heavy virtual particles, which is exactly why new physics could leave a mark on its rate. The LHCb collaboration reports on arXiv the first evidence for B0 → μ+μ- from a single experiment, along with the world's most precise measurements of the sister decay Bs → μ+μ-.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe result comes from 18 fb⁻¹ of proton collisions at 13.6 TeV, recorded in 2024–2025 with the upgraded LHCb detector. Combined with Run 1 and Run 2 data, the precision improves further. The verdict is a quiet one: the branching fractions and the Bs effective lifetime all line up with Standard Model expectations. That squeezes the room left for heavy new particles that would couple to quarks and muons, and it sets up these \u0026quot;golden\u0026quot; decays as precision benchmarks for the rest of the LHC era.\u003c/p\u003e\n\u003cp\u003eAnnouncing the result, CERN called it the end of a search spanning more than 40 years for a decay that happens about once in 10 billion beauty-particle decays. Run 3 data alone reaches 3.0σ, rising to 3.2σ with the 2011–2018 data. That is enough to call it evidence, but not yet the 5σ of a confirmed observation. The upgraded detector's fivefold data rate and machine-learning signal selection made the difference, and the High-Luminosity LHC plus a further LHCb upgrade should turn evidence into observation.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "LHCb collaboration",
+      "R. Aaij",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2611.00230",
+    "published_at": "2026-10-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper",
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-05",
+  "date": "2026-10-30",
+  "related": [
+    {
+      "id": "card_5c1fc9",
+      "slug": "lhcb-b-to-s-mu-mu-tensions",
+      "type": "paper",
+      "title": "LHCb's Rare B Decays: The Tension That Won't Go Away",
+      "hook": "Some ultra-rare B-meson decays still disagree with Standard Model predictions as LHCb's measurements sharpen. The open question is whether that's new physics or theory we don't yet understand.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-09"
+    },
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a64413",
+      "slug": "lhcb-32-tbps-realtime",
+      "type": "paper",
+      "title": "Sifting 32 Terabits a Second, Live",
+      "hook": "LHCb's detector produces more data per second than the global internet backbone once carried. There's no disk big enough, so the physics has to be picked out in real time.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_3391db#0",
+      "format": "flip",
+      "prompt": "Why do physicists care about ultra-rare decays like B0 → μ+μ-?",
+      "back_html": "\u003cp\u003eThe Standard Model predicts they almost never happen, so their rates are very sensitive to\nunknown heavy particles. A measured rate off the prediction would be a sign of new physics.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3391db#1",
+      "format": "quiz",
+      "prompt": "What did LHCb's new Run 3 analysis find?",
+      "choices": [
+        {
+          "text": "Evidence for B0 → μ+μ- and precise Bs → μ+μ- results, all consistent with the Standard Model",
+          "correct": true
+        },
+        {
+          "text": "A significant excess of B0 → μ+μ- over the Standard Model prediction",
+          "correct": false
+        },
+        {
+          "text": "That Bs → μ+μ- does not occur at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe paper reports first single-experiment evidence for B0 → μ+μ- and the most precise Bs → μ+μ-\nmeasurements; all agree with Standard Model expectations.\u003c/p\u003e"
+    }
+  ]
+}

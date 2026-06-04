@@ -1,0 +1,105 @@
+{
+  "id": "card_04d6fd",
+  "slug": "agility-robot-safety-squat",
+  "type": "news",
+  "title": "The Robot That Squats Instead of Hitting You",
+  "hook": "Factory robots have lived inside safety cages for decades. Agility's new humanoid is designed to stop and crouch when a person gets close — so the cage can come down.",
+  "key_points": [
+    "Agility Robotics unveiled a humanoid built to stop and squat rather than risk harming a human coworker.",
+    "The point is to let robots work outside physical cages and safety barriers, per Ars Technica.",
+    "Industrial robots are normally fenced off because they're strong, fast, and blind to people.",
+    "Safety here is a design property — sensing a person and choosing a harmless motion.",
+    "Squatting lowers the robot's center of mass, so a surprised robot falls instead of swinging."
+  ],
+  "content_html": "\u003cp\u003eIndustrial robots have spent decades behind fences. They're strong, fast, and utterly unaware of who's standing nearby, so the standard safety answer has been to keep humans out of reach. Agility Robotics is betting that's about to change: Ars Technica reports its new humanoid is built to stop and squat when a person comes too close, so that the robot can work alongside people without physical cages or safety barriers.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe interesting shift is where the safety lives. In a caged factory, the barrier does the work — the robot can be as oblivious as it likes. In a shared workspace, safety becomes a property of the machine itself: it has to notice the person, judge that it's on a collision course, and pick a motion that can't hurt anyone. Squatting is a neat choice for that last part, since dropping low means a startled robot settles toward the floor rather than swinging through the space a coworker occupies.\u003c/p\u003e\n\u003cp\u003eThat's also the catch. Taking down the fence means trusting sensing and judgment that has to be right every single time, in a noisy real factory, not a demo. It's the same trade you see with self-driving cars: the appeal is huge, and so is the bar the system has to clear.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Jeremy Hsu"
+    ],
+    "url": "https://arstechnica.com/ai/2026/09/agilitys-new-humanoid-robot-will-stop-squat-to-avoid-harming-human-coworkers",
+    "published_at": "2026-09-15",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "robots",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-17",
+  "date": "2026-09-15",
+  "related": [
+    {
+      "id": "card_66e39d",
+      "slug": "robots-and-self-driving",
+      "type": "concept",
+      "title": "Robots \u0026 Self-Driving Cars",
+      "hook": "When AI leaves the screen and gets a body, the rules change. The physical world is messy and unforgiving — which is why self-driving cars and helpful robots arrived slower than promised.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_af4e40",
+      "slug": "general-purpose-robot-workers",
+      "type": "news",
+      "title": "The Push for Robots That Can Do Any Job, Not Just One",
+      "hook": "Factory robots have always been narrow specialists — great at one welded joint, useless at anything else. AI is what's driving the push toward robots general enough to work almost anywhere.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-07"
+    },
+    {
+      "id": "card_933f8f",
+      "slug": "gm-factory-robots",
+      "type": "news",
+      "title": "GM's Robots and the 'Dark Factory'",
+      "hook": "GM put robots into its flagship EV plant just after laying off 1,300 workers — and the autoworkers' union is warning of a 'dark factory' future where the lights stay off because nobody's there.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-22"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_04d6fd#0",
+      "format": "quiz",
+      "prompt": "Why have factory robots traditionally been kept inside cages?",
+      "choices": [
+        {
+          "text": "They're strong and fast but can't reliably sense people, so fencing keeps humans out of reach",
+          "correct": true
+        },
+        {
+          "text": "The cages keep dust off their sensors",
+          "correct": false
+        },
+        {
+          "text": "Regulators require every machine in a factory to be enclosed",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA classic industrial arm moves on a fixed program with no awareness of who's nearby.\nThe barrier, not the robot, is what keeps people safe.\u003c/p\u003e"
+    },
+    {
+      "id": "card_04d6fd#1",
+      "format": "flip",
+      "prompt": "What changes when a robot's safety comes from its own behavior instead of a barrier?",
+      "back_html": "\u003cp\u003eIt can share the floor with people — but the burden shifts onto its sensing and\ndecision-making being right every time, with no fence as a backup.\u003c/p\u003e"
+    },
+    {
+      "id": "card_04d6fd#2",
+      "format": "flip",
+      "prompt": "Why stop *and squat* rather than just stop?",
+      "back_html": "\u003cp\u003eCrouching drops the robot's center of mass, so if it's knocked or loses balance it\nsettles downward instead of toppling into a person.\u003c/p\u003e"
+    }
+  ]
+}

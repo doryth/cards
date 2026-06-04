@@ -1,0 +1,107 @@
+{
+  "id": "card_7f2b5f",
+  "slug": "osmo-ai-nose",
+  "type": "news",
+  "title": "Teaching AI to Smell",
+  "hook": "AI learned to see from millions of labeled photos. Startup Osmo is trying the same trick with smell, using human sniffers to label every odor it can.",
+  "key_points": [
+    "Osmo is building what it calls the first 'foundation model' for smell, training AI on odors the way others train on images.",
+    "Its training data pairs trained human sniffers' notes ('nutty,' 'marine') with chemical analysis of each odor.",
+    "Osmo reports more than 10 million human labels, far more than earlier smell databases had.",
+    "It claims roughly average-human ability to detect and tell smells apart, but there is no published independent benchmark.",
+    "Real uses today are mostly fragrance design. Ideas like disease diagnosis still need much better sensors."
+  ],
+  "content_html": "\u003cp\u003eAI got good at recognizing images by training on millions of labeled pictures. Osmo, a startup founded in 2023 by former Google Brain researcher Alex Wiltschko, wants to do the same for smell. MIT Technology Review's Amit Katwala visited its lab near Newark Airport. There, a team of experienced human sniffers is slowly working through every odor they can, writing notes like \u0026quot;nutty,\u0026quot; \u0026quot;peachy,\u0026quot; and \u0026quot;marine.\u0026quot; Those notes are matched with chemical analysis to train what Osmo calls the first foundation model for smell.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOsmo reports more than 10 million human labels and says earlier smell databases held fewer than 200,000 descriptions. It defines \u0026quot;human-level\u0026quot; as roughly matching an average person at detecting and distinguishing smells, and a junior perfumer at creating them. That claim comes from the company. The article describes no published independent test, and smell scientist Avery Gilbert says some of Osmo's marketing claims are undocumented.\u003c/p\u003e\n\u003cp\u003eSo far the real uses are mostly in fragrance: Osmo has contributed to scents sold in stores and can design fragrances from text prompts. It has also identified molecules that repel disease-carrying insects better than DEET, and it has helped detect counterfeit sneakers by their chemistry. Bigger ideas, such as spotting disease by smell, are far off. One researcher says sensors need to improve first, and smell depends heavily on context: the same molecule can read differently in different settings. Still, it's a clear example of a general recipe. Give AI enough carefully labeled data about almost any sense, and it can start to learn it.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Amit Katwala"
+    ],
+    "url": "https://technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans",
+    "published_at": "2026-11-18",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "multimodal",
+    "how-ai-learns",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "dataset",
+    "multimodal"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-19",
+  "date": "2026-11-18",
+  "related": [
+    {
+      "id": "card_85a07e",
+      "slug": "ai-that-sees-and-hears",
+      "type": "concept",
+      "title": "AI That Sees \u0026 Hears",
+      "hook": "Early chatbots only read and wrote text. Today's AI is 'multimodal' — one system can look at a photo, listen to your voice, and reply in words or pictures, the way people switch senses.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ce155a",
+      "slug": "how-ai-learns",
+      "type": "concept",
+      "title": "How AI Learns",
+      "hook": "Training an AI is like teaching by flashcards on a massive scale: show it an example, let it guess, tell it how wrong it was, and nudge it to do better — billions of times.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_ce155a",
+      "slug": "how-ai-learns",
+      "type": "concept",
+      "title": "How AI Learns",
+      "hook": "Training an AI is like teaching by flashcards on a massive scale: show it an example, let it guess, tell it how wrong it was, and nudge it to do better — billions of times.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_7f2b5f#0",
+      "format": "flip",
+      "prompt": "How does Osmo create training data for an AI that smells?",
+      "back_html": "\u003cp\u003eTrained human sniffers describe each odor in a standard vocabulary, and their\nnotes are matched with a chemical analysis of the same odor.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7f2b5f#1",
+      "format": "quiz",
+      "prompt": "Why should you be careful with Osmo's 'as good as a human' claim?",
+      "choices": [
+        {
+          "text": "It rests on the company's own statements, with no independent benchmark",
+          "correct": true
+        },
+        {
+          "text": "Humans can't actually tell smells apart reliably",
+          "correct": false
+        },
+        {
+          "text": "The model was only tested on images, not smells",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMIT Technology Review notes there's no published independent benchmark, and a smell\nscientist says some of Osmo's marketing claims are undocumented.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7f2b5f#2",
+      "format": "flip",
+      "prompt": "What does Osmo's approach have in common with how AI learned to see?",
+      "back_html": "\u003cp\u003eBoth depend on huge sets of human-labeled examples. Here the examples are odors\ntagged by expert sniffers instead of photos.\u003c/p\u003e"
+    }
+  ]
+}

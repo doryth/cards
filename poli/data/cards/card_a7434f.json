@@ -1,0 +1,106 @@
+{
+  "id": "card_a7434f",
+  "slug": "how-we-know-how-groups-voted",
+  "type": "news",
+  "title": "How We Know How Different Groups Voted",
+  "hook": "Ballots are secret, so nobody can count how young voters or suburban women voted. The post-election charts come from very large surveys — with all the limits that implies.",
+  "key_points": [
+    "The secret ballot means official counts show only totals by place, never by age, race, or gender.",
+    "Group-by-group results come from surveys of voters, such as exit polls and pre-election voter polls.",
+    "NPR's 2026 demographic charts come from a poll of tens of thousands of voters by the firm SSRS for several news outlets.",
+    "Huge samples cut random error but not bias: who answers can still differ from who voted.",
+    "Early estimates are often revised once official results and voter files are available."
+  ],
+  "content_html": "\u003cp\u003eBecause the ballot is secret, official returns only tell you totals: how many votes each candidate got in each precinct, county, or state. The familiar charts showing how men, women, age groups, or racial groups voted come from surveys. NPR's 2026 midterm breakdowns, for example, are based on a poll of tens of thousands of voters conducted by the firm SSRS for a number of news outlets.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eSuch surveys combine interviews at or before the vote with statistical weighting to match the known results. Their large size makes random error small, even for subgroups, but it can't remove bias if the people who respond differ from those who don't. That's why researchers revisit these estimates later using official returns and voter files, and why early demographic takes on an election can shift. Treat election-night group numbers as good estimates, not counts.\u003c/p\u003e",
+  "source": {
+    "name": "NPR",
+    "url": "https://npr.org/2026/11/04/nx-s1-6028080/voter-polls-midterms-demographics",
+    "published_at": "2026-11-04",
+    "license": "© NPR (educational reference)"
+  },
+  "topic_ids": [
+    "media-civil-society",
+    "elections-voting-systems"
+  ],
+  "tags": [
+    "news",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-05",
+  "date": "2026-11-04",
+  "related": [
+    {
+      "id": "card_0d397a",
+      "slug": "public-opinion-and-polling",
+      "type": "concept",
+      "title": "Public Opinion \u0026 Polling",
+      "hook": "What 'the people' think shapes what governments do — but measuring it is trickier than it looks, and a bad poll can mislead as easily as a good one informs.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d47665",
+      "slug": "why-polls-keep-missing",
+      "type": "blog",
+      "title": "Why Election Polls Keep Missing",
+      "hook": "A poll is only as good as the people who answer it. When almost nobody picks up, pollsters must guess who the missing voters are — and reasonable guesses can disagree.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-22"
+    },
+    {
+      "id": "card_ee55cb",
+      "slug": "voter-turnout-and-engagement",
+      "type": "concept",
+      "title": "Voter Turnout \u0026 Engagement",
+      "hook": "Who shows up changes who wins. Turnout — the share of eligible people who actually vote — is one of the quiet forces shaping every election.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_0d397a",
+      "slug": "public-opinion-and-polling",
+      "type": "concept",
+      "title": "Public Opinion \u0026 Polling",
+      "hook": "What 'the people' think shapes what governments do — but measuring it is trickier than it looks, and a bad poll can mislead as easily as a good one informs.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_a7434f#0",
+      "format": "flip",
+      "prompt": "Why can't official election results tell us how women or young people voted?",
+      "back_html": "\u003cp\u003eThe ballot is secret. Official counts only report totals by place, so\ngroup-level estimates have to come from surveys of voters.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a7434f#1",
+      "format": "quiz",
+      "prompt": "A voter survey has tens of thousands of respondents. Which problem does that size NOT fix?",
+      "choices": [
+        {
+          "text": "Bias from the kinds of people who choose to answer",
+          "correct": true
+        },
+        {
+          "text": "Random sampling error",
+          "correct": false
+        },
+        {
+          "text": "Too few respondents in small subgroups",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLarge samples shrink random error, but if responders differ systematically\nfrom voters, the estimate is still off.\u003c/p\u003e"
+    }
+  ]
+}

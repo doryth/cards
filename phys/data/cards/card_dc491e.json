@@ -1,0 +1,132 @@
+{
+  "id": "card_dc491e",
+  "slug": "squeezing-a-levitated-nanoparticle",
+  "type": "paper",
+  "title": "Squeezing a Speck of Glass at Room Temperature",
+  "hook": "Quantum-squeezed mechanical motion normally demands a dilution fridge. This team squeezed a levitated nanoparticle 11 dB below vacuum noise in 250 nanoseconds — in a room-temperature vacuum chamber.",
+  "key_points": [
+    "Squeezing pushes the uncertainty in one variable below the vacuum level, at the cost of extra noise in its partner — the basis of below-standard-quantum-limit sensing.",
+    "The best mechanical squeezing so far came from cryogenic electromechanical systems using reservoir engineering.",
+    "The race is always squeezing rate versus decoherence rate: generate the state faster than the environment scrambles it.",
+    "Here a silica nanoparticle is optically levitated in vacuum at room temperature, and its 800 kHz libration mode is squeezed.",
+    "An optically generated inverted potential makes the squeezing grow exponentially rather than steadily.",
+    "Result: 11 dB below vacuum fluctuations in 250 ns, with no cryogenics."
+  ],
+  "content_html": "\u003cp\u003eHeisenberg's uncertainty principle sets a floor on the \u003cem\u003eproduct\u003c/em\u003e of a mechanical oscillator's position and momentum uncertainties, not on either one alone. Squeezing exploits that loophole: push the noise in one quadrature below the vacuum level and let the other one swell to compensate. For sensing, the squeezed quadrature is where you make your measurement, and you beat the standard quantum limit.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eDoing this to something you can almost see has been the hard part. The deepest mechanical squeezing so far has come from electromechanical devices held in dilution refrigerators and driven by carefully engineered reservoirs. The obstacle is not principle but pace: decoherence eats purity at a fixed rate, so how deep you get depends on how fast you can squeeze.\u003c/p\u003e\n\u003cp\u003eKremer, Dania, Novotny and Frimmer change the pace. A silica nanoparticle is optically levitated in vacuum at room temperature, and its 800 kHz libration — a twisting, not translational, mode — is exposed to an optically generated \u003cem\u003einverted\u003c/em\u003e potential. On an inverted potential the dynamics run away exponentially, so the squeezing compounds instead of accumulating linearly. The authors report a squeezed quadrature variance 11 dB below vacuum fluctuations reached within 250 nanoseconds, fast enough that decoherence barely gets a vote. It is a different route into the quantum-squeezed regime for massive objects, and an appealing one for quantum-enhanced sensing precisely because it needs no cryostat.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Oscar Schmitt Kremer",
+      "Lorenzo Dania",
+      "Lukas Novotny",
+      "Martin Frimmer"
+    ],
+    "url": "https://arxiv.org/abs/2609.12833",
+    "published_at": "2026-09-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper",
+    "efficiency"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-14",
+  "date": "2026-09-11",
+  "related": [
+    {
+      "id": "card_121806",
+      "slug": "nanosphere-feels-a-single-atom",
+      "type": "paper",
+      "title": "A Nanosphere That Feels One Atom Hit It",
+      "hook": "Cool a levitated nanosphere into its quantum ground state and it becomes an exquisite force sensor — sensitive enough to register the kick from a single xenon atom.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-18"
+    },
+    {
+      "id": "card_da171f",
+      "slug": "quantum-classical-crossover-point",
+      "type": "paper",
+      "title": "Quantum-Classical Crossover in Fault-Tolerant Quantum Dynamics Simulation",
+      "hook": "A new paper puts an actual number on 'when do quantum computers win': about 2 hours and 370,000 qubits to beat 100 years of classical computing on one benchmark physics problem.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-17"
+    },
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e7bcdb",
+      "slug": "quantum-sensor-error-budgets",
+      "type": "paper",
+      "title": "Sensitivity Is Only a Third of What a Quantum Sensor Owes You",
+      "hook": "Two quantum magnetometers with identical headline sensitivity can disagree about the field by a factor of nearly 200. A new framework says which physical mechanism is to blame for which failure.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-28"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_dc491e#0",
+      "format": "flip",
+      "prompt": "What is the central race in generating a squeezed mechanical state?",
+      "back_html": "\u003cp\u003eSqueezing rate versus \u003cstrong\u003edecoherence rate\u003c/strong\u003e. The state has to be built faster than the\nenvironment destroys its purity, so speeding up the squeezing buys you depth.\u003c/p\u003e"
+    },
+    {
+      "id": "card_dc491e#1",
+      "format": "quiz",
+      "prompt": "What does the inverted potential contribute to the protocol?",
+      "choices": [
+        {
+          "text": "It makes the squeezing grow at an exponentially accelerated rate",
+          "correct": true
+        },
+        {
+          "text": "It cools the nanoparticle to millikelvin temperatures",
+          "correct": false
+        },
+        {
+          "text": "It holds the particle still so it stops moving altogether",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOn an inverted (unstable) potential the motion runs away exponentially along one\nquadrature — which is precisely the squeezing operation, now exponentially fast.\u003c/p\u003e"
+    },
+    {
+      "id": "card_dc491e#2",
+      "format": "quiz",
+      "prompt": "Why is doing this at room temperature notable?",
+      "choices": [
+        {
+          "text": "The strongest mechanical squeezing to date had required cryogenic electromechanical setups",
+          "correct": true
+        },
+        {
+          "text": "Squeezing is forbidden by quantum mechanics above absolute zero",
+          "correct": false
+        },
+        {
+          "text": "Room-temperature light has no vacuum fluctuations to squeeze below",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePrior records came from cryogenically refrigerated platforms using reservoir engineering;\noptical levitation reaches the same regime without a fridge.\u003c/p\u003e"
+    }
+  ]
+}

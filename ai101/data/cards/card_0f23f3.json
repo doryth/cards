@@ -1,0 +1,108 @@
+{
+  "id": "card_0f23f3",
+  "slug": "gemini-training-toggle",
+  "type": "news",
+  "title": "Gemini Now Lets You Keep Your Chats Without Training Its AI",
+  "hook": "Until now, keeping your Gemini history and keeping your chats out of AI training were tangled together. Google is splitting them into two separate switches.",
+  "key_points": [
+    "Gemini's activity settings are getting separate toggles for AI training and for chat history.",
+    "That means you can keep your past conversations while opting out of having them used to train Google's AI.",
+    "Per Ars Technica, it makes using Gemini without training AI on your data easier.",
+    "General lesson: check whether a 'privacy' switch also turns off features you want, and look for finer controls."
+  ],
+  "content_html": "\u003cp\u003eA small settings change makes a real privacy difference. Ars Technica's Ryan Whitwam reports that Google is giving Gemini's activity settings separate toggles for AI training and for chat history. In practice, you can keep your past Gemini conversations and still opt out of having them used to train Google's AI.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWhen privacy settings are bundled, protecting your data costs you a feature you actually use. That's a common pattern across AI products. It's worth checking what a \u0026quot;turn off training\u0026quot; switch also turns off, and whether a finer-grained control exists. Separate toggles remove that tradeoff. For details on exactly where the settings live and how they roll out, see the linked article.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Ryan Whitwam"
+    ],
+    "url": "https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history",
+    "published_at": "2026-11-17",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "training"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-19",
+  "date": "2026-11-17",
+  "related": [
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_98e80e",
+      "slug": "google-search-history-ai-training",
+      "type": "news",
+      "title": "Google Will Save Your Searches to Train AI",
+      "hook": "Google is adding a setting that saves the photos, audio, and video you use to search — Lens snaps, voice queries, Translate clips — and that data can help train its AI. Worth a look.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-10"
+    },
+    {
+      "id": "card_6f1aff",
+      "slug": "twitch-ai-training-optout",
+      "type": "news",
+      "title": "Your Streams Trained Amazon's AI. Now There's a Switch.",
+      "hook": "Twitch content has fed Amazon's AI models for years. A new setting finally lets streamers opt out — of future training only, which is how these switches usually work.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-12"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_0f23f3#0",
+      "format": "flip",
+      "prompt": "What does Gemini's settings change let you do?",
+      "back_html": "\u003cp\u003eKeep your chat history while opting out of having your conversations used for\nAI training. Those are now two separate toggles.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0f23f3#1",
+      "format": "quiz",
+      "prompt": "Why does separating the two toggles matter for privacy?",
+      "choices": [
+        {
+          "text": "You no longer have to give up a useful feature to protect your data",
+          "correct": true
+        },
+        {
+          "text": "It deletes all your past chats automatically",
+          "correct": false
+        },
+        {
+          "text": "It stops Gemini from working without an internet connection",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLinked settings make privacy expensive. Separate toggles let you keep your history\nand still keep your chats out of training.\u003c/p\u003e"
+    }
+  ]
+}

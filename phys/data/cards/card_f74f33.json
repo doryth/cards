@@ -1,0 +1,109 @@
+{
+  "id": "card_f74f33",
+  "slug": "nmr-spectrum-on-a-trapped-ion-computer",
+  "type": "paper",
+  "title": "A Trapped-Ion Computer Simulates a Real NMR Spectrum",
+  "hook": "NMR is the workhorse of chemical analysis, and its spectra get hard to compute fast. Quantinuum's H2 reproduced one for a molecule that stumps classical methods.",
+  "key_points": [
+    "Target: 1,2-di-tert-butyl-diphosphane, chosen as a classically challenging NMR benchmark molecule.",
+    "Run end to end on Quantinuum's System Model H2, a trapped-ion quantum computer.",
+    "A hardware-efficient reduction of the nuclear-spin Hamiltonian brought it down to an effective 21-spin model.",
+    "Trotterized real-time evolution plus tailored error suppression kept device noise from swamping the signal.",
+    "The reconstructed liquid-state proton NMR spectrum agrees with classical reference calculations.",
+    "It reproduces spectroscopic features earlier quantum-hardware demonstrations had missed."
+  ],
+  "content_html": "\u003cp\u003eNuclear magnetic resonance is the everyday tool of chemical analysis, and predicting an NMR spectrum from first principles means evolving a coupled nuclear-spin system — the kind of problem whose cost climbs steeply with the number of interacting spins. That makes it an unusually honest target for quantum simulation: the answers are checkable, the molecules are real, and chemists actually want them.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003ePascal Stadler and colleagues ran an end-to-end simulation of a deliberately hard benchmark, 1,2-di-tert-butyl-diphosphane, on Quantinuum's System Model H2 trapped-ion machine. Fitting the problem to the hardware took a hardware-efficient reduction of the nuclear-spin Hamiltonian down to an effective 21-spin model, then Trotterized real-time evolution with error suppression tailored to the device's noise.\u003c/p\u003e\n\u003cp\u003eThe reconstructed liquid-state proton spectrum agrees with classical reference calculations, and — the part the authors emphasize — it captures spectroscopic features that earlier quantum-hardware attempts did not resolve. That is not yet a classical machine being beaten; it is the less glamorous and more necessary result of a quantum device producing a chemistry-grade answer on a problem chemists recognize. Preprint on arXiv.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Pascal Stadler",
+      "Alec Owens",
+      "Etienne Granet",
+      "David Muñoz Ramo",
+      "Michael Marthaler"
+    ],
+    "url": "https://arxiv.org/abs/2609.17102",
+    "published_at": "2026-09-15",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "benchmark"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-17",
+  "date": "2026-09-15",
+  "related": [
+    {
+      "id": "card_d3f7a4",
+      "slug": "quantum-computer-simulates-magnon-spectra",
+      "type": "paper",
+      "title": "Precision Quantum Simulation of Magnon Spectra and Interactions",
+      "hook": "A 97-qubit quantum processor just simulated the spin-wave ripples inside a magnet more precisely than any classical computer can — a real step toward quantum computers helping discover new materials.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_03b2ab",
+      "slug": "where-quantum-computing-helps-science",
+      "type": "paper",
+      "title": "Where Quantum Computers Will Actually Help",
+      "hook": "A sober audit of quantum computing's scientific promise: the bottleneck isn't qubit count, it's whether anyone can show a chemically meaningful gain after paying all the costs.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-17"
+    },
+    {
+      "id": "card_cf6284",
+      "slug": "laptop-beats-77-qubit-chemistry-run",
+      "type": "paper",
+      "title": "A Laptop Redoes a 77-Qubit Chemistry Experiment in Under a Minute",
+      "hook": "One of the largest quantum-chemistry runs ever took 77 qubits and a supercomputer's worth of post-processing. A new classical algorithm reproduces it on a laptop — and does better.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_f74f33#0",
+      "format": "flip",
+      "prompt": "What made this NMR simulation a meaningful test rather than a toy demo?",
+      "back_html": "\u003cp\u003eThe benchmark molecule, 1,2-di-tert-butyl-diphosphane, is \u003cstrong\u003eclassically challenging\u003c/strong\u003e,\nand the run was end to end — producing a full liquid-state proton spectrum that\nmatched classical reference calculations.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f74f33#1",
+      "format": "quiz",
+      "prompt": "How did the team make the problem fit the hardware?",
+      "choices": [
+        {
+          "text": "A hardware-efficient reduction of the nuclear-spin Hamiltonian to an effective 21-spin model",
+          "correct": true
+        },
+        {
+          "text": "By simulating only a single proton and extrapolating",
+          "correct": false
+        },
+        {
+          "text": "By replacing the quantum evolution with a classical variational fit",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe reduction plus Trotterized real-time evolution and tailored error suppression is\nwhat let a noisy device produce a usable spectrum.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f74f33#2",
+      "format": "flip",
+      "prompt": "Why is NMR an appealing target for quantum simulation specifically?",
+      "back_html": "\u003cp\u003eIt is heavily used in chemical analysis and industrial research, so a genuine\nspeedup has immediate practical value — the authors frame it as a step toward\npractical quantum utility.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "card_a6e229",
+  "slug": "chatbots-recommend-fake-stores",
+  "type": "news",
+  "title": "Ask a Chatbot Where to Buy, and It May Send You to a Fake Store",
+  "hook": "A new study found ChatGPT, Gemini, and Perplexity can point shoppers to imposter and risky websites. The AI's confident link is not a seal of approval.",
+  "key_points": [
+    "IP protection firm Podqi asked ChatGPT, Gemini, and Perplexity a set of shopping questions, per The Verge.",
+    "The study found the chatbots could direct shoppers to imposters and other risky websites.",
+    "Chatbots pull links from the web; they don't vet whether a store is legitimate.",
+    "A citation in an AI answer tells you where the text came from, not that the source is trustworthy.",
+    "Safer habit: go to the brand's official site yourself before you enter payment details."
+  ],
+  "content_html": "\u003cp\u003eUsing a chatbot as a shopping assistant has a catch. A study by IP protection firm Podqi, shared exclusively with The Verge, prompted ChatGPT, Gemini, and Perplexity with a handful of shopping questions. It found the chatbots could steer shoppers toward imposters and other risky websites, The Verge's Mia Sato reports.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThis is an old scam meeting a new front door. Fake stores that copy real brands have been around for years; search engines spent a long time learning to push them down. Chatbots summarize and cite whatever they find, and a neatly formatted link in a confident answer can feel more trustworthy than it is. The citation tells you where the text came from. It does not tell you the seller is legitimate.\u003c/p\u003e\n\u003cp\u003eThe fix is mostly habit. Use AI to compare products and narrow your options, then buy through a store you reach on your own: the brand's official site or a retailer you already know. Be extra careful with unfamiliar sites offering big discounts. The Verge's article has the study's details.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Mia Sato"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations",
+    "published_at": "2026-11-12",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-shopping",
+    "ai-scams",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-16",
+  "date": "2026-11-12",
+  "related": [
+    {
+      "id": "card_912659",
+      "slug": "ai-and-shopping",
+      "type": "concept",
+      "title": "AI \u0026 Shopping",
+      "hook": "AI can be a genuinely useful shopping assistant — comparing options, summarizing specs, finding deals. It's also quietly flooding stores with fake reviews and AI-invented products.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4830ed",
+      "slug": "ai-scams",
+      "type": "concept",
+      "title": "AI Scams \u0026 Staying Safe",
+      "hook": "AI didn't invent scams — it just made them cheaper, faster, and far more convincing. The good news: the habits that beat them haven't changed.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_7357f7",
+      "slug": "hallusquatting-botnets",
+      "type": "news",
+      "title": "Hackers Are Weaponizing AI's Habit of Making Things Up",
+      "hook": "AI coding tools sometimes invent software packages that don't exist. Hackers found they can register those fake names themselves — then wait for AI to recommend their malware to real users.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-08"
+    },
+    {
+      "id": "card_a92eaf",
+      "slug": "ai-search-overviews",
+      "type": "concept",
+      "title": "AI in Search",
+      "hook": "Search engines now answer in sentences, not just links. Convenient — but the AI summary can be wrong or miss context, and the links underneath are still where the truth lives.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a6e229#0",
+      "format": "flip",
+      "prompt": "Why isn't a link in a chatbot's shopping answer proof that the store is real?",
+      "back_html": "\u003cp\u003eChatbots gather links from the web without vetting the sellers. A study found they can point\nshoppers to imposter and risky sites, so a citation shows where text came from, not trust.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a6e229#1",
+      "format": "quiz",
+      "prompt": "A chatbot recommends a store you've never heard of for a deal on a brand-name item. What's the safest next step?",
+      "choices": [
+        {
+          "text": "Go to the brand's official site yourself and check before paying",
+          "correct": true
+        },
+        {
+          "text": "Buy it, since the chatbot cited the site as a source",
+          "correct": false
+        },
+        {
+          "text": "Ask the same chatbot whether the store is legitimate and trust its answer",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe study found chatbots can surface imposter sites. Checking the official site yourself avoids\nrelying on the same tool that made the recommendation.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "card_90e165",
+  "slug": "z-boson-entanglement-in-higgs-decays",
+  "type": "news",
+  "title": "Spooky Action Between Two Z Bosons",
+  "hook": "Entanglement is usually demonstrated with photons or atoms that live forever by particle-physics standards. At the LHC it has now shown up between Z bosons that exist for a fraction of a yoctosecond.",
+  "key_points": [
+    "Physicists report strong evidence that pairs of Z bosons from Higgs decays are quantum entangled.",
+    "Z bosons are heavy force carriers that decay almost immediately, so the entanglement must be inferred from decay products.",
+    "The correlation is read out from the angles of the leptons the Z bosons decay into.",
+    "This extends entanglement tests to some of the most extreme energies and shortest lifetimes ever probed.",
+    "Finding the expected correlations is a consistency check on quantum mechanics in a regime it was never tested in."
+  ],
+  "content_html": "\u003cp\u003eEntanglement is normally the business of tabletop optics: photons sent down fibres, trapped ions, cold atoms — systems you can hold still and measure carefully. Physicists at CERN have now found strong evidence for it between two Z bosons produced when a Higgs boson decays, particles that are heavy, unstable, and gone almost the instant they exist.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eYou cannot measure a Z boson's quantum state directly. It decays long before any detector could touch it, so the entanglement has to be reconstructed indirectly, from the angular distributions of the leptons it decays into. Those angles carry the imprint of the parent particles' correlated state, and analysing enough collisions lets you test whether the correlations exceed what any non-entangled description allows.\u003c/p\u003e\n\u003cp\u003eThe interest is not that entanglement exists — that has been settled for decades — but where it was found. The result, reported via ScienceDaily, pushes the phenomenon Einstein called \u0026quot;spooky action at a distance\u0026quot; into a regime of enormous energies and vanishingly short lifetimes, conditions quantum mechanics was never checked against when the theory was built. Quantum mechanics passing yet another test in an environment this hostile is exactly the sort of unglamorous confirmation that makes the theory hard to dislodge.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260919031023.htm",
+    "published_at": "2026-09-20",
+    "license": "ScienceDaily (link only)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "modern-physics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-21",
+  "date": "2026-09-20",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ab5171",
+      "slug": "the-higgs-boson",
+      "type": "concept",
+      "title": "The Higgs Boson",
+      "hook": "An invisible field fills all of space, and the harder a particle drags through it, the more mass it has. Finding the ripple that proved it took 50 years and the world's biggest machine.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_09c3a3",
+      "slug": "atlas-observes-longitudinal-z-boson-pairs",
+      "type": "paper",
+      "title": "ATLAS Catches a Rare Pair of 'Longitudinal' Z Bosons",
+      "hook": "The Higgs mechanism predicts Z bosons can carry a special 'longitudinal' polarization. ATLAS just made the first-ever observation of two of them appearing together, at 6.5 standard deviations.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_e228f0",
+      "slug": "bell-test-with-matter-waves",
+      "type": "paper",
+      "title": "A Bell Test on Where Atoms Are Going",
+      "hook": "Bell's inequality has fallen for photons and atomic spins. Now for motion itself — entangled helium atoms that defy local realism about their own momentum.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-02"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_90e165#0",
+      "format": "flip",
+      "prompt": "How can you detect entanglement between particles that decay almost instantly?",
+      "back_html": "\u003cp\u003eYou cannot measure them directly — you reconstruct the correlations from the \u003cstrong\u003eangular\ndistributions of their decay products\u003c/strong\u003e, which inherit the parent particles' quantum state.\u003c/p\u003e"
+    },
+    {
+      "id": "card_90e165#1",
+      "format": "quiz",
+      "prompt": "Why is entanglement between Z bosons a notable test of quantum mechanics?",
+      "choices": [
+        {
+          "text": "It probes entanglement at far higher energies and shorter lifetimes than lab experiments",
+          "correct": true
+        },
+        {
+          "text": "It is the first time entanglement has ever been observed",
+          "correct": false
+        },
+        {
+          "text": "It shows entanglement can transmit information faster than light",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEntanglement is routine for photons and atoms; the point here is the extreme regime —\nheavy, fleeting particles produced in high-energy collisions.\u003c/p\u003e"
+    },
+    {
+      "id": "card_90e165#2",
+      "format": "quiz",
+      "prompt": "Where do the entangled Z bosons in this result come from?",
+      "choices": [
+        {
+          "text": "The decay of a Higgs boson produced at the LHC",
+          "correct": true
+        },
+        {
+          "text": "Cosmic-ray showers in the upper atmosphere",
+          "correct": false
+        },
+        {
+          "text": "Spontaneous pair production in a strong magnetic field",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA Higgs decaying to two Z bosons hands them a shared quantum state, which is what makes\nthe pair a natural place to look for entanglement.\u003c/p\u003e"
+    }
+  ]
+}

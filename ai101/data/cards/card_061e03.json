@@ -1,0 +1,131 @@
+{
+  "id": "card_061e03",
+  "slug": "copilot-controls-windows",
+  "type": "news",
+  "title": "Microsoft Lets Copilot Reach Into Your Windows Files",
+  "hook": "Copilot on Windows is moving from a chat box to an assistant that can open your local files and take actions across the PC. That makes the permissions you grant matter more.",
+  "key_points": [
+    "Microsoft announced it at its Windows and Surface event on October 7, 2026.",
+    "Copilot will be able to access local files on your PC, not just what you type into it.",
+    "It will also be able to take actions across the operating system: an agent, not just a chatbot.",
+    "Microsoft calls the approach 'Hybrid Intelligence': apps and tools relying on a mix of AI resources.",
+    "Lesson: when AI is built into the OS, its settings and permission prompts decide what it can touch."
+  ],
+  "content_html": "\u003cp\u003eAt its Windows and Surface event on October 7, 2026, Microsoft showed an upgrade to Copilot that gives it access to the local files on your PC and lets it take actions across Windows. The Verge's Jay Peters reports that this is part of an idea Microsoft calls \u0026quot;Hybrid Intelligence,\u0026quot; in which apps and tools draw on a mix of AI resources rather than relying on just one.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat puts Windows in the same race as other companies building agents that work directly on your computer, where the assistant does things for you instead of only chatting. It also raises the same question Apple is tackling on the Mac: once an AI can open your files and click around for you, the permissions you approve decide how far it reaches.\u003c/p\u003e\n\u003cp\u003eFor everyday users, the practical step is the same as with any agent. When these features arrive, look at what Copilot is allowed to access and turn off anything you don't need. Full details are in \u003ca href=\"https://theverge.com/tech/1007113/microsoft-windows-copilot-ai-control-search-hybrid-intelligence\"\u003eThe Verge's coverage\u003c/a\u003e.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jay Peters"
+    ],
+    "url": "https://theverge.com/tech/1007113/microsoft-windows-copilot-ai-control-search-hybrid-intelligence",
+    "published_at": "2026-10-07",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-everyday",
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-08",
+  "date": "2026-10-07",
+  "related": [
+    {
+      "id": "card_d38f60",
+      "slug": "apple-full-disk-access-agents",
+      "type": "news",
+      "title": "Apple Tightens Mac 'Full Disk Access' Because of AI Agents",
+      "hook": "A Mac setting built for backup apps can open your messages, mail, and browsing history to any app you grant it. Apple says AI agents make that much riskier, so it's adding new hurdles.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "card_5c94f6",
+      "slug": "perplexity-personal-computer",
+      "type": "news",
+      "title": "An AI That Runs Your Windows PC For You",
+      "hook": "Perplexity's Personal Computer now works on Windows — a 'general-purpose digital worker' that opens your files and apps and does things, rather than just talking about them.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-28"
+    },
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ac6126",
+      "slug": "copilot-hidden-parameter-hack",
+      "type": "news",
+      "title": "A Hidden Input in Copilot Let Attackers Steal Passwords",
+      "hook": "Microsoft's AI assistant shipped with an undocumented input nobody outside the company knew about — and researchers found it was enough to lift passwords from anyone who clicked a link.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-18"
+    },
+    {
+      "id": "card_9ad573",
+      "slug": "google-gemini-work-agent",
+      "type": "news",
+      "title": "Google Launches One Gemini Agent for All Your Work Tasks",
+      "hook": "Google's new 'universal' Gemini agent takes on work tasks in the background, across your apps. You hand it a goal instead of step-by-step instructions, so checking its work becomes your job.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-08"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_061e03#0",
+      "format": "flip",
+      "prompt": "What's the big shift in Microsoft's Copilot upgrade for Windows?",
+      "back_html": "\u003cp\u003eIt goes from answering questions to acting on your PC: it can access your local files\nand take actions across the operating system, like an agent.\u003c/p\u003e"
+    },
+    {
+      "id": "card_061e03#1",
+      "format": "quiz",
+      "prompt": "Why does it matter more what access you give an AI built into your operating system?",
+      "choices": [
+        {
+          "text": "It can reach whatever the OS lets it, such as files and actions, not just what you paste in",
+          "correct": true
+        },
+        {
+          "text": "Built-in AI is always less accurate than a chatbot website",
+          "correct": false
+        },
+        {
+          "text": "OS-level AI can only work offline, so it stores more data",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA chatbot only sees what you give it. An assistant wired into Windows can open files and act\nfor you, so your settings and permission prompts set its limits.\u003c/p\u003e"
+    }
+  ]
+}

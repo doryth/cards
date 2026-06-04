@@ -1,0 +1,110 @@
+{
+  "id": "card_abc556",
+  "slug": "doordash-ai-agents-few-orders",
+  "type": "news",
+  "title": "AI Shopping Agents Have Placed Only Hundreds of DoorDash Orders",
+  "hook": "AI agents that shop for you get lots of hype. At DoorDash, outside agents have so far led to only a few hundred orders: a useful reality check, though it's early.",
+  "key_points": [
+    "DoorDash says outside AI agents have led to only hundreds of orders so far, per Ars Technica.",
+    "That's tiny for a service that handles enormous order volumes.",
+    "Agentic shopping, where AI places orders for you, is still a new use case.",
+    "Hype measures what's possible; usage measures what people actually choose to do.",
+    "Ordering food yourself is already easy, so an agent has little friction to remove."
+  ],
+  "content_html": "\u003cp\u003eAI agents, software that takes actions for you such as placing an order, are often pitched as the next big way to shop. At DoorDash, the numbers are tiny so far. Ars Technica's Kyle Orland reports the company says outside AI agents have led to only hundreds of orders.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat's a small number next to the huge volume of orders DoorDash handles, and it's a good reminder to judge AI claims by usage, not demos. Ars notes it's still early days for this kind of AI e-commerce, so the number could grow.\u003c/p\u003e\n\u003cp\u003eThere's also a simpler explanation. Agents help most with tedious, multi-step chores. Reordering your usual dinner takes a few taps, so an AI middleman doesn't save much.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Kyle Orland"
+    ],
+    "url": "https://arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far",
+    "published_at": "2026-10-30",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-hype",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 2,
+  "difficulty": "intro",
+  "created_at": "2026-11-02",
+  "date": "2026-10-30",
+  "related": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d29646",
+      "slug": "hype-or-real",
+      "type": "concept",
+      "title": "Hype or Real?",
+      "hook": "AI coverage swings between 'this changes everything' and 'it's all a bubble.' The truth is usually in between — and a few questions help you judge any big AI claim for yourself.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b82a05",
+      "slug": "websites-block-ai-agents",
+      "type": "news",
+      "title": "Websites Are Starting to Shut Out AI Agents",
+      "hook": "AI agents are supposed to browse, book, and shop for you. A growing number of websites don't want them there, and that could limit what your agent can actually do.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-17"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_abc556#0",
+      "format": "flip",
+      "prompt": "What does DoorDash's agent order count suggest about AI shopping agents?",
+      "back_html": "\u003cp\u003eReal usage is still tiny, only hundreds of orders. Hype about what agents can do is well\nahead of what people actually use them for, though it's early.\u003c/p\u003e"
+    },
+    {
+      "id": "card_abc556#1",
+      "format": "quiz",
+      "prompt": "Why might AI agents struggle to catch on for food delivery?",
+      "choices": [
+        {
+          "text": "Ordering in the app is already easy, so there's little friction to remove",
+          "correct": true
+        },
+        {
+          "text": "DoorDash bans all AI agents from its platform",
+          "correct": false
+        },
+        {
+          "text": "AI agents can't read restaurant menus",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAn agent saves the most effort on tedious tasks. A few taps in an app is already\nquick, so handing it to an AI adds little.\u003c/p\u003e"
+    }
+  ]
+}

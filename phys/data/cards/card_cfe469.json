@@ -1,0 +1,127 @@
+{
+  "id": "card_cfe469",
+  "slug": "altermagnetism-in-a-layered-crystal",
+  "type": "news",
+  "title": "Spin-Split Electrons Reveal an Altermagnet You Can Peel Apart",
+  "hook": "Electronics that carry information in electron spin need magnets that don't leak stray fields. A layered crystal just showed the telltale fingerprint of exactly that kind of magnet.",
+  "key_points": [
+    "UCF researchers found evidence of altermagnetism in Co1/4TaSe2, a layered transition-metal dichalcogenide.",
+    "ARPES showed its electronic bands split in two; spin-resolved ARPES showed the halves carry opposite spins.",
+    "That spin-split band structure is the key signature that separates altermagnets from ordinary antiferromagnets.",
+    "Altermagnets can generate and detect spin currents without the stray magnetic fields ferromagnets produce.",
+    "Weakly bonded layers can be separated and restacked into thin structures, making the material highly tunable."
+  ],
+  "content_html": "\u003cp\u003eMost electronics move information with electric charge. Spintronics aims to use the electron's spin as well, which could make devices faster and more efficient. It needs the right magnets, though: ferromagnets leak stray magnetic fields that interfere with neighboring components, a problem that worsens as chips shrink. Researchers at the University of Central Florida, led by Madhab Neupane, now report evidence of altermagnetism, the magnetic class that avoids this problem, in a layered crystal called Co1/4TaSe2 (Nature Communications, 2026, via ScienceDaily).\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe evidence comes from angle-resolved photoemission spectroscopy (ARPES), which maps how electrons are arranged by energy and momentum. The team saw the material's electronic bands split in two, and spin-resolved measurements showed the two halves carry opposite spins. That spin-split structure is what sets altermagnets apart from conventional antiferromagnets: like antiferromagnets, they produce no net external field, but they can still generate and detect spin currents.\u003c/p\u003e\n\u003cp\u003eThe material is also a transition-metal dichalcogenide, a family whose atomic layers are only weakly bonded. Researchers can peel those layers apart and restack them into very thin structures, then watch how the electronic and magnetic behavior changes. That kind of control is what device engineers need to work with.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "authors": [
+      "Madhab Neupane et al."
+    ],
+    "url": "https://sciencedaily.com/releases/2026/10/261002080015.htm",
+    "published_at": "2026-10-05",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "news",
+    "efficiency"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-10-05",
+  "related": [
+    {
+      "id": "card_c00178",
+      "slug": "altermagnets-a-new-class-of-magnet",
+      "type": "news",
+      "title": "Altermagnets: A Third Kind of Magnet",
+      "hook": "For a century, magnets came in two flavors. A new class called altermagnets blends the best of both — and a flaw in a diamond could be the tool that finally spots them.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-23"
+    },
+    {
+      "id": "card_673c6a",
+      "slug": "strain-switches-on-altermagnetism",
+      "type": "news",
+      "title": "Stretching a Film Switches On a New Kind of Magnetism",
+      "hook": "Ruthenium dioxide looks stubbornly nonmagnetic. Shave it down to a few atomic layers and stretch it, and its electrons start behaving like an altermagnet.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "card_5fb13c",
+      "slug": "light-controlled-magnetism-2d-materials",
+      "type": "news",
+      "title": "Quantum breakthrough links light and magnetism in atomically thin materials",
+      "hook": "In materials just atoms thick, light doesn't just illuminate anymore — it can directly flip magnetic behavior, a step toward memory and quantum devices run purely on light.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "card_b123c0",
+      "slug": "semiconductors-and-transistors",
+      "type": "concept",
+      "title": "Semiconductors and the Transistor",
+      "hook": "The entire digital world rests on a tiny switch with no moving parts. The transistor — made from carefully tuned silicon — is the on/off building block behind every chip.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_cfe469#0",
+      "format": "quiz",
+      "prompt": "What measurement served as the key evidence that Co1/4TaSe2 is an altermagnet?",
+      "choices": [
+        {
+          "text": "Its electronic bands split into states with opposite spin polarizations",
+          "correct": true
+        },
+        {
+          "text": "It produced a strong external magnetic field, like a fridge magnet",
+          "correct": false
+        },
+        {
+          "text": "Its electrical resistance dropped to zero when cooled",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eARPES revealed split electronic bands, and spin-resolved ARPES showed the\nsplit states carry opposite spins — the signature of altermagnetism.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cfe469#1",
+      "format": "flip",
+      "prompt": "Why are altermagnets attractive for spin-based electronics compared with ferromagnets?",
+      "back_html": "\u003cp\u003eThey can \u003cstrong\u003egenerate and detect spin currents\u003c/strong\u003e without producing the\n\u003cstrong\u003estray magnetic fields\u003c/strong\u003e that ferromagnets leak, a problem that worsens as\ndevices shrink and pack closer together.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cfe469#2",
+      "format": "quiz",
+      "prompt": "What makes this particular material especially tunable?",
+      "choices": [
+        {
+          "text": "Its layers are weakly bonded, so they can be separated and restacked into thin structures",
+          "correct": true
+        },
+        {
+          "text": "It becomes magnetic only when stretched under strain",
+          "correct": false
+        },
+        {
+          "text": "It switches magnetic phase when illuminated by a laser",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAs a layered transition-metal dichalcogenide, its weakly connected sheets\ncan be peeled apart and combined, letting researchers adjust its properties.\u003c/p\u003e"
+    }
+  ]
+}

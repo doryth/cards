@@ -1,0 +1,110 @@
+{
+  "id": "card_67eadc",
+  "slug": "newtonian-i-love-q-identity",
+  "type": "paper",
+  "title": "I-Love-Q: Why Spinning and Squeezed Stars Answer Alike",
+  "hook": "A star's moment of inertia, tidal 'Love number' and spin-induced bulge are tied together almost regardless of what it's made of. In Newtonian gravity, one combination is exact.",
+  "key_points": [
+    "I-Love-Q relations link a star's moment of inertia (I), tidal deformability (Love) and spin quadrupole (Q).",
+    "They are nearly independent of the equation of state, so measuring one constrains the others.",
+    "The authors teach them in Newtonian gravity, using specific enthalpy to simplify hydrostatic equilibrium.",
+    "Slow rotation and a weak tidal field excite the same quadrupole response in a Newtonian star.",
+    "That gives an exact identity, I-bar squared times Q-bar over lambda-bar equals 1, for any equation of state.",
+    "The pairwise relations stay only approximately universal; some dependence on stellar structure remains."
+  ],
+  "content_html": "\u003cp\u003eNeutron stars hide their interiors, but three of their measurable properties — the moment of inertia, how much they deform under a companion's tides (the Love number), and how much spin flattens them (the quadrupole moment Q) — are linked by \u0026quot;I-Love-Q\u0026quot; relations that barely care what the star is made of. Athul Kunjipurayil and J. Piekarewicz offer a pedagogical route into these relations using plain Newtonian gravity.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir key tool is the specific enthalpy. It turns Euler's equation into a simple first integral of hydrostatic equilibrium and lets the equation of state be written as a link between density and enthalpy. Paired with Poisson's equation, this gives one framework for spherical stars and for the deformations caused by rotation and tides. They work through polytropic stars and a relativistic free Fermi gas.\u003c/p\u003e\n\u003cp\u003eThe punchline is a clean one. In Newtonian gravity, slow uniform rotation and a weak tidal field excite the same linear quadrupolar response, so the dimensionless quantities obey an exact identity, I-bar squared times Q-bar divided by lambda-bar equals 1, for any equation of state. The authors separate this from the pairwise I-Love-Q relations, which are only approximately universal and keep some dependence on the star's structure.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Athul Kunjipurayil",
+      "J. Piekarewicz"
+    ],
+    "url": "https://arxiv.org/abs/2610.31730",
+    "published_at": "2026-10-22",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper",
+    "tutorial"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-26",
+  "date": "2026-10-22",
+  "related": [
+    {
+      "id": "card_8869c9",
+      "slug": "supernovae-and-neutron-stars",
+      "type": "concept",
+      "title": "Supernovae \u0026 Neutron Stars",
+      "hook": "When a giant star dies, its core collapses and its outer layers blast away in a supernova that can briefly outshine an entire galaxy — leaving behind something extraordinary.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1a6b3f",
+      "slug": "nicer-neutron-star-radius",
+      "type": "paper",
+      "title": "Measuring a Neutron Star With X-ray Hot Spots",
+      "hook": "How big is a neutron star? NICER reads the answer off the X-ray flicker of hot patches sweeping across its surface — for PSR J0614-3329, somewhere between 9.9 and 12.8 km.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_67eadc#0",
+      "format": "flip",
+      "prompt": "What do the I, Love and Q in 'I-Love-Q' stand for?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eI\u003c/strong\u003e is the moment of inertia, \u003cstrong\u003eLove\u003c/strong\u003e is the tidal deformability (Love number), and\n\u003cstrong\u003eQ\u003c/strong\u003e is the quadrupole bulge induced by spin.\u003c/p\u003e"
+    },
+    {
+      "id": "card_67eadc#1",
+      "format": "quiz",
+      "prompt": "Why does the Newtonian combination I-bar squared times Q-bar over lambda-bar equal exactly 1?",
+      "choices": [
+        {
+          "text": "Slow rotation and weak tides excite the same linear quadrupole response",
+          "correct": true
+        },
+        {
+          "text": "All Newtonian stars have the same density profile",
+          "correct": false
+        },
+        {
+          "text": "Tidal forces cancel rotation in a uniformly spinning star",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBecause rotation and tides drive the identical quadrupolar deformation, the\ndimensionless observables combine to 1 whatever the equation of state.\u003c/p\u003e"
+    },
+    {
+      "id": "card_67eadc#2",
+      "format": "quiz",
+      "prompt": "How does the exact identity differ from the pairwise I-Love-Q relations?",
+      "choices": [
+        {
+          "text": "The pairwise relations are only approximately universal and depend slightly on structure",
+          "correct": true
+        },
+        {
+          "text": "The pairwise relations hold only in general relativity, not Newtonian gravity",
+          "correct": false
+        },
+        {
+          "text": "The pairwise relations are exact but the identity is approximate",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe paper stresses this distinction: the combined identity is exact in Newtonian\ngravity, while each pairwise relation keeps a small residual dependence on the star.\u003c/p\u003e"
+    }
+  ]
+}

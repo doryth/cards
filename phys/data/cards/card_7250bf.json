@@ -1,0 +1,107 @@
+{
+  "id": "card_7250bf",
+  "slug": "multi-ion-clock-beats-noise",
+  "type": "paper",
+  "title": "More Ions, Steadier Ticks: A Multi-Ion Optical Clock Scales Up",
+  "hook": "Single-ion clocks are accurate but slow to average down. Running eight indium ions at once cut the noise exactly as quantum theory allows, with errors near 1 part in 10^18.",
+  "key_points": [
+    "Trapped-ion clocks have tiny systematic errors but suffer high instability because one ion gives a weak signal.",
+    "Interrogating N ions together should cut quantum projection noise by 1/√N — if the many-body system can be controlled.",
+    "The team showed exactly that 1/√N scaling with up to eight indium ions, cooled by ytterbium partner ions.",
+    "They controlled a full 20-ion crystal and estimated the clock's systematic uncertainty at 1.4 × 10^-18.",
+    "Comparing ions within the same crystal showed no position-dependent frequency shifts at the low-10^-18 level."
+  ],
+  "content_html": "\u003cp\u003eOptical clocks come in two flavours. Neutral-atom lattice clocks average thousands of atoms at once and reach high stability quickly; single trapped-ion clocks are exquisitely well-controlled but noisy, because a single ion delivers a weak signal. A team led by Tanja Mehlstäubler reports, in a November 2026 arXiv paper, a clock that tries to have both.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey load indium ions into a Coulomb crystal alongside ytterbium ions, which keep the crystal cool without disturbing the clock ions. With up to eight indium ions running as a clock, the instability fell as 1/√N — the textbook limit set by quantum projection noise — showing the extra ions actually pay off. The team also demonstrated full control of a 20-ion crystal.\u003c/p\u003e\n\u003cp\u003eThe systematic uncertainty is evaluated at 1.4 × 10^-18, with an estimated reproducibility of 6 × 10^-19, and internal comparisons between ions in the same crystal revealed no inhomogeneous shifts within the low-10^-18 statistical uncertainty. Clocks this good are what the community needs before redefining the SI second around optical transitions.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Ingrid M. Richter",
+      "Jonas Keller",
+      "Dongliang Cong",
+      "Shobhit Saheb-Dey",
+      "H. Nimród Hausser",
+      "Tanja E. Mehlstäubler"
+    ],
+    "url": "https://arxiv.org/abs/2611.37644",
+    "published_at": "2026-11-27",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-30",
+  "date": "2026-11-27",
+  "related": [
+    {
+      "id": "card_eda053",
+      "slug": "clocks-agree-across-europe",
+      "type": "paper",
+      "title": "Two Optical Clocks 2,220 km Apart Agree to 5 Parts in 10^18",
+      "hook": "A clock in the UK and one in Germany, linked by 2,220 km of fibre, ticked in step to below five parts in a quintillion — a milestone toward redefining the second.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-21"
+    },
+    {
+      "id": "card_302533",
+      "slug": "nuclear-clock-thorium-229",
+      "type": "paper",
+      "title": "The First Clock That Ticks With a Nucleus",
+      "hook": "Atomic clocks keep time with jumps in an atom's electrons. Physicists just ran a clock that ticks on a jump inside the atom's nucleus instead — a far more shielded, stabler reference.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-07"
+    },
+    {
+      "id": "card_c48964",
+      "slug": "thousand-ion-3d-crystal-qubits",
+      "type": "paper",
+      "title": "A 3D Crystal of 1,200 Ions Becomes an Optical Qubit Register",
+      "hook": "Trapped ions naturally stack into dense 3D crystals, but their jiggling had made them impossible to control with light. Cooling 3,600 vibration modes at once changed that.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7250bf#0",
+      "format": "flip",
+      "prompt": "Why use many ions instead of one in an optical clock?",
+      "back_html": "\u003cp\u003eOne ion gives a weak, noisy signal, so the clock takes long to average down. N ions improve\nsignal-to-noise, cutting quantum projection noise roughly as 1/√N.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7250bf#1",
+      "format": "quiz",
+      "prompt": "What makes scaling up the ion number hard?",
+      "choices": [
+        {
+          "text": "The ions form a complex many-body system that must be controlled precisely",
+          "correct": true
+        },
+        {
+          "text": "Each added ion doubles the systematic uncertainty",
+          "correct": false
+        },
+        {
+          "text": "Indium ions cannot be trapped together in one crystal",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe SNR gain only materializes with efficient control of the whole Coulomb crystal; the team\ndemonstrated full control of 20 ions and noise-limited scaling with up to eight clock ions.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7250bf#2",
+      "format": "flip",
+      "prompt": "Why compare ions inside the same crystal against each other?",
+      "back_html": "\u003cp\u003eTo check for position-dependent (inhomogeneous) frequency shifts. None appeared at the\nlow-10^-18 level, so the ions behave as equivalent clocks.\u003c/p\u003e"
+    }
+  ]
+}

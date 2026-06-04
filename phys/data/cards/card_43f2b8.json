@@ -1,0 +1,120 @@
+{
+  "id": "card_43f2b8",
+  "slug": "cosmic-muons-measure-ocean-tides",
+  "type": "paper",
+  "title": "Cosmic-Ray Muons Weigh the Tide",
+  "hook": "A muon detector in an undersea tunnel counts fewer cosmic muons at high tide — because more seawater sits overhead. The result tracks tide gauges and resolves meter-scale changes.",
+  "key_points": [
+    "Cosmic-ray muons rain down constantly; matter above a detector absorbs some of them.",
+    "Muon counts therefore measure the total mass along their path — the idea behind 'muography'.",
+    "In an underwater tunnel, counts rose and fell with the tide, matching independent tide gauges.",
+    "The detector resolved meter-scale changes in the depth of seawater overhead.",
+    "Unlike a tide gauge, muography senses the integrated overburden above it, not a local water level."
+  ],
+  "content_html": "\u003cp\u003eCosmic-ray muons, produced when cosmic rays hit the upper atmosphere, rain through everything — and the more matter they pass through, the fewer survive. In an arXiv preprint, Jiwon Seo and colleagues put a muon detector inside an underwater tunnel and watched the count rise and fall with the ocean tide.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe modulation closely tracked independent tide-gauge readings and resolved meter-scale changes in the depth of seawater overhead. A spatial muography scan confirmed the picture: the seawater contribution was needed to reproduce the observed attenuation. The key difference from a tide gauge is what's measured — muons sense the total mass above the detector, not the water level at one point — which the authors pitch as a new way to monitor slowly changing natural systems.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jiwon Seo",
+      "Jongseok Chung",
+      "Chang Hyon Ha",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2610.05294",
+    "published_at": "2026-10-04",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-08",
+  "date": "2026-10-04",
+  "related": [
+    {
+      "id": "card_c3a98e",
+      "slug": "why-the-moon-causes-tides",
+      "type": "concept",
+      "title": "Why the Moon Causes Tides",
+      "hook": "The Moon doesn't lift the oceans so much as stretch them. Tides come from the difference in its pull across the width of the Earth.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_f6f54b",
+      "slug": "laser-driven-muon-beam-radiography",
+      "type": "paper",
+      "title": "A Single Laser Shot Now Images Through 15 Meters of Lead",
+      "hook": "Muon imaging usually means waiting hours for enough cosmic-ray muons to trickle through. A laser-driven muon beam just did the same job — through a truck and a building wall — in a single shot.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_d3d2bb",
+      "slug": "cosmic-muons-as-a-random-number-source",
+      "type": "paper",
+      "title": "Turning Cosmic Rays Into Random Numbers",
+      "hook": "Muons rain down from the sky in unpredictable directions. Point a telescope at them and you have a physical random number generator — one useful for closing a loophole in Bell tests.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-25"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_43f2b8#0",
+      "format": "flip",
+      "prompt": "Why do fewer cosmic muons reach the undersea detector at high tide?",
+      "back_html": "\u003cp\u003eMore seawater sits overhead, and the extra mass absorbs more muons — so the count tracks the\ntotal overburden above the detector.\u003c/p\u003e"
+    },
+    {
+      "id": "card_43f2b8#1",
+      "format": "quiz",
+      "prompt": "How does muography differ from a conventional tide gauge?",
+      "choices": [
+        {
+          "text": "It measures the integrated mass overhead rather than the local sea level",
+          "correct": true
+        },
+        {
+          "text": "It measures water temperature instead of height",
+          "correct": false
+        },
+        {
+          "text": "It only works on land, far from the ocean",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA tide gauge reads sea level at one spot; muons sense everything along their path above the detector.\u003c/p\u003e"
+    },
+    {
+      "id": "card_43f2b8#2",
+      "format": "quiz",
+      "prompt": "What showed the muon signal really came from the tide?",
+      "choices": [
+        {
+          "text": "The count modulation closely tracked independent tide-gauge measurements",
+          "correct": true
+        },
+        {
+          "text": "The count stayed perfectly constant all day",
+          "correct": false
+        },
+        {
+          "text": "The signal followed the Sun's daily motion instead",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe rise and fall of the muon rate matched tide-gauge data, and a spatial scan confirmed seawater was needed to explain it.\u003c/p\u003e"
+    }
+  ]
+}

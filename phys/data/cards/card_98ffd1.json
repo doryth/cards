@@ -1,0 +1,124 @@
+{
+  "id": "card_98ffd1",
+  "slug": "jwst-sharp-cosmic-daybreak",
+  "type": "paper",
+  "title": "Did the First Galaxies Switch On All at Once?",
+  "hook": "JWST finds bright galaxies out to redshift 14.5 — then nothing. A new analysis argues starlight began abruptly at z = 15, just as wave-like dark matter predicts.",
+  "key_points": [
+    "JWST readily finds luminous young galaxies up to z = 14.5, but deeper spectroscopy of fainter candidates turns up only interlopers.",
+    "The measured stellar ages of the highest-redshift galaxies converge to zero by z = 15, with no sign of earlier star formation.",
+    "Standard cold dark matter predicts a gradual Cosmic Dawn; this looks more like a sudden Cosmic Daybreak.",
+    "Wave dark matter — an ultralight boson acting as a Bose-Einstein condensate — resists collapse until a large Jeans mass is reached.",
+    "The fitted boson mass, about 2 x 10^-22 eV, matches independent estimates from lensing anomalies and dwarf galaxies."
+  ],
+  "content_html": "\u003cp\u003eJWST has spotted luminous young galaxies with surprising ease all the way to redshift 14.5, yet deeper spectroscopy of fainter candidates beyond that keeps finding only lower-redshift interlopers. Jiashuo Zhang, Tom Broadhurst and colleagues argue this \u0026quot;redshift impasse\u0026quot; is real: the stellar ages of the highest-redshift galaxies shrink to zero by z = 15, as if starlight began abruptly rather than gradually.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTaken literally, that late, sharp transition from the Dark Ages clashes with the smooth Cosmic Dawn expected in standard cold dark matter. The authors say it fits a key prediction of wave dark matter (psi-DM): if dark matter is an extremely light boson behaving like a Bose-Einstein condensate, its quantum wave pressure holds off gravitational collapse until a Jeans mass of roughly 4 x 10^9 solar masses is reached. Matching that to z = 15 gives a boson mass near 2.2 x 10^-22 eV, similar to values inferred from lensing and dwarf galaxies. This is the authors' interpretation of a still-small sample; they stress that accumulating JWST data can test it decisively. See \u003cem\u003eDark Matter and Dark Energy\u003c/em\u003e for background.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jiashuo Zhang",
+      "Tom Broadhurst",
+      "Tzihong Chiueh",
+      "Keiichi Umetsu",
+      "Hsi-Yu Schive",
+      "Chian-Chou Chen",
+      "Jeremy Lim",
+      "Jose M. Diego",
+      "Paloma Morilla",
+      "Pablo G. Perez-Gonzalez",
+      "Rogier Windhorst"
+    ],
+    "url": "https://arxiv.org/abs/2609.28257",
+    "published_at": "2026-09-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-24",
+  "date": "2026-09-23",
+  "related": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_96372e",
+      "slug": "azahar-project-early-bright-galaxies",
+      "type": "paper",
+      "title": "The Azahar Project: Non-Thermal Physics Drives Star Formation Burstiness and the Evolution of the UV Luminosity Density at Cosmic Dawn",
+      "hook": "JWST keeps finding early galaxies too bright and fast-growing for standard simulations — a new suite finally reproduces them, and the fix is radiation pressure and cosmic rays, not supernovae.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "card_225232",
+      "slug": "a-grown-up-galaxy-in-the-young-universe",
+      "type": "paper",
+      "title": "A Calm, Dusty Disc 700 Million Years After the Big Bang",
+      "hook": "REBELS-25 should be a chaotic infant. Instead, ALMA and JWST find an orderly rotating disc, already dusty and chemically enriched, in a universe barely 5% of its current age.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-26"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_98ffd1#0",
+      "format": "flip",
+      "prompt": "What JWST pattern do the authors read as a sharp Cosmic Daybreak?",
+      "back_html": "\u003cp\u003eBright galaxies appear easily up to z = 14.5, fainter candidates beyond turn out to be\ninterlopers, and stellar ages \u003cstrong\u003econverge to zero by z = 15\u003c/strong\u003e — no earlier star formation.\u003c/p\u003e"
+    },
+    {
+      "id": "card_98ffd1#1",
+      "format": "quiz",
+      "prompt": "Why would wave dark matter delay the first galaxies?",
+      "choices": [
+        {
+          "text": "Its de Broglie wave pressure resists gravity until a large Jeans mass is exceeded",
+          "correct": true
+        },
+        {
+          "text": "It heats gas so strongly that stars cannot form at all",
+          "correct": false
+        },
+        {
+          "text": "It absorbs starlight, hiding the earliest galaxies from JWST",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAs an ultralight boson condensate, wave dark matter pushes back against collapse on small\nscales, so structure only forms once a mass of about 4 x 10^9 Suns can overcome that pressure.\u003c/p\u003e"
+    },
+    {
+      "id": "card_98ffd1#2",
+      "format": "flip",
+      "prompt": "How could more JWST data settle this?",
+      "back_html": "\u003cp\u003eCold dark matter predicts galaxies extending to \u003cstrong\u003elower luminosities and older ages\u003c/strong\u003e than\nobserved; wave dark matter predicts a cutoff near its Jeans scale. Deeper surveys can tell them apart.\u003c/p\u003e"
+    }
+  ]
+}

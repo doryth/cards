@@ -1,0 +1,115 @@
+{
+  "id": "card_d92622",
+  "slug": "gw250114-horizon-modes",
+  "type": "paper",
+  "title": "Is a Black Hole's Ringdown Really Ringing Freely?",
+  "hook": "Ringdown fits assume a merged black hole rings like a struck bell. This paper argues the overtones near the peak are still being driven — and GW250114 prefers a different tone.",
+  "key_points": [
+    "Quasinormal modes are defined by keeping only waves falling into the horizon; this paper asks what the discarded outgoing waves must satisfy.",
+    "Horizon regularity singles out a ladder of 'horizon modes' set by the horizon's spin rate and surface gravity.",
+    "Matter falling through the horizon drives the exterior at those frequencies, so each mode has a driven and a free part.",
+    "The fundamental mode rings freely early; overtones stay driven, so overtone amplitudes fitted near the peak aren't free oscillations.",
+    "For GW250114, fundamental mode + first horizon mode beats fundamental + first overtone, with Bayes factors of 2 to 30."
+  ],
+  "content_html": "\u003cp\u003eAfter two black holes merge, the remnant settles down by \u0026quot;ringing\u0026quot; at its quasinormal modes, and fitting those tones to the signal is a key test of general relativity. Jahed Abedi and Niayesh Afshordi revisit a quiet assumption behind those fits: that the ringing near the peak is free.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eQuasinormal modes are defined by keeping only waves going into the horizon. Asking what horizon regularity requires of the outgoing waves that condition throws away, the authors find a ladder of \u0026quot;horizon modes\u0026quot; set by the horizon's spin rate and surface gravity. These don't change the quasinormal spectrum, but they matter in a real merger: a source falling through the horizon drives the exterior at the horizon frequencies, so each ringdown mode is a mix of driven and free parts. The fundamental mode breaks free early; overtones stay driven until the source is hidden behind the potential barrier — meaning overtone amplitudes fitted near the peak are generally not free oscillations. Applied to GW250114, a model with the fundamental mode plus the first horizon mode is preferred over the usual fundamental-plus-overtone model, with Bayes factors between 2 and 30 for start times from just before to well after coalescence.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jahed Abedi",
+      "Niayesh Afshordi"
+    ],
+    "url": "https://arxiv.org/abs/2611.26591",
+    "published_at": "2026-11-19",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-23",
+  "date": "2026-11-19",
+  "related": [
+    {
+      "id": "card_80b0d1",
+      "slug": "gw250114-quadratic-ringdown-mode",
+      "type": "paper",
+      "title": "Measuring Gravity's Echo of Itself",
+      "hook": "A merged black hole rings like a bell — and general relativity predicts some tones come from the others interacting. A first measurement of that coupling from GW250114 matches Einstein.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-24"
+    },
+    {
+      "id": "card_b01732",
+      "slug": "ringdown-test-of-black-hole-no-hair",
+      "type": "paper",
+      "title": "Precision Ringdown Measurements of Binary Black Hole Remnants",
+      "hook": "After two black holes merge, the remnant 'rings' like a struck bell — general relativity says that tone depends only on its mass and spin. A sharper measurement says: still true.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_ab77ae",
+      "slug": "gw250114-horizon-echo-test",
+      "type": "paper",
+      "title": "Does a Black Hole's Horizon Echo? GW250114 Says No",
+      "hook": "If black holes had a reflective surface instead of a true horizon, a merger signal should come with a delayed echo. In the loud GW250114 event, there isn't one.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-08"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d92622#0",
+      "format": "flip",
+      "prompt": "Why might overtone amplitudes fitted near a merger's peak be misleading?",
+      "back_html": "\u003cp\u003eNear the peak, overtones are still being driven by the source falling through the horizon,\nso their fitted amplitudes aren't those of free oscillations.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d92622#1",
+      "format": "quiz",
+      "prompt": "Which ringdown model did GW250114 prefer in this analysis?",
+      "choices": [
+        {
+          "text": "The fundamental mode plus the first horizon mode",
+          "correct": true
+        },
+        {
+          "text": "The fundamental mode plus its first overtone",
+          "correct": false
+        },
+        {
+          "text": "The fundamental mode alone, with no second component",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eFundamental + first horizon mode was favored over fundamental + first overtone, with Bayes\nfactors between 2 and 30 across a range of start times.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d92622#2",
+      "format": "flip",
+      "prompt": "What are 'horizon modes'?",
+      "back_html": "\u003cp\u003eA ladder of frequencies singled out by requiring smoothness at the horizon, set by the\nhorizon's angular velocity and surface gravity — the frequencies at which infalling matter\ndrives the exterior.\u003c/p\u003e"
+    }
+  ]
+}

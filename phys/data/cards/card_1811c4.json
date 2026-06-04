@@ -1,0 +1,126 @@
+{
+  "id": "card_1811c4",
+  "slug": "sound-waves-shield-a-diamond-qubit",
+  "type": "news",
+  "title": "Wrapping a Qubit in Sound to Keep It Alive",
+  "hook": "Vibrations are usually what kills a qubit. Harvard turned that around: bathing a diamond qubit in engineered sound waves tripled how long it held its state.",
+  "key_points": [
+    "Coherence time is how long a qubit keeps its quantum state before the environment scrambles it.",
+    "Phonons — quantised sound waves in a solid — are normally a leading source of that decoherence.",
+    "The team continuously drove a diamond-based qubit with microscopic mechanical vibrations instead.",
+    "The steady drive extended coherence roughly threefold, using noise's own carrier as the shield.",
+    "The same phonons could carry information between qubits, hinting at sound-based on-chip networks."
+  ],
+  "content_html": "\u003cp\u003eAlmost every practical obstacle in quantum computing reduces to the same thing: the environment keeps measuring your qubit. Stray fields, stray heat, and stray vibrations all nudge the fragile superposition until it collapses, and vibrations in the surrounding crystal — phonons, sound quantised the way light is quantised into photons — are among the worst offenders. A Harvard group has now used them as the cure rather than the disease.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe trick is continuous driving. Rather than trying to isolate a diamond-based qubit from mechanical motion, the team surrounded it with microscopic sound waves and kept them running, so the qubit sits in a strongly and \u003cem\u003epredictably\u003c/em\u003e driven state instead of a quiet one buffeted by random kicks. A known, steady perturbation is far easier to live with than an unknown one, and the reported payoff was a coherence time roughly three times longer. The more interesting implication is architectural. Phonons in a chip can propagate, which means the same vibrations that shield a qubit could also ferry quantum information between qubits — a sound-based interconnect running on the same hardware as the protection scheme, and far more compact than the optical links usually imagined for that job. The result is a laboratory demonstration; see the release for the experimental setup.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260911214245.htm",
+    "published_at": "2026-09-12",
+    "license": "ScienceDaily (press summary)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "waves-sound"
+  ],
+  "tags": [
+    "news",
+    "efficiency"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-14",
+  "date": "2026-09-12",
+  "related": [
+    {
+      "id": "card_028872",
+      "slug": "coulomb-blockade-qubit-decoherence",
+      "type": "paper",
+      "title": "The Tiny Metal Islands Quietly Breaking Quantum Computers",
+      "hook": "Quantum computers lose their fragile quantum states partly due to a decoherence source nobody had pinned down: stray metal islands from chip manufacturing acting like microscopic traffic jams.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_064be1",
+      "slug": "isotropic-nv0-quantum-sensor",
+      "type": "paper",
+      "title": "A Diamond Magnetometer That Doesn't Care Which Way It Points",
+      "hook": "Diamond quantum sensors are exquisite — as long as the magnetic field lines up with the crystal. A neutral nitrogen-vacancy center drops that requirement entirely.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-27"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_1811c4#0",
+      "format": "flip",
+      "prompt": "What is a phonon?",
+      "back_html": "\u003cp\u003eA quantised vibration in a solid — sound treated as a particle, the way light is treated\nas photons. In a chip they are usually an unwanted source of qubit decoherence.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1811c4#1",
+      "format": "quiz",
+      "prompt": "What did continuously driving the qubit with sound waves achieve?",
+      "choices": [
+        {
+          "text": "It extended the qubit's coherence time by roughly a factor of three",
+          "correct": true
+        },
+        {
+          "text": "It cooled the diamond to millikelvin temperatures",
+          "correct": false
+        },
+        {
+          "text": "It removed the need for quantum error correction entirely",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe reported result is about a threefold coherence extension — longer life for the quantum\nstate, not an elimination of error correction.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1811c4#2",
+      "format": "quiz",
+      "prompt": "Why is it appealing that phonons might also carry information?",
+      "choices": [
+        {
+          "text": "One mechanism could both protect qubits and link them, enabling compact on-chip networks",
+          "correct": true
+        },
+        {
+          "text": "Sound travels faster than light in diamond",
+          "correct": false
+        },
+        {
+          "text": "Phonons are immune to all forms of noise",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eUsing the same phonons for protection and for transmission would let a single engineered\nmechanical system do two jobs on one chip.\u003c/p\u003e"
+    }
+  ]
+}

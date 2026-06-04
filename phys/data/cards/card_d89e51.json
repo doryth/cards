@@ -1,0 +1,117 @@
+{
+  "id": "card_d89e51",
+  "slug": "ion-diamond-kilohertz-entanglement",
+  "type": "paper",
+  "title": "Entangling an Ion With a Diamond, a Thousand Times a Second",
+  "hook": "Modular quantum computers need to link qubits in separate boxes fast. A trapped ion and a diamond defect were just entangled at about one Bell pair per millisecond — the pace of planned processors.",
+  "key_points": [
+    "Distributed quantum computing needs fast, high-fidelity entanglement between separate processor modules.",
+    "Photonic links are flexible and long-range, but photon loss usually throttles how fast they entangle qubits.",
+    "Here a trapped barium ion is entangled with a silicon-vacancy center in a diamond nanophotonic cavity.",
+    "The ion's photon is converted in wavelength and encoding; a single detected photon heralds entanglement.",
+    "Rate: 1.03 kHz at 87.9% fidelity — four times the fastest ion–ion photonic link."
+  ],
+  "content_html": "\u003cp\u003eBuilding a quantum computer from many smaller modules means linking qubits that sit in different boxes, and photons are the natural messengers. The trouble is loss: most photons never arrive, so photonic links tend to produce entanglement slowly. Lukas Hartung and colleagues entangled a trapped barium ion with a silicon-vacancy (SiV) defect in a diamond nanophotonic cavity at about 1,000 Bell pairs per second.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn their scheme, a photon emitted by the ion is converted in wavelength and encoding, reflected from the SiV–cavity system, and detected — a single detected photon heralds that the two qubits are entangled. Including all conversion losses, they report an average rate of 1.03 kHz at 87.9% fidelity. The authors note this is four times the fastest photonic link between two trapped ions, and corresponds to one Bell pair per millisecond — matching the cycle time of planned trapped-ion processors, so the network would no longer have to lag behind the computation.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Lukas Hartung",
+      "Pierre Barral",
+      "Noah Glachman",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2610.10705",
+    "published_at": "2026-10-07",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-12",
+  "date": "2026-10-07",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_bc3515",
+      "slug": "entanglement-swapping-shares-a-live-fibre",
+      "type": "paper",
+      "title": "Entanglement Swapping Down a Fibre Already Carrying 10 Gbps",
+      "hook": "The quantum internet won't get its own cables. This five-node relay swapped entanglement over 40km of fibre while ordinary 10 Gbps data ran through the very same strands.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d89e51#0",
+      "format": "flip",
+      "prompt": "Why does the entanglement rate between modules matter for distributed quantum computing?",
+      "back_html": "\u003cp\u003eSeparate processor modules must share entanglement to work together; if links are slower than\nthe processors' cycle time, the links become the bottleneck.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d89e51#1",
+      "format": "quiz",
+      "prompt": "What limits the rate of photonic entanglement links between single-atom qubits?",
+      "choices": [
+        {
+          "text": "Photon loss",
+          "correct": true
+        },
+        {
+          "text": "The speed of light between modules",
+          "correct": false
+        },
+        {
+          "text": "The qubits' inability to emit photons",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMost photons are lost before detection. This scheme needs only a single detected photon to\nherald entanglement, helping push the rate to about 1 kHz.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d89e51#2",
+      "format": "flip",
+      "prompt": "What makes this ion–diamond link 'heterogeneous'?",
+      "back_html": "\u003cp\u003eIt joins two \u003cstrong\u003edifferent\u003c/strong\u003e qubit platforms — a trapped barium ion and a silicon-vacancy defect\nin diamond — converting the photon's wavelength and encoding in between.\u003c/p\u003e"
+    }
+  ]
+}

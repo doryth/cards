@@ -1,0 +1,116 @@
+{
+  "id": "card_51225b",
+  "slug": "spin-half-measured-as-seven",
+  "type": "paper",
+  "title": "Measuring a Spin-1/2 and Getting 7",
+  "hook": "A 1988 thought experiment promised a quantum measurement result outside the possible values. It has finally been run as originally proposed — with a Bose-Einstein condensate.",
+  "key_points": [
+    "A weak value is the average of a gentle measurement, filtered by picking a specific final state (postselection).",
+    "If the initial and final states barely overlap, the weak value can land far outside the operator's normal eigenvalues.",
+    "Aharonov, Albert and Vaidman proposed a weak Stern-Gerlach experiment in 1988 to show this.",
+    "Steinberg's group ran it with a rubidium-87 BEC in a magnetic gradient, amplifying a tiny kick by a factor of 14.",
+    "Making the kick stronger made the measurement less 'weak' and shrank the amplification, as predicted."
+  ],
+  "content_html": "\u003cp\u003eMeasure the spin of an electron-like spin-1/2 particle and you get one of two answers. But in 1988\nAharonov, Albert and Vaidman argued that a \u003cem\u003eweak\u003c/em\u003e measurement — one gentle enough to barely disturb\nthe system — followed by keeping only rare runs that end in a chosen final state can yield an average\nfar outside that range. These \u0026quot;anomalous weak values\u0026quot; arise because the overlap between the start and\nend states sits in the denominator; make the overlap small and the value balloons.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOptical experiments have since shown anomalous weak values, but in an arXiv preprint McGowan,\nSteinberg and colleagues report the first realization of the original weak Stern-Gerlach setup.\nThey placed a Bose-Einstein condensate of rubidium-87 in a magnetic gradient, gave it a tiny momentum\nkick of about 8 micrometers per second, and performed an unlikely postselection, which magnified the\neffect by a factor of 14. Crank up the kick and the measurement stops being weak, and the\namplification falls away. It's a clean demonstration that postselection, not magic, lies behind\n\u0026quot;impossible\u0026quot; readings. Paper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Joseph McGowan",
+      "Nicholas Mantella",
+      "Noah Baker",
+      "Aephraim M. Steinberg"
+    ],
+    "url": "https://arxiv.org/abs/2609.37822",
+    "published_at": "2026-09-29",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-01",
+  "date": "2026-09-29",
+  "related": [
+    {
+      "id": "card_d18019",
+      "slug": "bose-einstein-condensate",
+      "type": "news",
+      "title": "The Fifth State of Matter, Made in Space",
+      "hook": "Chill a gas to a hair above absolute zero and its atoms stop acting like a crowd and merge into one quantum entity. In orbit, weightlessness lets that strange state last even longer.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-23"
+    },
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_51225b#0",
+      "format": "flip",
+      "prompt": "How can a weak value fall outside the possible measurement results?",
+      "back_html": "\u003cp\u003eThe weak value has the overlap of the initial and postselected final states in its\n\u003cstrong\u003edenominator\u003c/strong\u003e. If that overlap is tiny, the value can grow arbitrarily large.\u003c/p\u003e"
+    },
+    {
+      "id": "card_51225b#1",
+      "format": "quiz",
+      "prompt": "What happened when the researchers increased the magnetic momentum kick?",
+      "choices": [
+        {
+          "text": "The measurement became less weak and the amplification dropped",
+          "correct": true
+        },
+        {
+          "text": "The amplification grew without limit",
+          "correct": false
+        },
+        {
+          "text": "The condensate stopped responding to the field",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe anomalous amplification relies on the measurement being weak. A stronger kick\ndisturbs the system more, so the magnification shrinks.\u003c/p\u003e"
+    },
+    {
+      "id": "card_51225b#2",
+      "format": "flip",
+      "prompt": "What makes this realization different from earlier anomalous weak-value experiments?",
+      "back_html": "\u003cp\u003eEarlier ones used optical systems. This is the first realization of the \u003cstrong\u003eoriginal\nweak Stern-Gerlach proposal\u003c/strong\u003e, using atoms — a BEC in a magnetic gradient.\u003c/p\u003e"
+    }
+  ]
+}

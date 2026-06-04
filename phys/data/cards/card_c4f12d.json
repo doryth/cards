@@ -1,0 +1,108 @@
+{
+  "id": "card_c4f12d",
+  "slug": "red-dwarfs-rule-out-a-gravity-step",
+  "type": "paper",
+  "title": "Red Dwarfs Remember Whether Gravity Changed",
+  "hook": "Some fixes for the Hubble tension let gravity's strength jump in the last ~100 million years. Small red dwarf stars would still show the scar — and they don't.",
+  "key_points": [
+    "Some proposed Hubble-tension fixes have Newton's constant G change abruptly 73–130 million years ago.",
+    "Small, fully convective red dwarfs adjust to such a change slowly, so their radii would still remember it.",
+    "The authors compared predictions to measured masses and radii of eight red dwarfs in eclipsing binaries.",
+    "A 4% G step 73 Myr ago is excluded at 3.1σ; an 11% step 130 Myr ago at 4.0σ."
+  ],
+  "content_html": "\u003cp\u003eThe Hubble tension — two methods giving different expansion rates for the universe — has inspired some bold fixes, including the idea that Newton's gravitational constant G jumped by a few percent in the last 73–130 million years. In an arXiv preprint, Jeremy Sakstein and Harry Desmond test that idea using stars.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eFully convective red dwarfs below about a third of the Sun's mass take a long time to readjust after a change in gravity — comparable to the proposed look-back times — so a recent G step would still show up in their sizes today. The authors compared that prediction with precise mass and radius measurements of eight red dwarfs in detached eclipsing binaries. The specific G-step models proposed to resolve the tension, a 4% change 73 million years ago and an 11% change 130 million years ago, come out excluded at 3.1σ and 4.0σ.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jeremy Sakstein",
+      "Harry Desmond"
+    ],
+    "url": "https://arxiv.org/abs/2610.04048",
+    "published_at": "2026-10-02",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-08",
+  "date": "2026-10-02",
+  "related": [
+    {
+      "id": "card_0ac579",
+      "slug": "hubble-tension",
+      "type": "paper",
+      "title": "The Hubble Tension: Cosmology's Stubborn Crisis",
+      "hook": "Two trustworthy ways of measuring how fast the universe expands keep disagreeing — and a decade of cross-checks has only hardened the gap into a genuine crisis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    },
+    {
+      "id": "card_cedba6",
+      "slug": "big-g-measurement-disagreement",
+      "type": "news",
+      "title": "We Still Can't Agree on How Strong Gravity Is",
+      "hook": "Gravity is the force we've known longest and measure worst. A decade-long NIST experiment, unsealed after ten years, disagrees with the other leading result — and nobody knows why.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-20"
+    },
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_0ac579",
+      "slug": "hubble-tension",
+      "type": "paper",
+      "title": "The Hubble Tension: Cosmology's Stubborn Crisis",
+      "hook": "Two trustworthy ways of measuring how fast the universe expands keep disagreeing — and a decade of cross-checks has only hardened the gap into a genuine crisis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_c4f12d#0",
+      "format": "flip",
+      "prompt": "Why are small red dwarfs good witnesses to a recent change in G?",
+      "back_html": "\u003cp\u003eTheir thermal timescales are comparable to the proposed look-back times, so a sudden G step\nwould leave a lingering, measurable change in their radii.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c4f12d#1",
+      "format": "quiz",
+      "prompt": "What did comparing eight eclipsing-binary red dwarfs show?",
+      "choices": [
+        {
+          "text": "The G-step models proposed to resolve the Hubble tension are excluded",
+          "correct": true
+        },
+        {
+          "text": "G must have changed by about 11% 130 million years ago",
+          "correct": false
+        },
+        {
+          "text": "Red dwarf radii can't be measured precisely enough to test anything",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe proposed 4% and 11% steps are excluded at 3.1σ and 4.0σ respectively.\u003c/p\u003e"
+    }
+  ]
+}

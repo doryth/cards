@@ -1,0 +1,112 @@
+{
+  "id": "card_d5c279",
+  "slug": "phase-estimation-on-an-analog-rydberg-simulator",
+  "type": "paper",
+  "title": "Reading a Quantum System's Energy Levels From Its Echo",
+  "hook": "Quantum phase estimation usually needs a full-fledged quantum computer. A Rydberg-atom simulator pulled it off with no extra qubits — measuring absolute energies of up to 19 interacting atoms.",
+  "key_points": [
+    "Quantum phase estimation reads out energies; textbook versions need ancilla qubits and controlled evolution, hard on analog simulators.",
+    "The team instead measured the complex return amplitude (Loschmidt echo) of a probe state as it evolves in time.",
+    "A Fourier transform of that echo turns it into a spectrum: peaks sit at the system's energy levels.",
+    "They obtained absolute ground-state energies and energy gaps for up to 19 atoms in 1D and 2D arrays.",
+    "Changing the starting probe state picks out different spectral windows, revealing how magnetization varies across the spectrum."
+  ],
+  "content_html": "\u003cp\u003eKnowing a quantum system's energy levels is half of knowing the system: the ground-state energy governs materials and chemistry, while excited states shape how the system evolves and thermalizes. Quantum simulators built from arrays of atoms are good at reproducing many-body physics, but they usually see the spectrum only indirectly, by probing gaps and excitations. In a preprint posted November 13, 2026, a team including Immanuel Bloch, J. Ignacio Cirac and Johannes Zeiher reports quantum phase estimation — the standard quantum algorithm for reading out energies — running on an analog Rydberg-atom simulator.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe trick avoids the usual machinery. Textbook phase estimation needs auxiliary qubits and \u0026quot;controlled\u0026quot; evolution, which an analog simulator does not offer. Instead, the team prepared a probe state, let it evolve, and reconstructed its complex-valued return amplitude — the Loschmidt echo, which tracks how much the evolving state still overlaps with where it started. Each energy level contributes an oscillation to that echo, so a Fourier transform turns it into a spectrum. With this, the authors measured absolute ground-state energies and energy gaps for systems of up to 19 atoms in one and two dimensions. Swapping the probe state let them zoom into different parts of the spectrum and track how competing magnetizations change across it — what they call phase-sensitive many-body spectroscopy on an analog machine.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Hendrik Timme",
+      "Benjamin F. Schiffer",
+      "Ohad Lib",
+      "Shijia Sun",
+      "Maximilian Ammenwerth",
+      "Dominik S. Wild",
+      "J. Ignacio Cirac",
+      "Immanuel Bloch",
+      "Johannes Zeiher"
+    ],
+    "url": "https://arxiv.org/abs/2611.18122",
+    "published_at": "2026-11-13",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-16",
+  "date": "2026-11-13",
+  "related": [
+    {
+      "id": "card_112401",
+      "slug": "rydberg-array-finds-a-slow-relaxation-regime",
+      "type": "paper",
+      "title": "A 256-Atom Quantum Simulator Finds Physics the Classical Methods Miss",
+      "hook": "A Rydberg atom array mapped how a 2D quantum magnet settles down — and found an unexpected slowdown exactly where the best classical simulations lose their grip.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-07"
+    },
+    {
+      "id": "card_d3f7a4",
+      "slug": "quantum-computer-simulates-magnon-spectra",
+      "type": "paper",
+      "title": "Precision Quantum Simulation of Magnon Spectra and Interactions",
+      "hook": "A 97-qubit quantum processor just simulated the spin-wave ripples inside a magnet more precisely than any classical computer can — a real step toward quantum computers helping discover new materials.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_f74f33",
+      "slug": "nmr-spectrum-on-a-trapped-ion-computer",
+      "type": "paper",
+      "title": "A Trapped-Ion Computer Simulates a Real NMR Spectrum",
+      "hook": "NMR is the workhorse of chemical analysis, and its spectra get hard to compute fast. Quantinuum's H2 reproduced one for a molecule that stumps classical methods.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-15"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_d5c279#0",
+      "format": "flip",
+      "prompt": "How can a time signal from a quantum system be turned into its energy levels?",
+      "back_html": "\u003cp\u003eMeasure the \u003cstrong\u003ereturn amplitude\u003c/strong\u003e (Loschmidt echo) of a probe state over time, then\nFourier-transform it — the peaks of the resulting spectrum sit at the energy levels.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d5c279#1",
+      "format": "quiz",
+      "prompt": "What did this experiment do without, compared with textbook quantum phase estimation?",
+      "choices": [
+        {
+          "text": "Auxiliary (ancilla) qubits and controlled evolution",
+          "correct": true
+        },
+        {
+          "text": "Any interactions between the atoms",
+          "correct": false
+        },
+        {
+          "text": "Time evolution of the quantum state",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eStandard phase estimation relies on ancilla qubits and controlled operations, which\nanalog simulators lack. Here the echo of the probe state itself carried the phase.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d5c279#2",
+      "format": "flip",
+      "prompt": "Why does the choice of initial probe state matter in this method?",
+      "back_html": "\u003cp\u003eThe probe state selects which \u003cstrong\u003espectral window\u003c/strong\u003e shows up, so different probes let\nthe team study different parts of the many-body spectrum — e.g. how magnetization changes.\u003c/p\u003e"
+    }
+  ]
+}

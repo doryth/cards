@@ -1,0 +1,125 @@
+{
+  "id": "card_19f51f",
+  "slug": "gw250114-maximum-entropy-remnant",
+  "type": "paper",
+  "title": "Do Merging Black Holes Maximize Entropy?",
+  "hook": "Numerical relativity predicts what black hole a merger leaves behind, but not why. A conjecture says the answer is whatever maximizes entropy, and the loudest merger yet agrees.",
+  "key_points": [
+    "Simulations accurately predict a merger's final black hole, but no simple principle explains why it lands there.",
+    "The maximum-entropy conjecture: the remnant is the Kerr black hole with the largest Bekenstein-Hawking entropy allowed.",
+    "Allowed means consistent with the energy and angular momentum the binary can shed as gravitational waves.",
+    "Jiang and Huang inferred the progenitors from GW250114's inspiral and the remnant from its ringdown, separately.",
+    "Predicted remnant: about 70 solar masses, spin 0.70; ringdown measured about 72 solar masses, spin 0.74, consistent within errors."
+  ],
+  "content_html": "\u003cp\u003eWhen two black holes merge, numerical relativity can tell you exactly what mass and spin the final black hole will have. What it doesn't give you is a \u003cem\u003eprinciple\u003c/em\u003e for why nature picks that outcome. A maximum-entropy conjecture, published by a Penn State-led team (Rincon-Ramirez, Sathyaprakash and colleagues) in \u003cem\u003ePhysical Review Letters\u003c/em\u003e, borrows from thermodynamics: the merger produces the Kerr black hole with the largest possible Bekenstein-Hawking entropy, given the energy and angular momentum the binary can shed as gravitational waves. Yang Jiang and Qing-Guo Huang put that idea to an observational test on arXiv, using GW250114, the loudest merger recorded so far.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe test works because the two halves of the signal are independent. The inspiral before the merger pins down the two progenitor black holes, and from those the authors trace out the candidate remnants and pick the one with maximum entropy. The ringdown after the merger measures the actual remnant on its own. The conjecture predicts about 70 solar masses with spin 0.70; the ringdown gives about 72 solar masses with spin 0.74. In their fiducial analysis the entropy deviation is consistent with zero at 68% credibility, and changing the inspiral cutoff time or which ringdown modes they include doesn't produce a significant discrepancy. That doesn't prove the conjecture, but it passes its first real-data test.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yang Jiang",
+      "Qing-Guo Huang"
+    ],
+    "url": "https://arxiv.org/abs/2611.05718",
+    "published_at": "2026-11-03",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "heat-thermo"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-05",
+  "date": "2026-11-03",
+  "related": [
+    {
+      "id": "card_088605",
+      "slug": "bekenstein-hod-bound-tested",
+      "type": "paper",
+      "title": "A Black Hole Obeys an Information Speed Limit",
+      "hook": "There is a theoretical floor on how fast a black hole can settle down after being disturbed. Using the loudest merger yet recorded, GW250114, a team confirms it at the 3.3-sigma level.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-31"
+    },
+    {
+      "id": "card_ee5ecb",
+      "slug": "black-hole-area-law-population-test",
+      "type": "paper",
+      "title": "Testing Hawking's Area Law on 241 Mergers",
+      "hook": "Black-hole horizons can never shrink — a theorem checked so far on a handful of loud events. Sorting a whole catalogue into first- and second-generation black holes turns it into a population test.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-17"
+    },
+    {
+      "id": "card_80b0d1",
+      "slug": "gw250114-quadratic-ringdown-mode",
+      "type": "paper",
+      "title": "Measuring Gravity's Echo of Itself",
+      "hook": "A merged black hole rings like a bell — and general relativity predicts some tones come from the others interacting. A first measurement of that coupling from GW250114 matches Einstein.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-24"
+    },
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_19f51f#0",
+      "format": "flip",
+      "prompt": "What does the maximum-entropy conjecture say about black-hole mergers?",
+      "back_html": "\u003cp\u003eThe merger produces the Kerr black hole with the largest Bekenstein-Hawking entropy that is\nstill consistent with the energy and angular momentum the binary can radiate away.\u003c/p\u003e"
+    },
+    {
+      "id": "card_19f51f#1",
+      "format": "quiz",
+      "prompt": "Why did the authors infer the progenitors and the remnant from different parts of the GW250114 signal?",
+      "choices": [
+        {
+          "text": "So the conjecture's prediction and the measured remnant come from independent data",
+          "correct": true
+        },
+        {
+          "text": "Because the ringdown carries no information about the final black hole",
+          "correct": false
+        },
+        {
+          "text": "Because the inspiral alone directly measures the remnant's entropy",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe pre-merger inspiral feeds the conjecture's prediction, and the post-merger ringdown\nmeasures the final mass and spin independently. That makes the comparison a real test.\u003c/p\u003e"
+    },
+    {
+      "id": "card_19f51f#2",
+      "format": "flip",
+      "prompt": "Did GW250114 support or contradict the maximum-entropy conjecture?",
+      "back_html": "\u003cp\u003eSupport, with caveats: the predicted remnant (about 70 solar masses, spin 0.70) matches the\nringdown estimate (about 72, spin 0.74) within errors. The entropy deviation is consistent with zero.\u003c/p\u003e"
+    }
+  ]
+}

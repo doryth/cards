@@ -1,0 +1,105 @@
+{
+  "id": "card_27537f",
+  "slug": "no-fourth-unbiased-basis-in-dimension-six",
+  "type": "paper",
+  "title": "Dimension Six Has Only Three Complementary Measurements",
+  "hook": "For three decades nobody knew whether a 6-level quantum system allows four perfectly complementary measurements. A topological proof classifies every option — and the answer is no.",
+  "key_points": [
+    "Mutually unbiased bases (MUBs): knowing the outcome in one basis tells you nothing about outcomes in the others.",
+    "In prime-power dimensions a full set of d+1 MUBs exists; six is the smallest dimension where that fails to be known.",
+    "Triples of MUBs in dimension six were known, but whether a fourth could exist was open for over 30 years.",
+    "The authors show every MUB triple lies in one two-parameter family or is a single isolated Fourier-built triple.",
+    "None of these extend, so no four MUBs exist — confirming a proof OpenAI recently reported.",
+    "Key step: all order-six complex Hadamard matrices except Tao's form one connected space."
+  ],
+  "content_html": "\u003cp\u003eSome pairs of quantum measurements are perfectly complementary: if you know the result of one for sure, the other is completely random. Such \u0026quot;mutually unbiased bases\u0026quot; (MUBs) underpin quantum key distribution and state tomography. In dimension six — the smallest dimension that is not a power of a prime — physicists had found sets of three, but whether a fourth could exist had stayed open for more than thirty years.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMateo Cárdenes Wuttig and Joseph Tindall report on arXiv a complete classification of MUBs in dimension six. The transitions between MUBs are described by complex Hadamard matrices, and their new topological result is that, apart from one exceptional matrix (Tao's), all order-six complex Hadamard matrices form a single connected space. That lets them reduce the problem to finitely many overlapping regions of parameters, which they certify with interval arithmetic before finding every third basis that completes each pair. The upshot: every triple belongs to one two-parameter family or is one isolated triple built from the Fourier matrix, and none can be extended, so four MUBs do not exist. The authors note OpenAI recently reported a proof of the same no-go; this work arrives at it through a full classification, making six the first non-prime-power dimension where all MUB sets are known.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Mateo Cárdenes Wuttig",
+      "Joseph Tindall"
+    ],
+    "url": "https://arxiv.org/abs/2611.06917",
+    "published_at": "2026-11-04",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-05",
+  "date": "2026-11-04",
+  "related": [
+    {
+      "id": "card_509d4f",
+      "slug": "hilbert-space-explained",
+      "type": "news",
+      "title": "Why Quantum Physics Lives in Hilbert Space",
+      "hook": "Quantum states don't live in the space you walk around in, but in an abstract arena where every possible outcome is its own direction. That change of setting is the real leap.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-26"
+    },
+    {
+      "id": "card_474e7b",
+      "slug": "tsirelson-problem-explicit-counterexample",
+      "type": "paper",
+      "title": "A Game You Can Write Down That Breaks Tsirelson's Problem",
+      "hook": "We knew infinite-dimensional quantum strategies can beat finite ones. Now there's an explicit game proving it — 1.4 million equations, checked line by line in Lean.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-10-07"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_27537f#0",
+      "format": "flip",
+      "prompt": "What makes two measurement bases 'mutually unbiased'?",
+      "back_html": "\u003cp\u003eCertainty about the outcome in one basis gives no information about the outcome in the\nother — they are maximally complementary measurements.\u003c/p\u003e"
+    },
+    {
+      "id": "card_27537f#1",
+      "format": "quiz",
+      "prompt": "How did the authors rule out a fourth MUB in dimension six?",
+      "choices": [
+        {
+          "text": "They classified every MUB triple and showed none extends to a fourth basis",
+          "correct": true
+        },
+        {
+          "text": "They ran an exhaustive numerical search that found no fourth basis",
+          "correct": false
+        },
+        {
+          "text": "They proved six is a prime power, so the standard construction applies",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eUsing the connectedness of the space of complex Hadamard matrices, they reduced the problem to\nfinitely many regions, certified the cover with interval arithmetic, and found every triple.\u003c/p\u003e"
+    },
+    {
+      "id": "card_27537f#2",
+      "format": "flip",
+      "prompt": "Why is dimension six singled out as the hard case?",
+      "back_html": "\u003cp\u003eIt is the smallest dimension that is not a prime power, where the usual construction of a full\nset of MUBs doesn't apply — so the maximum number was unknown.\u003c/p\u003e"
+    }
+  ]
+}

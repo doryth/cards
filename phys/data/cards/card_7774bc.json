@@ -1,0 +1,111 @@
+{
+  "id": "card_7774bc",
+  "slug": "roman-coronagraph-dims-a-star",
+  "type": "news",
+  "title": "Roman's Coronagraph Blocks 99.9999% of a Star's Light",
+  "hook": "To photograph a planet next to its star, you have to make the star vanish. Roman's coronagraph just dimmed one by more than a factor of a million in space.",
+  "key_points": [
+    "NASA's Roman Space Telescope coronagraph blocked over 99.9999% of the light from the star Beta Carinae.",
+    "Masks and deformable mirrors suppress starlight while letting light from nearby faint objects through.",
+    "The mirrors are adjusted to about 10 picometres in repeated 'dark hole' iterations computed on the ground.",
+    "It is the first adjustable coronagraph flown in space; this was a technology test, and no planet was imaged.",
+    "The goal is to see objects 10 million times fainter than their star, paving the way for imaging Earth-like worlds."
+  ],
+  "content_html": "\u003cp\u003eImaging a planet around another star is like spotting a firefly beside a searchlight. NASA reports that the Coronagraph Instrument on the Roman Space Telescope has blocked more than 99.9999% of the light from the star Beta Carinae, a key milestone for the technology.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe instrument uses masks plus deformable mirrors controlled to about 10 picometres. In a process the team calls \u0026quot;digging the dark hole,\u0026quot; dozens of hour-long iterations measure leaking starlight and ground computers calculate mirror corrections. The target is to detect objects 10 million times fainter than their star. This was a technology demonstration, and no planet was imaged, but it is the first adjustable coronagraph deployed in space and lays groundwork for future missions aiming to photograph Earth-like worlds.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/12/261212012812.htm",
+    "published_at": "2026-12-15",
+    "license": "ScienceDaily (summary; link out)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "astrophysics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-12-17",
+  "date": "2026-12-15",
+  "related": [
+    {
+      "id": "card_d992cf",
+      "slug": "roman-sharper-than-planned",
+      "type": "news",
+      "title": "A Hair's-Width Nudge Makes Roman Sharper Than Planned",
+      "hook": "Moving one mirror by a sixteenth of a hair's width cut the Roman Space Telescope's optical error to 63 nanometers — nearly 30% better than the requirement it was built to meet.",
+      "importance": 2,
+      "difficulty": "intro",
+      "date": "2026-10-17"
+    },
+    {
+      "id": "card_6a915d",
+      "slug": "roman-telescope-launches",
+      "type": "news",
+      "title": "Roman Is Off the Pad",
+      "hook": "NASA's Roman Space Telescope is on its way to L2, a million miles out. Its trick is speed: it surveys the sky roughly a thousand times faster than Hubble, at about 1.4 terabytes a day.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-31"
+    },
+    {
+      "id": "card_a21388",
+      "slug": "jwst-digital-twin-finds-hidden-planet",
+      "type": "news",
+      "title": "A Digital Twin of Webb Uncovers a Hidden Planet",
+      "hook": "Planets get lost in their star's glare. A computer copy of Webb's camera learned to predict that glare so exactly that subtracting it revealed a planet hiding in old data.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-10"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_090b25",
+      "slug": "lenses-and-mirrors",
+      "type": "concept",
+      "title": "How Lenses and Mirrors Make Images",
+      "hook": "A magnifying glass, your eye, a camera, and a telescope all do one trick: steer light rays to a single focus so they form an image.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_7774bc#0",
+      "format": "flip",
+      "prompt": "Why do you need a coronagraph to photograph a planet around another star?",
+      "back_html": "\u003cp\u003eThe star is vastly brighter than the planet beside it. A coronagraph blocks the starlight so the faint planet's light can be seen.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7774bc#1",
+      "format": "quiz",
+      "prompt": "What makes Roman's coronagraph different from earlier ones in space?",
+      "choices": [
+        {
+          "text": "Its deformable mirrors can be adjusted to correct starlight leakage",
+          "correct": true
+        },
+        {
+          "text": "It uses no mirrors, only a solid disk to cover the star",
+          "correct": false
+        },
+        {
+          "text": "It works only in radio wavelengths",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIt is the first adjustable coronagraph flown in space, tuning mirrors to about 10 picometres to dig a dark hole around the star.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7774bc#2",
+      "format": "flip",
+      "prompt": "Did this test image any planets?",
+      "back_html": "\u003cp\u003eNo. Beta Carinae has no known planets; the test demonstrated starlight suppression ahead of science operations.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "card_cb308d",
+  "slug": "neutrino-entanglement-mean-field",
+  "type": "paper",
+  "title": "Do Entangled Neutrinos in Supernovae Need a Quantum Computer?",
+  "hook": "Quantum computers have been pitched for simulating neutrinos in exploding stars — but only if entanglement matters. Simulating both ways shows when it washes out and when it doesn't.",
+  "key_points": [
+    "In supernovae and neutron-star mergers, dense neutrino gases change flavour collectively.",
+    "A quantum-computer advantage there requires the neutrinos to stay meaningfully entangled.",
+    "The team simulated N entangled neutrinos on classical and quantum hardware and compared with mean-field kinetic equations.",
+    "For simple toy systems, full many-body results match mean-field predictions as N grows large.",
+    "They also identify situations where mean-field fails and entanglement becomes observable."
+  ],
+  "content_html": "\u003cp\u003eDense neutrino gases in supernova cores and neutron-star mergers swap flavours collectively, and quantum computers have been proposed as the natural tool to simulate them. Katarina Bleau, Joachim Kopp and colleagues test the premise on arXiv: is there enough entanglement to make that worthwhile?\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey simulate entangled neutrino ensembles of varying size N on both classical and quantum hardware, developing new algorithms along the way, and compare against conventional mean-field methods based on Boltzmann-type kinetic equations. For simple toy systems, the full multiparticle dynamics converge to the mean-field answer as N grows — supporting the argument that entanglement fades at high density. But the authors also lay out physical situations where mean-field cannot capture the dynamics and entanglement becomes phenomenologically relevant, and discuss whether supernova cores or mergers could realize them.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Katarina Bleau",
+      "Nikolina Ilic",
+      "Joachim Kopp",
+      "Ushak Rahaman",
+      "Xin Yue Yu"
+    ],
+    "url": "https://arxiv.org/abs/2611.08595",
+    "published_at": "2026-11-05",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-09",
+  "date": "2026-11-05",
+  "related": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "card_8869c9",
+      "slug": "supernovae-and-neutron-stars",
+      "type": "concept",
+      "title": "Supernovae \u0026 Neutron Stars",
+      "hook": "When a giant star dies, its core collapses and its outer layers blast away in a supernova that can briefly outshine an entire galaxy — leaving behind something extraordinary.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_03b2ab",
+      "slug": "where-quantum-computing-helps-science",
+      "type": "paper",
+      "title": "Where Quantum Computers Will Actually Help",
+      "hook": "A sober audit of quantum computing's scientific promise: the bottleneck isn't qubit count, it's whether anyone can show a chemically meaningful gain after paying all the costs.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-17"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_cb308d#0",
+      "format": "flip",
+      "prompt": "Why does entanglement decide whether quantum computers help simulate supernova neutrinos?",
+      "back_html": "\u003cp\u003eIf the neutrino ensemble isn't meaningfully entangled, mean-field (Boltzmann-type) equations already\ndescribe it, and there's no quantum advantage to gain.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cb308d#1",
+      "format": "quiz",
+      "prompt": "In the simple toy systems studied, what happens as neutrino number N grows large?",
+      "choices": [
+        {
+          "text": "Full many-body simulations agree with mean-field predictions",
+          "correct": true
+        },
+        {
+          "text": "Entanglement grows and mean-field methods break down",
+          "correct": false
+        },
+        {
+          "text": "Flavour oscillations stop entirely",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors show analytically and numerically that multiparticle and mean-field results agree in the\nlarge-N limit — though they also describe scenarios where this fails.\u003c/p\u003e"
+    }
+  ]
+}

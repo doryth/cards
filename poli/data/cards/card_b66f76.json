@@ -1,0 +1,140 @@
+{
+  "id": "card_b66f76",
+  "slug": "ai-made-campaign-ads",
+  "type": "news",
+  "title": "The Ad Is Cheap Now. Does It Still Work?",
+  "hook": "Generative tools have collapsed the cost of producing a political ad, and candidates are using them at scale. Whether cheaper persuasion actually moves voters is a separate question.",
+  "key_points": [
+    "NPR reports data suggesting many candidates are embracing AI this cycle to polish their own image and portray opponents unfavourably.",
+    "The change is economic before it is ethical: producing a video or image no longer requires a crew, so the volume of ads rises.",
+    "NPR notes it remains unclear whether the wave of AI-made ads actually turns out voters.",
+    "More ads competing for the same attention can mean each one persuades less — abundance is not the same as influence.",
+    "Disclosure rules vary by jurisdiction, so whether a viewer is told an ad was AI-generated depends on where they live.",
+    "The sharpest line runs between synthetic images of your own candidate and synthetic depictions of an opponent."
+  ],
+  "content_html": "\u003cp\u003eThe story of AI in this campaign season starts as an economics story. Making a political ad used to require a crew, a shoot, and an edit; now a candidate with a laptop can generate a dozen variations before lunch. NPR's Geoff Brumfiel reports data suggesting many candidates are leaning on these tools this year — both to burnish their own image and to portray opponents unfavourably.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWhat that does to voters is much less settled. NPR notes it remains unclear whether the surge in AI-made ads actually turns anyone out. There is a plausible mechanism for the opposite: attention is finite, and when everyone can produce ten times as much material, each piece competes with more noise and may land more weakly. The normative questions cluster at the edges rather than the middle — a synthetic image of your own candidate reads differently from a synthetic depiction of an opponent doing something they never did — and whether a viewer is even told an ad was generated depends on the disclosure rules where they live, which differ considerably. (U.S. midterm context; the cost dynamic applies to any electoral system with paid advertising.)\u003c/p\u003e",
+  "source": {
+    "name": "NPR",
+    "authors": [
+      "Geoff Brumfiel"
+    ],
+    "url": "https://npr.org/2026/09/16/nx-s1-5953990/ai-political-ads-2026-midterms",
+    "published_at": "2026-09-16",
+    "license": "© NPR (educational reference)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "elections-voting-systems"
+  ],
+  "tags": [
+    "foundational",
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-17",
+  "date": "2026-09-16",
+  "related": [
+    {
+      "id": "card_039a77",
+      "slug": "deepfakes-that-borrow-a-format",
+      "type": "news",
+      "title": "The Deepfake That Doesn't Have to Fool You Twice",
+      "hook": "The most effective synthetic video isn't the most realistic one. It's the one that looks like something you already scroll past every day — a talk-show clip about yesterday's news.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-30"
+    },
+    {
+      "id": "card_21c32c",
+      "slug": "ai-text-messages-and-campaigns",
+      "type": "news",
+      "title": "When a 'Candidate' Texting You Is Actually a Bot",
+      "hook": "Campaigns have always texted voters. Now some of those texts are AI-generated conversations trained to sound like the candidate — personalized, responsive, and not always clearly labeled.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-12"
+    },
+    {
+      "id": "card_94e772",
+      "slug": "technology-and-democracy",
+      "type": "concept",
+      "title": "Technology \u0026 Democracy",
+      "hook": "The internet promised to supercharge democracy — more voice, more information, more connection. It delivered that, and a tangle of new threats alongside it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_9cd733",
+      "slug": "discount-airtime-for-political-ads",
+      "type": "news",
+      "title": "The Discount Airtime Rule — and Who Counts as a Candidate",
+      "hook": "U.S. law forces broadcasters to sell candidates ad time at their lowest rate near an election. The 2026 fight is not over the discount, but over who gets to claim it.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-31"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_94e772",
+      "slug": "technology-and-democracy",
+      "type": "concept",
+      "title": "Technology \u0026 Democracy",
+      "hook": "The internet promised to supercharge democracy — more voice, more information, more connection. It delivered that, and a tangle of new threats alongside it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_b66f76#0",
+      "format": "flip",
+      "prompt": "What is the first-order effect of generative tools on political advertising?",
+      "back_html": "\u003cp\u003eAn economic one — producing a video or image no longer needs a crew,\nso the cost per ad falls and the volume of ads rises.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b66f76#1",
+      "format": "quiz",
+      "prompt": "Why might a flood of cheap AI-generated ads persuade less per ad, not more?",
+      "choices": [
+        {
+          "text": "More ads compete for the same finite voter attention",
+          "correct": true
+        },
+        {
+          "text": "AI-generated ads are legally limited to one viewing each",
+          "correct": false
+        },
+        {
+          "text": "Voters cannot see AI-generated images on most devices",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAbundance is not influence. NPR notes it is still unclear whether the\nsurge in AI ads actually turns voters out.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b66f76#2",
+      "format": "quiz",
+      "prompt": "What determines whether a viewer is told an ad was AI-generated?",
+      "choices": [
+        {
+          "text": "The disclosure rules of the jurisdiction they are in, which vary",
+          "correct": true
+        },
+        {
+          "text": "A single uniform federal labelling standard",
+          "correct": false
+        },
+        {
+          "text": "Whether the candidate is an incumbent",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLabelling requirements differ by jurisdiction, so the same ad may be\ndisclosed in one place and unlabelled in another.\u003c/p\u003e"
+    }
+  ]
+}

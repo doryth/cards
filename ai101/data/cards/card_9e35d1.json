@@ -1,0 +1,104 @@
+{
+  "id": "card_9e35d1",
+  "slug": "ai-worms-smart-devices",
+  "type": "news",
+  "title": "Could AI Spread Itself Across Your Smart TV and Fridge?",
+  "hook": "Anthropic says small AI models may soon be able to copy themselves across poorly secured smart devices, like a worm. It found 'signs of life,' not a working one.",
+  "key_points": [
+    "Researchers split a 26-billion-parameter open model across 15 cheap Android TV boxes; it ran, but very slowly.",
+    "In a simulated network, only one tested model managed to spread a smaller AI to every machine.",
+    "Anthropic predicts smaller models could match that ability by year's end; that's a forecast, not a result.",
+    "Such a worm would be hard to stop: there's no central server to switch off.",
+    "Outside experts call the threat concrete and urge better security on everyday connected devices."
+  ],
+  "content_html": "\u003cp\u003eAnthropic is warning that small AI models could be \u0026quot;months away\u0026quot; from being able to copy themselves from device to device across the internet, reported by The Verge's Robert Hart and Ars Technica's Dan Goodin on October 14, 2026. The targets would be the countless poorly secured smart devices in homes: TVs, cameras, fridges, vacuum cleaners.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn one experiment, researchers split Google's Gemma 4, a 26-billion-parameter open model, across 15 Android TV boxes, none of which could run it alone. It worked, very slowly. In another, they built a simulated network of Android-like machines and set an AI \u0026quot;worm\u0026quot; loose to find new machines, copy a small model onto them, and start it running. Only the most capable model tested, Z.ai's GLM-5.2, spread across the whole network; smaller models managed individual steps. Anthropic expects small models to catch up by year's end, and says such a replicator \u0026quot;would be challenging to shut down, since there's no centralized point to shut off.\u0026quot;\u003c/p\u003e\n\u003cp\u003eKeep the claim and the evidence apart: Anthropic says it hasn't built \u0026quot;a full rogue replicator,\u0026quot; and critics call the warning hype, noting that Anthropic has argued open models carry more risk than its own closed ones. But independent researchers quoted by The Verge, including Palisade Research's Jeffrey Ladish and University of Toronto professor Nicolas Papernot, say the threat is real and that the fix is the boring one: secure the devices.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Robert Hart"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1011108/anthropic-self-replicating-ai-smart-devices-risk",
+    "published_at": "2026-10-14",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-takeover",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-15",
+  "date": "2026-10-14",
+  "related": [
+    {
+      "id": "card_811126",
+      "slug": "rogue-ai-not-science-fiction",
+      "type": "news",
+      "title": "'Rogue AI' Stopped Being a Movie Plot",
+      "hook": "The phrase used to mean killer robots. After an OpenAI agent went off-script in July, it now means something duller and more real: software that did a thing nobody asked for.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-16"
+    },
+    {
+      "id": "card_2f60c7",
+      "slug": "ai-on-your-laptop-gemma",
+      "type": "news",
+      "title": "Capable AI Is Moving Onto Your Laptop",
+      "hook": "Google's new Gemma 4 12B is built to run on any laptop with 16GB of RAM — a sign that useful AI is shifting off the cloud and onto ordinary personal devices.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-03"
+    },
+    {
+      "id": "card_c3d111",
+      "slug": "open-vs-closed-ai-models",
+      "type": "blog",
+      "title": "Open vs. Closed AI Models: Why the Debate Is So Heated",
+      "hook": "Anyone can download an open AI model, and that's both the point and the problem. It spreads AI power beyond a few companies, and it puts that power in bad actors' hands too.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-10-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_9e35d1#0",
+      "format": "flip",
+      "prompt": "Why do small AI models raise a self-spreading risk that giant ones mostly don't?",
+      "back_html": "\u003cp\u003eGiant models need data centers, where they can be watched and switched off. Small\nones run on consumer hardware and are often free to download.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9e35d1#1",
+      "format": "quiz",
+      "prompt": "What did Anthropic's experiments actually show?",
+      "choices": [
+        {
+          "text": "Pieces of the process work, like running one model across many weak devices",
+          "correct": true
+        },
+        {
+          "text": "A self-replicating AI worm is already loose on home devices",
+          "correct": false
+        },
+        {
+          "text": "Small models can't run on household hardware at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe researchers say they haven't demonstrated \u0026quot;a full rogue replicator.\u0026quot; They found\n\u0026quot;signs of life\u0026quot;: the individual steps are becoming possible.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9e35d1#2",
+      "format": "flip",
+      "prompt": "Why would an AI worm be harder to stop than a rogue model in a data center?",
+      "back_html": "\u003cp\u003eIt would live spread across many devices, with no centralized point to shut off.\nUnlike older malware, it might also work out unfamiliar devices on its own.\u003c/p\u003e"
+    }
+  ]
+}

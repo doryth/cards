@@ -1,0 +1,116 @@
+{
+  "id": "card_b98f68",
+  "slug": "atmospheric-neutrinos-favor-normal-ordering",
+  "type": "paper",
+  "title": "Three Neutrino Telescopes Together Lean Hard Toward 'Normal' Ordering",
+  "hook": "Pool the atmospheric-neutrino data from Super-Kamiokande, IceCube-DeepCore and KM3NeT/ORCA, and the 'inverted' neutrino mass order is disfavored at 3.3 sigma.",
+  "key_points": [
+    "Neutrino masses come in a 'normal' or 'inverted' order — which one nature picked is still an open question.",
+    "This analysis fits public atmospheric-neutrino data from three detectors at once, with shared systematics correlated.",
+    "It measures the atmospheric mass splitting to 2.2% and the mixing angle to 6.1%, rivaling accelerator experiments.",
+    "Normal ordering is preferred; inverted ordering is excluded at 99.95% confidence (3.3σ) after pseudoexperiment calibration.",
+    "It also independently constrains the CP-violating phase that could help explain matter-antimatter asymmetry."
+  ],
+  "content_html": "\u003cp\u003eNeutrinos oscillate between flavors as they travel, which tells physicists the \u003cem\u003edifferences\u003c/em\u003e between their masses but not which state is heaviest. Miaochen Jin, Carlos Argüelles and colleagues combined the latest public atmospheric-neutrino data from Super-Kamiokande, IceCube-DeepCore and the early six-unit KM3NeT/ORCA detector into a single fit, and find a clear preference for the \u0026quot;normal\u0026quot; ordering: the inverted option is excluded at 99.95% confidence, or 3.3 sigma.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe fit uses all event samples simultaneously, treats systematic uncertainties shared across experiments as fully correlated, and models each detector's response separately. Beyond the ordering, it pins the atmospheric mass splitting to 2.2% and the mixing angle θ23 to 6.1% — precision the authors call competitive with accelerator experiments — and gives an independent constraint on the CP-violating phase δCP. It lines up with the earlier hint from the reactor experiment JUNO (see \u003cem\u003eJUNO Leans Toward the 'Normal' Neutrino Mass Order\u003c/em\u003e). Note this is a phenomenological combination of public data by an independent team, not an official joint result of the collaborations.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Miaochen Jin",
+      "Carlos A. Argüelles",
+      "Pablo Fernández-Menéndez",
+      "Iván Martínez-Soler"
+    ],
+    "url": "https://arxiv.org/abs/2610.12208",
+    "published_at": "2026-10-08",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-12",
+  "date": "2026-10-08",
+  "related": [
+    {
+      "id": "card_706bda",
+      "slug": "juno-hints-normal-neutrino-mass-ordering",
+      "type": "paper",
+      "title": "JUNO Leans Toward the 'Normal' Neutrino Mass Order",
+      "hook": "Which neutrino is heaviest is one of particle physics' big unknowns. JUNO's sharpest measurements yet now tilt the odds toward the 'normal' ordering.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-29"
+    },
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "card_46f944",
+      "slug": "antimatter",
+      "type": "concept",
+      "title": "Antimatter",
+      "hook": "Every particle has a mirror twin with opposite charge, and when the two meet they vanish in a flash of pure energy — yet the universe is almost entirely matter, and nobody fully knows why.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_b98f68#0",
+      "format": "flip",
+      "prompt": "What is the neutrino 'mass ordering' question?",
+      "back_html": "\u003cp\u003eWhether the three neutrino masses follow the \u003cstrong\u003enormal\u003c/strong\u003e order (third state heaviest) or the\n\u003cstrong\u003einverted\u003c/strong\u003e one. Oscillations reveal mass differences, but not yet which order holds.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b98f68#1",
+      "format": "quiz",
+      "prompt": "What made this combined analysis stronger than any one detector alone?",
+      "choices": [
+        {
+          "text": "Fitting all three experiments' event samples simultaneously, with shared systematics treated as correlated",
+          "correct": true
+        },
+        {
+          "text": "Switching from atmospheric neutrinos to reactor antineutrinos",
+          "correct": false
+        },
+        {
+          "text": "Using a single brand-new detector with far more events",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSuper-K, IceCube-DeepCore and KM3NeT/ORCA data were fit together, with common uncertainties\ncorrelated and detector responses modeled separately — pushing the result to 3.3σ.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b98f68#2",
+      "format": "flip",
+      "prompt": "How strongly does this result disfavor the inverted ordering?",
+      "back_html": "\u003cp\u003eInverted ordering is excluded at \u003cstrong\u003e99.95% confidence (3.3σ)\u003c/strong\u003e — strong evidence for normal\nordering, but short of the 5σ needed for a discovery claim.\u003c/p\u003e"
+    }
+  ]
+}

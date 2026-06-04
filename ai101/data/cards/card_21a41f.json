@@ -1,0 +1,99 @@
+{
+  "id": "card_21a41f",
+  "slug": "gemini-personal-intelligence-cars",
+  "type": "news",
+  "title": "Gemini in Your Car Can Now Read Your Email and Calendar",
+  "hook": "Ask your car about your flight and it can find the confirmation in Gmail. Handy, as long as you know what you've switched on.",
+  "key_points": [
+    "Gemini in Android Auto can now draw on Gmail, Calendar, Maps, Photos, YouTube, and Search while you drive.",
+    "Examples: check a flight from a Gmail confirmation, or 'take me to my doctor's appointment' from Calendar.",
+    "It only works if you turn on the Personal Intelligence setting and connect your phone to the car.",
+    "Without it, the car's AI still navigates, plays music, and answers questions, just not personalized ones.",
+    "Conversational Gemini in Google Maps also reached Apple CarPlay, without the personal-data features for now."
+  ],
+  "content_html": "\u003cp\u003eGoogle is bringing Personal Intelligence to Gemini in the car, The Verge's Emma Roth reported. In Android Auto, and later in cars with Google built-in, Gemini can now tap your information across Gmail, Calendar, Maps, Photos, YouTube, and Search. Google's examples: driving to the airport and asking about your flight, which Gemini looks up using the confirmation email in Gmail, or saying \u0026quot;take me to my doctor's appointment,\u0026quot; or \u0026quot;find the car wash from the photo I took last week and navigate there.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eGoogle says your apps connect to Gemini only if you enable the Personal Intelligence setting, and personalized answers appear only when your phone is connected to the car. \u0026quot;If you don't use Personal Intelligence, everything in the car still works,\u0026quot; Google says, \u0026quot;but the answers won't be tailored to you.\u0026quot; Ars Technica's take was blunt: it's probably time to audit your Gemini settings. Separately, The Verge's Jess Weatherbed reported that conversational Gemini in Google Maps has reached Apple CarPlay for US drivers, handling multi-step requests like finding a place to visit and routing there while avoiding tolls, though without the personal-data features so far. The tradeoff is the familiar one: the more your assistant knows about you, the more useful it gets, and the more it matters that you chose that on purpose.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/tech/1014999/google-gemini-ai-cars-android-auto",
+    "published_at": "2026-10-20",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "voice-ai",
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "speech"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-22",
+  "date": "2026-10-20",
+  "related": [
+    {
+      "id": "card_2646c3",
+      "slug": "talking-with-your-voice",
+      "type": "concept",
+      "title": "Voice Assistants",
+      "hook": "Siri and Alexa could set a timer; the new voice AIs can hold a real conversation. Talking is becoming a normal way to use AI — handy, natural, and always a little bit listening.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_98e80e",
+      "slug": "google-search-history-ai-training",
+      "type": "news",
+      "title": "Google Will Save Your Searches to Train AI",
+      "hook": "Google is adding a setting that saves the photos, audio, and video you use to search — Lens snaps, voice queries, Translate clips — and that data can help train its AI. Worth a look.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-10"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_21a41f#0",
+      "format": "quiz",
+      "prompt": "What does Personal Intelligence add to Gemini in the car?",
+      "choices": [
+        {
+          "text": "Answers that draw on your own Google apps, like Gmail and Calendar",
+          "correct": true
+        },
+        {
+          "text": "The ability to drive the car by itself",
+          "correct": false
+        },
+        {
+          "text": "Navigation and music, which weren't available before",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNavigation, music, and general questions work either way. Personal\nIntelligence lets Gemini tailor answers using your own data.\u003c/p\u003e"
+    },
+    {
+      "id": "card_21a41f#1",
+      "format": "flip",
+      "prompt": "What two conditions must be met before Gemini uses your personal data in the car?",
+      "back_html": "\u003cp\u003eYou must enable the Personal Intelligence setting, and your phone must be\nconnected to the car.\u003c/p\u003e"
+    }
+  ]
+}

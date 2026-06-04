@@ -1,0 +1,111 @@
+{
+  "id": "card_f72306",
+  "slug": "phonon-quantum-jumps",
+  "type": "news",
+  "title": "Watching Sound Make a Quantum Jump",
+  "hook": "Sound, like light, comes in indivisible packets. Stanford physicists have now watched single packets of sound abruptly leap between quantum states — live, as it happened.",
+  "key_points": [
+    "A phonon is one quantum of vibration — the smallest possible 'packet' of sound in a material.",
+    "Stanford researchers recorded single phonons jumping between energy states in real time, a first for sound.",
+    "The jumps are abrupt: a phonon vanishes from one state rather than fading out gradually.",
+    "Quantum jumps were first watched in atoms; seeing them in vibrations shows motion obeys the same quantum rules.",
+    "Control over single phonons could feed into quantum computing, error correction and ultra-sensitive sensors."
+  ],
+  "content_html": "\u003cp\u003eQuantum mechanics says energy comes in discrete lumps, and that includes the energy of vibration. A single lump of sound is called a phonon. Stanford researchers have now recorded, in real time, individual phonons making quantum jumps — abruptly disappearing from one energy state into another, instead of drifting smoothly the way everyday sound fades.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003e\u0026quot;Quantum jumps\u0026quot; were a hotly debated idea in the early days of quantum theory, and it took until the era of single-atom experiments to watch them happen directly. Seeing the same all-or-nothing behavior in a vibrating mechanical system is a vivid reminder that the quantum rules are not special to light and electrons: motion itself is quantized. According to ScienceDaily's report, the researchers see this as a step toward using sound for quantum computing and error correction, highly sensitive biological sensors, and new sound-based devices. For the classical picture of what sound is, see \u003cem\u003eSound Waves\u003c/em\u003e.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260921081054.htm",
+    "published_at": "2026-09-22",
+    "license": "© ScienceDaily (summary; educational reference)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-24",
+  "date": "2026-09-22",
+  "related": [
+    {
+      "id": "card_a621bf",
+      "slug": "sound-waves",
+      "type": "concept",
+      "title": "Sound Waves",
+      "hook": "Sound is just air being squeezed and stretched — which is also why there's no sound in the vacuum of space.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1811c4",
+      "slug": "sound-waves-shield-a-diamond-qubit",
+      "type": "news",
+      "title": "Wrapping a Qubit in Sound to Keep It Alive",
+      "hook": "Vibrations are usually what kills a qubit. Harvard turned that around: bathing a diamond qubit in engineered sound waves tripled how long it held its state.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-12"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_a621bf",
+      "slug": "sound-waves",
+      "type": "concept",
+      "title": "Sound Waves",
+      "hook": "Sound is just air being squeezed and stretched — which is also why there's no sound in the vacuum of space.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f72306#0",
+      "format": "flip",
+      "prompt": "What is a phonon?",
+      "back_html": "\u003cp\u003eA single \u003cstrong\u003equantum of vibration\u003c/strong\u003e — the smallest indivisible packet of sound (or\nmechanical motion) a material can carry, just as a photon is a packet of light.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f72306#1",
+      "format": "quiz",
+      "prompt": "What does it mean that the Stanford team saw phonons make 'quantum jumps'?",
+      "choices": [
+        {
+          "text": "Single phonons abruptly switched energy states, rather than changing smoothly",
+          "correct": true
+        },
+        {
+          "text": "Sound waves traveled faster than light for an instant",
+          "correct": false
+        },
+        {
+          "text": "A loud sound gradually faded into silence",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA quantum jump is a sudden, all-or-nothing transition between discrete energy states. The\nteam recorded single phonons vanishing from one state — in real time — for the first time.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f72306#2",
+      "format": "flip",
+      "prompt": "Why would controlling single phonons matter for technology?",
+      "back_html": "\u003cp\u003eSound-based quantum states could be used for \u003cstrong\u003equantum computing and error correction\u003c/strong\u003e,\nand for highly sensitive sensors and new sound-based devices.\u003c/p\u003e"
+    }
+  ]
+}

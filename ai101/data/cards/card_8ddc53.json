@@ -1,0 +1,99 @@
+{
+  "id": "card_8ddc53",
+  "slug": "federal-register-chinese-model",
+  "type": "news",
+  "title": "A US Government Site Was Quietly Running a Model the FBI Flagged",
+  "hook": "The Federal Register's website briefly used an open-source Chinese AI search tool the FBI had called malicious — nobody had checked what was under the hood.",
+  "key_points": [
+    "The Federal Register site briefly ran an open-source Chinese AI search tool.",
+    "The FBI had described the underlying model as malicious.",
+    "Open-weight models are easy to drop into a product — which is exactly the supply-chain risk.",
+    "A model is a dependency: where it came from and who trained it are part of your security posture.",
+    "The incident is about procurement and provenance, not about Chinese models being uniquely bad."
+  ],
+  "content_html": "\u003cp\u003eArs Technica reports that the Federal Register's website — the US government's official record of rules and notices — briefly used an open-source Chinese AI search tool built on a model the FBI had labelled malicious.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe reflex read is geopolitical, but the more useful read is procedural. Open weights are one of the best things about the current AI moment: anyone can download a capable model and build with it, no permission or contract required. The flip side is that \u0026quot;anyone can drop this in\u0026quot; includes teams who never asked where it came from. A model is a dependency. Someone else picked its training data, shaped its behaviour and may have left things in it you can't easily inspect.\u003c/p\u003e\n\u003cp\u003eThat's not an argument that Chinese models are uniquely suspect — every model, wherever it's from, arrives with provenance you either checked or didn't. It's an argument that vetting which model sits inside a public service belongs in the same category as vetting any other piece of software in the stack, and that a government record-of-rules site is a conspicuous place for that check to have been skipped.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Ashley Belanger"
+    ],
+    "url": "https://arstechnica.com/tech-policy/2026/09/us-government-website-used-chinese-model-the-fbi-called-malicious",
+    "published_at": "2026-09-18",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "who-controls-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "open-source",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_c143fe",
+      "slug": "why-china-gives-away-models",
+      "type": "news",
+      "title": "Why China Gives Away Its Best AI Models",
+      "hook": "Moonshot's Kimi K3 reportedly matches top US systems at a fraction of the cost — and you can just download it. Giving the model away isn't charity; it's strategy.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "card_d3e1b8",
+      "slug": "china-open-model-gap",
+      "type": "news",
+      "title": "China's Free-to-Download Models Are Closing the Gap",
+      "hook": "A Chinese lab's openly downloadable model reportedly rivals the top US models at some security tasks — a sign the distance between open AI and the frontier is shrinking fast.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-28"
+    },
+    {
+      "id": "card_737672",
+      "slug": "who-controls-ai",
+      "type": "concept",
+      "title": "Who Controls AI?",
+      "hook": "The most powerful AI models are built by a handful of giant companies, because training them costs a fortune. Who holds that power — and whether 'open' AI can balance it — shapes everything.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_8ddc53#0",
+      "format": "flip",
+      "prompt": "Why is an AI model a supply-chain risk, not just a feature?",
+      "back_html": "\u003cp\u003eIt's a dependency like any library: someone else chose its training data and\nbehaviour, and you inherit all of it when you ship it inside your product.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8ddc53#1",
+      "format": "quiz",
+      "prompt": "What made this incident possible in the first place?",
+      "choices": [
+        {
+          "text": "Open-weight models are easy to drop into a product without deep vetting",
+          "correct": true
+        },
+        {
+          "text": "The Federal Register deliberately chose a flagged model",
+          "correct": false
+        },
+        {
+          "text": "The FBI required agencies to use the tool",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOpen weights are a genuine good — and they also make it trivially easy to integrate a\nmodel whose origins nobody on the team examined.\u003c/p\u003e"
+    }
+  ]
+}

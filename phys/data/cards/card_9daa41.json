@@ -1,0 +1,130 @@
+{
+  "id": "card_9daa41",
+  "slug": "classical-gravity-cannot-teleport",
+  "type": "paper",
+  "title": "Teleportation as a Test of Whether Gravity Is Quantum",
+  "hook": "Quantum teleportation needs only shared entanglement plus two classical bits. A new theorem says if gravity carries those bits and the teleportation works perfectly, gravity can't be classical.",
+  "key_points": [
+    "Teleportation moves an arbitrary qubit using shared entanglement and two classical bits — so what physically carries the state's details?",
+    "The authors propose a 'principle of locally mediated information': information travels only through local physical media.",
+    "With no-cloning, that principle forbids perfect teleportation through a fundamentally classical medium.",
+    "So teleportation becomes a probe of the medium's nature: use gravity to send the two bits.",
+    "Unlike gravity-entanglement proposals, this needs no coherent superposition control of the source masses."
+  ],
+  "content_html": "\u003cp\u003eQuantum teleportation sounds like a sci-fi trick but is routine in labs: if Alice and Bob share an entangled pair, Alice can transfer an arbitrary qubit state to Bob by sending just two ordinary classical bits. That raises an old puzzle — the state is described by continuous numbers, yet only two bits cross the gap. What, physically, carries the rest?\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn a November 2026 arXiv paper, Charles Alexandre Bédard, Simone Rijavec and Maria Violaris formulate a \u0026quot;principle of locally mediated information\u0026quot; — information only moves through local physical media — and prove that, together with the no-cloning theorem, it forbids perfect teleportation when the two bits travel through a fundamentally classical medium.\u003c/p\u003e\n\u003cp\u003eThat flips teleportation into a test. Send the two bits gravitationally: if teleportation still works perfectly, then (under the locality assumption) gravity cannot be classical. The authors highlight that this sidesteps a major hurdle in other proposals for testing quantum gravity — it doesn't require placing the source masses in carefully controlled superpositions. It's a theoretical proposal; the experiment remains to be designed and run.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Charles Alexandre Bédard",
+      "Simone Rijavec",
+      "Maria Violaris"
+    ],
+    "url": "https://arxiv.org/abs/2611.37379",
+    "published_at": "2026-11-27",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-30",
+  "date": "2026-11-27",
+  "related": [
+    {
+      "id": "card_72bc59",
+      "slug": "gravity-entangling-quantum-clocks",
+      "type": "paper",
+      "title": "Can Gravity Entangle a Particle With Quantum Clocks?",
+      "hook": "Most gravity-entanglement proposals test whether fixed masses in superposition get entangled. This one asks a sharper question: does a clock's internal energy gravitate quantum mechanically?",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "card_6eb871",
+      "slug": "milligram-gravity-quantum-sensor",
+      "type": "paper",
+      "title": "Measuring Gravity Between Milligram Masses at Millikelvin",
+      "hook": "To ever see gravity act between quantum objects, you first have to sense it between tiny masses in a quantum-ready setup. This experiment does that with milligram masses near absolute zero.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "card_08aa81",
+      "slug": "teleportation-over-hollow-core-fibre",
+      "type": "paper",
+      "title": "Quantum Teleportation Down a Fibre That's Mostly Empty Space",
+      "hook": "A quantum state was teleported across a deployed city fibre network while ordinary data traffic blasted through the same strands — because the fibre's core is hollow.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-28"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_9daa41#0",
+      "format": "flip",
+      "prompt": "What two ingredients does standard quantum teleportation need?",
+      "back_html": "\u003cp\u003eShared entanglement between sender and receiver, plus two classical bits sent from one to\nthe other.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9daa41#1",
+      "format": "quiz",
+      "prompt": "According to the paper, what rules out perfect teleportation through a classical medium?",
+      "choices": [
+        {
+          "text": "The principle of locally mediated information combined with no-cloning",
+          "correct": true
+        },
+        {
+          "text": "The speed of light limit on the two classical bits",
+          "correct": false
+        },
+        {
+          "text": "Decoherence of the shared entangled pair",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIf information must be carried locally by the medium, and quantum states can't be copied,\na purely classical medium can't faithfully carry what perfect teleportation transfers.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9daa41#2",
+      "format": "quiz",
+      "prompt": "What practical advantage does the gravitational-teleportation test claim?",
+      "choices": [
+        {
+          "text": "It doesn't require coherently controlling the source masses in superposition",
+          "correct": true
+        },
+        {
+          "text": "It works without any entanglement at all",
+          "correct": false
+        },
+        {
+          "text": "It can be done with ordinary radio signals instead of gravity",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTypical gravity-entanglement tests need massive objects in controlled superpositions. Here\ngravity only needs to carry the two bits; perfect teleportation would witness its nonclassicality.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "card_b54bf7",
+  "slug": "ai-agents-discover-verified-quantum-programs",
+  "type": "paper",
+  "title": "AI Agents Write Quantum Programs That Come With Proofs",
+  "hook": "No computer can yet run quantum algorithms at scale to test them. Google researchers had AI agents write quantum programs in Lean and prove them correct, beating prior designs.",
+  "key_points": [
+    "Problem: classical computers can only check quantum algorithms on small instances, which slows algorithm discovery.",
+    "Fix: a quantum program library in the Lean theorem prover, where correctness and cost are formally verified.",
+    "Teams of LLM agents synthesize programs against formal specs and share results through wikis and organized 'conferences'.",
+    "Reported gains over prior baselines: up to 1.4x for parallel search and 290x for quantum arithmetic.",
+    "Simulations relevant to fusion, photochemistry and drug metabolism improved by 11x, 8x and 2.5x, the authors report."
+  ],
+  "content_html": "\u003cp\u003eBetter quantum algorithms matter as much as better qubits. Finding them is slow, though. Normally\nyou would test a new algorithm by running it, but classical computers can only simulate quantum\nprograms on toy-sized inputs. In a paper posted to arXiv on 6 November 2026, a large team including\nGoogle Quantum AI and Google DeepMind researchers (Babbush, Boixo, Kohli and others) gets around\nthis by swapping testing for proof.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey built a library of quantum programs in Lean, a theorem prover. In Lean, a program's correctness\nand resource cost can be formally verified against a written specification. Teams of large-language-\nmodel agents then write new programs against those specs. They share what works through wikis and\neven hold organized \u0026quot;conferences\u0026quot; to discuss ideas. Lean's checker means every accepted program is\nproven correct, even at sizes no computer can run.\u003c/p\u003e\n\u003cp\u003eThe authors report improvements over prior baselines: up to 1.4x for parallel search, 290x for\nquantum arithmetic, and 11x, 8x and 2.5x for simulations relevant to fusion, photochemistry and drug\nmetabolism. Their bigger claim is about method. Pairing AI search with mathematical proof lets\nresearchers design algorithms that today's machines can't test, which could shorten the path to\nuseful quantum computing.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Sergey Shirobokov",
+      "Ben Jaderberg",
+      "Katerina Hristova",
+      "Ryan Babbush",
+      "Sergio Boixo",
+      "Pushmeet Kohli",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2611.09822",
+    "published_at": "2026-11-06",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-11-09",
+  "date": "2026-11-06",
+  "related": [
+    {
+      "id": "card_7fc51e",
+      "slug": "llms-discover-better-quantum-circuits",
+      "type": "paper",
+      "title": "Language Models Find Leaner Quantum Circuits",
+      "hook": "Pair an LLM that proposes circuit designs with an independent checker that scores them, and the loop beat state-of-the-art quantum circuits on seven of eight tasks.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-15"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ab1ab6",
+      "slug": "aaronson-ambainis-conjecture-proved",
+      "type": "paper",
+      "title": "Proof Lands: Quantum Speedups Really Do Need Structure",
+      "hook": "A famous quantum computing conjecture now has an elementary proof. On unstructured problems, a classical computer can mimic any quantum query algorithm on most inputs.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-11-06"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_b54bf7#0",
+      "format": "flip",
+      "prompt": "Why is formal proof, rather than testing, the right check for AI-discovered quantum programs?",
+      "back_html": "\u003cp\u003eClassical computers can only run quantum algorithms on small instances. A Lean proof checks\ncorrectness and cost for any size, so programs can be trusted beyond what simulation can test.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b54bf7#1",
+      "format": "quiz",
+      "prompt": "In this system, what role does the Lean theorem prover play?",
+      "choices": [
+        {
+          "text": "It formally verifies the correctness and cost of programs the agents write",
+          "correct": true
+        },
+        {
+          "text": "It runs the quantum programs on real superconducting hardware",
+          "correct": false
+        },
+        {
+          "text": "It generates the candidate programs in place of the language models",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLLM agents propose programs against formal specifications, and Lean checks them. Proposing and\nverifying are separate jobs, so a wrong program can't slip through.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b54bf7#2",
+      "format": "quiz",
+      "prompt": "Which reported improvement was the largest?",
+      "choices": [
+        {
+          "text": "Quantum arithmetic, about 290x over prior baselines",
+          "correct": true
+        },
+        {
+          "text": "Parallel search, about 290x over prior baselines",
+          "correct": false
+        },
+        {
+          "text": "Fusion-relevant simulation, about 290x over prior baselines",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors report up to 1.4x for parallel search, 290x for quantum arithmetic, and 11x, 8x and\n2.5x for fusion, photochemistry and drug-metabolism simulations.\u003c/p\u003e"
+    }
+  ]
+}

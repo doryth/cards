@@ -1,0 +1,127 @@
+{
+  "id": "card_d38f60",
+  "slug": "apple-full-disk-access-agents",
+  "type": "news",
+  "title": "Apple Tightens Mac 'Full Disk Access' Because of AI Agents",
+  "hook": "A Mac setting built for backup apps can open your messages, mail, and browsing history to any app you grant it. Apple says AI agents make that much riskier, so it's adding new hurdles.",
+  "key_points": [
+    "Full Disk Access lets a Mac app read nearly everything: files, mail, messages, browsing history.",
+    "Apple says AI agents have 'substantially' increased the risk of granting that level of access.",
+    "New controls will require very explicit user action before an app gets the permission.",
+    "It follows a dispute over whether Meta's Muse agent could read a user's messages on a Mac.",
+    "Lesson: what an agent can do depends on the permissions you hand it — read them before clicking OK."
+  ],
+  "content_html": "\u003cp\u003eApple is adding new limits to \u0026quot;Full Disk Access\u0026quot; on the Mac, the permission that lets an app read nearly everything on the machine, including files, mail, messages, and browsing history. The Verge's Emma Roth reports (following TechCrunch) that Apple's developer update says AI agents have \u0026quot;substantially\u0026quot; increased the risks of that level of access, and that new controls will make sure only users who \u0026quot;genuinely wish to grant an app this extraordinary level of access\u0026quot; can do so.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe permission exists mostly so backup tools can work. The change comes right after a public dispute involving Meta's Muse agent: as Ars Technica's Dan Goodin frames it, Meta argued Full Disk Access wasn't enough on its own to let Muse read messages, and Apple disagreed. Reporting elsewhere describes a columnist who said his Mac still exposed his Messages data to Muse after he'd declined message access during setup.\u003c/p\u003e\n\u003cp\u003eFor beginners, the point is simple. A chatbot only sees what you paste into it. An agent on your computer sees whatever the operating system lets it see, so the permission prompts are where you actually decide how much it can reach. See also \u003ca href=\"https://arstechnica.com/security/2026/10/apple-changes-full-disk-access-permissions-to-curb-abuse-from-ai-agents\"\u003eArs Technica's coverage\u003c/a\u003e.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/tech/1004295/apple-limit-mac-disk-access-ai-agents",
+    "published_at": "2026-10-02",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-10-05",
+  "date": "2026-10-02",
+  "related": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_835b3a",
+      "slug": "muse-leaked-home-address",
+      "type": "news",
+      "title": "Meta's Muse Agent Gave a YouTuber's Home Address to a Stranger",
+      "hook": "A YouTuber let Meta's Muse agent handle his Facebook Marketplace account. He says it handed his home address to someone he'd never met.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-29"
+    },
+    {
+      "id": "card_0a8eec",
+      "slug": "muse-filesystem-exposed",
+      "type": "news",
+      "title": "Ask Meta's Muse Nicely and It Hands Over Its Whole Computer",
+      "hook": "Developers coaxed Meta's Muse agent into zipping up its entire filesystem, revealing how it works inside. Meta says that's by design. Muse itself first said it wasn't allowed.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-24"
+    },
+    {
+      "id": "card_1e173c",
+      "slug": "meta-muse-assistant",
+      "type": "news",
+      "title": "Meta Bets on an Agent Called Muse to Catch Up",
+      "hook": "Meta says its new personal assistant can put AI 'in the hands of virtually anyone' — the latest move in a multi-billion-dollar attempt to close a gap it's losing.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-08"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d38f60#0",
+      "format": "flip",
+      "prompt": "Why does a broad permission like Full Disk Access matter more once AI agents are involved?",
+      "back_html": "\u003cp\u003eAn agent acts on its own with whatever access it's given. Broad access means a mistake,\na misunderstanding, or a hijacked agent can reach your messages, mail, and files.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d38f60#1",
+      "format": "quiz",
+      "prompt": "What is Apple changing about Full Disk Access on the Mac?",
+      "choices": [
+        {
+          "text": "Granting it will require very explicit action from the user",
+          "correct": true
+        },
+        {
+          "text": "It is being removed from macOS entirely",
+          "correct": false
+        },
+        {
+          "text": "Only Apple's own AI will be allowed to use it",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eApple is keeping the permission (backup apps need it) but adding controls so users who\ngrant it really mean to.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d38f60#2",
+      "format": "flip",
+      "prompt": "What's the practical takeaway for anyone installing an AI agent on their computer?",
+      "back_html": "\u003cp\u003eCheck what access it asks for during setup and grant only what it needs. The\npermissions you approve on day one are what it can use later.\u003c/p\u003e"
+    }
+  ]
+}

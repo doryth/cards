@@ -1,0 +1,116 @@
+{
+  "id": "card_51a5f4",
+  "slug": "primordial-gravitons-thermalize",
+  "type": "paper",
+  "title": "Did the Big Bang's Gravitational Waves Forget Their Origin?",
+  "hook": "The gravitational-wave hum from inflation is supposed to be a fossil of the first instant. A new paper argues most of those gravitons thermalized, wiping the record and moving the signal to 100 MHz.",
+  "key_points": [
+    "Inflation should leave a stochastic gravitational-wave background, usually seen as a clean record of the early universe.",
+    "The authors note inflation's spectrum packs gravitons into high-occupation states, boosting their self-interactions.",
+    "They claim about 80% of primordial gravitons thermalize into a Bose-Einstein distribution, erasing the original imprint.",
+    "With typical inflation parameters the thermal spectrum would peak near 140 MHz today.",
+    "That is far beyond LIGO, LISA and pulsar timing arrays, but in reach of high-frequency cavity-style detectors."
+  ],
+  "content_html": "\u003cp\u003eInflation, the burst of expansion thought to have started the hot Big Bang, should have left behind a faint background of gravitational waves. Cosmologists usually treat it as a pristine fossil of the first moments. In a Letter, Hongguang Zhang, Zhengyang Qiu, Sirui Wang and Jiayi Wei argue that picture may be wrong: the gravitons that make up the background may have interacted enough to forget where they came from.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir starting point is that inflation's predicted spectrum crowds gravitons into high-occupation states, which strongly enhances their self-interactions and triggers rapid thermalization. In their analysis about 80% of the primordial gravitons settle into a Bose-Einstein distribution, erasing the primordial information. With typical inflation parameters, that thermal spectrum would peak today around 140 MHz with a tiny amplitude, dropping sharply away from the peak. This is a theoretical claim yet to be tested, but if right, low-frequency observatories such as pulsar timing arrays, LISA and LIGO would never see it, while high-frequency detectors like microwave cavity resonators and dielectric haloscopes could.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Hongguang Zhang",
+      "Zhengyang Qiu",
+      "Sirui Wang",
+      "Jiayi Wei"
+    ],
+    "url": "https://arxiv.org/abs/2610.20325",
+    "published_at": "2026-10-14",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-15",
+  "date": "2026-10-14",
+  "related": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_67d2a9",
+      "slug": "stochastic-gravitational-wave-background-limits",
+      "type": "paper",
+      "title": "Closing In on the Gravitational-Wave Hum",
+      "hook": "Every merger the universe has ever had leaves a faint background rumble. LIGO-Virgo-KAGRA still can't hear it — but their new limit is now within a factor of a few of where it should be.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_ad2266",
+      "slug": "ghz-gravitational-wave-detector",
+      "type": "paper",
+      "title": "A Sapphire Cube Built to Hear the Big Bang's Echo",
+      "hook": "Cosmic reheating right after the Big Bang should have produced gravitational waves at frequencies no detector has ever reached — a new proposal aims a sapphire cube of sensors right at that band.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-15"
+    },
+    {
+      "id": "card_98effc",
+      "slug": "gravitational-waves-constrain-inflation-black-holes",
+      "type": "paper",
+      "title": "Hunting Inflation's Fingerprints in LIGO's Noise",
+      "hook": "If inflation made primordial black holes, it also had to make a background hum of gravitational waves. Four LIGO-Virgo-KAGRA runs found no hum — ruling out more than black hole searches do.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-11"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_51a5f4#0",
+      "format": "flip",
+      "prompt": "Why do the authors think primordial gravitons could thermalize?",
+      "back_html": "\u003cp\u003eInflation's predicted spectrum puts gravitons in high-occupation states, which strongly\nenhances their self-interactions and drives rapid thermalization.\u003c/p\u003e"
+    },
+    {
+      "id": "card_51a5f4#1",
+      "format": "quiz",
+      "prompt": "If this picture is right, what happens to the primordial information in the background?",
+      "choices": [
+        {
+          "text": "Most of it is erased as gravitons settle into a thermal distribution",
+          "correct": true
+        },
+        {
+          "text": "It is amplified and becomes easier for LIGO to read",
+          "correct": false
+        },
+        {
+          "text": "It is unchanged; only the overall amplitude drops",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAbout 80% of the gravitons join a Bose-Einstein distribution, and a thermal spectrum carries\nlittle memory of the conditions that produced it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_51a5f4#2",
+      "format": "flip",
+      "prompt": "Which detectors could see the thermalized background, and why not LIGO?",
+      "back_html": "\u003cp\u003eIts sharp peak sits near 140 MHz, far above the bands of pulsar timing arrays, LISA and LIGO.\nHigh-frequency detectors such as microwave cavities and dielectric haloscopes could reach it.\u003c/p\u003e"
+    }
+  ]
+}

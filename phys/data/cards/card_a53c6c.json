@@ -1,0 +1,126 @@
+{
+  "id": "card_a53c6c",
+  "slug": "optical-quantum-computing-review",
+  "type": "paper",
+  "title": "Computing With Light: The State of Optical Quantum Computing",
+  "hook": "Photons don't need a dilution refrigerator and barely talk to their environment. That makes them wonderful qubits — and awkward ones, because they barely talk to each other either.",
+  "key_points": [
+    "Optical quantum computing covers many protocols, differing in how information is encoded in light.",
+    "A key split is gate-based computation versus measurement-driven cluster-state computation.",
+    "The review tabulates experimental results protocol by protocol, with advantages and challenges.",
+    "A dedicated section covers non-universal photonic computing, where near-term results live.",
+    "That includes boson sampling, variational quantum eigensolvers, and quantum machine learning.",
+    "Photonics is the one platform where the same hardware naturally connects processors over fibre."
+  ],
+  "content_html": "\u003cp\u003ePhotons make appealing qubits for a blunt reason: they are almost impossible to disturb. They fly at the speed of light, carry quantum information in polarisation, timing, or path, and mostly ignore the thermal noise that forces superconducting qubits into dilution refrigerators. The catch is the same property viewed from the other side. Photons ignore each other too, and a two-qubit gate needs them to interact.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eHamza Hasnaoui, Mirko Lobino, Fabio Sciarrino and co-authors survey how the field works around that. Their review sorts optical quantum computing by two axes: how the qubit is encoded in light, and how the computation is driven — applying gates to photons one after another, or preparing a large entangled cluster state up front and computing by measuring it in a chosen order. Each protocol gets its advantages, its obstacles, and a table of what experiments have actually achieved.\u003c/p\u003e\n\u003cp\u003eBecause universal photonic machines remain distant, the authors give a dedicated section to non-universal photonic computation, which is where most of the field's headline results sit: boson sampling, variational quantum eigensolvers, and quantum machine learning on photonic hardware. The framing is deliberately broad — the aim is an overview of everywhere photons and their quantum properties do computational work, rather than a bet on one architecture winning.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Hamza Hasnaoui",
+      "Leonardo Limongi",
+      "Taira Giordani",
+      "Beatrice Polacchi",
+      "Alberto Quaranta",
+      "Martino Bernard",
+      "Fabio Sciarrino",
+      "Mirko Lobino"
+    ],
+    "url": "https://arxiv.org/abs/2609.18347",
+    "published_at": "2026-09-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-17",
+  "date": "2026-09-16",
+  "related": [
+    {
+      "id": "card_52dbf5",
+      "slug": "boson-sampling-on-a-chip",
+      "type": "paper",
+      "title": "Eleven Thousand Photons on a Single Chip",
+      "hook": "Gaussian boson sampling usually means a room of mirrors that drifts out of alignment. This one fits on a lithium niobate chip and logged 11,059 photons in a millisecond.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-10"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_083e80",
+      "slug": "the-race-to-build-a-qubit",
+      "type": "news",
+      "title": "Nobody Knows Which Qubit Wins",
+      "hook": "Superconducting circuits, trapped ions, neutral atoms, spins in silicon — no one yet knows which will power real quantum computers, and the uncertainty is producing spectacular machinery.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_2a0bb3",
+      "slug": "programmable-photonic-chip-slow-light",
+      "type": "news",
+      "title": "A Photonic Chip That Slows Light on Command",
+      "hook": "Light usually races through a chip at a fixed clip. This programmable circuit dials that speed down on demand — the buffer and delay line that computing with light has been missing.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-21"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_a53c6c#0",
+      "format": "quiz",
+      "prompt": "What are the two broad ways optical quantum computers perform a computation?",
+      "choices": [
+        {
+          "text": "Applying gates to photons, or consuming a pre-built cluster state through measurement",
+          "correct": true
+        },
+        {
+          "text": "Cooling the photons, or heating them",
+          "correct": false
+        },
+        {
+          "text": "Using visible light, or using microwaves",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe review organises the field by encoding and by this split: gate-based circuits\nversus measurement-based computation on cluster states.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a53c6c#1",
+      "format": "flip",
+      "prompt": "What is 'non-universal' photonic quantum computing, and why does it get its own section?",
+      "back_html": "\u003cp\u003eMachines that solve a restricted class of problems rather than run arbitrary\nalgorithms — boson sampling, variational eigensolvers, quantum machine learning.\nIt is where most near-term photonic results are.\u003c/p\u003e"
+    }
+  ]
+}

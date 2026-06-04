@@ -1,0 +1,118 @@
+{
+  "id": "card_da8758",
+  "slug": "self-correcting-quantum-memory-survives-noise",
+  "type": "paper",
+  "title": "A quantum memory that protects itself, the way a magnet does",
+  "hook": "A magnet keeps its bit just by sitting at low temperature. A new proof says a qubit can do the same: the 4D toric code stays self-correcting even when real-world imperfections are added.",
+  "key_points": [
+    "Self-correcting memory: the stored qubit is safe in thermal equilibrium alone, with no active error correction.",
+    "Whether this survives outside idealized models had been open for about two decades.",
+    "Proof: the 4D toric code stays self-correcting under any weak local perturbation.",
+    "Flipping the qubit needs a system-spanning excitation whose energy cost grows with its length.",
+    "Perturbations lower that cost but can't erase it, so flips stay exponentially rare at low temperature.",
+    "Any stabilizer code with locally erasable excitations and locally hidden information gets the same robustness."
+  ],
+  "content_html": "\u003cp\u003eA fridge magnet stores a bit with no maintenance at all: flipping it would require reversing a huge region of aligned spins, which thermal jiggling almost never does at low temperature. Whether a \u003cem\u003equbit\u003c/em\u003e could be stored the same way — a \u0026quot;self-correcting quantum memory\u0026quot; — has been an open question for two decades outside of idealized models. Jiaxin Liu, Danyue Ma and Jiancheng Fang now report a proof that it can: the four-dimensional toric code remains self-correcting under any weak local perturbation, provided the system evolves locally and stays in thermal equilibrium.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe intuition mirrors the magnet. Flipping the stored qubit requires an excitation that spans the whole system, and its energy cost grows with its length. The quantum fluctuations a perturbation introduces lower that cost but cannot remove it, so system-spanning excitations stay exponentially rare at any low temperature. The argument uses only two local properties of the ideal code — every excitation can be erased locally, and the stored information is invisible to local operators — so the authors extend it to every stabilizer code with those properties. Their conclusion: self-correction is a robust collective property of quantum matter, and in principle quantum information can be as stable in thermal equilibrium as classical information. The caveat is the dimension: the result is for a four-dimensional code, which is not something a lab can build directly in three-dimensional space.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jiaxin Liu",
+      "Danyue Ma",
+      "Jiancheng Fang"
+    ],
+    "url": "https://arxiv.org/abs/2611.36879",
+    "published_at": "2026-11-27",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics",
+    "heat-thermo"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-11-30",
+  "date": "2026-11-27",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_aa849b",
+      "slug": "kerr-cat-qubits-minutes-long-bit-flips",
+      "type": "paper",
+      "title": "Cat Qubits That Don't Flip for Minutes",
+      "hook": "A superconducting 'cat' qubit held its bit for 450 seconds — over five orders of magnitude beyond earlier demos — by turning the qubit's own nonlinearity into a refrigerator.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "card_90cbf9",
+      "slug": "what-counts-as-a-scalable-logical-qubit",
+      "type": "paper",
+      "title": "What Should Count as a Logical Qubit?",
+      "hook": "Every quantum company now announces 'logical qubits'. Troyer, Nayak and Martinis argue the term has become useless without four specific requirements attached.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_da8758#0",
+      "format": "flip",
+      "prompt": "What makes a quantum memory 'self-correcting'?",
+      "back_html": "\u003cp\u003eIt keeps its stored qubit safe simply by sitting in thermal equilibrium at low temperature, the\nway a magnet holds a bit, without needing active error correction.\u003c/p\u003e"
+    },
+    {
+      "id": "card_da8758#1",
+      "format": "quiz",
+      "prompt": "Why do flips of the stored qubit stay rare in the perturbed 4D toric code?",
+      "choices": [
+        {
+          "text": "A flip needs a system-spanning excitation whose energy cost grows with its length",
+          "correct": true
+        },
+        {
+          "text": "The perturbation freezes all excitations so none can form",
+          "correct": false
+        },
+        {
+          "text": "Errors are detected and undone by repeated measurements",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePerturbations lower the energy cost of the long excitation that would flip the qubit, but cannot\nremove it, so such excitations stay exponentially rare at any low temperature.\u003c/p\u003e"
+    },
+    {
+      "id": "card_da8758#2",
+      "format": "flip",
+      "prompt": "Which two local properties of a code does the proof rely on?",
+      "back_html": "\u003cp\u003eEvery excitation can be erased locally, and the stored information is invisible to local\noperators. Any stabilizer code with both stays self-correcting under weak perturbation.\u003c/p\u003e"
+    }
+  ]
+}

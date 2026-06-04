@@ -1,0 +1,125 @@
+{
+  "id": "card_f0cc50",
+  "slug": "overflow-metabolism-acid-sharing",
+  "type": "paper",
+  "title": "Cells That Waste Fuel, and Neighbors That Clean Up After Them",
+  "hook": "Fast-growing cells often ferment sugar even with oxygen around and dump acid. In mixed populations, other cells can eat that acid, until they can't.",
+  "key_points": [
+    "Overflow metabolism: fast-growing cells excrete acids like acetate or lactate even when oxygen is present.",
+    "In a mixed population, fermenting cells release acid and respiring cells can consume it.",
+    "The model shows two phases: a clean one where consumption keeps up, and an acidic one where it saturates.",
+    "The switch depends on the population's average investment in respiration versus its glycolysis rate.",
+    "A clean medium can hide substantial overflow that neighbors are quietly mopping up."
+  ],
+  "content_html": "\u003cp\u003eFast-growing cells such as the bacterium E. coli often ferment sugar and excrete acids like acetate or lactate even when oxygen would let them respire it fully. This \u0026quot;overflow metabolism\u0026quot; is wasteful for a single cell. But in a population, one cell's waste can be another's fuel. Carichini and colleagues built a solvable model of a mixed population in which fermenting cells excrete acid and respiring cells can take it up and burn it.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe population organizes into two phases. In a clean phase, consumption keeps pace with supply and acid doesn't build up. In an acidic phase, uptake saturates and the excess accumulates. Where the switch happens depends on the population's average investment in respiration relative to its glycolytic drive; density, uptake affinity and cell-to-cell variation set how sharp the switch is. The authors report that the model reproduces several E. coli datasets, and that if acid suppresses respiration, crowded populations can get stuck in one state or the other (bistability).\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Daniele Carichini",
+      "Anna Paola Muntoni",
+      "Andrea De Martino",
+      "Enzo Marinari"
+    ],
+    "url": "https://arxiv.org/abs/2612.22489",
+    "published_at": "2026-12-14",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "energy-in-life",
+    "microbiology"
+  ],
+  "tags": [],
+  "importance": 2,
+  "difficulty": "deep",
+  "created_at": "2026-12-17",
+  "date": "2026-12-14",
+  "related": [
+    {
+      "id": "card_5dcca4",
+      "slug": "fermentation",
+      "type": "concept",
+      "title": "Fermentation: Energy Without Oxygen",
+      "hook": "When oxygen runs short, cells switch to fermentation — a quick, low-yield way to keep making energy that gives us bread, beer, and burning muscles.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e553ec",
+      "slug": "cellular-respiration",
+      "type": "concept",
+      "title": "Cellular Respiration",
+      "hook": "Every cell in your body slowly 'burns' sugar with oxygen to release energy — the same chemistry as photosynthesis, run in reverse.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ad51fc",
+      "slug": "symbiosis",
+      "type": "concept",
+      "title": "Symbiosis",
+      "hook": "Living things rarely go it alone. From gut microbes to coral reefs, species often share their lives — sometimes helping, sometimes harming, their partners.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_5dcca4",
+      "slug": "fermentation",
+      "type": "concept",
+      "title": "Fermentation: Energy Without Oxygen",
+      "hook": "When oxygen runs short, cells switch to fermentation — a quick, low-yield way to keep making energy that gives us bread, beer, and burning muscles.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e553ec",
+      "slug": "cellular-respiration",
+      "type": "concept",
+      "title": "Cellular Respiration",
+      "hook": "Every cell in your body slowly 'burns' sugar with oxygen to release energy — the same chemistry as photosynthesis, run in reverse.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f0cc50#0",
+      "format": "flip",
+      "prompt": "What is overflow metabolism?",
+      "back_html": "\u003cp\u003eFast-growing cells \u003cstrong\u003eexcrete fermentation products\u003c/strong\u003e like acetate or lactate \u003cstrong\u003eeven when\noxygen is available\u003c/strong\u003e for respiration.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f0cc50#1",
+      "format": "quiz",
+      "prompt": "In the model, what happens in the 'acidic phase'?",
+      "choices": [
+        {
+          "text": "Acid consumption by respiring cells saturates, so excess acid builds up",
+          "correct": true
+        },
+        {
+          "text": "All cells switch to respiration and stop producing acid",
+          "correct": false
+        },
+        {
+          "text": "Fermenting cells die off, leaving a clean medium",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIn the clean phase, consumption matches supply; past the transition, respiring cells\ncan't keep up and acid accumulates.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f0cc50#2",
+      "format": "flip",
+      "prompt": "Why might a clean medium be misleading about a population's metabolism?",
+      "back_html": "\u003cp\u003eHeterogeneous populations can have \u003cstrong\u003esubstantial hidden overflow\u003c/strong\u003e: some cells excrete\nacid while others consume it, so little shows up outside.\u003c/p\u003e"
+    }
+  ]
+}

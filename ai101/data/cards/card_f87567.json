@@ -1,0 +1,100 @@
+{
+  "id": "card_f87567",
+  "slug": "gemini-notebook-fewer-hallucinations",
+  "type": "news",
+  "title": "Google Says Gemini Notebook Now Makes Things Up 93% Less Often",
+  "hook": "Google moved its study tool to Gemini 4 and claims 93% fewer hallucinations on its own test. Big improvement, but 'fewer' still isn't 'none,' and the test is Google's.",
+  "key_points": [
+    "Gemini Notebook (formerly NotebookLM) now runs on Google's Gemini 4 models for subscribers.",
+    "On Google's internal NotebookBench test, total hallucinations fell 93% and citation accuracy rose 21%.",
+    "Ars Technica calls Google's claim of eliminating 100% of 'major factual errors' dubious.",
+    "A new toggle turns web search off so answers stick to your own sources. It's free for everyone.",
+    "It's now about twice as likely to write code to calculate precise answers from your sources.",
+    "Company benchmarks are a starting point. Keep checking citations for anything that matters."
+  ],
+  "content_html": "\u003cp\u003eGoogle has moved Gemini Notebook, the study and research tool formerly called NotebookLM, onto its Gemini 4 models, and claims much more grounded answers, Ars Technica's Ryan Whitwam reports. On Google's internal NotebookBench test, total hallucinations dropped 93% and citation accuracy improved 21%.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOther changes: a toggle to switch web search off so answers come only from your sources (available to everyone), support for up to 600 sources, and a higher tendency to write and run code for precise calculations. The Gemini 4 upgrade itself is for Google AI subscribers.\u003c/p\u003e\n\u003cp\u003eRead the numbers the way Ars does. They're Google's own benchmark, and Ars calls the claim of eliminating 100% of \u0026quot;major factual errors\u0026quot; dubious. A 93% drop is a meaningful improvement claim, but a tool that hallucinates less can make you trust it more just when you should still be checking. The habit stays the same: click the citation before you rely on the answer.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Ryan Whitwam"
+    ],
+    "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
+    "published_at": "2026-12-10",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "hallucinations",
+    "ai-as-tutor",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "benchmark"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-14",
+  "date": "2026-12-10",
+  "related": [
+    {
+      "id": "card_80583f",
+      "slug": "why-ai-makes-things-up",
+      "type": "concept",
+      "title": "When AI Makes Things Up",
+      "hook": "AI 'hallucinations' aren't glitches — they're the technology working as designed. A model that always predicts a plausible next word will sometimes produce a plausible falsehood.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_74281d",
+      "slug": "fact-checking-ai",
+      "type": "concept",
+      "title": "How to Fact-Check AI",
+      "hook": "You can't tell a true AI answer from a made-up one by reading it — both sound equally sure. So build a habit: for anything that matters, verify it somewhere that isn't the AI.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a8247e",
+      "slug": "notebooklm-becomes-gemini-notebook",
+      "type": "news",
+      "title": "Your Study Tool Has a New Name: NotebookLM Is Now Gemini Notebook",
+      "hook": "If NotebookLM disappeared from your apps, don't worry — Google just renamed it Gemini Notebook, and gave it a new trick: a built-in cloud computer that can run code on your sources.",
+      "importance": 2,
+      "difficulty": "intro",
+      "date": "2026-07-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_f87567#0",
+      "format": "quiz",
+      "prompt": "Why treat '93% fewer hallucinations' with some caution?",
+      "choices": [
+        {
+          "text": "It comes from Google's own internal test, and fewer still isn't zero",
+          "correct": true
+        },
+        {
+          "text": "Hallucinations can't be measured at all",
+          "correct": false
+        },
+        {
+          "text": "Google admitted the number was made up",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe figure is from Google's internal NotebookBench. It's a real improvement claim, but\nself-run tests need independent checks, and some errors remain.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f87567#1",
+      "format": "flip",
+      "prompt": "How does turning off web search in Gemini Notebook help accuracy?",
+      "back_html": "\u003cp\u003eAnswers stay grounded in the sources you uploaded, so you can check them against material you\nchose, instead of whatever the web turns up.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "card_fc8620",
+  "slug": "neutrino-communication-through-earth",
+  "type": "paper",
+  "title": "Could You Text Through the Earth With Neutrinos?",
+  "hook": "Neutrinos fly straight through the planet, so they could carry messages where radio can't. A new study puts numbers on the catch: they're almost impossible to catch.",
+  "key_points": [
+    "Neutrinos barely interact with matter, so a beam can cross the Earth — the same property that makes receiving them so hard.",
+    "Calibrated to real event rates from Fermilab's NuMI beam and MINERvA detector, 40-bit packets got through correctly about 66% of the time after five repeats.",
+    "That trickle of data came with a mean latency of roughly 10 minutes per packet — far slower than any ordinary link.",
+    "An idealized far-field model for a 10-kiloton receiver at 5,000 km relies on stacked assumptions like zero background.",
+    "The author stresses neither result shows a practical long-baseline source; it is a sensitivity study, not a blueprint."
+  ],
+  "content_html": "\u003cp\u003eRadio and light get blocked by rock and seawater; neutrinos don't. That makes them a tantalizing idea for sending signals straight through the planet — to a submarine, say, or across the far side of the globe. A September 2026 arXiv paper runs the numbers to see how that idea holds up.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe first calculation simulates on-off-keyed data packets, calibrated to the real average number of selected events that Fermilab's NuMI beam produces in the MINERvA detector. With a 40-bit payload, an 8-bit error check, and five repetitions, about 66% of packets arrive correctly (60–72% across the counting uncertainty), with a mean latency of about 587 seconds — and that assumes the sender and receiver are already synchronized.\u003c/p\u003e\n\u003cp\u003eA second, separate model imagines a long-baseline link to a 10-kiloton receiver 5,000 km away, but only under a stack of idealized assumptions: a tightly collimated 3 GeV beam, no flavor loss, and zero background. The author, Sven-Patrik Hallsjö, is explicit that neither result demonstrates a practical source. The takeaway is a vivid lesson in why neutrino physics is hard: the particle that can pass through anything is also the one that almost never stops to be counted.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Sven-Patrik Hallsjö"
+    ],
+    "url": "https://arxiv.org/abs/2609.30488",
+    "published_at": "2026-09-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 2,
+  "difficulty": "intro",
+  "created_at": "2026-09-28",
+  "date": "2026-09-24",
+  "related": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "card_bb8286",
+      "slug": "geoneutrinos-map-earths-mantle",
+      "type": "news",
+      "title": "Neutrinos From Inside the Earth Are Mapping the Mantle",
+      "hook": "You can't drill to the mantle, but its radioactive decays leak neutrinos straight through the planet — and detectors are starting to read them.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-07"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_fc8620#0",
+      "format": "flip",
+      "prompt": "What property makes neutrinos appealing for communication through the Earth — and also hard to use?",
+      "back_html": "\u003cp\u003eThey interact so weakly that they pass through the planet almost untouched, but that same\nweakness means only a tiny fraction are ever caught by a detector.\u003c/p\u003e"
+    },
+    {
+      "id": "card_fc8620#1",
+      "format": "quiz",
+      "prompt": "In the NuMI-calibrated simulation, why did sending a short packet take so long?",
+      "choices": [
+        {
+          "text": "So few neutrinos are detected that each packet must be repeated and accumulated",
+          "correct": true
+        },
+        {
+          "text": "Neutrinos travel much slower than light through rock",
+          "correct": false
+        },
+        {
+          "text": "The Earth's magnetic field deflects the beam, forcing retransmission",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDetected events are rare and Poisson-noisy, so a 40-bit packet needed five repetitions,\ngiving about 66% correct acceptance with a mean latency near 587 seconds.\u003c/p\u003e"
+    }
+  ]
+}

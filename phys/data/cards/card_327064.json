@@ -1,0 +1,129 @@
+{
+  "id": "card_327064",
+  "slug": "frb-bao-hubble-and-baryons",
+  "type": "paper",
+  "title": "Fast Radio Bursts Plus BAO Weigh the Universe's Baryons and Expansion Rate",
+  "hook": "Radio bursts count the electrons along their path; BAO maps the geometry. Together they measure H0 and the baryon density without leaning on the CMB.",
+  "key_points": [
+    "An FRB's dispersion measure records the free electrons along its sightline, which depends on baryon density and distance.",
+    "Baryon acoustic oscillations (BAO) fix ratios of cosmic distances but not their absolute scale on their own.",
+    "Combining 120 localized FRBs with DESI DR2 BAO gives H0 ≈ 71.4 km/s/Mpc and Ωb ≈ 0.050, with no CMB or BBN priors.",
+    "The H0 value is consistent with both SH0ES and the CMB; the baryon density agrees with Big Bang nucleosynthesis.",
+    "Fixing how much gas sits in diffuse form pulls H0 down to 68.8 ± 1.0, so that modeling is the main systematic."
+  ],
+  "content_html": "\u003cp\u003eEvery fast radio burst arrives slightly smeared: lower radio frequencies lag higher ones by an amount that counts the free electrons the signal crossed. Since most of those electrons belong to diffuse intergalactic gas, a sample of bursts with known host galaxies traces how much ordinary matter the universe holds and how far away the bursts are. Ji-Guo Zhang, Xin Zhang and colleagues pair 120 localized FRBs with DESI's second-release baryon acoustic oscillation data to solve for both the Hubble constant and the baryon density.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe two probes complement each other. BAO give precise distance ratios, while FRB dispersion links distance to baryon content. Fit together in standard ΛCDM, they return H0 = 71.4 (+2.2/−2.5) km/s/Mpc and Ωb = 0.0503 (+0.0025/−0.0021), with no input from the cosmic microwave background or Big Bang nucleosynthesis. The H0 value sits between the two sides of the Hubble tension and is statistically consistent with both. The baryon density matches the standard BBN-plus-CMB value.\u003c/p\u003e\n\u003cp\u003eThe authors also show where the method is fragile. If they adopt simulated (IllustrisTNG) dispersion distributions and fix the diffuse-gas fraction, the uncertainty shrinks to about 1 km/s/Mpc, but the central value drops to 68.8, toward the CMB number. How electrons are shared between halos and the cosmic web is therefore the knob that matters most. With burst catalogs growing quickly, that is the systematic to watch.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Ji-Guo Zhang",
+      "Tian-Nuo Li",
+      "Guo-Hong Du",
+      "Wan-Peng Sun",
+      "Jing-Fei Zhang",
+      "Xin Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2610.15536",
+    "published_at": "2026-10-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-15",
+  "date": "2026-10-11",
+  "related": [
+    {
+      "id": "card_074583",
+      "slug": "tdcosmo-2026-eleven-lenses",
+      "type": "paper",
+      "title": "Eleven Lensed Quasars Put the Hubble Constant at 71, With 3% Error",
+      "hook": "The lensed-quasar route to the expansion rate grew from three systems to eleven. Its answer, 71.1 km/s/Mpc, needs no distance ladder at all.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-10"
+    },
+    {
+      "id": "card_254db9",
+      "slug": "missing-baryons-in-the-cosmic-web",
+      "type": "paper",
+      "title": "The Universe's Missing Ordinary Matter, Finally Located",
+      "hook": "Add up every star, galaxy, and gas cloud we can see and roughly half the ordinary matter is unaccounted for. Radio bursts and the CMB's warm shadow together say where it hides.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-10"
+    },
+    {
+      "id": "card_0845e7",
+      "slug": "frb-host-tilt-predicts-dispersion",
+      "type": "paper",
+      "title": "A Galaxy's Tilt Shapes Its Fast Radio Bursts",
+      "hook": "Fast radio bursts from edge-on galaxies pick up more scattering material on their way out. That suggests they are born in galactic disks, and it makes FRBs better cosmic rulers.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-09"
+    },
+    {
+      "id": "card_0ac579",
+      "slug": "hubble-tension",
+      "type": "paper",
+      "title": "The Hubble Tension: Cosmology's Stubborn Crisis",
+      "hook": "Two trustworthy ways of measuring how fast the universe expands keep disagreeing — and a decade of cross-checks has only hardened the gap into a genuine crisis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_0ac579",
+      "slug": "hubble-tension",
+      "type": "paper",
+      "title": "The Hubble Tension: Cosmology's Stubborn Crisis",
+      "hook": "Two trustworthy ways of measuring how fast the universe expands keep disagreeing — and a decade of cross-checks has only hardened the gap into a genuine crisis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_327064#0",
+      "format": "flip",
+      "prompt": "What does a fast radio burst's dispersion measure tell cosmologists?",
+      "back_html": "\u003cp\u003eHow many free electrons the burst's radio waves passed through on the way to us. That\ncolumn depends on the cosmic baryon density and on the distance, so it carries both.\u003c/p\u003e"
+    },
+    {
+      "id": "card_327064#1",
+      "format": "quiz",
+      "prompt": "Why combine FRBs with BAO instead of using either alone?",
+      "choices": [
+        {
+          "text": "They are sensitive to different physics, so together they break each other's degeneracies",
+          "correct": true
+        },
+        {
+          "text": "BAO supply the FRB host redshifts",
+          "correct": false
+        },
+        {
+          "text": "FRBs calibrate the brightness of BAO",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eFRBs track the electron column, BAO track expansion geometry. Fit jointly, they pin down\nH0 and the baryon density at once without CMB or nucleosynthesis input.\u003c/p\u003e"
+    },
+    {
+      "id": "card_327064#2",
+      "format": "flip",
+      "prompt": "What is the dominant systematic in this FRB-based H0 measurement?",
+      "back_html": "\u003cp\u003eModeling the extragalactic dispersion measure, especially how much of the gas sits in the\ndiffuse intergalactic medium. Fixing that fraction moves H0 from about 71.4 to 68.8.\u003c/p\u003e"
+    }
+  ]
+}

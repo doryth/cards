@@ -1,0 +1,115 @@
+{
+  "id": "card_762c5d",
+  "slug": "regular-black-holes-ring-differently",
+  "type": "paper",
+  "title": "Can You Hear a Black Hole's Missing Singularity?",
+  "hook": "If quantum gravity smooths away a black hole's central singularity, its highest overtones change abruptly — however tiny the fix. The ringing may carry an imprint of what's inside.",
+  "key_points": [
+    "Quantum gravity is expected to replace the central singularity with a regular core.",
+    "Black holes ring down in quasinormal modes, an infinite tower of damped overtones.",
+    "For a broad class of regular black holes, the highest overtones differ abruptly from Schwarzschild.",
+    "Their oscillation frequency falls to zero instead of approaching a nonzero constant.",
+    "This holds even for arbitrarily small regularization, a sign of spectral instability."
+  ],
+  "content_html": "\u003cp\u003eGeneral relativity predicts a singularity at the center of every black hole, and most physicists expect quantum gravity to smooth it out. Matteo Della Rocca, Paolo Pani and Andrea Sanna ask whether that smoothing leaves a mark you could, in principle, hear in the black hole's ringing.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA disturbed black hole rings down in quasinormal modes, an infinite tower of damped overtones. Using the monodromy method plus numerics, the authors show that for a broad class of regular black holes, including several known solutions, the highest overtones behave differently from Schwarzschild. Their oscillation frequency goes to zero instead of approaching a fixed nonzero value. This happens however small the regularizing parameter is. They interpret it as spectral instability: tiny changes to the geometry cause big changes far up the overtone tower. Those very high overtones are far beyond what detectors can measure today. The point is that the spectrum, in principle, records whether the singularity is there.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Matteo Della Rocca",
+      "Paolo Pani",
+      "Andrea P. Sanna"
+    ],
+    "url": "https://arxiv.org/abs/2610.37028",
+    "published_at": "2026-10-27",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-29",
+  "date": "2026-10-27",
+  "related": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ab77ae",
+      "slug": "gw250114-horizon-echo-test",
+      "type": "paper",
+      "title": "Does a Black Hole's Horizon Echo? GW250114 Says No",
+      "hook": "If black holes had a reflective surface instead of a true horizon, a merger signal should come with a delayed echo. In the loud GW250114 event, there isn't one.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-08"
+    },
+    {
+      "id": "card_b0c0d3",
+      "slug": "black-hole-fine-structure",
+      "type": "paper",
+      "title": "Searching for 'Fine Structure' in Ringing Black Holes",
+      "hook": "In general relativity, two different ways a black hole can wobble ring at exactly the same tones. New physics would split them, like fine structure in an atom. LIGO data shows no split yet.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_762c5d#0",
+      "format": "flip",
+      "prompt": "What changes in the quasinormal spectrum of a regular (singularity-free) black hole?",
+      "back_html": "\u003cp\u003eAt large overtone number the real (oscillation) part of the frequencies goes to zero, instead of approaching a nonzero constant as it does for Schwarzschild.\u003c/p\u003e"
+    },
+    {
+      "id": "card_762c5d#1",
+      "format": "quiz",
+      "prompt": "Why is it surprising that the change appears even for an arbitrarily small regularization?",
+      "choices": [
+        {
+          "text": "A tiny change to the geometry would normally be expected to shift the spectrum only slightly",
+          "correct": true
+        },
+        {
+          "text": "Regular black holes cannot ring at all",
+          "correct": false
+        },
+        {
+          "text": "It means general relativity is wrong at large distances",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe overtone spectrum jumps discontinuously rather than smoothly. The authors read this as black-hole spectral instability, where small deviations cause nonperturbative changes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_762c5d#2",
+      "format": "flip",
+      "prompt": "What are quasinormal modes?",
+      "back_html": "\u003cp\u003eThe damped 'ringing' tones a perturbed black hole emits as it settles down, a set of complex frequencies that depend on the geometry.\u003c/p\u003e"
+    }
+  ]
+}

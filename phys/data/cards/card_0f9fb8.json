@@ -1,0 +1,107 @@
+{
+  "id": "card_0f9fb8",
+  "slug": "conus-plus-reactor-cevns-10-sigma",
+  "type": "paper",
+  "title": "Reactor Neutrinos Caught Nudging Whole Nuclei",
+  "hook": "Neutrinos almost never interact, but sometimes they bump an entire nucleus. Germanium detectors at a Swiss reactor have now seen this at 10 sigma, the most precise reactor measurement yet.",
+  "key_points": [
+    "In CEvNS, a neutrino scatters off a nucleus as a whole, which makes it far more likely than scattering off single nucleons.",
+    "The catch: the nucleus only recoils a tiny bit, so the signal is very hard to see.",
+    "CONUS+ counted about 1,555 events at the Leibstadt nuclear plant, a 10.2-sigma signal.",
+    "The count matches the Standard Model prediction of about 1,701 events within 0.6 sigma.",
+    "The data also measure the weak mixing angle at low momentum transfer, consistent with theory."
+  ],
+  "content_html": "\u003cp\u003eNeutrinos usually slip through matter untouched. At low energies, though, a neutrino can scatter off an entire nucleus at once. The odds are much better than for scattering off single protons or neutrons, but the nucleus barely moves. The CONUS+ team reports the most precise reactor measurement of this coherent scattering so far.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eCONUS+ runs high-purity germanium detectors at the Leibstadt nuclear power plant in Switzerland. With 1,296 kg-days of reactor-on exposure, a blind likelihood analysis found 1,555 plus or minus 152 events, a 10.2-sigma signal. The Standard Model predicts 1,701 plus or minus 198, within 0.6 sigma of the result. The same data pin down the weak mixing angle at a momentum transfer of about 10 MeV, again in line with the Standard Model. Precise CEvNS measurements matter beyond neutrino physics too: the same process makes up the 'neutrino fog' that will eventually limit dark-matter detectors.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "N. Ackermann",
+      "H. Bonet",
+      "C. Buck",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2610.37318",
+    "published_at": "2026-10-27",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper",
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-29",
+  "date": "2026-10-27",
+  "related": [
+    {
+      "id": "card_f7f609",
+      "slug": "reactor-antineutrino-afterglow",
+      "type": "news",
+      "title": "A Nuclear Reactor Still Glows After You Switch It Off",
+      "hook": "Shut a reactor down and the fission stops — but the fuel keeps emitting antineutrinos for months. Physicists have now caught that ghostly afterglow for the first time.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_de1e09",
+      "slug": "super-k-sees-reactor-antineutrinos",
+      "type": "paper",
+      "title": "Super-Kamiokande Finally Hears the Reactors",
+      "hook": "A pinch of gadolinium in 50,000 tonnes of water let Super-Kamiokande catch antineutrinos from distant nuclear reactors for the first time, at about 6 sigma.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_0f9fb8#0",
+      "format": "flip",
+      "prompt": "What makes coherent elastic neutrino-nucleus scattering (CEvNS) hard to detect, even though it is relatively likely?",
+      "back_html": "\u003cp\u003eThe neutrino nudges the whole nucleus, so the recoil energy is tiny. Detectors need extremely low thresholds and backgrounds to see it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0f9fb8#1",
+      "format": "quiz",
+      "prompt": "What does agreement between CONUS+'s event count and the Standard Model show?",
+      "choices": [
+        {
+          "text": "Low-energy neutrino-nucleus scattering behaves as the Standard Model predicts, at least within the measurement's precision",
+          "correct": true
+        },
+        {
+          "text": "Neutrinos have no mass",
+          "correct": false
+        },
+        {
+          "text": "The reactor emits more neutrinos than expected",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAbout 1,555 measured events vs about 1,701 predicted agree within 0.6 sigma, and the weak mixing angle extracted from them also matches theory.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0f9fb8#2",
+      "format": "flip",
+      "prompt": "Why put a CEvNS detector next to a nuclear reactor?",
+      "back_html": "\u003cp\u003eReactors produce an enormous flux of low-energy antineutrinos, which is exactly the energy range where the coherent process dominates.\u003c/p\u003e"
+    }
+  ]
+}

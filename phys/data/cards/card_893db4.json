@@ -1,0 +1,103 @@
+{
+  "id": "card_893db4",
+  "slug": "renyi-area-law-conjecture-false",
+  "type": "paper",
+  "title": "Gapped Quantum Systems Can Hide Volume-Law Entanglement",
+  "hook": "Physicists expected entanglement in gapped ground states to scale with a region's boundary, by every measure. A new proof shows one family of measures can break that in 2D and up.",
+  "key_points": [
+    "Area laws say entanglement in gapped ground states scales with a region's boundary, not its volume.",
+    "In 1D this is proven for every Rényi entropy; the conjecture said the same holds in higher dimensions for 0 \u003c α \u003c 1.",
+    "Kuwahara builds gapped, local Hamiltonians in 2D and above whose ground states have volume-law Rényi entanglement.",
+    "Those same states still obey an area law for von Neumann entropy (α = 1), the standard entanglement measure.",
+    "The trick: tiny-weight pieces of the state can carry highly entangled structure that low-α Rényi entropies amplify."
+  ],
+  "content_html": "\u003cp\u003eA central rule of thumb in quantum many-body physics is the area law: in a gapped ground state, entanglement between a region and its surroundings scales with the boundary, not the volume. That is why tensor-network methods can describe such states efficiently. In one dimension it is proven for every Rényi entropy, a family of entanglement measures labeled by α. The Rényi area-law conjecture said the same should hold in higher dimensions for each fixed α between 0 and 1. Tomotaka Kuwahara now shows it fails in every dimension from two up.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe counterexamples are well behaved: finite-range Hamiltonians with fixed local dimension, bounded interactions, a unique ground state and a uniform spectral gap. Their ground states even connect to simple product states along gapped paths. Yet they display volume-law Rényi entanglement for α below 1, while still obeying the area law for von Neumann entropy (α = 1). The mechanism Kuwahara calls error-space complexity: components with arbitrarily small weight can carry highly entangled structure, and low-α Rényi entropies weight those components heavily.\u003c/p\u003e\n\u003cp\u003eThe paper also pins down a tool used in 1D area-law proofs, the trade-off between how well an approximate ground-state projector works and how much entanglement it needs. The upshot is that α = 1 is the sharp dividing line for a universal Rényi area law in this class of systems. That matters for anyone relying on low-α Rényi measures as stand-ins for entanglement in 2D and 3D simulations.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Tomotaka Kuwahara"
+    ],
+    "url": "https://arxiv.org/abs/2610.15199",
+    "published_at": "2026-10-10",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-15",
+  "date": "2026-10-10",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_db088d",
+      "slug": "spacetime-from-entanglement",
+      "type": "news",
+      "title": "Spacetime From Entanglement — and 'Magic'",
+      "hook": "If quantum entanglement weaves space-time together, what makes it bend into gravity? Theorists now point to a stranger ingredient they call 'magic.'",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-03"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_893db4#0",
+      "format": "flip",
+      "prompt": "What does an entanglement 'area law' claim?",
+      "back_html": "\u003cp\u003eThat in gapped quantum ground states, the entanglement between a region and the rest\ngrows with the region's boundary, not its volume.\u003c/p\u003e"
+    },
+    {
+      "id": "card_893db4#1",
+      "format": "quiz",
+      "prompt": "Which statement does this paper disprove?",
+      "choices": [
+        {
+          "text": "Gapped ground states in 2D and up obey an area law for every Rényi entropy with 0 \u003c α \u003c 1",
+          "correct": true
+        },
+        {
+          "text": "Gapped ground states in 1D obey an area law",
+          "correct": false
+        },
+        {
+          "text": "Gapped ground states in 2D and up obey an area law for von Neumann entropy",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe counterexamples have volume-law Rényi entanglement below α = 1 but still satisfy a\nvon Neumann area law. The 1D results are untouched.\u003c/p\u003e"
+    },
+    {
+      "id": "card_893db4#2",
+      "format": "flip",
+      "prompt": "How can a state obey a von Neumann area law yet show volume-law Rényi entanglement?",
+      "back_html": "\u003cp\u003eLow-α Rényi entropies give heavy weight to small components of a state. Tiny-weight pieces\ncan encode very complex entanglement that these entropies pick up but von Neumann does not.\u003c/p\u003e"
+    }
+  ]
+}

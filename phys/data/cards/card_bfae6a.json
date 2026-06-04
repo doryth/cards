@@ -1,0 +1,121 @@
+{
+  "id": "card_bfae6a",
+  "slug": "gravitational-redshift-on-a-single-atom",
+  "type": "news",
+  "title": "Einstein's Gravity, Measured Inside a Single Atom's Wavefunction",
+  "hook": "Physicists split one atom's quantum wave in two — held one half still, let the other fall — then recombined them to read off the tiny difference gravity had written into each.",
+  "key_points": [
+    "Researchers report the first direct observation of a long-predicted quantum effect of gravity.",
+    "Ultracold atoms were put in superposition: part of the wave held in place, part falling freely.",
+    "Recombining the two branches makes their accumulated phase difference show up as interference.",
+    "That phase difference is how general relativity's warping of time registers on a quantum object.",
+    "It tests Einstein's ideas in a regime where quantum superposition and gravity meet head-on."
+  ],
+  "content_html": "\u003cp\u003eEinstein's general relativity says gravity warps time: a clock lower in a gravitational field ticks slower than one higher up. Quantum mechanics says an object can be in a superposition of two places at once. Put those together and you get a strange question — what happens to a single atom whose wavefunction is spread across two different gravitational situations at the same time?\u003c/p\u003e",
+  "extra_html": "\u003cp\u003ePhysicists have now answered it experimentally. Working with ultracold atoms, the team split an atom's quantum wave so that one branch was held in place while the other fell freely under gravity, then brought the two back together. Because the branches had experienced gravity differently, they came back slightly out of step, and that mismatch shows up directly in how they interfere. ScienceDaily reports this as the first direct observation of the long-predicted effect. Nothing here overturns Einstein — the interest is in \u003cem\u003ewhere\u003c/em\u003e it was measured: inside a single quantum object, on exactly the territory where relativity and quantum mechanics still refuse to be reconciled.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260907201552.htm",
+    "published_at": "2026-09-08",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 5,
+  "difficulty": "core",
+  "created_at": "2026-09-10",
+  "date": "2026-09-08",
+  "related": [
+    {
+      "id": "card_9735f4",
+      "slug": "general-relativity",
+      "type": "concept",
+      "title": "General Relativity: Gravity Is Geometry",
+      "hook": "Einstein's biggest idea: gravity isn't a force pulling objects, it's the bending of spacetime by mass and energy. Matter curves space; curved space steers matter.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_224ba8",
+      "slug": "gravitational-aharonov-bohm-effect",
+      "type": "paper",
+      "title": "A Field You Can't Reach Still Shifts Your Phase",
+      "hook": "Spin a hollow cylinder and the gravitomagnetic field it makes exists only inside — where no particle goes. It still changes the interference pattern outside. Gravity's Aharonov-Bohm effect.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-16"
+    },
+    {
+      "id": "card_da171f",
+      "slug": "quantum-classical-crossover-point",
+      "type": "paper",
+      "title": "Quantum-Classical Crossover in Fault-Tolerant Quantum Dynamics Simulation",
+      "hook": "A new paper puts an actual number on 'when do quantum computers win': about 2 hours and 370,000 qubits to beat 100 years of classical computing on one benchmark physics problem.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-17"
+    },
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_9735f4",
+      "slug": "general-relativity",
+      "type": "concept",
+      "title": "General Relativity: Gravity Is Geometry",
+      "hook": "Einstein's biggest idea: gravity isn't a force pulling objects, it's the bending of spacetime by mass and energy. Matter curves space; curved space steers matter.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_bfae6a#0",
+      "format": "quiz",
+      "prompt": "What did the experimenters actually do to the ultracold atoms?",
+      "choices": [
+        {
+          "text": "Split each atom's quantum wave so one part was held in place and the other fell freely, then recombined them",
+          "correct": true
+        },
+        {
+          "text": "Dropped two separate atoms from different heights and timed them",
+          "correct": false
+        },
+        {
+          "text": "Cooled atoms until gravity stopped acting on them",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe whole point is that it happens to a \u003cem\u003esingle\u003c/em\u003e atom in superposition — two\nbranches of one wavefunction taking different paths through gravity, then reunited.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bfae6a#1",
+      "format": "flip",
+      "prompt": "Why does recombining the two branches of the wave reveal anything?",
+      "back_html": "\u003cp\u003eBecause the branches interfere. The tiny difference each one accumulated while in\ndifferent gravitational circumstances shows up as a measurable shift in the\ninterference pattern.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bfae6a#2",
+      "format": "flip",
+      "prompt": "Why is this experiment interesting beyond confirming a known prediction?",
+      "back_html": "\u003cp\u003eIt probes the seam between the two theories that do not yet fit together — quantum\nsuperposition on one side, Einstein's gravity on the other — with a real measurement\nrather than a thought experiment.\u003c/p\u003e"
+    }
+  ]
+}

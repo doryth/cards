@@ -1,0 +1,114 @@
+{
+  "id": "card_97830a",
+  "slug": "vqe-winners-curse",
+  "type": "paper",
+  "title": "The Winner's Curse in Quantum Chemistry Runs",
+  "hook": "Pick the best of many noisy measurements and you'll fool yourself. On IBM hardware, quantum chemistry results that beat the exact answer mostly vanished when re-measured.",
+  "key_points": [
+    "Variational quantum eigensolvers (VQE) tune circuit parameters to minimize a measured energy.",
+    "With finite shots, the optimizer tends to select points whose noise happened to look favorable.",
+    "Across six molecules on two IBM Heron r3 processors, seven selected energies fell below the exact value.",
+    "Independent re-measurement, corrected for drift, erased most of that apparent advantage.",
+    "Lesson: best-observed hardware VQE energies need an independent check before claiming accuracy."
+  ],
+  "content_html": "\u003cp\u003eVariational quantum eigensolvers are a flagship near-term use of quantum computers: a circuit prepares a trial molecular state, the hardware measures its energy, and a classical optimizer tweaks parameters to push that energy down. Julen Larrucea shows how this loop can flatter itself. Because each energy comes from a finite number of shots, the optimizer naturally favors points whose random noise happened to look good — a statistical \u0026quot;winner's curse.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eRunning six molecules on two IBM Heron r3 processors across eight replicated setups, seven optimizer-selected energies came out below the exact active-space value, which a variational method shouldn't reach. Re-measuring the selected and final parameter points independently later, and differencing to cancel a shared drift, removed most of that apparent advantage. The size of the effect matched finite-shot selection, though calibration drift and other variation can't be fully excluded. The practical message applies well beyond quantum computing: if you report the best of many noisy trials, verify it with a fresh, independent measurement. See \u003cem\u003eQubits and Quantum Computing\u003c/em\u003e for background.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Julen Larrucea"
+    ],
+    "url": "https://arxiv.org/abs/2609.27704",
+    "published_at": "2026-09-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-24",
+  "date": "2026-09-23",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_cf6284",
+      "slug": "laptop-beats-77-qubit-chemistry-run",
+      "type": "paper",
+      "title": "A Laptop Redoes a 77-Qubit Chemistry Experiment in Under a Minute",
+      "hook": "One of the largest quantum-chemistry runs ever took 77 qubits and a supercomputer's worth of post-processing. A new classical algorithm reproduces it on a laptop — and does better.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_ee9c7f",
+      "slug": "chemistry-without-quantum-computers",
+      "type": "news",
+      "title": "A Chemistry Question Solved Without a Quantum Computer",
+      "hook": "Many assumed only a quantum computer could crack certain chemistry problems. A result decades in the making shows an ordinary computer can do it after all.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-05-29"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_97830a#0",
+      "format": "flip",
+      "prompt": "What is the 'winner's curse' in hardware VQE?",
+      "back_html": "\u003cp\u003eSelecting the \u003cstrong\u003elowest of many noisy finite-shot energies\u003c/strong\u003e favors points where noise happened\nto help, so the chosen result looks more accurate than it really is.\u003c/p\u003e"
+    },
+    {
+      "id": "card_97830a#1",
+      "format": "quiz",
+      "prompt": "What revealed that the selected energies were too good to be true?",
+      "choices": [
+        {
+          "text": "Independent later re-measurement of the same parameters, differenced to remove drift",
+          "correct": true
+        },
+        {
+          "text": "Running the same circuits on a classical simulator only",
+          "correct": false
+        },
+        {
+          "text": "Increasing the number of qubits in each molecule",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRe-evaluating the selected and final parameter points later, with a common drift shift removed,\nshowed most of the apparent sub-exact advantage disappeared.\u003c/p\u003e"
+    },
+    {
+      "id": "card_97830a#2",
+      "format": "flip",
+      "prompt": "Why is an energy below the exact eigenvalue a red flag?",
+      "back_html": "\u003cp\u003eThe variational method can't legitimately go \u003cstrong\u003ebelow the exact active-space value\u003c/strong\u003e; landing\nthere signals selection noise rather than a better answer.\u003c/p\u003e"
+    }
+  ]
+}

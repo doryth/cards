@@ -1,0 +1,135 @@
+{
+  "id": "card_c3d111",
+  "slug": "open-vs-closed-ai-models",
+  "type": "blog",
+  "title": "Open vs. Closed AI Models: Why the Debate Is So Heated",
+  "hook": "Anyone can download an open AI model, and that's both the point and the problem. It spreads AI power beyond a few companies, and it puts that power in bad actors' hands too.",
+  "key_points": [
+    "Closed models (ChatGPT, Claude) are used only through apps; open-weight models can be downloaded and modified.",
+    "Today's top models are closed, but open ones trail by only a handful of months.",
+    "Upsides: researchers can study them, they're cheaper, and sensitive data can stay on your own hardware.",
+    "Biggest argument for: preventing a few companies or governments from controlling a foundational technology.",
+    "Biggest worry: once released, a powerful model can be misused by anyone, and can't be recalled.",
+    "Money shapes the debate: chipmakers gain from open models; closed-model labs can be undercut by them."
+  ],
+  "content_html": "\u003cp\u003eShould the most powerful AI models be locked inside a few labs, or released for anyone to download? MIT Technology Review's Grace Huckins untangles that debate in an October 13, 2026 explainer, sparked by an Anthropic report arguing that GLM-5.3, a freely downloadable model from China's Z.ai, poses a major cyberattack risk.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA closed model, like those behind ChatGPT and Claude, is something you reach through an app or API. An open-weight model publishes its weights, the long list of numbers that encodes what it learned, so you can run it on your own computer and even retrain it. Researchers need open models to look inside AI systems; businesses like them because they're cheaper and keep sensitive data in-house. The deepest argument, policy adviser Elizabeth Seger tells MIT Technology Review, is about power: keeping a foundational technology from being controlled by a handful of companies or governments.\u003c/p\u003e\n\u003cp\u003eThe case against is just as real: anyone can misuse a released model, and it can't be recalled. And money muddies things. Nvidia gains when people buy hardware to run open models, while closed labs like Anthropic can be undercut by cheap free ones. Openness isn't a cure-all either: one researcher notes that big companies sometimes release models, absorb the community's improvements, and give nothing back. How you land, one academic says, often tracks how you feel about AI in general.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Grace Huckins"
+    ],
+    "url": "https://technologyreview.com/2026/10/13/1146366/open-models-have-real-benefits-do-they-outweigh-the-risks",
+    "published_at": "2026-10-13",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "who-controls-ai",
+    "ai-jargon"
+  ],
+  "tags": [
+    "open-source",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-10-15",
+  "date": "2026-10-13",
+  "related": [
+    {
+      "id": "card_c143fe",
+      "slug": "why-china-gives-away-models",
+      "type": "news",
+      "title": "Why China Gives Away Its Best AI Models",
+      "hook": "Moonshot's Kimi K3 reportedly matches top US systems at a fraction of the cost — and you can just download it. Giving the model away isn't charity; it's strategy.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "card_3b35e9",
+      "slug": "learning-local-ai",
+      "type": "blog",
+      "title": "What It's Really Like to Run AI on Your Own Computer",
+      "hook": "Running AI locally means your data never leaves your desk. A Verge reviewer's first weeks show the appeal, and the overwhelm of too many models, big hardware, and the blank text box.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-11"
+    },
+    {
+      "id": "card_d3e1b8",
+      "slug": "china-open-model-gap",
+      "type": "news",
+      "title": "China's Free-to-Download Models Are Closing the Gap",
+      "hook": "A Chinese lab's openly downloadable model reportedly rivals the top US models at some security tasks — a sign the distance between open AI and the frontier is shrinking fast.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-28"
+    },
+    {
+      "id": "card_9e35d1",
+      "slug": "ai-worms-smart-devices",
+      "type": "news",
+      "title": "Could AI Spread Itself Across Your Smart TV and Fridge?",
+      "hook": "Anthropic says small AI models may soon be able to copy themselves across poorly secured smart devices, like a worm. It found 'signs of life,' not a working one.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-14"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_c3d111#0",
+      "format": "quiz",
+      "prompt": "What makes a model 'open-weight'?",
+      "choices": [
+        {
+          "text": "Its weights, the numbers that encode what it learned, can be downloaded",
+          "correct": true
+        },
+        {
+          "text": "It's free to chat with on a company's website",
+          "correct": false
+        },
+        {
+          "text": "Its maker publishes its benchmark scores",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA closed model is reachable only through an app or API. An open-weight model's\ninternals are public, so anyone can run or retrain it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c3d111#1",
+      "format": "flip",
+      "prompt": "What's the strongest argument for open models, according to supporters?",
+      "back_html": "\u003cp\u003ePreventing a mass concentration of power: keeping a foundational technology a public\ngood rather than something a few companies or governments control.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c3d111#2",
+      "format": "flip",
+      "prompt": "Why do safety-minded critics worry about releasing powerful open models?",
+      "back_html": "\u003cp\u003eOnce anyone can download and modify a model, bad actors can misuse it, for example\nfor cyberattacks, and there's no way to take it back.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c3d111#3",
+      "format": "quiz",
+      "prompt": "Why might a business pick an open model over a closed one?",
+      "choices": [
+        {
+          "text": "It's usually cheaper and can run on its own hardware to keep data private",
+          "correct": true
+        },
+        {
+          "text": "Open models are always more capable than closed ones",
+          "correct": false
+        },
+        {
+          "text": "Open models can't be modified, so they're more predictable",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOpen models typically cost less, and running one locally keeps sensitive data\nin-house. Today the most capable models are still closed.\u003c/p\u003e"
+    }
+  ]
+}

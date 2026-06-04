@@ -1,0 +1,101 @@
+{
+  "id": "card_55586e",
+  "slug": "single-photons-carry-the-clock",
+  "type": "paper",
+  "title": "Single Photons Can Carry Their Own Clock",
+  "hook": "Quantum networks need tighter timing than the internet, usually from a separate clock link. A new scheme pulls the timing straight out of the single photons themselves.",
+  "key_points": [
+    "Remote quantum network nodes must stay synchronized more precisely than classical networks require.",
+    "Usually timing is shared over dedicated channels and hardware alongside the quantum signal.",
+    "The STAMP scheme uses photons from a quantum-dot single-photon source as the timing reference itself.",
+    "In the lab it reached 22 picosecond precision, enough for 99.8% two-photon overlap with this source.",
+    "It worked with cheap crystal oscillators and over a deployed intercity fiber link with low signal-to-noise."
+  ],
+  "content_html": "\u003cp\u003eQuantum communication networks have strict timing demands: photons from separate nodes need to line up in time more precisely than classical networks ever need. That usually means adding a separate timing channel and extra hardware. Joscha Hanel and colleagues show in a paper on arXiv that the quantum signal can do the job by itself.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir STAMP scheme uses photons from a deterministic quantum-dot emitter. Because the source is sub-Poissonian, sending photons one at a time in a regular rhythm, the photon stream itself carries clock information that the receiver can extract. In the lab the team reached a timing precision of 22 picoseconds, which corresponds to a 99.8% temporal overlap between two photons from their source. Comparable precision held when the stable reference clocks were swapped for cheap crystal oscillators, and the scheme kept working over a field-deployed intercity fiber link with a low signal-to-noise ratio. The authors' simulations suggest 30 ps precision could be reached across a 5,000 km network with quantum light sources available today.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Joscha Hanel",
+      "Zenghui Jiang",
+      "Jialiang Wang",
+      "Eddy Patrick Rugeramigabo",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2612.01548",
+    "published_at": "2026-12-01",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-04",
+  "date": "2026-12-01",
+  "related": [
+    {
+      "id": "card_b64f9a",
+      "slug": "two-photon-interference-hbt-hom",
+      "type": "paper",
+      "title": "Two-Particle Interference: Hanbury Brown–Twiss and Hong–Ou–Mandel",
+      "hook": "Two landmark quantum optics experiments depend on particles interfering with each other, not just themselves. A new review argues the two effects are closely related.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-21"
+    },
+    {
+      "id": "card_8d492c",
+      "slug": "quantum-secure-time-transfer-satellites",
+      "type": "paper",
+      "title": "Syncing Clocks in Orbit Without Trusting GPS",
+      "hook": "Everything from power grids to finance runs on GPS time, and GPS can be spoofed. An entanglement-based link now synchronises clocks and distributes keys at 30 times the Micius rate.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-25"
+    },
+    {
+      "id": "card_bc3515",
+      "slug": "entanglement-swapping-shares-a-live-fibre",
+      "type": "paper",
+      "title": "Entanglement Swapping Down a Fibre Already Carrying 10 Gbps",
+      "hook": "The quantum internet won't get its own cables. This five-node relay swapped entanglement over 40km of fibre while ordinary 10 Gbps data ran through the very same strands.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_55586e#0",
+      "format": "flip",
+      "prompt": "What is new about how the STAMP scheme synchronizes quantum network nodes?",
+      "back_html": "\u003cp\u003eIt needs no separate timing channel. Clock information is extracted directly from the stream\nof single photons sent by a quantum-dot source.\u003c/p\u003e"
+    },
+    {
+      "id": "card_55586e#1",
+      "format": "quiz",
+      "prompt": "Why does a quantum network need such precise timing?",
+      "choices": [
+        {
+          "text": "Photons from different nodes must arrive together to overlap and interfere",
+          "correct": true
+        },
+        {
+          "text": "Photons slow down in fiber unless the clocks are matched",
+          "correct": false
+        },
+        {
+          "text": "Precise timing is needed to amplify single photons along the link",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe card ties 22 ps precision to 99.8% two-photon overlap: photons need to meet at the same\nmoment for the quantum operations that rely on their interference.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "card_a3d203",
+  "slug": "microparticle-matter-wave-interferometer",
+  "type": "paper",
+  "title": "Making a Speck of Dust Act Like a Wave",
+  "hook": "Quantum interference has been shown for electrons, atoms, and molecules. A new proposal aims at a whole microparticle — kicked into superposition by a single ion buried inside it.",
+  "key_points": [
+    "Matter-wave interferometers split and recombine a particle's wave to probe gravity and test quantum mechanics.",
+    "Heavier particles make sharper tests, but are hard to prepare cleanly and quickly lose coherence.",
+    "The proposal embeds a rare-earth ion in a microparticle; laser-driven transitions of the ion kick the whole particle.",
+    "A time-symmetric layout and a J = 1/2 ion state make the result insensitive to the particle's starting state.",
+    "Key decoherence rates stay flat or drop as the particle gets heavier, so bigger can actually be better."
+  ],
+  "content_html": "\u003cp\u003eEvery quantum object is also a wave, and an interferometer proves it by splitting that wave along\ntwo paths and recombining them into a pattern. It works beautifully for atoms and molecules, but\nthe bigger the particle, the harder it is to start it in a clean state and keep the environment\nfrom scrambling the superposition.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn an arXiv preprint, Chris Overstreet proposes interfering a microparticle that carries a single\nembedded rare-earth ion. Laser-driven transitions of the ion give the whole particle a momentum\nkick, splitting its wave. A time-symmetric interferometer geometry and an ion state with angular\nmomentum J = 1/2 cancel sensitivity to the particle's initial conditions, and the relevant\ndecoherence rates either fall or hold steady as mass increases. The author estimates that a\nmoderate-vacuum apparatus could reach up to about 1,000 photons per beam splitter and millisecond\ncoherence, improving searches for minimal modifications of quantum mechanics by up to four orders\nof magnitude in the near term. It's a proposal, not yet an experiment. Paper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Chris Overstreet"
+    ],
+    "url": "https://arxiv.org/abs/2609.38564",
+    "published_at": "2026-09-29",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-01",
+  "date": "2026-09-29",
+  "related": [
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_a4b53c",
+      "slug": "schrodinger-cat-from-quantum-parts",
+      "type": "news",
+      "title": "A Schrödinger's Cat Built From Quantum Parts",
+      "hook": "Cat states usually superpose two near-classical blobs of motion. Oxford built one from purely quantum ingredients — and could sculpt the superposition into almost any shape.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-15"
+    },
+    {
+      "id": "card_dc491e",
+      "slug": "squeezing-a-levitated-nanoparticle",
+      "type": "paper",
+      "title": "Squeezing a Speck of Glass at Room Temperature",
+      "hook": "Quantum-squeezed mechanical motion normally demands a dilution fridge. This team squeezed a levitated nanoparticle 11 dB below vacuum noise in 250 nanoseconds — in a room-temperature vacuum chamber.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_564986",
+      "slug": "gravity-collapse-test-comes-up-empty",
+      "type": "news",
+      "title": "What Kills Schrödinger's Cat? Probably Not Gravity",
+      "hook": "A germanium detector a kilometre under an Italian mountain watched for 62 days for the faint glow gravity-driven wavefunction collapse should emit. It saw nothing.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-21"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a3d203#0",
+      "format": "flip",
+      "prompt": "Why do physicists want matter-wave interference with heavier particles?",
+      "back_html": "\u003cp\u003eHeavier particles give more sensitive tests of \u003cstrong\u003egravity\u003c/strong\u003e and of possible small\nmodifications to quantum mechanics.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a3d203#1",
+      "format": "quiz",
+      "prompt": "In this proposal, what puts the microparticle into a superposition of paths?",
+      "choices": [
+        {
+          "text": "Optical transitions of an embedded rare-earth ion, which transfer momentum to the whole particle",
+          "correct": true
+        },
+        {
+          "text": "Cooling the microparticle until it becomes a Bose-Einstein condensate",
+          "correct": false
+        },
+        {
+          "text": "Passing the particle through a physical double slit",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLaser-driven transitions of the ion impart momentum to the particle's center of mass,\nacting as the beam splitters of the interferometer.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a3d203#2",
+      "format": "flip",
+      "prompt": "What surprising scaling makes large particles viable here?",
+      "back_html": "\u003cp\u003eThe relevant external \u003cstrong\u003edecoherence rates decrease or stay constant\u003c/strong\u003e as the mass grows, so\ndecoherence can be avoided by using sufficiently large particles.\u003c/p\u003e"
+    }
+  ]
+}

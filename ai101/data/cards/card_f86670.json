@@ -1,0 +1,96 @@
+{
+  "id": "card_f86670",
+  "slug": "gemini-4-carbon",
+  "type": "news",
+  "title": "Google's Gemini 4 Carbon Tops a Leaderboard Most People Can't Try",
+  "hook": "Google's new frontier model claims the top spot on a major AI ranking and a 'significant leap' in cybersecurity. Like Argon before it, ordinary users can't use it yet.",
+  "key_points": [
+    "Gemini 4 Carbon is Google's latest frontier model, with claimed gains in coding, agentic tasks, and cybersecurity.",
+    "Google highlights its top spot on the Artificial Analysis Intelligence Index, ahead of Claude Opus 5.5 and GPT-6 Astra.",
+    "Ars Technica calls it essentially a slightly better version of Gemini 4 Argon.",
+    "Ars's headline is blunt: it's a frontier model 'you can't use,' continuing Google's gated rollout.",
+    "Top benchmark scores come from the maker's announcement; independent testing takes longer."
+  ],
+  "content_html": "\u003cp\u003eGoogle has announced Gemini 4 Carbon, its newest frontier model. As The Verge's Emma Roth reports, Google claims \u0026quot;significant gains\u0026quot; in coding, agentic tasks, and cybersecurity, and highlights Carbon's top spot on the Artificial Analysis Intelligence Index (v5.0), with Claude Opus 5.5 and GPT-6 Astra behind it.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eArs Technica's Ryan Whitwam is less dazzled: Carbon is \u0026quot;essentially a slightly better version of Argon,\u0026quot; the Gemini 4 model Google released only to vetted cybersecurity defenders. His headline calls it a frontier AI model \u0026quot;that you can't use.\u0026quot; That's the pattern worth noticing. The most capable models are increasingly launched behind a velvet rope, partly because skill at finding software flaws helps attackers as much as defenders. For everyone else, the practical upshot is that the AI in your apps is often a step behind what the lab has shown off, and leaderboard claims at launch come from the company itself.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier",
+    "published_at": "2026-10-28",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "who-controls-ai",
+    "chatbots",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "benchmark",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-29",
+  "date": "2026-10-28",
+  "related": [
+    {
+      "id": "card_016aec",
+      "slug": "gemini-4-argon-gated-release",
+      "type": "news",
+      "title": "Google's Gemini 4 Is Here, but Only 'Trusted Cyber Defenders' Get It For Now",
+      "hook": "Google's newest frontier model launches with a velvet rope: Google says it's so capable that, for now, only vetted cybersecurity defenders get access.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "card_babda3",
+      "slug": "pace-the-frontier",
+      "type": "news",
+      "title": "An AI CEO Says It's Time to Slow Down",
+      "hook": "Anthropic's Dario Amodei called for 'pacing the frontier' — slowing AI development and opening models to outside evaluators. Rival CEOs agreed; the White House did not.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-12"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_f86670#0",
+      "format": "flip",
+      "prompt": "What's the catch with Google's Gemini 4 Carbon for everyday users?",
+      "back_html": "\u003cp\u003eLike Gemini 4 Argon before it, it isn't generally available. Ars Technica calls it a\nfrontier model \u0026quot;you can't use.\u0026quot;\u003c/p\u003e"
+    },
+    {
+      "id": "card_f86670#1",
+      "format": "quiz",
+      "prompt": "Why might a lab hold back a model it says is great at cybersecurity?",
+      "choices": [
+        {
+          "text": "Skill at finding security holes can help attackers as much as defenders",
+          "correct": true
+        },
+        {
+          "text": "Cybersecurity models can't answer ordinary questions",
+          "correct": false
+        },
+        {
+          "text": "Benchmarks forbid releasing top-ranked models",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eCyber skills are dual-use: the same ability that helps defenders patch flaws can help\nattackers exploit them, which is why Google has gated these releases.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f86670#2",
+      "format": "flip",
+      "prompt": "How should you read Google's claim that Carbon tops the leaderboard?",
+      "back_html": "\u003cp\u003eAs the maker's own announcement. It's a real signal, but one ranking at launch isn't the\nsame as independent, hands-on testing.\u003c/p\u003e"
+    }
+  ]
+}

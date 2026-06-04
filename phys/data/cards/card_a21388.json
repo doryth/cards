@@ -1,0 +1,90 @@
+{
+  "id": "card_a21388",
+  "slug": "jwst-digital-twin-finds-hidden-planet",
+  "type": "news",
+  "title": "A Digital Twin of Webb Uncovers a Hidden Planet",
+  "hook": "Planets get lost in their star's glare. A computer copy of Webb's camera learned to predict that glare so exactly that subtracting it revealed a planet hiding in old data.",
+  "key_points": [
+    "Directly imaging a planet means fighting starlight that can drown it out completely.",
+    "FLIP builds a 'digital twin' of Webb's NIRCam, tuned to reproduce the camera's real imperfections.",
+    "Machine-learning optimization adjusts millions of variables until the model matches the observations.",
+    "Subtracting the modeled star leaves faint planets visible: 2 to 15 times better sensitivity in tests.",
+    "Run on existing Webb data, it has already revealed a previously hidden planet."
+  ],
+  "content_html": "\u003cp\u003eTaking a picture of a planet around another star is mostly a fight against the star itself, whose glare buries anything faint nearby. A Caltech-led team, publishing in \u003cem\u003eNature\u003c/em\u003e, took on that glare in software. Their method, FLIP (Physics-based Learning for Imaging Planets), builds a digital twin of the James Webb Space Telescope's Near Infrared Camera.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe twin isn't an idealized telescope. Using optimization techniques borrowed from machine learning, the team adjusts millions of variables until the model reproduces the camera's actual imperfections. The result is a precise prediction of how the star should look. Subtract it, and what remains is everything that isn't the star, including planets too faint to see before.\u003c/p\u003e\n\u003cp\u003eIn tests on known planets, FLIP reached two to 15 times greater detection sensitivity than conventional approaches. Applied to existing Webb data, it has already revealed a planet nobody had spotted, which suggests the archive holds more. The broader lesson: a telescope's limits aren't set by its hardware alone. Knowing your instrument well enough to model its flaws can recover signals the hardware seemed to have lost.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/11/261108233028.htm",
+    "published_at": "2026-11-10",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "light-optics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-12",
+  "date": "2026-11-10",
+  "related": [
+    {
+      "id": "card_67aca7",
+      "slug": "webb-beta-pictoris-d",
+      "type": "news",
+      "title": "A Giant Planet Was Hiding in the Dust Around Beta Pictoris",
+      "hook": "A giant planet sat hidden for years inside one of astronomy's most-studied systems — Webb found it not by seeing it, but by sniffing out its atmosphere through a veil of dust.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_bbcba7",
+      "slug": "quantum-telescopes-beat-diffraction",
+      "type": "paper",
+      "title": "Quantum Telescopes: Seeing Past the Diffraction Limit",
+      "hook": "Telescope sharpness has always been capped by the diffraction limit. Quantum measurement theory says that cap is a property of how we look, not of the light itself.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a21388#0",
+      "format": "flip",
+      "prompt": "Why is directly imaging an exoplanet so hard?",
+      "back_html": "\u003cp\u003eThe host star is overwhelmingly brighter, and its glare spreads across the image and\nswamps the faint light of any planet nearby.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a21388#1",
+      "format": "quiz",
+      "prompt": "How does the FLIP method reveal planets in Webb images?",
+      "choices": [
+        {
+          "text": "It models exactly how the camera images the star, then subtracts that glare",
+          "correct": true
+        },
+        {
+          "text": "It physically blocks the star with a new mask added to the telescope",
+          "correct": false
+        },
+        {
+          "text": "It stacks many images until the planet's light adds up above the noise",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eFLIP is software: a digital twin of NIRCam, tuned to the camera's real flaws, predicts the\nstar's appearance precisely enough that subtracting it leaves the planet behind.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a21388#2",
+      "format": "flip",
+      "prompt": "Why model the camera's imperfections instead of an idealized telescope?",
+      "back_html": "\u003cp\u003eThe glare's exact shape comes from the real instrument's quirks. Only a model that copies\nthem can subtract the star cleanly enough to expose a much dimmer planet.\u003c/p\u003e"
+    }
+  ]
+}

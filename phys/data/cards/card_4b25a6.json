@@ -1,0 +1,129 @@
+{
+  "id": "card_4b25a6",
+  "slug": "pulsar-timing-meets-astrometry",
+  "type": "paper",
+  "title": "Two Ways to Watch Spacetime Creak",
+  "hook": "Below the nanohertz band, gravitational waves are too slow for any detector to catch a cycle. So you look for the drift they leave in quasar positions and pulsar orbits instead.",
+  "key_points": [
+    "The target band is 10^-12 to 10^-9 Hz — waves with periods of centuries to millennia.",
+    "Sources would be supermassive black hole binaries in their long, early inspiral.",
+    "Astrometry sees the effect as tiny apparent proper motions of distant quasars.",
+    "Pulsar timing sees it as drift in the orbital periods of binary pulsars.",
+    "First joint analysis: 1.5 million Gaia quasars plus 11 high-precision binary pulsars.",
+    "No detection, but the tightest strain limit yet in this band — 6.4 x 10^-11 at 4 x 10^-10 Hz."
+  ],
+  "content_html": "\u003cp\u003eGravitational-wave astronomy has a slow end. Below about a nanohertz, a single wave takes centuries or longer to complete one cycle, so no observing campaign will ever watch it oscillate. The sources down there are interesting — supermassive black hole binaries in the long early stage of their inspiral, plus whatever the early universe left behind — but they demand a completely different kind of measurement: not a cycle, but a slow secular drift.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eFilipello and colleagues present the first joint analysis combining the two observables that can see such a drift. Astrometry contributes apparent proper motions for about 1.5 million quasars from the Gaia CRF3 catalogue: a passing wave deflects their light, so a real signal shows up as a correlated pattern of tiny position changes across the whole sky. Pulsar timing contributes line-of-sight orbital period derivatives from 11 high-precision binary pulsars. The two probes are geometrically orthogonal, which is the point — each alone has spatial degeneracies the other can break.\u003c/p\u003e\n\u003cp\u003eMuch of the work is defensive. The team propagates Galactic potential uncertainty for the pulsars via Monte Carlo, and decomposes the quasar field into vector spherical harmonics up to octupole order to strip out instrumental and astrophysical systematics that could fake a detection. They find none: the joint Bayes factor sits essentially at zero evidence. What they get instead is the tightest constraint so far on continuous-wave strain in this band, 6.4 x 10^-11 at a reference frequency of 4 x 10^-10 Hz, a 20-30% improvement on either dataset alone. Their forecast is that Gaia DR4's longer baseline should push the framework past the 10^-11 barrier.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Lorenzo Filipello",
+      "William Beordo",
+      "Volodymyr Akhmetov",
+      "Mariateresa Crosta",
+      "Mario Gilberto Lattanzi"
+    ],
+    "url": "https://arxiv.org/abs/2609.21606",
+    "published_at": "2026-09-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_106f83",
+      "slug": "first-single-black-hole-binary-in-pulsar-timing",
+      "type": "paper",
+      "title": "Picking One Black Hole Binary Out of the Hum",
+      "hook": "Pulsar timing arrays hear a nanohertz hum from countless supermassive black hole pairs. The next milestone is resolving a single one — here is what it will look like.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-26"
+    },
+    {
+      "id": "card_67d2a9",
+      "slug": "stochastic-gravitational-wave-background-limits",
+      "type": "paper",
+      "title": "Closing In on the Gravitational-Wave Hum",
+      "hook": "Every merger the universe has ever had leaves a faint background rumble. LIGO-Virgo-KAGRA still can't hear it — but their new limit is now within a factor of a few of where it should be.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_dceadc",
+      "slug": "stellar-aberration-hunts-dark-matter-subhalos",
+      "type": "paper",
+      "title": "Using Wobbling Starlight to Find Dark Matter Clumps",
+      "hook": "A passing dark matter clump would nudge the Earth, and that nudge would tilt every star's apparent position at once. TESS has the sky coverage to look for that shared tilt.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_4b25a6#0",
+      "format": "quiz",
+      "prompt": "Why can't you detect a 10^-11 Hz gravitational wave the way LIGO detects one?",
+      "choices": [
+        {
+          "text": "Its period is far longer than any observing campaign, so you see a slow drift rather than a cycle",
+          "correct": true
+        },
+        {
+          "text": "Such waves carry no energy and cannot be detected in principle",
+          "correct": false
+        },
+        {
+          "text": "They are blocked by Earth's atmosphere",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAt 10^-11 Hz a single wave period runs to thousands of years. You never see it oscillate —\nonly the secular imprint it leaves on positions and orbits.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4b25a6#1",
+      "format": "flip",
+      "prompt": "How does astrometry turn a million quasars into a gravitational-wave detector?",
+      "back_html": "\u003cp\u003eA passing wave deflects light, making distant quasars appear to drift. A correlated pattern\nof tiny apparent proper motions across the sky is the signature.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4b25a6#2",
+      "format": "flip",
+      "prompt": "Why combine quasar astrometry with pulsar timing rather than using either alone?",
+      "back_html": "\u003cp\u003eThe two observables are geometrically orthogonal, so together they break spatial degeneracies\nthat limit each on its own — here improving single-dataset limits by 20-30%.\u003c/p\u003e"
+    }
+  ]
+}

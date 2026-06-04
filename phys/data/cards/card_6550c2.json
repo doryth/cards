@@ -1,0 +1,117 @@
+{
+  "id": "card_6550c2",
+  "slug": "bending-switches-on-tunneling",
+  "type": "paper",
+  "title": "Bend the Film, Switch On Quantum Tunneling",
+  "hook": "A metasurface flat on the bench behaves linearly. Flex it by hand and the gaps narrow until electrons start tunneling across — a macroscopic knob on a quantum effect.",
+  "key_points": [
+    "Metallic nanogaps squeeze terahertz fields into volumes far smaller than the wavelength.",
+    "Once the insulating barrier is narrow enough, the concentrated field drives electrons across it.",
+    "The device is gold/PMMA/gold nanogaps on a flexible PET substrate.",
+    "Bending the substrate continuously tunes the gap width — no refabrication needed.",
+    "Flat, transmission barely depends on field strength; bent, strong fields suppress the resonance.",
+    "Simmons-model calculations tie the effect to tunneling current as gaps approach a few nanometres."
+  ],
+  "content_html": "\u003cp\u003eTunneling is the textbook quantum effect that refuses to feel tangible: a particle crosses a barrier it classically cannot. This experiment gives it a handle you can grab. The device is a metasurface of gold/PMMA/gold nanogaps built on a flexible PET substrate, and the control knob is bending the whole thing.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMetallic nanogaps are useful at terahertz frequencies because they squeeze the field into a volume far smaller than the wavelength, which makes the local field enormous. Once the insulating barrier between the metal faces gets narrow enough, that concentrated field can drive electrons straight across it. Kim and colleagues exploit the flexible substrate to tune the gap geometry continuously: one device, many gap widths, no refabrication.\u003c/p\u003e\n\u003cp\u003eThe contrast is clean. Flat, the resonant transmission barely cares how strong the incident THz field is — the response is essentially linear. Bent, turning up the field produces pronounced suppression of the resonance, together with saturation of the voltage that develops across the gaps. Both are what you expect when a field-dependent tunneling conduction channel opens and starts dissipating energy. Simmons-model calculations back this up, showing tunneling current density climbing steeply as the local gap width approaches the few-nanometre regime. The upshot is mechanical deformation as a macroscopic, reversible control over a quantum nonlinearity.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Dasom Kim",
+      "Dukhyung Lee",
+      "Young-Mi Bahk",
+      "Dai-Sik Kim"
+    ],
+    "url": "https://arxiv.org/abs/2609.21506",
+    "published_at": "2026-09-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "light-optics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_5bcf73",
+      "slug": "graphene-wrinkles-charge-separation",
+      "type": "news",
+      "title": "Wrinkling Graphene Turns It Into an Electrical Device",
+      "hook": "Crumple a sheet of carbon one atom thick and its electrons rearrange. Sharp wrinkles in graphene produce surprisingly strong charge separation — no change of material required.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-16"
+    },
+    {
+      "id": "card_673c6a",
+      "slug": "strain-switches-on-altermagnetism",
+      "type": "news",
+      "title": "Stretching a Film Switches On a New Kind of Magnetism",
+      "hook": "Ruthenium dioxide looks stubbornly nonmagnetic. Shave it down to a few atomic layers and stretch it, and its electrons start behaving like an altermagnet.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "card_2a0bb3",
+      "slug": "programmable-photonic-chip-slow-light",
+      "type": "news",
+      "title": "A Photonic Chip That Slows Light on Command",
+      "hook": "Light usually races through a chip at a fixed clip. This programmable circuit dials that speed down on demand — the buffer and delay line that computing with light has been missing.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-21"
+    },
+    {
+      "id": "card_07a017",
+      "slug": "metal-film-thickness-controls-electrons",
+      "type": "news",
+      "title": "A Few Atoms Thinner, a Whole New Metal",
+      "hook": "Shave a metal film by just a couple of nanometers and its electronic behavior can change dramatically — a surprising new dial for tuning materials.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-06"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_6550c2#0",
+      "format": "flip",
+      "prompt": "Why do metallic nanogaps matter for terahertz nonlinearity?",
+      "back_html": "\u003cp\u003eThey concentrate the THz field into a deep subwavelength volume, making the local field\nstrong enough to drive electrons across the insulating barrier.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6550c2#1",
+      "format": "quiz",
+      "prompt": "What happens to the device's resonant transmission when it is bent and the field is strong?",
+      "choices": [
+        {
+          "text": "The resonance is suppressed and the voltage across the gaps saturates",
+          "correct": true
+        },
+        {
+          "text": "Transmission rises linearly with field strength",
+          "correct": false
+        },
+        {
+          "text": "The resonance shifts to a lower frequency but keeps its height",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA field-dependent tunneling channel opens, dissipating energy. That damps the resonance and\ncaps the voltage the gap can sustain.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6550c2#2",
+      "format": "flip",
+      "prompt": "What does flexing the PET substrate actually change?",
+      "back_html": "\u003cp\u003eThe gap geometry. Macroscopic bending continuously narrows the PMMA barrier, so one device\nsweeps a range of gap widths instead of needing a new fabrication run per width.\u003c/p\u003e"
+    }
+  ]
+}

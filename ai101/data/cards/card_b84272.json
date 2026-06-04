@@ -1,0 +1,98 @@
+{
+  "id": "card_b84272",
+  "slug": "chatgpt-chrome-tabs",
+  "type": "news",
+  "title": "ChatGPT Can Now See Your Open Chrome Tabs",
+  "hook": "OpenAI's own browser is gone, but ChatGPT's Chrome extension can now look at the tabs you already have open. Handy, as long as you know what you're sharing.",
+  "key_points": [
+    "OpenAI's ChatGPT Atlas browser has been shut down; the Chrome extension is where the browser features went.",
+    "With the extension installed, ChatGPT can view your browser tabs when you tag Chrome in its web or desktop app.",
+    "That lets it work with the pages you're already reading instead of you copying and pasting.",
+    "Rule of thumb: anything open in a tab you share, like email or banking, becomes something the AI can see."
+  ],
+  "content_html": "\u003cp\u003eOpenAI's ChatGPT Atlas browser is gone, but some of its ideas live on in ChatGPT's Google Chrome extension. As The Verge's Stevie Bonifield reports, the extension can now use the browser tabs you already have open: when you tag Chrome in ChatGPT's web or desktop app, ChatGPT can view your tabs, as OpenAI showed in a demo video.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe appeal is obvious. Instead of copying an article or a product page into a chat, you can ask ChatGPT about what's already in front of you. The trade-off is just as simple: an AI that can see your tabs can see whatever's in them. Before tagging Chrome, take a quick look at what's open. Email, medical portals, and banking pages are worth closing or keeping in a separate window. The Verge has details on how the feature works.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Stevie Bonifield"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1012510/openai-chatgpt-google-chrome-tabs",
+    "published_at": "2026-10-15",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "chatbots",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 2,
+  "difficulty": "intro",
+  "created_at": "2026-10-19",
+  "date": "2026-10-15",
+  "related": [
+    {
+      "id": "card_e8725c",
+      "slug": "chatgpt-work-atlas-shutdown",
+      "type": "news",
+      "title": "OpenAI Kills Its AI Browser, Bets on an Agent That Works For You",
+      "hook": "Less than a year after launching an AI browser, OpenAI is shutting it down — and replacing the ambition behind it with 'ChatGPT Work,' an agent built to run independent tasks for hours at a time.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "card_3b2793",
+      "slug": "chatgpt-computer-history",
+      "type": "news",
+      "title": "ChatGPT Can Now Watch How You Use Your Mac",
+      "hook": "A new ChatGPT feature called Computer History records your clicks and keystrokes to learn how you work — then suggests automations and picks up tasks you abandoned.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-16"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b84272#0",
+      "format": "flip",
+      "prompt": "How does ChatGPT get access to your Chrome tabs?",
+      "back_html": "\u003cp\u003eThrough its Chrome extension: once it's installed, you tag Chrome in\nChatGPT's web or desktop app, and ChatGPT can view your open tabs.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b84272#1",
+      "format": "quiz",
+      "prompt": "What's a sensible habit before letting a chatbot see your browser tabs?",
+      "choices": [
+        {
+          "text": "Check which tabs are open, since whatever's there may be visible to the AI",
+          "correct": true
+        },
+        {
+          "text": "Nothing; the AI can only see the tab you're typing in",
+          "correct": false
+        },
+        {
+          "text": "Clear your history, since that's all the extension reads",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe feature works on the tabs you have open, so sensitive pages like email\nor banking could end up in what you share.\u003c/p\u003e"
+    }
+  ]
+}

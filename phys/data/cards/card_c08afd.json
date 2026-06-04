@@ -1,0 +1,112 @@
+{
+  "id": "card_c08afd",
+  "slug": "string-breaking-on-a-quantum-processor",
+  "type": "paper",
+  "title": "Watching the Strong Force's \"String\" Snap on a Quantum Chip",
+  "hook": "Pull two quarks apart and the flux string between them eventually snaps into new particles. Six qubits have now simulated that snap in a theory with the strong force's key non-Abelian feature.",
+  "key_points": [
+    "Quarks are bound by strings of gauge flux that break once creating a particle–antiparticle pair costs less energy.",
+    "Quantum simulators had shown string breaking in simpler Abelian theories, but not this non-Abelian SU(2) case.",
+    "The team prepared the ground state of an SU(2) lattice gauge theory on six superconducting fluxonium qubits.",
+    "They found an observable that tells SU(2) from a simpler Abelian mimic: magnetic energy grows during pair creation.",
+    "Despite noise, the data matched SU(2) and ruled out the Abelian Z₂ theory for any couplings."
+  ],
+  "content_html": "\u003cp\u003eQuarks are never seen alone. They're bound by strings of gauge flux, and when you pull them apart the string eventually breaks: making a new particle–antiparticle pair becomes cheaper than stretching it further. Quantum simulators have shown string breaking before, but only in simpler \u0026quot;Abelian\u0026quot; gauge theories. The strong force is non-Abelian, which is the harder case.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eK. Liegener and colleagues prepared the ground state of a minimal SU(2) lattice gauge theory, with dynamical matter, static charges and a magnetic term on a single plaquette, using six superconducting fluxonium qubits. They mapped string breaking across the couplings and saw it happen in two regimes: a symmetry-protected level crossing and a smooth crossover. Because a truncated non-Abelian theory can resemble an Abelian one, they identified a noise-robust test: magnetic energy grows during pair creation only for SU(2). The noisy data still showed that behavior, which the authors say is inconsistent with the Abelian Z₂ theory for any couplings. It's a small step toward simulating strong-force dynamics on larger quantum devices.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "K. Liegener",
+      "F. Kofler",
+      "G. Cataldi",
+      "F. Ellerbrock",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2612.15713",
+    "published_at": "2026-12-09",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-14",
+  "date": "2026-12-09",
+  "related": [
+    {
+      "id": "card_13b1bf",
+      "slug": "the-force-on-a-quark",
+      "type": "paper",
+      "title": "Measuring the force that traps a quark inside the proton",
+      "hook": "Nobody has ever seen a free quark. A sharpened reconstruction of the actual force tugging on one inside the proton comes out looking like a string pulled at constant tension.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "card_0d948d",
+      "slug": "tensor-networks-outrun-a-quantum-simulation",
+      "type": "paper",
+      "title": "A Classical Method Redid a Quantum Chip's Showcase Run — Faster",
+      "hook": "A quantum processor simulated 7,260 measurement trajectories of a Fermi-Hubbard model. Classical tensor networks reproduced all of them more quickly, more accurately, and for longer.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-13"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cf2cf7",
+      "slug": "the-four-fundamental-forces",
+      "type": "concept",
+      "title": "The Four Fundamental Forces",
+      "hook": "Every push and pull in the universe — from falling apples to exploding stars — comes down to just four basic forces. Two you feel daily; two hide inside the atom.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_c08afd#0",
+      "format": "flip",
+      "prompt": "Why does the string between two quarks \"break\"?",
+      "back_html": "\u003cp\u003eStretching it stores energy. Past a point, creating a particle–antiparticle pair is energetically\nfavorable, so the string snaps into new bound pairs instead of releasing a free quark.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c08afd#1",
+      "format": "quiz",
+      "prompt": "What did the team use to show they were simulating SU(2) and not a simpler Abelian theory?",
+      "choices": [
+        {
+          "text": "The magnetic energy grows during pair creation only in SU(2)",
+          "correct": true
+        },
+        {
+          "text": "The string never breaks in SU(2)",
+          "correct": false
+        },
+        {
+          "text": "SU(2) needs no dynamical fermions",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAt common truncations a non-Abelian theory can look Abelian. Growth of magnetic energy during pair\ncreation is a noise-robust signature unique to SU(2).\u003c/p\u003e"
+    }
+  ]
+}

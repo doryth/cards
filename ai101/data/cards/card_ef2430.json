@@ -1,0 +1,89 @@
+{
+  "id": "card_ef2430",
+  "slug": "google-ai-2020-election-dodge",
+  "type": "news",
+  "title": "Google's AI Gets Cagey About Who Won the 2020 Election",
+  "hook": "Ask Google's AI who won the 2020 US election and it hedges. Ask from outside the US and it's more direct, a reminder that AI answers are shaped by company choices.",
+  "key_points": [
+    "Ars Technica found Google's AI evasive when asked who won the 2020 US elections.",
+    "The same AI answered more forthrightly when asked from outside the US.",
+    "Different answers by location suggest deliberate policy choices, not just what the model 'knows.'",
+    "Companies often restrict election answers to avoid controversy, but dodging settled facts has a cost too.",
+    "For election facts, go to official election authorities, not a chatbot."
+  ],
+  "content_html": "\u003cp\u003eAsk Google's AI who won the 2020 US elections and it gets cagey, Ars Technica's Kyle Orland reports. Ask the same thing from outside the US, though, and the answers become more forthright.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAI companies often put guardrails around election questions, steering users elsewhere to avoid being blamed for misinformation. That instinct is understandable, but this case shows its downside: hedging on a settled fact can itself feed doubt. The location difference is the telling detail. The facts about 2020 don't change at the US border, so the different behavior reflects choices the company makes about what its AI will say, and where. It's a useful reminder that a chatbot's answer isn't a neutral readout of the world. It's a product, shaped by policies you usually can't see. For anything about voting or results, go straight to official election sources.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Kyle Orland"
+    ],
+    "url": "https://arstechnica.com/ai/2026/10/google-ai-gets-cagey-when-asked-who-won-the-2020-elections",
+    "published_at": "2026-10-28",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-elections",
+    "ai-search",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "alignment"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-29",
+  "date": "2026-10-28",
+  "related": [
+    {
+      "id": "card_429377",
+      "slug": "ai-and-elections",
+      "type": "concept",
+      "title": "AI, Elections \u0026 Democracy",
+      "hook": "AI lets anyone fake a candidate's voice, flood feeds with tailored propaganda, and impersonate officials — cheaply, at scale. The antidote is slower, more skeptical habits, not better eyesight.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a92eaf",
+      "slug": "ai-search-overviews",
+      "type": "concept",
+      "title": "AI in Search",
+      "hook": "Search engines now answer in sentences, not just links. Convenient — but the AI summary can be wrong or miss context, and the links underneath are still where the truth lives.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_ef2430#0",
+      "format": "quiz",
+      "prompt": "What does Google's AI answering differently inside vs. outside the US suggest?",
+      "choices": [
+        {
+          "text": "Its election answers are shaped by company policy choices, not just its knowledge",
+          "correct": true
+        },
+        {
+          "text": "The model has different facts stored for each country",
+          "correct": false
+        },
+        {
+          "text": "The 2020 election result is genuinely disputed outside the US",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe underlying facts don't change at the border. A different answer by location points to\nrules the company applies on top of the model.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ef2430#1",
+      "format": "flip",
+      "prompt": "Where should you get facts about elections, rather than a chatbot?",
+      "back_html": "\u003cp\u003eOfficial election authorities. AI answers on elections can be restricted, hedged, or\nshaped by company policy.\u003c/p\u003e"
+    }
+  ]
+}

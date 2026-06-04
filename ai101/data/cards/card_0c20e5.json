@@ -1,0 +1,107 @@
+{
+  "id": "card_0c20e5",
+  "slug": "why-ai-food-looks-wrong",
+  "type": "news",
+  "title": "Why AI-Generated Food Looks So Deeply Wrong",
+  "hook": "Donut shrimp. Wormlike noodles. Ice cream that looks like drywall. Restaurants are advertising with AI images, and food is where the illusion falls apart fastest.",
+  "key_points": [
+    "The Verge reports restaurants, cafes, and brands increasingly generate AI images to promote food.",
+    "The results it catalogues: donut shrimp, wormlike noodles, stringy chicken, ice cream resembling construction material.",
+    "Image models learn what things look like statistically — they don't model how food is built.",
+    "Texture is the tell: crumb, glaze, and strands come from structure the model never represents.",
+    "You know real food intimately, so small errors read instantly as revulsion rather than curiosity.",
+    "It's a cheap-marketing problem too: the picture no longer promises anything about the meal."
+  ],
+  "content_html": "\u003cp\u003eThe Verge has been collecting the wreckage of a trend: restaurants, cafes, and brands generating AI images to advertise their food. The catalogue includes donut shrimp, \u0026quot;Reubens from the deep,\u0026quot; wormlike noodles, noodle-like pastries, stringy chicken, and ice cream that looks convincingly like construction material.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThere's a reason food is the genre where image generators embarrass themselves. These models learn what things tend to \u003cem\u003elook\u003c/em\u003e like — which pixels plausibly follow which — without any representation of how an object is actually put together. That's usually good enough. But almost everything appetizing about food is texture, and texture is a direct consequence of structure: the crumb of bread comes from gluten and gas, a glaze from sugar cooking down, the pull of melted cheese from protein strands. A model guessing at surfaces has nothing underneath to guess from.\u003c/p\u003e\n\u003cp\u003eThe second half is you. You've handled, cooked, and eaten food every day of your life, so your internal standard for it is far more exacting than for, say, a generic office lobby. Tiny errors don't register as \u0026quot;slightly off\u0026quot; — they register as \u003cem\u003espoiled\u003c/em\u003e, and the reaction is visceral.\u003c/p\u003e\n\u003cp\u003eWhich makes it a curious own goal for the businesses doing it. A food photograph was always a promise about a real dish someone could bring you. Generated, it promises nothing at all.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Robert Hart"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/989376/ai-generated-food-why-does-it-look-like-that",
+    "published_at": "2026-09-04",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-images",
+    "spotting-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "generative",
+    "vision"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-07",
+  "date": "2026-09-04",
+  "related": [
+    {
+      "id": "card_aa1028",
+      "slug": "ai-images-and-art",
+      "type": "concept",
+      "title": "AI Images, Art \u0026 Video",
+      "hook": "Type a sentence, get a picture. Image generators learned the link between words and visuals from billions of captioned images — which is also why artists are raising hard questions.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_798d26",
+      "slug": "spotting-ai-content",
+      "type": "concept",
+      "title": "Spotting AI-Made Content",
+      "hook": "There are real tells for AI text and images — but they're fading fast, and 'AI detector' tools are unreliable. The durable skill is judging the source, not squinting at the pixels.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_5eaef0",
+      "slug": "ai-virtual-staging",
+      "type": "news",
+      "title": "AI Is Faking the Apartment Listings",
+      "hook": "That dreamy, sun-filled apartment in the listing photos? It may be AI 'virtual staging' — software that can repaint, refurnish, even resize a room you'll never actually find when you show up.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-22"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_0c20e5#0",
+      "format": "quiz",
+      "prompt": "Why does food expose the weaknesses of image generators so readily?",
+      "choices": [
+        {
+          "text": "Models reproduce appearance statistically without representing how food is physically built",
+          "correct": true
+        },
+        {
+          "text": "Food is the only subject the models were never trained on",
+          "correct": false
+        },
+        {
+          "text": "Cameras can't photograph food accurately either",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTexture — crumb, glaze, strands, layers — comes from structure. A model predicting\nplausible pixels has no model of that structure, so the surfaces come out wrong.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0c20e5#1",
+      "format": "flip",
+      "prompt": "Why do these images provoke disgust rather than mild confusion?",
+      "back_html": "\u003cp\u003eYou have handled and eaten food your whole life, so your standard for it is\nunusually precise. Small violations of texture read as \u003cem\u003espoiled\u003c/em\u003e, not just odd.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0c20e5#2",
+      "format": "flip",
+      "prompt": "What's the business cost to a restaurant using generated food photos?",
+      "back_html": "\u003cp\u003eThe photo stops being a promise. A picture of a dish nobody cooked tells a customer\nnothing about what will arrive at the table.\u003c/p\u003e"
+    }
+  ]
+}

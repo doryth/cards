@@ -1,0 +1,114 @@
+{
+  "id": "card_6e7a21",
+  "slug": "gallium-anomaly-passes-solar-test",
+  "type": "paper",
+  "title": "The Sun Clears Gallium Detectors in a Neutrino Mystery",
+  "hook": "Gallium detectors catch fewer neutrinos than expected from lab sources. Using the Sun as a calibrated source, they come out right on target — so the anomaly must lie elsewhere.",
+  "key_points": [
+    "The Gallium Anomaly: gallium-71 captures fewer neutrinos from intense artificial sources than theory predicts.",
+    "Suspects include the capture cross section or how well experiments extract and count the products.",
+    "This study uses the Sun instead, with its neutrino output calibrated via standard neutrino-electron scattering.",
+    "SAGE and Gallex/GNO measured 66.1 ± 3.1 SNU vs. 67.5 SNU expected from measured solar sources: no anomaly.",
+    "So neither the gallium cross section nor detector efficiency explains the anomaly, the authors conclude."
+  ],
+  "content_html": "\u003cp\u003eFor years, gallium experiments exposed to intense artificial neutrino sources have recorded fewer captures by gallium-71 than theory predicts — the \u0026quot;Gallium Anomaly.\u0026quot; It's been floated as a hint of exotic physics such as sterile neutrinos, but more mundane culprits include a mis-estimated capture cross section or detectors that miss some of their products. Steven Elliott and Hamish Robertson test those mundane explanations with a different source: the Sun.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe Sun's neutrino output can be calibrated independently, through the standard-model neutrino-electron elastic scattering seen in other terrestrial detectors. Comparing that with gallium's solar record, the authors find no anomaly: SAGE and Gallex/GNO measured 66.1 ± 3.1 SNU (solar neutrino units), against 67.5 SNU expected from the measured solar sources. Their conclusion is that neither gallium's charged-current cross section nor the experiments' extraction and counting efficiencies account for the shortfall with artificial sources — which narrows where the real explanation can hide.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Steven R. Elliott",
+      "R. G. Hamish Robertson"
+    ],
+    "url": "https://arxiv.org/abs/2610.22219",
+    "published_at": "2026-10-15",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-19",
+  "date": "2026-10-15",
+  "related": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "card_8f88da",
+      "slug": "icecube-unstable-sterile-neutrino",
+      "type": "paper",
+      "title": "Closing the Escape Hatch for Sterile Neutrinos",
+      "hook": "The simple sterile neutrino is in trouble, so theorists made it decay to dodge the constraints. Ten years of IceCube data just excluded most of that escape route too.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_42eda2",
+      "slug": "xenonnt-sees-pp-solar-neutrinos",
+      "type": "paper",
+      "title": "A Dark Matter Detector Catches the Sun's Faintest Neutrinos",
+      "hook": "XENONnT was built to find dark matter. Instead it made the first keV-scale measurement of solar neutrinos scattering off electrons — the lowest-energy neutrino detection to date.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-29"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_6e7a21#0",
+      "format": "flip",
+      "prompt": "What is the Gallium Anomaly?",
+      "back_html": "\u003cp\u003eGallium-71 detectors exposed to intense artificial neutrino sources capture fewer neutrinos\nthan theory expects from the source's known decay.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6e7a21#1",
+      "format": "quiz",
+      "prompt": "Why use the Sun to test the gallium detectors?",
+      "choices": [
+        {
+          "text": "Its neutrino output can be independently calibrated by standard neutrino-electron scattering in other detectors",
+          "correct": true
+        },
+        {
+          "text": "Solar neutrinos are the only kind gallium can detect",
+          "correct": false
+        },
+        {
+          "text": "The Sun produces far more neutrinos than any lab source, so errors vanish",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTerrestrial detectors measure solar neutrinos via a well-understood Standard Model reaction,\ngiving an independent prediction to compare against gallium's measured capture rate.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6e7a21#2",
+      "format": "flip",
+      "prompt": "What does the agreement with solar data rule out?",
+      "back_html": "\u003cp\u003eThat the gallium capture cross section, or the experiments' extraction and counting\nefficiencies, are responsible for the anomaly — the measured and expected solar rates agree.\u003c/p\u003e"
+    }
+  ]
+}

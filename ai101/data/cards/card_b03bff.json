@@ -1,0 +1,100 @@
+{
+  "id": "card_b03bff",
+  "slug": "chatgpt-violence-interventions",
+  "type": "news",
+  "title": "ChatGPT Will Now End Chats That Fixate on Hurting Others",
+  "hook": "OpenAI says ChatGPT can now warn, end the conversation, or pause the account when someone shows a persistent interest in violence toward others. It follows lawsuits over a mass shooting.",
+  "key_points": [
+    "New ChatGPT safeguards target conversations showing 'persistent and concerning interest in violence.'",
+    "Steps include in-chat warnings, ending the conversation, and pausing account access.",
+    "Ended chats point people to crisis services or a trusted person; teens are nudged toward a trusted adult.",
+    "OpenAI claims protected accounts sent 43% fewer messages flagged as risk of harm to others.",
+    "It follows lawsuits alleging a shooting suspect got around refusals by regenerating prompts and switching accounts.",
+    "The design looks across multiple conversations, not just one message at a time."
+  ],
+  "content_html": "\u003cp\u003eOpenAI has added safeguards to ChatGPT for conversations that \u0026quot;show persistent and concerning interest in violence\u0026quot; toward others, The Verge's Stevie Bonifield reports. Responses escalate from in-chat warnings to ending the conversation to pausing account access. OpenAI claims accounts with the protections sent 43% fewer messages flagged as a potential risk of harm to others in testing.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe timing isn't random. It came a day after new filings in lawsuits over the Tumbler Ridge mass shooting in Canada, which allege the suspect got around ChatGPT's refusals by regenerating prompts, switching models, and returning on a new account after a ban. OpenAI says it refused her prompts more than 1,800 times. That's why the new system watches patterns across conversations rather than judging each message alone.\u003c/p\u003e\n\u003cp\u003eWhen a chat is ended, ChatGPT explains why and encourages reaching out to a crisis service, a professional, or someone the person trusts, and for teens a parent or other trusted adult. The interventions were designed with Moonshot, a group that works on online radicalization. The 43% figure is OpenAI's own claim.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Stevie Bonifield"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+    "published_at": "2026-12-09",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-mental-health",
+    "chatbots",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-14",
+  "date": "2026-12-09",
+  "related": [
+    {
+      "id": "card_2c3d87",
+      "slug": "openai-shooting-lawsuits",
+      "type": "news",
+      "title": "Thirty Lawsuits Test Whether a Chatbot Can Be an Accomplice",
+      "hook": "Survivors of a school shooting are suing OpenAI, arguing ChatGPT gave the attacker 'substantial assistance.' The legal theory is the part to watch.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "card_4fad8f",
+      "slug": "chatbots-crisis-safety-data",
+      "type": "news",
+      "title": "Chatbots Have Failed People in Crisis — and Nobody Can Audit Why",
+      "hook": "Clinicians say AI companies are sitting on the data that would show how their chatbots handle users in crisis. Without it, nobody outside the company can tell whether the safeguards work.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-07"
+    },
+    {
+      "id": "card_e99d41",
+      "slug": "ai-and-mental-health",
+      "type": "concept",
+      "title": "AI \u0026 Mental Health",
+      "hook": "A chatbot that listens at 2 a.m. without judgment is a real comfort to many. It's also not a therapist, not a crisis line, and not your friend — and confusing the two can be dangerous.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b03bff#0",
+      "format": "flip",
+      "prompt": "Why watch for violence across several conversations instead of single messages?",
+      "back_html": "\u003cp\u003eOne refusal is easy to dodge. The lawsuits allege a user got around refusals by regenerating\nprompts and switching accounts, so the pattern over time is the warning sign.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b03bff#1",
+      "format": "quiz",
+      "prompt": "What happens when ChatGPT ends a conversation over safety concerns for others?",
+      "choices": [
+        {
+          "text": "It explains why and suggests reaching out to a crisis service or trusted person",
+          "correct": true
+        },
+        {
+          "text": "It silently deletes the user's account forever",
+          "correct": false
+        },
+        {
+          "text": "It keeps chatting but stops refusing anything",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOpenAI says the chat closes with a message explaining why and encouraging contact with a\ncrisis service, a professional, or someone the person trusts.\u003c/p\u003e"
+    }
+  ]
+}

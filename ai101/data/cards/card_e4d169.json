@@ -1,0 +1,99 @@
+{
+  "id": "card_e4d169",
+  "slug": "nyt-sues-brave-ai-scraping",
+  "type": "news",
+  "title": "The New York Times Sues Brave Over AI Scraping and Paywalls",
+  "hook": "The fight over AI training data now includes a web browser. Publishers say Brave scraped their articles for AI and helped users skip paywalls.",
+  "key_points": [
+    "The New York Times and other publishers filed lawsuits against Brave, the company behind the Brave browser.",
+    "They allege Brave unlawfully scraped their content to train AI.",
+    "They also allege Brave let users bypass their paywalls.",
+    "Publishers have mostly sued AI labs so far; this case targets a browser maker.",
+    "The open question is the same as in other cases: when does reading the web for AI become copying?"
+  ],
+  "content_html": "\u003cp\u003eThe New York Times and a group of other publications have filed lawsuits against Brave, the company that makes the Brave web browser, The Verge's Jay Peters reports, citing Reuters. The publishers allege Brave unlawfully scraped their content to train AI and let users get around their paywalls.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMost of the legal fights over AI training data so far have been between publishers and AI labs, like the Times' long-running case against OpenAI. This one targets a browser, the tool people use to read the web in the first place.\u003c/p\u003e\n\u003cp\u003eIt's the same underlying question in a new setting. AI needs huge amounts of text, and publishers say they should control (and be paid for) how their work gets used. Courts haven't settled where the line is.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jay Peters"
+    ],
+    "url": "https://theverge.com/tech/1024588/brave-lawsuit-ai-scraping-new-york-times",
+    "published_at": "2026-11-02",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-ownership",
+    "ai-and-news",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "dataset"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-05",
+  "date": "2026-11-02",
+  "related": [
+    {
+      "id": "card_9882eb",
+      "slug": "openai-nyt-copyright-logs",
+      "type": "news",
+      "title": "OpenAI's Copyright Fight Takes a Turn Over Missing Logs",
+      "hook": "In its copyright fight with news organizations, OpenAI reportedly claimed it couldn't search its training data — while allegedly hiding and deleting billions of ChatGPT logs. That gap could cost it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "card_af14fa",
+      "slug": "ai-scraping-opt-out-standard",
+      "type": "news",
+      "title": "Big AI Labs Back One Shared Way to Say \"Don't Train on Me\"",
+      "hook": "OpenAI, Google, Microsoft, and Anthropic say they'll honor a new shared signal that lets publishers opt out of AI scraping once, for every company at the same time.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-10-30"
+    },
+    {
+      "id": "card_ee0bea",
+      "slug": "meta-terms-news-scraping",
+      "type": "news",
+      "title": "Meta's Fine Print Could Let It Train AI on News Sites",
+      "hook": "A quiet rewrite of Meta's business terms appeared to let it scrape publishers' websites to train AI for free. After weeks of backlash, Meta abandoned the update.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_e4d169#0",
+      "format": "flip",
+      "prompt": "What two things do the publishers accuse Brave of?",
+      "back_html": "\u003cp\u003eScraping their content without permission to train AI, and letting users bypass their\npaywalls.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e4d169#1",
+      "format": "quiz",
+      "prompt": "What's unusual about who is being sued in this case?",
+      "choices": [
+        {
+          "text": "It's a web browser maker, not just an AI lab",
+          "correct": true
+        },
+        {
+          "text": "It's a government agency",
+          "correct": false
+        },
+        {
+          "text": "It's individual users who read paywalled articles",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTraining-data lawsuits usually target AI labs. This one targets the company behind the\nBrave browser.\u003c/p\u003e"
+    }
+  ]
+}

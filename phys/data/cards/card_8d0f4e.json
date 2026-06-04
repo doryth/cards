@@ -1,0 +1,117 @@
+{
+  "id": "card_8d0f4e",
+  "slug": "second-long-defects-haunt-qubits",
+  "type": "paper",
+  "title": "Hidden Defects in Qubit Chips That Live for Over a Second",
+  "hook": "Superconducting qubits forget in microseconds to milliseconds. Lurking in the chip are tiny defects that hold their state for more than a second — and they can quietly correlate qubit errors.",
+  "key_points": [
+    "Two-level systems (TLSs) are stray microscopic defects in qubit chips that cause decoherence, drifts and leakage.",
+    "Long-lived TLSs can induce correlated qubit dynamics, a direct problem for quantum error correction.",
+    "Using quantum-jump correlation spectroscopy, the team found defects outliving the qubit by orders of magnitude.",
+    "Pump-probe tests revealed intrinsic TLS lifetimes exceeding one second.",
+    "Their weak, kilohertz coupling fits atomic positional defects, though spins or trapped quasiparticles aren't ruled out."
+  ],
+  "content_html": "\u003cp\u003eSuperconducting qubits share their chip with uninvited guests: two-level systems, or TLSs — microscopic degrees of freedom that can flip between two states and drain a qubit's coherence, shift its frequency, or cause leakage. Mathieu Féchant, Ioan Pop and colleagues turned flux-tunable transmon qubits into detectors for these defects, using wide-band quantum-jump correlation spectroscopy to spot ones that outlive the qubit by orders of magnitude.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003ePump-probe measurements at varying detunings showed these objects have intrinsic lifetimes exceeding one second — far longer than state-of-the-art qubits. Their coupling to the qubit is weak, in the kilohertz range, consistent with positional atomic defects described by the standard tunneling model, though the authors don't exclude magnetic spin impurities or trapped quasiparticles. Long-lived TLSs matter because they can make qubit errors correlated, undermining assumptions behind error correction. The authors also flip the framing: qubits are a sensitive probe of these unusually long-lived microscopic systems, which might one day be accessed and used deliberately.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Mathieu Féchant",
+      "Phillip Lenhard",
+      "Nicolas Gosling",
+      "Ritika Dhundhwal",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2610.21853",
+    "published_at": "2026-10-15",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-19",
+  "date": "2026-10-15",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_5efb23",
+      "slug": "cryogenic-muon-detector-for-qubits",
+      "type": "paper",
+      "title": "A Cheap Muon Detector to Catch Cosmic Rays Hitting Qubits",
+      "hook": "Cosmic muons punch through shielding and trigger correlated errors in superconducting qubits. A cheap detector working at 10 millikelvin can flag those hits, and it found a strange double pulse.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-14"
+    },
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_8d0f4e#0",
+      "format": "flip",
+      "prompt": "What are 'two-level systems' (TLSs) in a superconducting qubit chip?",
+      "back_html": "\u003cp\u003eParasitic microscopic degrees of freedom — often atomic-scale defects — that can flip between\ntwo states and steal coherence from qubits, causing decoherence, frequency drifts and leakage.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8d0f4e#1",
+      "format": "quiz",
+      "prompt": "Why are very long-lived TLSs a particular worry for quantum error correction?",
+      "choices": [
+        {
+          "text": "They can induce correlated qubit dynamics, which error correction handles poorly",
+          "correct": true
+        },
+        {
+          "text": "They permanently destroy the superconducting film",
+          "correct": false
+        },
+        {
+          "text": "They make qubits too stable to be controlled",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eError correction assumes mostly independent errors. A defect that remembers its state for a long\ntime can tie qubit behavior together across many cycles.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8d0f4e#2",
+      "format": "flip",
+      "prompt": "How did the researchers measure the defects' lifetimes?",
+      "back_html": "\u003cp\u003eThey used the qubit itself as a probe: quantum-jump correlation spectroscopy found the defects,\nand pump-probe measurements at different detunings revealed lifetimes above one second.\u003c/p\u003e"
+    }
+  ]
+}

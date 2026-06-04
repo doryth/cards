@@ -1,0 +1,117 @@
+{
+  "id": "card_d07fd0",
+  "slug": "clocked-quantum-chip-few-wires",
+  "type": "paper",
+  "title": "A Quantum Chip Steered Through a Handful of Wires",
+  "hook": "Today every qubit needs its own control line. Preskill and colleagues show a fault-tolerant quantum computer could run from a few wires, like a classical CPU.",
+  "key_points": [
+    "Classical chips steer billions of transistors with few wires; today's quantum chips wire every qubit to the outside.",
+    "Error correction makes it worse: a torrent of syndrome data has to be shipped off-chip.",
+    "The proposal: quantum data flows through a fixed, clocked device driven by a repeating local depth-3 circuit baked in at fabrication.",
+    "Only a constant number of qubits touch external wires, which feed in a stream of classical instructions.",
+    "They prove a threshold theorem: below a universal noise level, the chip can run any quantum algorithm reliably.",
+    "The catch is speed; a variant with instant on-chip classical broadcast cuts the time per logical gate sharply."
+  ],
+  "content_html": "\u003cp\u003eClassical processors pack tens of billions of transistors yet are controlled through relatively few pins, because data marches through hard-wired logic in step with a clock. Quantum chips are built the opposite way: each qubit gets its own control line from outside, and error correction adds a flood of measurement data flowing back out. In a new paper, Christopher Pattison, Jeongwan Haah and John Preskill propose borrowing the classical recipe.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn their design, quantum information flows through a fixed device in a planar array, pushed along by a geometrically local depth-3 circuit that repeats every clock tick and is fixed when the chip is made. Only a few qubits connect to external wires, and those carry a stream of classical instructions. Assuming a noiseless global clock (operations happen on schedule, even if imperfectly), the authors prove an accuracy threshold: below a universal noise level the chip can run any quantum algorithm, using nearly all of its physical qubits as logical ones up to polylogarithmic overhead.\u003c/p\u003e\n\u003cp\u003eThe price is time — in the strictest version each logical gate takes a time growing with the chip size. An alternative in which on-chip wires broadcast noiseless classical signals instantly brings that down to polylogarithmic. It is a theory result, not hardware, but it reframes how much off-chip control a fault-tolerant machine really needs.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Christopher A. Pattison",
+      "Jeongwan Haah",
+      "John Preskill"
+    ],
+    "url": "https://arxiv.org/abs/2611.23919",
+    "published_at": "2026-11-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-11-19",
+  "date": "2026-11-18",
+  "related": [
+    {
+      "id": "card_90cbf9",
+      "slug": "what-counts-as-a-scalable-logical-qubit",
+      "type": "paper",
+      "title": "What Should Count as a Logical Qubit?",
+      "hook": "Every quantum company now announces 'logical qubits'. Troyer, Nayak and Martinis argue the term has become useless without four specific requirements attached.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_2a3181",
+      "slug": "c4-helix-fault-tolerant-architecture",
+      "type": "paper",
+      "title": "A Fault-Tolerant Architecture, Not Just a Better Memory",
+      "hook": "Most error-correction demos protect stored qubits. This one runs the whole stack — encoding, logical gates, a bridge to a second code — with no postselection.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "card_4c996d",
+      "slug": "distributed-quantum-error-correction",
+      "type": "paper",
+      "title": "Error Correction Across Two Separate Machines",
+      "hook": "A useful quantum computer will be too big to fit in one box. Oxford physicists have now run error correction across two trapped-ion processors linked only by photons.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-11"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d07fd0#0",
+      "format": "flip",
+      "prompt": "What wiring problem does this architecture try to solve?",
+      "back_html": "\u003cp\u003eCurrent solid-state quantum chips give \u003cstrong\u003eevery qubit its own external control line\u003c/strong\u003e and ship\nerror-correction data off-chip. The design needs only a small, constant number of wires.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d07fd0#1",
+      "format": "quiz",
+      "prompt": "How do most qubits on the proposed chip get their operations?",
+      "choices": [
+        {
+          "text": "A fixed, periodically repeated local circuit built in at fabrication",
+          "correct": true
+        },
+        {
+          "text": "Individual instructions sent down a dedicated wire per qubit",
+          "correct": false
+        },
+        {
+          "text": "Global microwave pulses chosen fresh by an off-chip computer each step",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eApart from the few wired qubits, all qubits evolve under the same clocked depth-3 local\ncircuit; quantum information flows through it, steered by an incoming instruction stream.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d07fd0#2",
+      "format": "flip",
+      "prompt": "What does the paper's threshold theorem guarantee?",
+      "back_html": "\u003cp\u003eIf physical noise on every gate, measurement and wire stays below a universal threshold, the\nchip can run \u003cstrong\u003eany\u003c/strong\u003e quantum algorithm with controlled logical error.\u003c/p\u003e"
+    }
+  ]
+}

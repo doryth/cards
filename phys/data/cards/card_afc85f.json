@@ -1,0 +1,126 @@
+{
+  "id": "card_afc85f",
+  "slug": "binary-wormholes-cannot-inspiral",
+  "type": "paper",
+  "title": "What Happens When Two Wormholes Collide",
+  "hook": "The first full 3D simulations of wormhole pairs find they never spiral in like black holes. They merge into a black hole, fly apart, or collapse within a few orbits.",
+  "key_points": [
+    "The simulated wormholes are held open by a 'ghost' scalar field with negative energy.",
+    "Each wormhole throat is unstable on its own, as linear theory predicted, to within about 2%.",
+    "Like-charged throats repel and opposite-charged ones attract, so only opposite pairs can merge.",
+    "A head-on merger forms a horizon that swallows the exotic field and settles toward a Schwarzschild black hole.",
+    "Every encounter emits a burst of gravitational waves, plus a negative-energy scalar burst of similar size.",
+    "Throats survive at most a few orbits, so wormhole binaries have no inspiral."
+  ],
+  "content_html": "\u003cp\u003eBlack-hole mergers are now routine detections, but what if some compact objects were wormholes instead? Nikita Shirokov and Ilya Nachevsky ran what they believe are the first 3D numerical-relativity simulations of wormhole binaries: pairs of Ellis-Bronnikov \u0026quot;drainholes\u0026quot; held open by a ghost scalar field with negative energy. The short answer is that they don't behave like black-hole binaries at all.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eEach throat is unstable, collapsing at the rate linear theory predicts to within 1.9%. Pairs follow a charge rule: like scalar charges repel and opposite charges attract, so only opposite-signed pairs merge. A head-on merger forms a common horizon around both still-open throats; the horizon then loses 28% of its area as it swallows the phantom field and settles toward the Schwarzschild radius for the pair's mass. Fly-bys form no horizon. Every encounter emits a burst of gravitational waves along with a scalar burst of comparable energy and negative sign. Because a throat survives at most a few orbital periods, and the negative-energy radiation would pump the orbit rather than drain it, the authors conclude that such binaries cannot produce the long inspiral signal that black-hole pairs give detectors.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Nikita M. Shirokov",
+      "Ilya Nachevsky"
+    ],
+    "url": "https://arxiv.org/abs/2610.13206",
+    "published_at": "2026-10-09",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-12",
+  "date": "2026-10-09",
+  "related": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_9735f4",
+      "slug": "general-relativity",
+      "type": "concept",
+      "title": "General Relativity: Gravity Is Geometry",
+      "hook": "Einstein's biggest idea: gravity isn't a force pulling objects, it's the bending of spacetime by mass and energy. Matter curves space; curved space steers matter.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_2f64c0",
+      "slug": "ghost-fields-can-be-stable",
+      "type": "paper",
+      "title": "Can Negative Kinetic Energy Be Tamed?",
+      "hook": "Theories with 'ghosts' — states with negative energy — are usually written off as unstable. A toy-model study finds the would-be vacuum can stay put for a long time.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-07"
+    },
+    {
+      "id": "card_a9dd8c",
+      "slug": "gravastar-instead-of-black-hole",
+      "type": "news",
+      "title": "What If a Dying Star Made a Universe, Not a Black Hole?",
+      "hook": "A new theoretical study floats a wild alternative to the black hole: a collapsing star might birth a tiny dark-energy-filled universe inside itself, halting the crush before a singularity forms.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-14"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_9735f4",
+      "slug": "general-relativity",
+      "type": "concept",
+      "title": "General Relativity: Gravity Is Geometry",
+      "hook": "Einstein's biggest idea: gravity isn't a force pulling objects, it's the bending of spacetime by mass and energy. Matter curves space; curved space steers matter.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_afc85f#0",
+      "format": "flip",
+      "prompt": "What keeps the simulated Ellis-Bronnikov wormholes open?",
+      "back_html": "\u003cp\u003eA \u003cstrong\u003eghost scalar field\u003c/strong\u003e — exotic matter with negative energy. Without it the throat collapses,\nand even with it each throat is unstable.\u003c/p\u003e"
+    },
+    {
+      "id": "card_afc85f#1",
+      "format": "quiz",
+      "prompt": "Why can't a pair of these wormholes produce a long inspiral signal like merging black holes?",
+      "choices": [
+        {
+          "text": "Throats survive only a few orbits, and the negative-energy radiation pumps the orbit rather than draining it",
+          "correct": true
+        },
+        {
+          "text": "Wormholes emit no gravitational waves at all",
+          "correct": false
+        },
+        {
+          "text": "Wormholes always repel each other regardless of charge",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEach throat is unstable on short timescales, and the scalar burst carries negative energy,\nwhich would push the orbit outward instead of shrinking it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_afc85f#2",
+      "format": "flip",
+      "prompt": "What does a head-on merger of two opposite-charged wormholes end up as?",
+      "back_html": "\u003cp\u003eA horizon forms around both throats, swallows the phantom field, loses about 28% of its area,\nand approaches the \u003cstrong\u003eSchwarzschild black hole\u003c/strong\u003e of the pair's mass.\u003c/p\u003e"
+    }
+  ]
+}

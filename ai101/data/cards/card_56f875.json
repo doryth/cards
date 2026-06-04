@@ -1,0 +1,105 @@
+{
+  "id": "card_56f875",
+  "slug": "mathematicians-want-training-data-proof",
+  "type": "news",
+  "title": "Mathematicians Want Proof OpenAI Didn't Use Their Work",
+  "hook": "A second mathematician has accused OpenAI of being dishonest about where the data behind its maths results came from. The demand isn't for credit — it's for proof.",
+  "key_points": [
+    "The Verge reports a second mathematician accusing OpenAI of unethical, \"dishonest\" behavior over its training data.",
+    "The complaint is about transparency: where the data behind its mathematical discoveries came from.",
+    "It follows a dispute days earlier over whether OpenAI's models benefited from unpublished work.",
+    "Unpublished research is a special case — no public copy exists, so use is hard to prove either way.",
+    "Once a model is trained, no one outside the company can easily tell what went into it."
+  ],
+  "content_html": "\u003cp\u003eDays after a row over whether OpenAI's models benefited from unpublished mathematical work, The Verge reports that a second mathematician has come forward — accusing the company of unethical and \u0026quot;dishonest\u0026quot; behavior, and of a lack of transparency about where the data behind its increasingly impressive maths results actually came from.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWhat makes this different from the familiar copyright suits is the word \u003cem\u003eunpublished\u003c/em\u003e. When a model reproduces a newspaper article, there's a public original to hold up next to it. Unpublished research has no public copy at all, so a mathematician who suspects their draft was used has little to point at — and no way to look inside a finished model to check. That asymmetry is the whole story: the researchers are asking for proof, and the only party who could supply it is the one being accused. See The Verge's reporting for the specifics of who's alleging what.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Robert Hart"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/993263/where-does-openai-get-mathematics-training-data",
+    "published_at": "2026-09-10",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-ownership",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "training",
+    "open-source"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-10",
+  "date": "2026-09-10",
+  "related": [
+    {
+      "id": "card_f83356",
+      "slug": "openai-navier-stokes-claim",
+      "type": "news",
+      "title": "AI Solved a Famous Math Problem — and Nobody Could Just Celebrate",
+      "hook": "OpenAI says its agents cracked a Millennium Prize problem open for about 90 years. The result looks real. The way it was announced is what set mathematicians off.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-09"
+    },
+    {
+      "id": "card_6c6e41",
+      "slug": "where-ai-learns-from",
+      "type": "concept",
+      "title": "Where AI Learns From",
+      "hook": "An AI is a mirror of its training data — and most big models learned from a giant scrape of the public internet. That explains both their broad knowledge and their inherited flaws.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_efe310",
+      "slug": "who-owns-ai-output",
+      "type": "concept",
+      "title": "Who Owns AI's Output?",
+      "hook": "You typed the prompt, the AI made the image — so who owns it? The law is genuinely unsettled, and the answer depends on where you are and how much was really you.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_56f875#0",
+      "format": "flip",
+      "prompt": "What are the mathematicians actually asking OpenAI for?",
+      "back_html": "\u003cp\u003eTransparency — evidence about where the data behind its mathematical results\ncame from, and specifically whether their own unpublished work was used.\u003c/p\u003e"
+    },
+    {
+      "id": "card_56f875#1",
+      "format": "quiz",
+      "prompt": "Why is a claim about training on *unpublished* work especially hard to settle?",
+      "choices": [
+        {
+          "text": "There's no public copy to compare against, and outsiders can't inspect what went into the model",
+          "correct": true
+        },
+        {
+          "text": "Unpublished work is legally identical to published work, so nobody bothers to check",
+          "correct": false
+        },
+        {
+          "text": "Models keep a searchable list of every document they were trained on",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWith no public version to point at and no outside view into a trained model,\nneither side can easily prove or disprove that the material was used.\u003c/p\u003e"
+    },
+    {
+      "id": "card_56f875#2",
+      "format": "flip",
+      "prompt": "Why does the provenance of training data keep becoming a news story?",
+      "back_html": "\u003cp\u003eImpressive model results raise the question of what they were learned from —\nand the people whose work may have supplied the answer weren't asked.\u003c/p\u003e"
+    }
+  ]
+}

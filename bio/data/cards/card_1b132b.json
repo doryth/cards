@@ -1,0 +1,112 @@
+{
+  "id": "card_1b132b",
+  "slug": "epidemic-size-one-minus-inverse-r0-squared",
+  "type": "paper",
+  "title": "A One-Line Formula for How Big an Epidemic Gets",
+  "hook": "How many people will an outbreak eventually infect? In the classic model, roughly 1 − 1/R₀², and it's never off by more than 6%.",
+  "key_points": [
+    "In SIR models, the final outbreak size comes from an equation with no simple closed-form solution.",
+    "Recasting it as a logarithmic mean gives the lower bound Ω = 1 − 1/R₀², within 6% for any R₀ \u003e 1.",
+    "Example: with R₀ = 2, about 1 − 1/4 = 75% of the population is eventually infected.",
+    "The same bound estimates how much cutting R₀ to a lower Rₑ shrinks the outbreak.",
+    "It held up in a more complex, COVID-19-like age-structured model."
+  ],
+  "content_html": "\u003cp\u003eThe SIR model sorts a population into Susceptible, Infected and Recovered, and it is the workhorse of epidemic modeling. Its final outbreak size, the fraction of people ever infected, is set by an equation with no simple solution. Kermack and McKendrick's classic approximation works only near the epidemic threshold. In a new arXiv preprint, Benjamin Maier shows the equation can be rewritten as a logarithmic mean, so textbook inequalities give closed-form bounds. The simplest is Ω = 1 − 1/R₀², which never misses by more than 6% for any R₀ above 1.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eR₀, the basic reproduction number, is how many people one case infects in a fully susceptible population. From the bound, Maier derives a quick rule for how much an outbreak shrinks when measures push R₀ down to a lower effective number. It stays within three percentage points for R₀ ≤ 5. In a COVID-19-like model calibrated with contact data from eight countries, the rule slightly underestimated the reduction, so mitigation would be at least as effective as predicted. The author pitches it as a tool for quick first estimates in fast-moving situations, not a replacement for detailed models.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Benjamin F. Maier"
+    ],
+    "url": "https://arxiv.org/abs/2612.24220",
+    "published_at": "2026-12-15",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "immune-system",
+    "microbiology"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-17",
+  "date": "2026-12-15",
+  "related": [
+    {
+      "id": "card_f1976d",
+      "slug": "how-infections-spread",
+      "type": "concept",
+      "title": "How Infections Spread",
+      "hook": "Germs can't fly to a new host on their own — they hitch rides on coughs, hands, food, water, and insects. Break the ride, and you break the chain of infection.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a9a451",
+      "slug": "vaccines",
+      "type": "concept",
+      "title": "Vaccines",
+      "hook": "A vaccine is a training session for your immune system — it learns to beat a dangerous pathogen using a harmless preview, so the real fight is already half-won.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_896d6c",
+      "slug": "population-dynamics",
+      "type": "concept",
+      "title": "Population Dynamics",
+      "hook": "No population grows forever. Food, space, and predators set a ceiling — and the dance between growth and limits drives booms, crashes, and balance.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_f1976d",
+      "slug": "how-infections-spread",
+      "type": "concept",
+      "title": "How Infections Spread",
+      "hook": "Germs can't fly to a new host on their own — they hitch rides on coughs, hands, food, water, and insects. Break the ride, and you break the chain of infection.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_1b132b#0",
+      "format": "flip",
+      "prompt": "What simple formula approximates the final size of an SIR outbreak?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eΩ ≈ 1 − 1/R₀²\u003c/strong\u003e, a lower bound on the fraction ever infected, with at most a 6%\nrelative error for any R₀ \u0026gt; 1.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1b132b#1",
+      "format": "quiz",
+      "prompt": "Using Ω ≈ 1 − 1/R₀², roughly what share gets infected when R₀ = 2?",
+      "choices": [
+        {
+          "text": "About 75%",
+          "correct": true
+        },
+        {
+          "text": "About 50%",
+          "correct": false
+        },
+        {
+          "text": "About 25%",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003e1 − 1/2² = 1 − 1/4 = 0.75. Note it's 1/R₀ \u003cstrong\u003esquared\u003c/strong\u003e, not 1/R₀, which would give 50%.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1b132b#2",
+      "format": "flip",
+      "prompt": "Why does the bound matter for planning interventions?",
+      "back_html": "\u003cp\u003eIt gives a quick estimate of how much an outbreak shrinks when measures cut R₀ to a lower\nRₑ, and in a COVID-like model it slightly \u003cstrong\u003eunderestimated\u003c/strong\u003e the benefit.\u003c/p\u003e"
+    }
+  ]
+}

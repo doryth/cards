@@ -1,0 +1,123 @@
+{
+  "id": "card_11fc32",
+  "slug": "relaxation-dark-energy",
+  "type": "paper",
+  "title": "What If Cosmic Acceleration Is Only a Phase?",
+  "hook": "A new model treats dark energy as a passing stage while the dark sector settles toward equilibrium. Current survey data mildly prefer it to a dark energy that never changes.",
+  "key_points": [
+    "With a true cosmological constant, the universe would accelerate forever in a 'de Sitter' state.",
+    "Here matter and dark energy instead relax toward a fixed density ratio, like a system settling into equilibrium.",
+    "That gives a simple equation of state, w = w₀a⁻ⁿ, where n is the relaxation rate.",
+    "Fits to DESI DR2 and Planck data give a nominal 2.6–3.6σ preference over constant w.",
+    "The author also proves a no-go: the simplest version can't stay stable through the whole cosmic past."
+  ],
+  "content_html": "\u003cp\u003eIf dark energy is a cosmological constant, the universe will keep accelerating forever. Gianmassimo Tasinato proposes an alternative: acceleration is a temporary stage while the dark sector \u0026quot;relaxes\u0026quot; toward compositional equilibrium. In this picture, matter and dark energy approach a steady density ratio and eventually dilute together like pressureless matter.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eBorrowing linear-response ideas from near-equilibrium thermodynamics, the model reduces to a dark-energy equation of state w = w₀a⁻ⁿ, where n is the relaxation rate per e-fold of expansion. That single history ties together suppressed early dark energy, an upward \u0026quot;phantom crossing\u0026quot; and a density peak. Fitting DESI DR2 BAO data and Planck distance priors, with or without three supernova compilations, gives a nominal 2.6–3.6σ preference for relaxation over constant w. That fits the broader DESI hint that dark energy may be evolving. The author is also upfront about a limitation: for separately conserved matter and dark energy, the simplest pressure rule cannot remain stable throughout cosmic history, so the framework needs modification to work across the full past.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Gianmassimo Tasinato"
+    ],
+    "url": "https://arxiv.org/abs/2610.13739",
+    "published_at": "2026-10-09",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-12",
+  "date": "2026-10-09",
+  "related": [
+    {
+      "id": "card_1d07ca",
+      "slug": "is-dark-energy-evolving",
+      "type": "paper",
+      "title": "Is Dark Energy Changing Over Time?",
+      "hook": "For decades dark energy looked like a constant. New galaxy-survey data hints it may evolve — and that would shift even our measured value of the cosmic expansion rate.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-03"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_760b0f",
+      "slug": "the-expanding-universe",
+      "type": "concept",
+      "title": "The Expanding Universe",
+      "hook": "Distant galaxies are rushing away from us, and the farther one is, the faster it flees — not because they're moving through space, but because space itself is stretching.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ab4608",
+      "slug": "the-fate-of-the-universe",
+      "type": "concept",
+      "title": "How Will the Universe End?",
+      "hook": "The universe began with a Big Bang — but how does the story end? With dark energy speeding up the expansion, the leading answer is a long, cold fade into darkness.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_11fc32#0",
+      "format": "flip",
+      "prompt": "In relaxation dark energy, why does cosmic acceleration eventually end?",
+      "back_html": "\u003cp\u003eMatter and dark energy approach a \u003cstrong\u003efixed density ratio\u003c/strong\u003e, after which the mix dilutes like\nordinary pressureless matter instead of accelerating forever.\u003c/p\u003e"
+    },
+    {
+      "id": "card_11fc32#1",
+      "format": "quiz",
+      "prompt": "How strong is the data preference for nonzero relaxation over constant w?",
+      "choices": [
+        {
+          "text": "A nominal 2.6–3.6σ, suggestive but not a discovery",
+          "correct": true
+        },
+        {
+          "text": "Over 5σ, a definitive detection",
+          "correct": false
+        },
+        {
+          "text": "None; the data favor a cosmological constant",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eUsing DESI DR2 BAO, Planck priors and several supernova sets, the preference is 2.6–3.6σ,\nbelow the usual 5σ discovery bar.\u003c/p\u003e"
+    },
+    {
+      "id": "card_11fc32#2",
+      "format": "flip",
+      "prompt": "What limitation does the author prove about the model?",
+      "back_html": "\u003cp\u003eIf matter and dark energy are separately conserved, the simple pointwise pressure rule can't keep\na \u003cstrong\u003eregular, stable\u003c/strong\u003e negative-pressure branch throughout the full past, so it needs modification.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "card_8e06ab",
+  "slug": "quantum-popcorn-bubbles-not-spherical",
+  "type": "paper",
+  "title": "Quantum Popcorn: Vacuum Bubbles Aren't Born Round",
+  "hook": "When the early universe changed phase, bubbles of the new vacuum popped into existence. Textbooks draw them as perfect spheres — quantum fluctuations make them lumpy, by about 10%.",
+  "key_points": [
+    "In a first-order phase transition, the new 'true vacuum' appears by quantum tunneling as a bubble that then grows.",
+    "The standard picture, from Coleman's bounce solution, gives a perfectly spherical bubble at rest.",
+    "That sphere is only the leading approximation; at next order the bubble is a spread of fluctuating shapes.",
+    "The relative wobble of the wall radius scales as the square root of ħ divided by the bounce action.",
+    "For a typical cosmological phase transition, that means bubbles are deformed by roughly 10% at birth."
+  ],
+  "content_html": "\u003cp\u003eThe early universe may have gone through first-order phase transitions — like water boiling, but for the vacuum itself. The new, lower-energy state appears by quantum tunneling as a bubble that then expands. The standard description, Coleman's \u0026quot;bounce\u0026quot; solution, pictures each bubble materializing as a perfect sphere at rest. Kfir Blum, Guilherme Pimentel and colleagues ask on arXiv what the bubble really looks like once you go beyond that leading approximation.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAt the next order, the bubble isn't a single shape but a Gaussian spread of fluctuations around the sphere. The authors derive the field's wave functional at the moment of nucleation and use it to compute the typical quadrupole moment — how squashed or stretched the bubble is. The relative wobble of the wall radius scales as the square root of ħ over the bounce action, which for a typical cosmological transition (bounce action around 100 ħ) comes to roughly 10%. Like popcorn, every bubble pops out a little differently.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Kfir Blum",
+      "Ipak Fadakar",
+      "Omri Rosner",
+      "Guilherme L. Pimentel"
+    ],
+    "url": "https://arxiv.org/abs/2610.41504",
+    "published_at": "2026-10-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-02",
+  "date": "2026-10-30",
+  "related": [
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d28d24",
+      "slug": "big-bang-nucleosynthesis-tests-nanograv-phase-transitions",
+      "type": "paper",
+      "title": "Primordial Deuterium Pushes Back on a NANOGrav Explanation",
+      "hook": "A violent phase transition in the early universe could explain NANOGrav's gravitational-wave hum — but deuterium made minutes after the Big Bang may rule out the simplest version.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-23"
+    },
+    {
+      "id": "card_6550c2",
+      "slug": "bending-switches-on-tunneling",
+      "type": "paper",
+      "title": "Bend the Film, Switch On Quantum Tunneling",
+      "hook": "A metasurface flat on the bench behaves linearly. Flex it by hand and the gaps narrow until electrons start tunneling across — a macroscopic knob on a quantum effect.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-18"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_8e06ab#0",
+      "format": "flip",
+      "prompt": "How does a bubble of 'true vacuum' first appear in a first-order phase transition?",
+      "back_html": "\u003cp\u003eBy quantum tunneling: the field jumps to the lower-energy state inside a small region, which\nmaterializes as a bubble that can then grow.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8e06ab#1",
+      "format": "quiz",
+      "prompt": "Why isn't a freshly nucleated vacuum bubble a perfect sphere?",
+      "choices": [
+        {
+          "text": "The sphere is only the leading approximation; quantum fluctuations around it deform the shape",
+          "correct": true
+        },
+        {
+          "text": "Gravity from nearby bubbles squeezes it as it forms",
+          "correct": false
+        },
+        {
+          "text": "The bubble wall expands faster in some directions because of expansion of space",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eColeman's bounce gives a spherical bubble at leading order, but at next order the field is a\nGaussian ensemble of fluctuations around that sphere — so real bubbles are lumpy.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8e06ab#2",
+      "format": "quiz",
+      "prompt": "What sets how strongly a nucleated bubble is deformed?",
+      "choices": [
+        {
+          "text": "The bounce action: deformation scales as √(ħ / bounce action)",
+          "correct": true
+        },
+        {
+          "text": "The temperature of the universe alone",
+          "correct": false
+        },
+        {
+          "text": "The final size the bubble grows to",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe relative wobble of the wall radius goes as (ħ/S_b)^½, giving about 10% for a typical\ncosmological transition with S_b/ħ ≈ 100.\u003c/p\u003e"
+    }
+  ]
+}

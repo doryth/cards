@@ -1,0 +1,89 @@
+{
+  "id": "card_b28475",
+  "slug": "brown-dwarf-weather-report",
+  "type": "news",
+  "title": "Webb's Weather Report From a Brown Dwarf 20 Light-Years Away",
+  "hook": "SIMP 0136's churning atmosphere looks chaotic, but nearly all its changes boil down to two drivers — temperature and cloud height — cycling through three recurring weather states.",
+  "key_points": [
+    "SIMP 0136 is a brown dwarf: bigger and hotter than a gas giant, too light to shine like a star.",
+    "Trinity College Dublin researchers tracked its brightness changing as it rotated, using JWST data from 2023.",
+    "A statistical method (PCA) separated real weather from noise without assuming a model up front.",
+    "Two components explain almost all variability: temperature swings and changes in cloud vertical structure.",
+    "Three recurring weather states come and go with rotation, and the drivers persist for over a dozen rotations."
+  ],
+  "content_html": "\u003cp\u003eAs a world rotates, its clouds and hot spots swing in and out of view, making its brightness flicker. Merle Schrader, Johanna Vos and colleagues at Trinity College Dublin used that flicker, recorded by JWST in 2023, to read the weather on SIMP 0136 — a brown dwarf about 20 light-years away, bigger and hotter than a gas giant but too light to burn like a star.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eRather than fitting a detailed atmosphere model first, the team applied Principal Component Analysis to the brightness changes, letting the data reveal its own dominant patterns. Nearly everything came down to two components: temperature fluctuations and changes in how high the clouds reach. Three recurring weather states appear and disappear as SIMP 0136 spins — broadly, hotter regions with thinner clouds and cooler regions with thicker, higher clouds — and those underlying drivers held steady across more than a dozen rotations even as the detailed picture shifted. Published in \u003cem\u003eAstronomy \u0026amp; Astrophysics\u003c/em\u003e as \u0026quot;The JWST weather report,\u0026quot; the approach is meant as a fast first pass the team plans to apply to other brown dwarfs and giant exoplanets.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/10/261015073215.htm",
+    "published_at": "2026-10-17",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "astrophysics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-19",
+  "date": "2026-10-17",
+  "related": [
+    {
+      "id": "card_f36281",
+      "slug": "wasp-17b-lopsided-atmosphere",
+      "type": "news",
+      "title": "Webb Maps a Hot Jupiter's Lopsided Atmosphere",
+      "hook": "Instead of averaging a planet's backlit atmosphere into one spectrum, a new trick maps it region by region — and shows WASP-17b's evening side puffing out farther than its morning side.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-16"
+    },
+    {
+      "id": "card_7ed11f",
+      "slug": "giant-planet-spins",
+      "type": "news",
+      "title": "Why Some Giant Planets Spin Faster Than 'Failed Stars'",
+      "hook": "Astronomers clocked the spins of dozens of distant worlds and found a surprise: lightweight giant planets can twirl faster than the much heavier brown dwarfs — so mass isn't the whole story.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b28475#0",
+      "format": "flip",
+      "prompt": "What is a brown dwarf?",
+      "back_html": "\u003cp\u003eAn object larger and hotter than a typical gas giant planet, but without enough mass to\nshine like a star.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b28475#1",
+      "format": "quiz",
+      "prompt": "Which two factors explain nearly all of SIMP 0136's atmospheric variability?",
+      "choices": [
+        {
+          "text": "Temperature fluctuations and changes in the vertical structure of clouds",
+          "correct": true
+        },
+        {
+          "text": "Auroras and volcanic eruptions",
+          "correct": false
+        },
+        {
+          "text": "Tidal heating from a nearby star and magnetic storms",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePrincipal Component Analysis of the rotating brown dwarf's brightness changes found two\ndominant components: temperature and cloud vertical structure.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b28475#2",
+      "format": "flip",
+      "prompt": "Why use Principal Component Analysis instead of jumping straight to a detailed atmosphere model?",
+      "back_html": "\u003cp\u003eIt starts without assumptions about how the atmosphere behaves, separates real changes from\nnoise, and quickly identifies the main processes before expensive modeling.\u003c/p\u003e"
+    }
+  ]
+}

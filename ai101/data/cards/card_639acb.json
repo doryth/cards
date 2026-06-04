@@ -1,0 +1,108 @@
+{
+  "id": "card_639acb",
+  "slug": "openai-math-advisory-panel",
+  "type": "news",
+  "title": "After a Math Fiasco, OpenAI Asks Mathematicians for Help",
+  "hook": "OpenAI turned a string of impressive math results into a reputational crisis. Now it's set up an independent panel of mathematicians to advise AI companies on how to do better.",
+  "key_points": [
+    "OpenAI announced an independent panel of mathematicians to advise it and other AI companies.",
+    "Its remit: how AI labs interact with mathematical research and the wider math community.",
+    "The move follows a backlash over how OpenAI announced its recent headline math results.",
+    "The lesson isn't just about math: how a result is shared shapes whether experts trust it."
+  ],
+  "content_html": "\u003cp\u003eOpenAI is trying to repair its relationship with mathematicians. The Verge reports that after turning a string of spectacular mathematical results into a reputational crisis, the company announced an independent panel of mathematicians to advise it — and other AI companies — on how they interact with mathematical research and the wider math community.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe backstory: OpenAI's recent claims about cracking famous open problems drew as much frustration as applause from mathematicians, largely over how the results were announced and credited rather than whether AI could help at all. Bringing in outside experts is an acknowledgment that raw capability isn't enough; a field's trust depends on following its norms for checking, crediting, and publishing work.\u003c/p\u003e\n\u003cp\u003eThe fix hasn't gone smoothly either: in a follow-up, The Verge's Robert Hart argues OpenAI has managed to botch even this attempt to repair relations with mathematicians.\u003c/p\u003e\n\u003cp\u003eIt's a useful lens for any AI breakthrough headline: ask not only \u0026quot;is it real?\u0026quot; but \u0026quot;who has checked it, and how was it shared?\u0026quot;\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Robert Hart"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/999167/openai-elite-mathematicians-panel",
+    "published_at": "2026-09-23",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-hype",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "reasoning"
+  ],
+  "importance": 2,
+  "difficulty": "intro",
+  "created_at": "2026-09-24",
+  "date": "2026-09-23",
+  "related": [
+    {
+      "id": "card_f83356",
+      "slug": "openai-navier-stokes-claim",
+      "type": "news",
+      "title": "AI Solved a Famous Math Problem — and Nobody Could Just Celebrate",
+      "hook": "OpenAI says its agents cracked a Millennium Prize problem open for about 90 years. The result looks real. The way it was announced is what set mathematicians off.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-09"
+    },
+    {
+      "id": "card_bd44f6",
+      "slug": "openai-millennium-prize",
+      "type": "news",
+      "title": "OpenAI Claims a Millennium Prize Problem — and Mathematicians Wince",
+      "hook": "OpenAI says it solved one of math's legendary Millennium Prize problems. Normally that's a celebration; instead many mathematicians are watching with unease.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-12"
+    },
+    {
+      "id": "card_b9ca51",
+      "slug": "ai-reshaping-mathematics",
+      "type": "news",
+      "title": "Even Mathematicians Are Rethinking the Job",
+      "hook": "A Fields Medalist tells The Verge he's spent the past year 'soul searching' about his field's future — a snapshot of how AI unsettles even the most deliberate professions.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-11"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_f83356",
+      "slug": "openai-navier-stokes-claim",
+      "type": "news",
+      "title": "AI Solved a Famous Math Problem — and Nobody Could Just Celebrate",
+      "hook": "OpenAI says its agents cracked a Millennium Prize problem open for about 90 years. The result looks real. The way it was announced is what set mathematicians off.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-09"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_639acb#0",
+      "format": "flip",
+      "prompt": "Why did OpenAI create an independent panel of mathematicians?",
+      "back_html": "\u003cp\u003eIts spectacular math results turned into a reputational crisis over how they were\nhandled; the panel advises AI companies on engaging with math research responsibly.\u003c/p\u003e"
+    },
+    {
+      "id": "card_639acb#1",
+      "format": "quiz",
+      "prompt": "What's the broader lesson of OpenAI's math backlash?",
+      "choices": [
+        {
+          "text": "How an AI result is announced affects whether experts trust it",
+          "correct": true
+        },
+        {
+          "text": "AI can never contribute anything to mathematics",
+          "correct": false
+        },
+        {
+          "text": "Mathematicians object to all use of computers",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe results themselves drew interest; the way they were shared set experts off. Trust\ndepends on process, not just the headline.\u003c/p\u003e"
+    }
+  ]
+}

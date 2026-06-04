@@ -1,0 +1,133 @@
+{
+  "id": "card_08ea8e",
+  "slug": "hubbard-quasiparticle-collider",
+  "type": "paper",
+  "title": "A Particle Collider for Quasiparticles, Built on a Quantum Chip",
+  "hook": "Physicists smashed together two quasiparticles of the Hubbard model on an IBM quantum processor — and the collision matched the exact theory with no free parameters.",
+  "key_points": [
+    "The Fermi-Hubbard model is a standard toy model for strongly interacting electrons in materials.",
+    "The team encoded a 21-site Hubbard chain on 42 qubits of IBM's ibm_boston processor.",
+    "They collided a doublon (doubly occupied site) with a holon (empty site) and measured how often it passed through.",
+    "The transmission probability matched the exact Bethe-ansatz prediction without any fitted parameters.",
+    "The collision also created entanglement, seen as fluctuations in particle number.",
+    "Colliding two identical doublons showed neither effect, as expected for indistinguishable particles."
+  ],
+  "content_html": "\u003cp\u003eColliding particles and watching what comes out is how physicists learn how forces work. A team led by Moon Jip Park and Youngseok Kim brought that idea to a model material: on 42 qubits of IBM's ibm_boston processor they encoded a 21-site chain of the Fermi-Hubbard model and fired two of its quasiparticles at each other — a doublon (a site holding two electrons) and a holon (an empty site).\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe authors report the first hardware measurement of how often Hubbard quasiparticles pass through each other, and it matches the exact Bethe-ansatz scattering matrix with no free parameters. Because each outcome is a superposition of \u0026quot;transmitted\u0026quot; and \u0026quot;reflected\u0026quot;, the collision also builds entanglement, which they infer from fluctuations in particle number. A control run colliding two identical doublons showed neither the interaction dependence nor the fluctuations. Their pitch: a quantum processor that can create quasiparticles of a chosen kind on demand and steer them is a new kind of lab instrument for studying how scattering generates entanglement.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Chan Bin Bark",
+      "Hanbyul Kim",
+      "Yoonil Koo",
+      "SeungBeom Hong",
+      "Seik Pak",
+      "Kwang Jun Ahn",
+      "Sangmo Cheon",
+      "Youngseok Kim",
+      "Moon Jip Park"
+    ],
+    "url": "https://arxiv.org/abs/2610.13946",
+    "published_at": "2026-10-09",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-12",
+  "date": "2026-10-09",
+  "related": [
+    {
+      "id": "card_d3f7a4",
+      "slug": "quantum-computer-simulates-magnon-spectra",
+      "type": "paper",
+      "title": "Precision Quantum Simulation of Magnon Spectra and Interactions",
+      "hook": "A 97-qubit quantum processor just simulated the spin-wave ripples inside a magnet more precisely than any classical computer can — a real step toward quantum computers helping discover new materials.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_e76123",
+      "slug": "bethe-strings-observed",
+      "type": "news",
+      "title": "Bethe Strings: A 1931 Quantum Prediction, Finally Seen",
+      "hook": "In 1931 Hans Bethe predicted that particles in one dimension could bind into 'strings' with no chemical bonds at all. Physicists have now made them from ultracold cesium atoms.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-09"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_08ea8e#0",
+      "format": "flip",
+      "prompt": "Why collide quasiparticles at all when studying a strongly correlated material?",
+      "back_html": "\u003cp\u003eScattering gives \u003cstrong\u003edirect access to the interactions\u003c/strong\u003e between the system's excitations —\nthe same logic as a particle collider, applied to a model material.\u003c/p\u003e"
+    },
+    {
+      "id": "card_08ea8e#1",
+      "format": "quiz",
+      "prompt": "What did the measured transmission probability agree with?",
+      "choices": [
+        {
+          "text": "The exact Bethe-ansatz scattering matrix, with no free parameters",
+          "correct": true
+        },
+        {
+          "text": "A machine-learning fit tuned to the hardware's noise",
+          "correct": false
+        },
+        {
+          "text": "A classical billiard-ball model of the two particles",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe 1D Hubbard model is exactly solvable, so the Bethe ansatz predicts the scattering outright;\nthe hardware data matched it without fitting.\u003c/p\u003e"
+    },
+    {
+      "id": "card_08ea8e#2",
+      "format": "flip",
+      "prompt": "Why did colliding two doublons serve as a useful control?",
+      "back_html": "\u003cp\u003eTwo doublons are \u003cstrong\u003eindistinguishable\u003c/strong\u003e, so there are no separate \u0026quot;transmitted\u0026quot; and \u0026quot;reflected\u0026quot;\noutcomes to superpose — and indeed no interaction dependence or number fluctuation appeared.\u003c/p\u003e"
+    }
+  ]
+}

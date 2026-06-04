@@ -1,0 +1,117 @@
+{
+  "id": "card_323015",
+  "slug": "lensed-quasars-hint-self-interacting-dark-matter",
+  "type": "paper",
+  "title": "Lensed Quasars Hint Dark Matter Bumps Into Itself",
+  "hook": "Twenty-nine quasars split into four images by gravity show a preference for collapsed dark matter clumps — a sign dark matter may interact with itself.",
+  "key_points": [
+    "Standard cold dark matter (CDM) particles pass through each other; self-interacting dark matter (SIDM) ones scatter.",
+    "SIDM predicts some small halos eventually undergo 'core collapse', turning them into unusually efficient lenses.",
+    "The team used JWST data on 29 quadruply imaged quasars to count small lensing perturbers statistically.",
+    "Bayes factors favor SIDM over CDM by roughly 6:1 to 24:1, depending on assumptions.",
+    "Explaining the data with CDM needs more globular clusters and subhalos than expected — a challenge, not a verdict."
+  ],
+  "content_html": "\u003cp\u003eDark matter's defining trait is that it barely interacts with anything. The standard model of\ncosmology assumes it doesn't even interact with itself. But if dark matter particles can scatter off\none another, small dark halos should eventually undergo \u0026quot;core collapse\u0026quot;, becoming dense enough to act\nas unusually powerful gravitational lenses.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn an arXiv paper from the JWST lensed quasar dark matter survey, Gilman, Nierenberg, Treu and\ncolleagues analyzed 29 quasars that a foreground galaxy splits into four images. Tiny distortions\nin those images reveal the population of small, invisible halos along the way. The data show a\nstrong preference for core-collapsed halos, with Bayes factors disfavoring cold dark matter by\nroughly 6:1 to 24:1 depending on assumptions about subhalos and globular clusters. Rescuing cold\ndark matter would require both more globular clusters and more subhalos than simulations predict.\nThe authors call it a challenge to the standard paradigm, not a final verdict. Paper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "D. Gilman",
+      "A. M. Nierenberg",
+      "T. Treu",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2609.35974",
+    "published_at": "2026-09-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-01",
+  "date": "2026-09-28",
+  "related": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b3f9f3",
+      "slug": "supermagnified-stars-dark-matter-clumps",
+      "type": "paper",
+      "title": "A Single Star, Magnified a Thousandfold, Maps Invisible Dark Matter",
+      "hook": "Gravity can magnify one ordinary star a thousandfold — and the flicker pattern as it drifts behind a galaxy cluster's lens encodes clues about dark matter clumps invisible any other way.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-15"
+    },
+    {
+      "id": "card_c39c54",
+      "slug": "dark-subhalos-fake-galaxy-rotation",
+      "type": "paper",
+      "title": "Dark Matter Clumps Can Fake a Spinning Galaxy",
+      "hook": "Simulated dwarf galaxies with no rotation built in start looking like they rotate — after an invisible dark matter clump barrels through them.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_323015#0",
+      "format": "flip",
+      "prompt": "Why would self-interacting dark matter make small halos into strong lenses?",
+      "back_html": "\u003cp\u003eSIDM predicts halos eventually undergo \u003cstrong\u003ecore collapse\u003c/strong\u003e, packing their mass tightly.\nA more compact clump bends light much more efficiently.\u003c/p\u003e"
+    },
+    {
+      "id": "card_323015#1",
+      "format": "quiz",
+      "prompt": "How did the team detect small dark matter clumps?",
+      "choices": [
+        {
+          "text": "Through their collective lensing effect on quadruply imaged quasars",
+          "correct": true
+        },
+        {
+          "text": "By seeing the starlight those clumps emit",
+          "correct": false
+        },
+        {
+          "text": "By catching dark matter particles in an underground detector",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSmall dark halos are invisible, but they subtly distort the four images of a lensed\nquasar. Combining 29 systems gives a population-level signal.\u003c/p\u003e"
+    },
+    {
+      "id": "card_323015#2",
+      "format": "flip",
+      "prompt": "Why is this a challenge to CDM rather than a refutation?",
+      "back_html": "\u003cp\u003eCDM can still fit the data if there are \u003cstrong\u003emore globular clusters and subhalos\u003c/strong\u003e than\nexpected. The evidence depends on those assumptions, with Bayes factors of 6:1 to 24:1.\u003c/p\u003e"
+    }
+  ]
+}

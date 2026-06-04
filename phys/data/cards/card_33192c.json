@@ -1,0 +1,100 @@
+{
+  "id": "card_33192c",
+  "slug": "higgs-goldstone-modes-transmon-simulator",
+  "type": "paper",
+  "title": "A Qubit Array Shakes Out Higgs and Goldstone Modes Separately",
+  "hook": "A superfluid can ripple in its strength or in its phase. On a 2D grid of superconducting qubits, researchers excited each ripple on its own, and the small size of the device turned out to help.",
+  "key_points": [
+    "A superfluid's order parameter has two collective modes: amplitude (Higgs) and phase (Goldstone) fluctuations.",
+    "The team emulated the Bose-Hubbard model at unit filling on a 2D array of transmon qubits.",
+    "Modulating the coupling between sites excited the Higgs mode, seen in the density of doubly occupied sites.",
+    "A spatially shaped chemical-potential drive excited the lowest Goldstone mode, seen in local density changes.",
+    "In large systems the Higgs mode decays into a continuum; finite size opens gaps that keep it coherent and long-lived."
+  ],
+  "content_html": "\u003cp\u003eA superfluid is described by an order parameter with a size and a phase. That gives it two kinds of collective ripple: the amplitude can oscillate (the Higgs mode, a condensed-matter cousin of the particle-physics Higgs) or the phase can wander (the Goldstone mode). Connie Miao, Pedram Roushan and colleagues built a superfluid out of a two-dimensional array of transmon qubits, realizing the Bose-Hubbard model at one particle per site, and set out to excite each mode on demand.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eModulating the coupling between sites kicked the Higgs mode, which showed up in how often sites were doubly occupied. Modulating the local chemical potential with a carefully chosen spatial pattern instead excited the lowest-frequency Goldstone mode, which showed up as shifts in local density. Because the two modes have different symmetries, they did not couple to one another.\u003c/p\u003e\n\u003cp\u003eVarying the array geometry let the team study finite-size effects directly. In a large system, the Higgs response is often smeared out as it decays into lower-energy excitations. In this mesoscopic device, finite size leaves gaps in the spectrum, so the Higgs mode appeared as a coherent, long-lived excitation. The authors frame this as a case where a small quantum simulator isolates physics that is hard to resolve at large scale.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Connie Miao",
+      "Pranjal Praneel",
+      "Thomas G. Kiely",
+      "Eliott Rosenberg",
+      "Nicole S. Ticea",
+      "Pedram Roushan",
+      "Erich Mueller",
+      "Andre G. Petukhov"
+    ],
+    "url": "https://arxiv.org/abs/2610.19219",
+    "published_at": "2026-10-13",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-15",
+  "date": "2026-10-13",
+  "related": [
+    {
+      "id": "card_390630",
+      "slug": "higgs-oscillations-cavity-simulator",
+      "type": "paper",
+      "title": "A Cavity of Atoms Mimics a Superconductor's 'Higgs' Ringing",
+      "hook": "Kick a superconductor and its pairing strength rings like a bell. Atoms in an optical cavity reproduced that ringing, and how fast it fades reveals how tightly pairs are bound.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-09"
+    },
+    {
+      "id": "card_5f57f5",
+      "slug": "superconductivity",
+      "type": "concept",
+      "title": "Superconductivity: Electricity with Zero Resistance",
+      "hook": "Cool certain materials cold enough and their electrical resistance vanishes completely. A current set flowing in a loop would, in principle, circle forever without fading.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_33192c#0",
+      "format": "flip",
+      "prompt": "What distinguishes a Higgs mode from a Goldstone mode in a superfluid?",
+      "back_html": "\u003cp\u003eThe Higgs mode is a fluctuation in the amplitude of the order parameter; the Goldstone mode\nis a fluctuation in its phase.\u003c/p\u003e"
+    },
+    {
+      "id": "card_33192c#1",
+      "format": "quiz",
+      "prompt": "How did the experiment excite the Higgs mode rather than the Goldstone mode?",
+      "choices": [
+        {
+          "text": "By modulating the coupling between neighboring sites",
+          "correct": true
+        },
+        {
+          "text": "By modulating the local chemical potential with a shaped spatial profile",
+          "correct": false
+        },
+        {
+          "text": "By cooling the array until the superfluid formed",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eCoupling modulation drove the amplitude (Higgs) mode, detected via doubly occupied sites.\nThe shaped chemical-potential drive excited the Goldstone mode instead.\u003c/p\u003e"
+    },
+    {
+      "id": "card_33192c#2",
+      "format": "flip",
+      "prompt": "Why does a small, mesoscopic simulator make the Higgs mode easier to see?",
+      "back_html": "\u003cp\u003eIn the thermodynamic limit the Higgs mode can decay into a continuum of lower-energy\nexcitations. Finite size opens spectral gaps, so the mode stays coherent and long-lived.\u003c/p\u003e"
+    }
+  ]
+}

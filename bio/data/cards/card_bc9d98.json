@@ -1,0 +1,113 @@
+{
+  "id": "card_bc9d98",
+  "slug": "blood-aging-clocks-time-of-day",
+  "type": "paper",
+  "title": "Your Blood's 'Biological Age' Changes With the Time of Day",
+  "hook": "Blood-based aging clocks can shift by several years between morning and evening, and mostly because of which immune cells happen to be circulating.",
+  "key_points": [
+    "The study scored 34 epigenetic and transcriptomic aging clocks on more than 2,000 time-series blood samples.",
+    "Fifteen epigenetic clocks oscillated over 24 hours, peaking in the day alongside neutrophil levels.",
+    "The rhythm vanished in purified neutrophils, so it reflects shifting cell mix, not cells' own DNA marks.",
+    "Collection time alone shifted predicted age by several years within a normal day.",
+    "Sleep or bed rest shifted the timing of the daily wave without changing 24-hour average age."
+  ],
+  "content_html": "\u003cp\u003eBlood-based aging clocks estimate \u0026quot;biological age\u0026quot; from DNA methylation marks or gene activity, and they are increasingly used to judge longevity interventions. Su Young Lim and Wei Qiu scored 34 such clocks across more than 2,000 serial blood samples from human time-series cohorts. Fifteen epigenetic clocks rose and fell over 24 hours, peaking during the day along with neutrophils, a type of white blood cell. The rhythm disappeared in purified neutrophils and after adjusting for cell composition, so it comes from shifting proportions of immune cells rather than from cells' own DNA marks cycling.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eClocks based on gene activity cycled on a different schedule, peaking in the afternoon as transcripts tied to naive T cells fell. Within a normal day, collection time alone moved predicted age by several years. Sleep and bed-rest interventions did not change 24-hour average age, but they shifted circadian phase by 2 to 4 hours, so a fixed-hour blood draw could register an apparent age change. The authors conclude that time-of-day matching and circadian phase control are essential when these clocks are used to test interventions.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Su Young Lim",
+      "Wei Qiu"
+    ],
+    "url": "https://arxiv.org/abs/2612.17687",
+    "published_at": "2026-12-10",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "immune-system",
+    "dna-genetics"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-17",
+  "date": "2026-12-10",
+  "related": [
+    {
+      "id": "card_3c048e",
+      "slug": "epigenetics",
+      "type": "concept",
+      "title": "Epigenetics: Switching Genes On and Off",
+      "hook": "Two cells can carry identical DNA yet behave completely differently — because chemical tags decide which genes are switched on, without touching the code itself.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b56025",
+      "slug": "how-immunity-works",
+      "type": "concept",
+      "title": "How Immunity Works",
+      "hook": "Your body fights invaders on two fronts: a fast, general first response that hits anything foreign, and a slower, custom-built defense that learns and remembers each specific enemy.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_7aac41",
+      "slug": "viruses-and-aging",
+      "type": "paper",
+      "title": "Viruses as Age-Distorters",
+      "hook": "Could an infection leave you biologically older? In flies, the worse a virus was, the more it sped up aging — and the effect lingered after the virus was gone.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-05"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_3c048e",
+      "slug": "epigenetics",
+      "type": "concept",
+      "title": "Epigenetics: Switching Genes On and Off",
+      "hook": "Two cells can carry identical DNA yet behave completely differently — because chemical tags decide which genes are switched on, without touching the code itself.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_bc9d98#0",
+      "format": "quiz",
+      "prompt": "Why do many blood epigenetic aging clocks oscillate over a day?",
+      "choices": [
+        {
+          "text": "The mix of white blood cell types in the blood shifts",
+          "correct": true
+        },
+        {
+          "text": "Each cell's DNA methylation cycles on a 24-hour rhythm",
+          "correct": false
+        },
+        {
+          "text": "People genuinely age faster during the day",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe rhythm disappeared in purified neutrophils and after adjusting for cell composition, so\nit tracks immune cell trafficking, not cell-intrinsic methylation cycles.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bc9d98#1",
+      "format": "flip",
+      "prompt": "What practical lesson does this hold for aging-clock studies?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eMatch the time of day and circadian phase\u003c/strong\u003e of blood draws. Collection time alone can\nshift predicted age by several years.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bc9d98#2",
+      "format": "flip",
+      "prompt": "How did sleep and bed-rest interventions affect the clocks?",
+      "back_html": "\u003cp\u003eThey left 24-hour average age unchanged but \u003cstrong\u003eshifted circadian phase\u003c/strong\u003e, moving the daily\nage wave by 2–4 hours, enough to fake an \u0026quot;age change\u0026quot; at a fixed draw hour.\u003c/p\u003e"
+    }
+  ]
+}

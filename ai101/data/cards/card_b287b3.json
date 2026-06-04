@@ -1,0 +1,109 @@
+{
+  "id": "card_b287b3",
+  "slug": "eviltokens-phishing-platform",
+  "type": "news",
+  "title": "Microsoft Shuts Down an AI-Powered Account-Hacking Service",
+  "hook": "EvilTokens packaged account theft into an end-to-end, AI-assisted platform — and compromised 12,000 accounts before Microsoft disrupted it. Scams are becoming a product.",
+  "key_points": [
+    "Microsoft disrupted EvilTokens, an AI-assisted platform that compromised about 12,000 accounts.",
+    "Ars Technica describes it as end-to-end: it bundled the steps that make mass compromises faster and easier.",
+    "AI's role here is scale — less skill and effort needed to run an attack against many people at once.",
+    "Takedowns help, but similar services tend to reappear, so personal habits still matter most.",
+    "Your best defenses: two-factor sign-in, and never approving a login or code you didn't start yourself."
+  ],
+  "content_html": "\u003cp\u003eMicrosoft has disrupted EvilTokens, an AI-assisted platform that Ars Technica reports compromised around 12,000 accounts. What made it notable is that it wasn't a lone scammer's toolkit: it offered an end-to-end system that made mass account compromises faster and easier to pull off.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThis is the pattern security researchers keep flagging. AI rarely invents new cons; it turns existing ones into ready-made products, so that running a convincing attack against thousands of people takes less skill and less time. Takedowns like Microsoft's matter, but similar services tend to pop up again.\u003c/p\u003e\n\u003cp\u003eThat's why the everyday defenses remain the same, and still work: turn on two-factor sign-in, treat unexpected login prompts or codes with suspicion, and never approve a sign-in or type a code you didn't start yourself. See the Ars Technica report for how the platform operated.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Dan Goodin"
+    ],
+    "url": "https://arstechnica.com/security/2026/09/microsoft-disrupts-ai-assisted-platform-that-compromised-12000",
+    "published_at": "2026-09-22",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-scams",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-24",
+  "date": "2026-09-22",
+  "related": [
+    {
+      "id": "card_4830ed",
+      "slug": "ai-scams",
+      "type": "concept",
+      "title": "AI Scams \u0026 Staying Safe",
+      "hook": "AI didn't invent scams — it just made them cheaper, faster, and far more convincing. The good news: the habits that beat them haven't changed.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_02b5d6",
+      "slug": "google-sues-ai-scam-network",
+      "type": "news",
+      "title": "Google Sues a Network That Used Its Own AI to Run Scams",
+      "hook": "Criminals used Google's Gemini to mass-produce scam websites and target hundreds of thousands of people. Now Google is suing them — a glimpse of how AI supercharges fraud, and the pushback.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-12"
+    },
+    {
+      "id": "card_fa7ea4",
+      "slug": "protecting-older-relatives",
+      "type": "concept",
+      "title": "Protecting Older Relatives from AI Scams",
+      "hook": "AI voice-cloning has supercharged the 'grandparent scam' — a panicked call in a loved one's voice. The best protection is a five-minute conversation before it ever happens.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_4830ed",
+      "slug": "ai-scams",
+      "type": "concept",
+      "title": "AI Scams \u0026 Staying Safe",
+      "hook": "AI didn't invent scams — it just made them cheaper, faster, and far more convincing. The good news: the habits that beat them haven't changed.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_b287b3#0",
+      "format": "flip",
+      "prompt": "What made EvilTokens more dangerous than a single scammer?",
+      "back_html": "\u003cp\u003eIt was an end-to-end, AI-assisted platform — it bundled the steps of an attack so\nmass account compromises became faster and easier to run.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b287b3#1",
+      "format": "quiz",
+      "prompt": "What's the main way AI changes account-hacking schemes like this one?",
+      "choices": [
+        {
+          "text": "It lowers the effort needed to attack many people at once",
+          "correct": true
+        },
+        {
+          "text": "It can break any password instantly",
+          "correct": false
+        },
+        {
+          "text": "It makes two-factor sign-in useless",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAI didn't invent the trick; it made running it at scale cheaper. That's why the same\nbasic habits — two-factor, and not approving logins you didn't start — still work.\u003c/p\u003e"
+    }
+  ]
+}

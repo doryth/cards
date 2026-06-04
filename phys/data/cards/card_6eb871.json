@@ -1,0 +1,130 @@
+{
+  "id": "card_6eb871",
+  "slug": "milligram-gravity-quantum-sensor",
+  "type": "paper",
+  "title": "Measuring Gravity Between Milligram Masses at Millikelvin",
+  "hook": "To ever see gravity act between quantum objects, you first have to sense it between tiny masses in a quantum-ready setup. This experiment does that with milligram masses near absolute zero.",
+  "key_points": [
+    "Gravity is so weak that its pull between small, lab-scale masses is barely explored experimentally.",
+    "An 87 mg source mass is moved coherently over microns; its gravity tugs a membrane carrying a 1.3 mg test mass.",
+    "The membrane's motion is read out with microwave optomechanics at millikelvin temperatures.",
+    "For its combined source and test masses, the setup is about two orders of magnitude ahead of prior small-scale gravity sensing.",
+    "Gravitational sensitivity improves by 35 dB at kHz frequencies and above.",
+    "The same scheme is used to make non-classical motional states — a path toward testing gravity's quantum nature."
+  ],
+  "content_html": "\u003cp\u003eGravity dominates galaxies but is almost unmeasurable between small objects, which is exactly where it might meet quantum mechanics. Matthew Herbst, Mika Sillanpää and colleagues report on arXiv an experiment that senses gravity between milligram masses inside a cryogenic, quantum-ready apparatus.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAn 87 mg source mass is coherently shaken over micron distances; its gravitational pull drives a membrane loaded with a 1.3 mg test mass. The membrane's vibrations are read out with microwave optomechanics at millikelvin temperatures — the same kind of setup used to prepare non-classical states of mechanical motion. Counting both masses together, the authors say this is about two orders of magnitude of progress in small-scale gravity sensing, with a 35 dB sensitivity gain at kHz frequencies and above. Gravity between genuinely quantum masses is still ahead, but the authors present this as a plausible route there.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Matthew Herbst",
+      "Ewa Rej",
+      "Joe Depellette",
+      "Richa Cutting",
+      "Jinhoon Jeong",
+      "Mika A. Sillanpää"
+    ],
+    "url": "https://arxiv.org/abs/2611.08619",
+    "published_at": "2026-11-05",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-11-09",
+  "date": "2026-11-05",
+  "related": [
+    {
+      "id": "card_72bc59",
+      "slug": "gravity-entangling-quantum-clocks",
+      "type": "paper",
+      "title": "Can Gravity Entangle a Particle With Quantum Clocks?",
+      "hook": "Most gravity-entanglement proposals test whether fixed masses in superposition get entangled. This one asks a sharper question: does a clock's internal energy gravitate quantum mechanically?",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "card_876c67",
+      "slug": "single-graviton-detection-within-reach",
+      "type": "paper",
+      "title": "Why Catching a Single Graviton Isn't Hopeless After All",
+      "hook": "Old estimates said detecting one graviton needs a Jupiter-sized detector. Igor Pikovski explains why that math used the wrong absorber — and how LIGO-era waves change the game.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "card_b7f136",
+      "slug": "quantum-back-action-on-a-40-kilogram-mirror",
+      "type": "paper",
+      "title": "Dodging Heisenberg on a 40-Kilogram Mirror",
+      "hook": "Watching something precisely enough kicks it — that's quantum back-action, and in LIGO it kicks 40 kilograms of glass. The team just cancelled almost half of that kick.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_6eb871#0",
+      "format": "flip",
+      "prompt": "Why does this experiment run at millikelvin temperatures with tiny motions?",
+      "back_html": "\u003cp\u003eTesting whether gravity is quantum needs masses in non-classical motional states, which demands\nextreme isolation from disturbances — ultralow temperatures and a small range of motion.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6eb871#1",
+      "format": "quiz",
+      "prompt": "How is the gravitational pull of the 87 mg source mass detected?",
+      "choices": [
+        {
+          "text": "Through the motion of an oscillating membrane carrying a 1.3 mg test mass, read out with microwaves",
+          "correct": true
+        },
+        {
+          "text": "By the redshift of light from atoms trapped near the source mass",
+          "correct": false
+        },
+        {
+          "text": "By the twist of a torsion pendulum at room temperature",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe source mass is coherently displaced over microns, and its gravity imprints on a loaded membrane\nwhose vibrations are measured with a microwave optomechanical scheme.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6eb871#2",
+      "format": "flip",
+      "prompt": "What makes this a step toward quantum gravity tests rather than just a better gravity meter?",
+      "back_html": "\u003cp\u003eIts readout is the standard platform for putting mechanical oscillators into non-classical motional\nstates — so the same setup could later probe gravity between quantum-state masses.\u003c/p\u003e"
+    }
+  ]
+}

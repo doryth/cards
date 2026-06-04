@@ -1,0 +1,90 @@
+{
+  "id": "card_2564b5",
+  "slug": "light-by-light-scattering-bound",
+  "type": "paper",
+  "title": "Lasers Close In on Light Bouncing Off Light",
+  "hook": "Classically, light beams pass through each other. Quantum vacuum says they should scatter, faintly. Colliding an X-ray laser with an intense optical one tightened the limit by ten orders of magnitude.",
+  "key_points": [
+    "Classical optics' superposition principle says electromagnetic fields don't interact in vacuum.",
+    "Quantum vacuum fluctuations break this weakly, predicting light-by-light scattering and vacuum birefringence.",
+    "The experiment collided an X-ray free-electron laser with a high-intensity optical laser.",
+    "Dark-field detection and polarimetry suppressed the huge background of unscattered photons.",
+    "The low-energy bound improves on previous experimental limits by ten orders of magnitude."
+  ],
+  "content_html": "\u003cp\u003eOne of the first things you learn in optics is that light beams cross without affecting each other — the superposition principle. Quantum electrodynamics says that's not quite true: the vacuum is full of fluctuations that weakly couple electromagnetic fields, so light can, very rarely, scatter off light, and the vacuum can act like a birefringent crystal. In the low-energy regime of everyday-ish photons, the effect has never been seen in the lab.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA collaboration led by Aimé Matheron, Michal Šmíd and Felix Karbstein reports on arXiv results from colliding an X-ray free-electron laser with a high-intensity optical laser. To pick out a vanishingly small scattered signal, they combine dark-field detection — blocking the direct beam — with polarimetry, looking for a change in polarization. They don't yet see the effect, but set the most stringent bound on low-energy light-by-light scattering to date, improving on previous experimental limits by ten orders of magnitude. The authors frame it as the first step toward precision measurements of a basic prediction of quantum field theory.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Aimé Matheron",
+      "Michal Šmíd",
+      "Felix Karbstein",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2611.04531",
+    "published_at": "2026-11-03",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-11-05",
+  "date": "2026-11-03",
+  "related": [
+    {
+      "id": "card_489e0d",
+      "slug": "vacuum-birefringence-magnetar",
+      "type": "news",
+      "title": "Empty Space Bends Light After All",
+      "hook": "A magnetar's absurd magnetic field may have twisted starlight in a way only the quantum vacuum can explain — the first direct hint of an effect Heisenberg predicted 90 years ago.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-18"
+    },
+    {
+      "id": "card_904b90",
+      "slug": "imaging-vacuum-fluctuations",
+      "type": "paper",
+      "title": "Taking a Picture of Empty Space Twitching",
+      "hook": "Quantum fields jitter even in their lowest-energy state. Physicists have now photographed that jitter directly, in a cold-atom system engineered to imitate a relativistic field.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-20"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_2564b5#0",
+      "format": "flip",
+      "prompt": "Why can light scatter off light at all, if Maxwell's equations are linear?",
+      "back_html": "\u003cp\u003eQuantum vacuum fluctuations weakly couple electromagnetic fields, so the superposition principle\nisn't exact — giving light-by-light scattering and vacuum birefringence.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2564b5#1",
+      "format": "quiz",
+      "prompt": "What was the role of dark-field detection and polarimetry in this experiment?",
+      "choices": [
+        {
+          "text": "Suppressing the background of photons that didn't scatter",
+          "correct": true
+        },
+        {
+          "text": "Increasing the X-ray laser's power",
+          "correct": false
+        },
+        {
+          "text": "Creating the vacuum fluctuations",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe scattered signal is tiny; blocking the direct beam and watching for polarization changes\nisolates it from the overwhelming unscattered light.\u003c/p\u003e"
+    }
+  ]
+}

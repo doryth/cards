@@ -1,0 +1,118 @@
+{
+  "id": "card_29fbcb",
+  "slug": "anthropic-lattice-crypto-paper",
+  "type": "news",
+  "title": "The 'AI Broke Encryption' Panic Ended With a Paper That's Kind of Fine",
+  "hook": "For days, rumors said an AI lab had cracked the encryption that protects the internet. Anthropic's actual paper turned out to be a real but wildly impractical result. Your data is fine.",
+  "key_points": [
+    "Rumors claimed a frontier lab could factor huge numbers fast enough to break RSA, the classic encryption standard.",
+    "Anthropic's paper isn't about RSA at all: it targets lattice math behind two new post-quantum standards.",
+    "Anthropic says the results have no practical, real-world consequences for today's security systems.",
+    "Experts call the attack 'galactic': it would need a quantum computer far beyond anything that exists.",
+    "It still matters a little: Anthropic says it lowers long-term confidence in one family of lattice designs.",
+    "Lesson: in AI news, wait for the actual paper before believing the rumor about it."
+  ],
+  "content_html": "\u003cp\u003eThe rumor was that an AI lab was sitting on a way to break internet encryption. The reality, as MIT Technology Review's Amit Katwala reports, is much calmer. The paper Anthropic published on December 1 isn't about RSA, the decades-old standard the rumors focused on. It's about lattice cryptography, the math behind two new \u0026quot;post-quantum\u0026quot; standards (ML-KEM and ML-DSA) designed to survive future quantum computers.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAnthropic says it found an algorithm that solves some of that underlying math faster than previously known methods, but only for very large key sizes. In its own words, the results \u0026quot;do not have practical, real-world consequences for today's security systems,\u0026quot; though they \u0026quot;lower our long-term confidence in structured lattices.\u0026quot; A panel of outside cryptographers called the attack \u0026quot;galactic\u0026quot; in scale, needing large-scale quantum computation. The CEO of security firm PQShield said it would take a quantum computer \u0026quot;far beyond anything that would ever exist in the universe,\u0026quot; and that nothing in the findings suggests organisations should pause their move to post-quantum encryption.\u003c/p\u003e\n\u003cp\u003eThe Verge and Ars Technica, which covered the panic and the paper, landed in the same place: a genuine research result, buried under days of hyperbole. The everyday takeaway is a habit, not a fix. When a claim about AI sounds world-ending, wait for the paper, and for experts who aren't selling anything to read it.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Amit Katwala"
+    ],
+    "url": "https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+    "published_at": "2026-12-01",
+    "license": "© MIT Technology Review (linked, not reproduced); see also The Verge / Ars Technica coverage"
+  },
+  "topic_ids": [
+    "ai-hype",
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "reasoning"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-12-04",
+  "date": "2026-12-01",
+  "related": [
+    {
+      "id": "card_1ecc91",
+      "slug": "ai-threat-to-encryption-explained",
+      "type": "news",
+      "title": "Could AI Break Encryption? What Keeps Your Data Locked, Explained",
+      "hook": "Encryption works because some math is easy one way and brutally hard in reverse. A rumor that AI had found a shortcut showed why that matters, and why the world is already switching locks.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "card_d29646",
+      "slug": "hype-or-real",
+      "type": "concept",
+      "title": "Hype or Real?",
+      "hook": "AI coverage swings between 'this changes everything' and 'it's all a bubble.' The truth is usually in between — and a few questions help you judge any big AI claim for yourself.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_918b3c",
+      "slug": "claude-riemann-hypothesis-claim",
+      "type": "news",
+      "title": "A Claimed Riemann Hypothesis Proof, Made With Claude",
+      "hook": "An Anthropic mathematician says he proved the Riemann hypothesis, one of maths' most famous open problems, with help from Claude. If it holds up, it's historic. That 'if' is doing a lot of work.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-11-20"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1ecc91",
+      "slug": "ai-threat-to-encryption-explained",
+      "type": "news",
+      "title": "Could AI Break Encryption? What Keeps Your Data Locked, Explained",
+      "hook": "Encryption works because some math is easy one way and brutally hard in reverse. A rumor that AI had found a shortcut showed why that matters, and why the world is already switching locks.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-30"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_29fbcb#0",
+      "format": "quiz",
+      "prompt": "What did Anthropic's much-rumored cryptography paper actually target?",
+      "choices": [
+        {
+          "text": "Lattice math behind two new post-quantum encryption standards",
+          "correct": true
+        },
+        {
+          "text": "The RSA encryption that secures most websites today",
+          "correct": false
+        },
+        {
+          "text": "The end-to-end encryption in WhatsApp and iMessage",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe rumor was about RSA, but the paper is about lattice cryptography used in the post-quantum\nstandards ML-KEM and ML-DSA, and only for very large key sizes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_29fbcb#1",
+      "format": "flip",
+      "prompt": "Why do experts say the new attack is no threat to your data today?",
+      "back_html": "\u003cp\u003eIt's \u0026quot;galactic\u0026quot; in scale: it would need a large-scale quantum computer far beyond anything that\nexists. Anthropic itself says it has no practical consequences for today's systems.\u003c/p\u003e"
+    },
+    {
+      "id": "card_29fbcb#2",
+      "format": "flip",
+      "prompt": "If the attack is impractical, why does it matter at all?",
+      "back_html": "\u003cp\u003eIt shows a faster-than-known way to attack some of the math under post-quantum standards, which\nAnthropic says lowers long-term confidence in structured lattices. Experts still say: keep migrating.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "card_82c668",
+  "slug": "us-data-centers-country-scale-power",
+  "type": "news",
+  "title": "America's Biggest Data Centers Use More Power Than Most Countries",
+  "hook": "A new study finds that 403 giant US data centers used about as much electricity as a midsized country, and more than half of it likely came from gas and coal.",
+  "key_points": [
+    "Harvard-led researchers used satellite images to find 403 'hyperscale' data centers in the US.",
+    "Together they likely used about 82 TWh in a year, roughly 1.8% of all US electricity.",
+    "That's more than each of about 148 countries uses, Austria and Israel among them.",
+    "About 54% of their power likely came from gas and coal, about 25.7M tonnes of CO2, similar to Denmark's yearly footprint.",
+    "The lead author's point: the impact depends on the grid, so where and how we power AI is a choice."
+  ],
+  "content_html": "\u003cp\u003eHow much power does AI's infrastructure use? A new study in \u003cem\u003eNature Sustainability\u003c/em\u003e gives a concrete answer for the biggest facilities. Researchers led by Gianluca Guidi of Harvard's T.H. Chan School of Public Health used satellite imagery to find 403 \u0026quot;hyperscale\u0026quot; data centers in the US. They estimate that between May 2024 and April 2025 these facilities used about 82 terawatt-hours of electricity, roughly 1.8% of the US total. The Verge's Justine Calma reports on the findings.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eFor scale, MIT's John Sterman (not an author of the study) notes that this is more electricity than about 148 countries each use in a year, including Austria, Israel, and Venezuela. About 54% of that power likely came from gas and coal, producing an estimated 25.7 million metric tons of CO2. That is comparable to Denmark's annual carbon footprint.\u003c/p\u003e\n\u003cp\u003eThe study has limits. Hyperscale sites run more than just AI, and they are only a fraction of all US data centers. It also leaves out local air pollution from new gas plants and on-site turbines. Guidi's takeaway is still a hopeful one. The footprint isn't \u0026quot;some fixed property of the technology\u0026quot;; it depends on the electricity system behind it. \u0026quot;We have choices about where we build and how we power this infrastructure.\u0026quot;\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Justine Calma"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard",
+    "published_at": "2026-11-16",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-energy",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "efficiency"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-19",
+  "date": "2026-11-16",
+  "related": [
+    {
+      "id": "card_969523",
+      "slug": "ai-energy-and-water",
+      "type": "concept",
+      "title": "AI's Energy \u0026 Water",
+      "hook": "Every chatbot reply runs in a warehouse of power-hungry computers somewhere. AI's convenience has a real physical footprint — in electricity, water for cooling, and carbon.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_f2da86",
+      "slug": "google-electricity-use-2025",
+      "type": "news",
+      "title": "Google's AI Buildout Drove a 37% Jump in Electricity Use",
+      "hook": "Google's own numbers show its electricity use jumped 37% in 2025, driven largely by the data centers behind its AI push — a concrete figure in the debate over AI's energy footprint.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "card_e754b5",
+      "slug": "anthropic-s1-natural-gas",
+      "type": "news",
+      "title": "Anthropic's IPO Filing Admits AI Runs Increasingly on Natural Gas",
+      "hook": "In its own IPO paperwork, Anthropic concedes that the data centers powering AI increasingly rely on natural gas, and that the fight for electricity is 'intense.'",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-26"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_969523",
+      "slug": "ai-energy-and-water",
+      "type": "concept",
+      "title": "AI's Energy \u0026 Water",
+      "hook": "Every chatbot reply runs in a warehouse of power-hungry computers somewhere. AI's convenience has a real physical footprint — in electricity, water for cooling, and carbon.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_82c668#0",
+      "format": "flip",
+      "prompt": "Why does the study say AI's carbon footprint isn't fixed?",
+      "back_html": "\u003cp\u003eThe same computers pollute more or less depending on the grid powering them.\nChoices about where data centers are built and how they're powered change the impact.\u003c/p\u003e"
+    },
+    {
+      "id": "card_82c668#1",
+      "format": "quiz",
+      "prompt": "Why did these data centers produce so much CO2?",
+      "choices": [
+        {
+          "text": "About half their electricity likely came from gas and coal",
+          "correct": true
+        },
+        {
+          "text": "They burn fuel directly to cool their chips",
+          "correct": false
+        },
+        {
+          "text": "Most of them run on their own diesel generators",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRoughly 54% of the power the 403 hyperscale facilities used likely came from\ngas and coal on the local grids.\u003c/p\u003e"
+    },
+    {
+      "id": "card_82c668#2",
+      "format": "flip",
+      "prompt": "What is a 'hyperscale' data center?",
+      "back_html": "\u003cp\u003eA massive facility spanning millions of square feet. Developers are racing to\nbuild them largely to support generative AI.\u003c/p\u003e"
+    }
+  ]
+}

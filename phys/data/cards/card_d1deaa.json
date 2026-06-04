@@ -1,0 +1,118 @@
+{
+  "id": "card_d1deaa",
+  "slug": "continuous-lattice-clock-no-dead-time",
+  "type": "paper",
+  "title": "An Optical Clock That Never Stops to Reload",
+  "hook": "Most optical lattice clocks pause between measurements to reload atoms, and noise leaks in during the gaps. This strontium clock streams atoms through continuously, so it never stops measuring.",
+  "key_points": [
+    "Conventional optical lattice clocks run in cycles, with dead time between measurements.",
+    "That dead time causes Dick noise, a source of error, and makes clocks depend on ultrastable optical cavities.",
+    "This strontium clock steadily feeds atoms from a reservoir into a moving optical lattice, with no dead time.",
+    "Measuring along the atoms' path instead of in time steps makes it immune to Dick noise.",
+    "Compared with another strontium clock 750 km away by fiber, instability stayed below 2×10⁻¹⁸."
+  ],
+  "content_html": "\u003cp\u003eOptical lattice clocks are the most precise timekeepers ever built, but most of them run in cycles: trap atoms, probe them, then stop and reload. That dead time causes a well-known error called Dick noise and forces clocks to rely on ultrastable optical cavities. Yang Zhang and colleagues report a strontium-88 \u0026quot;continuous atomic-beam lattice\u0026quot; (CABLE) clock that has no dead time.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe clock steadily extracts atoms from a magneto-optical trap reservoir into a moving optical lattice, then probes them along their path (spatial Ramsey spectroscopy) instead of in timed steps, which makes it intrinsically immune to Dick noise. Compared over a 750 km optical fiber link with an independent strontium clock, its fractional frequency instability stayed below 2×10⁻¹⁸ at averaging times beyond 20,000 s. The authors' noise analysis suggests the design could reach the 10⁻¹⁹ level, and they pitch it as a route to transportable and space-based optical clocks.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yang Zhang",
+      "Qucheng Miao",
+      "Chonghang Chen",
+      "Yu-Chen Zhang",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2612.16621",
+    "published_at": "2026-12-10",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "atomic-nuclear",
+    "light-optics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-14",
+  "date": "2026-12-10",
+  "related": [
+    {
+      "id": "card_eda053",
+      "slug": "clocks-agree-across-europe",
+      "type": "paper",
+      "title": "Two Optical Clocks 2,220 km Apart Agree to 5 Parts in 10^18",
+      "hook": "A clock in the UK and one in Germany, linked by 2,220 km of fibre, ticked in step to below five parts in a quintillion — a milestone toward redefining the second.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-21"
+    },
+    {
+      "id": "card_7250bf",
+      "slug": "multi-ion-clock-beats-noise",
+      "type": "paper",
+      "title": "More Ions, Steadier Ticks: A Multi-Ion Optical Clock Scales Up",
+      "hook": "Single-ion clocks are accurate but slow to average down. Running eight indium ions at once cut the noise exactly as quantum theory allows, with errors near 1 part in 10^18.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "card_5e4f42",
+      "slug": "optical-clocks-redshift-across-latitudes",
+      "type": "paper",
+      "title": "Earth's Spin Sharpens a Test of Einstein's Clock Slowdown",
+      "hook": "Two optical atomic clocks placed 4 degrees of latitude apart tested gravity's slowing of time twice as precisely as any previous ground-based test, by putting Earth's rotation to use.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-11-20"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_d6127d",
+      "slug": "inside-the-atom",
+      "type": "concept",
+      "title": "Inside the Atom",
+      "hook": "An atom is almost entirely empty space wrapped around a tiny, dense nucleus — and the number of protons in that nucleus is what makes an atom gold instead of oxygen.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d1deaa#0",
+      "format": "flip",
+      "prompt": "What is \"dead time\" in a conventional optical lattice clock, and why is it a problem?",
+      "back_html": "\u003cp\u003eThe clock runs in cycles and stops measuring while it reloads atoms. The gaps cause Dick noise and\nmake the clock rely on ultrastable optical cavities.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d1deaa#1",
+      "format": "quiz",
+      "prompt": "How does the CABLE clock avoid dead time?",
+      "choices": [
+        {
+          "text": "It continuously extracts atoms from a reservoir into a moving optical lattice and measures them along the way",
+          "correct": true
+        },
+        {
+          "text": "It traps one atom permanently and measures it forever",
+          "correct": false
+        },
+        {
+          "text": "It runs two cyclic clocks and averages their readings",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAtoms stream steadily into a moving lattice, and spatial Ramsey spectroscopy probes them along\ntheir path, so the measurement never pauses.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d1deaa#2",
+      "format": "flip",
+      "prompt": "How did the team check the clock's stability against an independent clock?",
+      "back_html": "\u003cp\u003eThey compared it with an independent strontium lattice clock 750 km away over an optical fiber link.\nThe instability was below 2×10⁻¹⁸ at long averaging times.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "card_317711",
+  "slug": "third-law-of-black-holes-broken-in-vacuum",
+  "type": "paper",
+  "title": "Black Holes Can Reach Absolute-Zero Temperature After All",
+  "hook": "The third law of black-hole thermodynamics says no process can make a black hole extremal. A new proof builds one out of pure gravitational waves.",
+  "key_points": [
+    "An extremal Kerr black hole spins as fast as allowed and has zero Hawking temperature.",
+    "The 'third law' of black-hole thermodynamics says no physical process can reach that state in finite time.",
+    "Kehle and Unger earlier broke the law with charged matter; this proof needs only vacuum gravity.",
+    "Rotating pulses of gravitational radiation spin a Schwarzschild horizon up to the extremal limit.",
+    "Result: initial data containing an exactly Schwarzschild horizon that later becomes exactly extremal Kerr."
+  ],
+  "content_html": "\u003cp\u003eBlack holes obey laws that mirror thermodynamics, and the 'third law' said you can never spin or charge one up to the extremal limit, where its temperature drops to zero. Mathematician Stefan Czimek now proves the opposite for pure vacuum gravity.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe proof is a 'characteristic gluing' theorem. Any symmetry sphere outside a Kerr or Schwarzschild black hole can be joined, along a single outgoing light-like surface, to the horizon of a large extremal Kerr black hole. Physically, rotating pulses of gravitational radiation carry in angular momentum until the spin hits the extremal value, and then the incoming radiation fades away. The construction gives one-ended vacuum initial data that contains an exactly Schwarzschild apparent horizon early on and an exactly extremal Kerr event horizon later. Kehle and Unger had already found a counterexample using charged matter. This version needs no matter at all, and it proves their vacuum conjecture.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Stefan Czimek"
+    ],
+    "url": "https://arxiv.org/abs/2610.35836",
+    "published_at": "2026-10-26",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "heat-thermo"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-29",
+  "date": "2026-10-26",
+  "related": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_30a04a",
+      "slug": "black-hole-laws-get-a-dynamical-upgrade",
+      "type": "news",
+      "title": "Hawking's Black Hole Laws Get a Real-World Upgrade",
+      "hook": "Hawking's famous black hole laws only strictly work for black holes frozen in perfect equilibrium. A new framework extends them to real black holes that merge, grow, and evaporate.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-13"
+    },
+    {
+      "id": "card_7744ba",
+      "slug": "kerr-uniqueness-proved",
+      "type": "paper",
+      "title": "Why the Universe Only Allows One Black Hole at Rest",
+      "hook": "Could two black holes sit perfectly still beside each other forever? A new proof says no — in the stationary vacuum case, the pull between them is always attractive, so Kerr stands alone.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_02ca0c",
+      "slug": "absolute-zero",
+      "type": "concept",
+      "title": "Absolute Zero: The Coldest Possible Temperature",
+      "hook": "There's no limit to how hot things can get, but cold has a floor. At absolute zero, −273°C, particle motion bottoms out — and you can get achingly close but never quite reach it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_317711#0",
+      "format": "flip",
+      "prompt": "What does the third law of black-hole thermodynamics claim?",
+      "back_html": "\u003cp\u003eThat no physical process can turn a non-extremal black hole into an extremal one (zero temperature, maximal spin) in finite time, mirroring the law that absolute zero is unreachable.\u003c/p\u003e"
+    },
+    {
+      "id": "card_317711#1",
+      "format": "quiz",
+      "prompt": "What is new compared with Kehle and Unger's earlier counterexample?",
+      "choices": [
+        {
+          "text": "It uses only vacuum gravity (gravitational waves), with no charged matter",
+          "correct": true
+        },
+        {
+          "text": "It is the first to show black holes have entropy",
+          "correct": false
+        },
+        {
+          "text": "It uses quantum effects near the horizon",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe earlier counterexample relied on charged matter. Czimek's construction works with the vacuum Einstein equations alone, proving Kehle and Unger's vacuum conjecture.\u003c/p\u003e"
+    },
+    {
+      "id": "card_317711#2",
+      "format": "flip",
+      "prompt": "How does the construction push a black hole to extremality?",
+      "back_html": "\u003cp\u003eIt sends rotating, non-axisymmetric shear pulses of gravitational radiation that raise the angular momentum to the extremal value, then lets the incoming radiation die away.\u003c/p\u003e"
+    }
+  ]
+}

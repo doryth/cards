@@ -1,0 +1,115 @@
+{
+  "id": "card_913e83",
+  "slug": "electrons-decohere-near-metal",
+  "type": "paper",
+  "title": "Watching a Metal Surface Erase an Electron's Quantumness",
+  "hook": "Send electrons close to a metal and their wave-like behavior fades. An experiment now shows this happens through quantum Brownian motion, two decades after it was proposed.",
+  "key_points": [
+    "Decoherence is how environments wash out superpositions, turning quantum behavior classical.",
+    "Anglin, Paz and Zurek proposed that a nearby metal should decohere a passing electron.",
+    "Electrons sent through metal microchannels showed clear, continuously tunable decoherence.",
+    "The data agree quantitatively with quantum Brownian motion theory.",
+    "This decoherence also limits the resolution of electron microscopes and tiny electron devices."
+  ],
+  "content_html": "\u003cp\u003eWhy don't everyday objects show quantum interference? A big part of the answer is decoherence: the environment keeps 'measuring' them. Wayne Cheng-Wei Huang, Zilin Chen and Herman Batelaan test a classic version of this with free electrons skimming past metal.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAbout twenty years ago, Anglin, Paz and Zurek predicted that an electron passing near a metal surface would lose coherence through quantum Brownian motion, a dissipative coupling to the metal's charges. The team sent electrons through metal microchannels and saw clear signs of electron-metal decoherence that they could tune continuously. The results match theory quantitatively, which the authors say completes the long search for an experimental test of the proposal. It also makes electron-microchannel systems a platform for open quantum systems and free-electron quantum optics, and for testing Caldeira-Leggett dissipation theory.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Wayne Cheng-Wei Huang",
+      "Zilin Chen",
+      "Herman Batelaan"
+    ],
+    "url": "https://arxiv.org/abs/2610.37293",
+    "published_at": "2026-10-27",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-29",
+  "date": "2026-10-27",
+  "related": [
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_fbcad2",
+      "slug": "classical-probability-double-slit",
+      "type": "paper",
+      "title": "Can Classical Probability Alone Explain the Double-Slit Pattern?",
+      "hook": "The double-slit interference pattern is physics' go-to symbol of quantum weirdness. A theoretical study shows classical probability alone can reproduce it, given the right ingredients.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-13"
+    },
+    {
+      "id": "card_564986",
+      "slug": "gravity-collapse-test-comes-up-empty",
+      "type": "news",
+      "title": "What Kills Schrödinger's Cat? Probably Not Gravity",
+      "hook": "A germanium detector a kilometre under an Italian mountain watched for 62 days for the faint glow gravity-driven wavefunction collapse should emit. It saw nothing.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-21"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_913e83#0",
+      "format": "flip",
+      "prompt": "What is motional decoherence?",
+      "back_html": "\u003cp\u003eLoss of an object's ability to show interference between position states because its environment effectively 'measures' where it is. It is a key part of the quantum-to-classical transition.\u003c/p\u003e"
+    },
+    {
+      "id": "card_913e83#1",
+      "format": "quiz",
+      "prompt": "What mechanism does this experiment identify behind electron-metal decoherence?",
+      "choices": [
+        {
+          "text": "Quantum Brownian motion: dissipative interaction with the metal",
+          "correct": true
+        },
+        {
+          "text": "Gravity-induced wavefunction collapse",
+          "correct": false
+        },
+        {
+          "text": "Collisions with air molecules",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe measured decoherence matches quantum Brownian motion theory, confirming the Anglin-Paz-Zurek proposal for electrons near metal.\u003c/p\u003e"
+    },
+    {
+      "id": "card_913e83#2",
+      "format": "flip",
+      "prompt": "Why does electron decoherence matter for practical technology?",
+      "back_html": "\u003cp\u003eIt limits the resolution of electron microscopes and affects how miniaturized quantum electron devices work.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "card_915472",
+  "slug": "resonator-noise-scales-with-volume",
+  "type": "paper",
+  "title": "Shrink a Sensor, Get More Noise — and Q Has Nothing to Do With It",
+  "hook": "Mechanical frequency sensors have never hit their fundamental limit. Surveying 13 decades of devices, one invariant explains why: the 1/f noise floor tracks volume, not quality factor.",
+  "key_points": [
+    "Mechanical frequency-shift sensors have never reached their thermomechanical or quantum limits — every material, size and readout leaves a 1/f floor 1-3 orders of magnitude higher.",
+    "Across the published record the flicker-noise coefficient scales as h-1 proportional to 1/V, with h-1 times V holding constant across 13 decades of device size.",
+    "Volume-independent noise is excluded at 9 sigma; simple site-averaging at 3.8 sigma.",
+    "No dependence on quality factor Q survives: reported Q^-n laws appear only because Q and volume vary together in those datasets.",
+    "When Q and volume are decoupled, only the volume scaling remains.",
+    "Consequence for design: mass resolution follows the square root of (h-1 V) times V — so miniaturizing costs you frequency stability."
+  ],
+  "content_html": "\u003cp\u003eA mechanical resonator used as a sensor works by frequency shift: land a mass on it, or feel a force, and its resonance moves. In principle the floor on how small a shift you can read is set by thermomechanical or quantum noise. In practice, no device ever built has gotten there — every material, every size, every transduction scheme runs into a 1/f flicker-noise floor one to three orders of magnitude higher. The question has always been what sets that floor.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eM. L. Roukes takes the survey approach: pull the published record together and look for what actually predicts the flicker-noise coefficient. The answer is volume. Across 13 decades of device size, the product of the flicker coefficient and the device volume is invariant — the noise coefficient goes as 1/V. The alternatives fare badly: volume-independent noise is excluded at 9 sigma, simple site-averaging at 3.8 sigma.\u003c/p\u003e\n\u003cp\u003eThe more interesting casualty is quality factor. A long literature reports 1/f noise scaling as some power of Q, but Roukes argues those fits work only because Q and volume co-vary in the relevant datasets. Where the two are decoupled, the Q dependence evaporates and only volume scaling survives. That reframes the design problem for nanomechanical sensing: mass resolution follows the square root of the invariant times the volume, so making devices smaller — the usual instinct for better mass sensitivity — buys you a worse frequency-noise floor at the same time. Preprint on arXiv.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "M. L. Roukes"
+    ],
+    "url": "https://arxiv.org/abs/2609.16668",
+    "published_at": "2026-09-15",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "waves-sound"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-17",
+  "date": "2026-09-15",
+  "related": [
+    {
+      "id": "card_e7bcdb",
+      "slug": "quantum-sensor-error-budgets",
+      "type": "paper",
+      "title": "Sensitivity Is Only a Third of What a Quantum Sensor Owes You",
+      "hook": "Two quantum magnetometers with identical headline sensitivity can disagree about the field by a factor of nearly 200. A new framework says which physical mechanism is to blame for which failure.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_121806",
+      "slug": "nanosphere-feels-a-single-atom",
+      "type": "paper",
+      "title": "A Nanosphere That Feels One Atom Hit It",
+      "hook": "Cool a levitated nanosphere into its quantum ground state and it becomes an exquisite force sensor — sensitive enough to register the kick from a single xenon atom.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-18"
+    },
+    {
+      "id": "card_dc491e",
+      "slug": "squeezing-a-levitated-nanoparticle",
+      "type": "paper",
+      "title": "Squeezing a Speck of Glass at Room Temperature",
+      "hook": "Quantum-squeezed mechanical motion normally demands a dilution fridge. This team squeezed a levitated nanoparticle 11 dB below vacuum noise in 250 nanoseconds — in a room-temperature vacuum chamber.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-11"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_915472#0",
+      "format": "flip",
+      "prompt": "What quantity does the 1/f flicker-noise floor of a mechanical resonator actually scale with?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eInverse device volume.\u003c/strong\u003e The product of the flicker-noise coefficient and the volume\nis invariant across 13 decades of device size; the noise itself is not volume-independent\n(excluded at 9 sigma).\u003c/p\u003e"
+    },
+    {
+      "id": "card_915472#1",
+      "format": "quiz",
+      "prompt": "Why had earlier work reported that 1/f noise depends on quality factor Q?",
+      "choices": [
+        {
+          "text": "In those datasets Q and volume co-varied, so a volume law masqueraded as a Q law",
+          "correct": true
+        },
+        {
+          "text": "Higher-Q resonators genuinely dissipate more flicker noise",
+          "correct": false
+        },
+        {
+          "text": "Q was mismeasured in the earlier experiments",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWhen Q and volume vary together, Q^-n fits work equally well. Decouple them and only\nthe volume scaling survives.\u003c/p\u003e"
+    },
+    {
+      "id": "card_915472#2",
+      "format": "flip",
+      "prompt": "What practical tension does this create for nanomechanical mass sensing?",
+      "back_html": "\u003cp\u003eSmaller devices are attractive for sensitivity, but shrinking volume raises the 1/f\nfrequency-noise floor — mass resolution scales as the square root of (h-1 V) times V,\nso miniaturization is not a free win.\u003c/p\u003e"
+    }
+  ]
+}

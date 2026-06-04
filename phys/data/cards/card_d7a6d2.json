@@ -1,0 +1,119 @@
+{
+  "id": "card_d7a6d2",
+  "slug": "sn-helios-lensed-supernova-z3",
+  "type": "paper",
+  "title": "SN Helios: A Lensed Supernova That Could Pass for the Most Distant Galaxy",
+  "hook": "JWST caught a star exploding 12 billion years ago, magnified by a galaxy cluster. A second image is due within a few years — and without follow-up it would have looked like a record-breaking galaxy.",
+  "key_points": [
+    "SN Helios is a Type II (hydrogen-rich) supernova at redshift z = 3.34, strongly lensed by the galaxy cluster RXC J0018.5+1626.",
+    "The cluster magnifies the observed image about 10 to 20 times, and lens models predict another image should appear within roughly 2 to 6 years.",
+    "Timing that delayed image would give a Hubble-constant measurement from a source beyond z = 3, far deeper than past lensed supernovae.",
+    "Its host galaxy is undetected, hinting that ultra-faint galaxies produce more core-collapse supernovae per unit of star formation.",
+    "From a single snapshot it mimics a z ~ 16 galaxy, so its spectrum becomes a template for vetting extreme high-redshift candidates."
+  ],
+  "content_html": "\u003cp\u003eIn July 2026, JWST imaging of a galaxy cluster for the VENUS survey turned up a faint red dot that wasn't there in December 2024. Follow-up spectroscopy showed broad hydrogen lines with the telltale P-Cygni shape of an expanding shell: a Type II supernova — the death of a hydrogen-rich massive star — at redshift 3.34, its light bent and magnified 10 to 20 times by the cluster's gravity.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe team, led by Seiji Fujimoto with dozens of collaborators, reported the discovery on arXiv in September 2026. The headline is what comes next: independent lens models predict another image of the same explosion should arrive within about 2 to 6 years. Because the delay between images depends on the lens mass and on how fast the universe expands, catching it would give a Hubble-constant measurement from a source beyond z = 3 — a new, much deeper rung for the time-delay method already used on closer lensed supernovae.\u003c/p\u003e\n\u003cp\u003eThere's also a cautionary tale. Seen in a single snapshot, SN Helios has exactly the colors of a galaxy at z ~ 16, and galaxy-template fits strongly prefer that wrong answer. The authors offer its spectrum as a template for weeding such impostors out of high-redshift searches. And because its host galaxy is undetected even in deep imaging, the event adds support to the idea that the faintest galaxies produce core-collapse supernovae at an elevated rate.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Seiji Fujimoto",
+      "Conor Larison",
+      "Justin D. R. Pierel",
+      "Lukas J. Furtak",
+      "Masamune Oguri",
+      "Adi Zitrin"
+    ],
+    "url": "https://arxiv.org/abs/2609.30440",
+    "published_at": "2026-09-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper",
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-28",
+  "date": "2026-09-24",
+  "related": [
+    {
+      "id": "card_2b860b",
+      "slug": "lensed-superluminous-supernova-sn2025wny",
+      "type": "paper",
+      "title": "One Supernova, Five Images, and a New Way to Measure the Universe",
+      "hook": "A gravitational lens split a colossal exploding star into five copies. Timing the gaps between them gives a fresh, ladder-free measurement of how fast the cosmos expands.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_0ac579",
+      "slug": "hubble-tension",
+      "type": "paper",
+      "title": "The Hubble Tension: Cosmology's Stubborn Crisis",
+      "hook": "Two trustworthy ways of measuring how fast the universe expands keep disagreeing — and a decade of cross-checks has only hardened the gap into a genuine crisis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    },
+    {
+      "id": "card_7d45d8",
+      "slug": "tdcosmo-jwst-hubble-constant",
+      "type": "paper",
+      "title": "JWST Sharpens the Hubble Constant From Lensed Quasars",
+      "hook": "Three quasars, each split into four images by a galaxy in front. Re-modeled with JWST optics, they pin the expansion rate at 73.5 — on the high side of the Hubble tension.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "card_8869c9",
+      "slug": "supernovae-and-neutron-stars",
+      "type": "concept",
+      "title": "Supernovae \u0026 Neutron Stars",
+      "hook": "When a giant star dies, its core collapses and its outer layers blast away in a supernova that can briefly outshine an entire galaxy — leaving behind something extraordinary.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_d7a6d2#0",
+      "format": "flip",
+      "prompt": "Why are astronomers waiting years for a second image of SN Helios?",
+      "back_html": "\u003cp\u003eEach lensed image takes a different path around the cluster, so the light arrives at\ndifferent times. Models predict another image in about 2 to 6 years, and the size of that\ndelay encodes the Hubble constant.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d7a6d2#1",
+      "format": "quiz",
+      "prompt": "What could SN Helios have been mistaken for without multi-epoch JWST data?",
+      "choices": [
+        {
+          "text": "A galaxy at redshift around 16, far beyond any confirmed galaxy",
+          "correct": true
+        },
+        {
+          "text": "A nearby brown dwarf inside the Milky Way",
+          "correct": false
+        },
+        {
+          "text": "A gamma-ray burst afterglow from a neutron-star merger",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIn single-epoch imaging its colors match a z ~ 16 Lyman-break galaxy. Only the new-appearing\ntransient and its spectrum revealed a Type II supernova at z = 3.34.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d7a6d2#2",
+      "format": "flip",
+      "prompt": "What does the missing host galaxy of SN Helios suggest?",
+      "back_html": "\u003cp\u003eThe host is too faint to detect even with deep imaging and ALMA, which supports the idea\nthat ultra-faint galaxies make more core-collapse supernovae per unit of star formation.\u003c/p\u003e"
+    }
+  ]
+}

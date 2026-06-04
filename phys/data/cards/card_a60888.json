@@ -1,0 +1,115 @@
+{
+  "id": "card_a60888",
+  "slug": "the-moon-may-have-formed-in-hours",
+  "type": "news",
+  "title": "A Moon Built in Five Hours",
+  "hook": "The standard story gives the Moon centuries to condense out of a debris disk. New simulations say that if early Earth had real material strength, it could have assembled intact in about five hours.",
+  "key_points": [
+    "The giant-impact hypothesis says a Mars-sized body, Theia, struck the young Earth.",
+    "Simulations have long treated both worlds as fluids, producing a debris disk that slowly coalesces.",
+    "Adding realistic temperature and material strength changes the outcome dramatically.",
+    "Some of those runs spat out a single intact Moon in roughly five hours rather than a disk.",
+    "How hot and how strong the two bodies were turns out to matter as much as the impact geometry."
+  ],
+  "content_html": "\u003cp\u003eThe Moon's origin story has been stable for decades: a Mars-sized body called Theia hit the infant Earth, blasted a ring of molten debris into orbit, and that ring gradually gathered itself into the Moon. New simulations suggest the collision may have had a much less patient option available — assembling an intact Moon in about five hours.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe difference comes from what the models assume the colliding worlds were made of. Giant-impact simulations have generally treated Earth and Theia as fluids, which is a reasonable simplification for an event violent enough to melt rock and which makes the computation tractable. The researchers instead varied how hot and how mechanically strong each body was, and found the outcome swung on those parameters. Some impacts reproduced the familiar debris disk. Others skipped it: material was thrown clear and settled into a single intact satellite on a timescale of hours. That is a genuinely different history, and it matters because the disk pathway is what much of the reasoning about the Moon's chemistry hangs on — how thoroughly Earth's and Theia's material mixed, and why lunar rocks look isotopically so much like Earth's. A fast, intact formation would demand a different account. These are simulation results, not evidence from lunar samples; see the release for the parameter study.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260909231729.htm",
+    "published_at": "2026-09-10",
+    "license": "ScienceDaily (press summary)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "news",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-14",
+  "date": "2026-09-10",
+  "related": [
+    {
+      "id": "card_30885a",
+      "slug": "change-6-solar-wind-lunar-asymmetry",
+      "type": "news",
+      "title": "Why the Solar Wind Hits the Moon's Two Sides Differently",
+      "hook": "The Moon's near and far hemispheres soak up the solar wind unequally — because Earth's own magnetic shield shadows the near side. Chang'e-6's far-side dirt caught the difference.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-21"
+    },
+    {
+      "id": "card_5e3470",
+      "slug": "neptune-moons-from-shattered-worlds",
+      "type": "news",
+      "title": "Neptune's Little Moons Are Wreckage",
+      "hook": "JWST found clay minerals on Neptune's inner moons — the kind that only form with liquid water. The catch: those moons have no water ice of their own.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_4d9ce5",
+      "slug": "meteorite-that-killed-dinosaurs",
+      "type": "news",
+      "title": "Scientists identify the rare meteorite that killed the dinosaurs 66 million years ago",
+      "hook": "The asteroid that ended the dinosaurs' long reign turns out to be an exceptionally rare type of space rock — and its chemistry rewrites how it actually killed them.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-19"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a60888#0",
+      "format": "flip",
+      "prompt": "What assumption in giant-impact simulations do these results challenge?",
+      "back_html": "\u003cp\u003eThat the colliding worlds can be modelled as \u003cstrong\u003efluids\u003c/strong\u003e. Including their temperature and\nmaterial strength changes which outcomes the collision produces.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a60888#1",
+      "format": "quiz",
+      "prompt": "What alternative outcome did some of the new simulations produce?",
+      "choices": [
+        {
+          "text": "A single intact Moon forming in about five hours, with no debris-disk stage",
+          "correct": true
+        },
+        {
+          "text": "Two moons that later merged over a billion years",
+          "correct": false
+        },
+        {
+          "text": "No moon at all under any impact conditions",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe runs split between the familiar debris disk and a direct, very fast assembly of an\nintact Moon — roughly a five-hour process.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a60888#2",
+      "format": "quiz",
+      "prompt": "According to the study, what strongly influences which outcome you get?",
+      "choices": [
+        {
+          "text": "How hot and how physically strong the early Earth and Theia were",
+          "correct": true
+        },
+        {
+          "text": "The chemical composition of Theia's atmosphere",
+          "correct": false
+        },
+        {
+          "text": "The Sun's magnetic field at the time of impact",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThermal state and material strength were the decisive parameters — exactly the properties\na fluid-only model throws away.\u003c/p\u003e"
+    }
+  ]
+}

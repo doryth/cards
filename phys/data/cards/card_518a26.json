@@ -1,0 +1,101 @@
+{
+  "id": "card_518a26",
+  "slug": "niobium-phosphide-wires-beat-copper-when-thin",
+  "type": "news",
+  "title": "A Wire Material That Conducts Better as It Shrinks",
+  "hook": "Copper gets worse as chip wiring narrows. Niobium phosphide does the opposite: its resistivity drops as the wire gets thinner, because current rides along its surfaces.",
+  "key_points": [
+    "In copper, electrons scatter off wire boundaries, so resistivity rises as wires shrink to nanometre scales.",
+    "Stanford researchers found niobium phosphide nanoribbons get less resistive as they narrow, at room temperature.",
+    "The narrowest ribbons were about 5–6 nm wide and roughly 1.5 nm thick.",
+    "In this topological semimetal, more current flows along surfaces and edges, where backscattering is suppressed.",
+    "The team stresses more research is needed; it has not yet shown an outright copper replacement."
+  ],
+  "content_html": "\u003cp\u003eA modern chip can contain kilometres of tiny copper wiring, and as those wires shrink, electrons bounce off their edges more often, pushing resistance up and wasting energy. In a Nature paper reported in December 2026, Stanford engineers led by Eric Pop and Shan Wang, with first author Haotian Su, show that niobium phosphide behaves the opposite way: its resistivity falls as the wire gets narrower, at room temperature.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eNiobium phosphide is a topological semimetal. In nanoribbons down to about 5–6 nm wide, a growing share of the current flows along surfaces and edges, where the electrons' spin is locked to their direction of motion and backscattering is suppressed. The authors report this conduction is insensitive to surface roughness and oxidation. The team cautions that more research is needed before any commercial use and is now testing other semimetals, durability and temperature effects.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/12/261213004654.htm",
+    "published_at": "2026-12-14",
+    "license": "ScienceDaily (summary; link out)"
+  },
+  "topic_ids": [
+    "electricity-magnetism",
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-17",
+  "date": "2026-12-14",
+  "related": [
+    {
+      "id": "card_b123c0",
+      "slug": "semiconductors-and-transistors",
+      "type": "concept",
+      "title": "Semiconductors and the Transistor",
+      "hook": "The entire digital world rests on a tiny switch with no moving parts. The transistor — made from carefully tuned silicon — is the on/off building block behind every chip.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_07a017",
+      "slug": "metal-film-thickness-controls-electrons",
+      "type": "news",
+      "title": "A Few Atoms Thinner, a Whole New Metal",
+      "hook": "Shave a metal film by just a couple of nanometers and its electronic behavior can change dramatically — a surprising new dial for tuning materials.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-06"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_2a4c51",
+      "slug": "circuits-and-ohms-law",
+      "type": "concept",
+      "title": "Circuits and Ohm's Law",
+      "hook": "Three quantities run every circuit — voltage, current, and resistance — and one tidy rule ties them together: voltage equals current times resistance.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_518a26#0",
+      "format": "flip",
+      "prompt": "Why does copper wiring get worse as chips shrink?",
+      "back_html": "\u003cp\u003eAs wires narrow, electrons scatter more often off the wire's boundaries, which raises resistivity.\u003c/p\u003e"
+    },
+    {
+      "id": "card_518a26#1",
+      "format": "quiz",
+      "prompt": "Why does niobium phosphide conduct better as its wires get thinner?",
+      "choices": [
+        {
+          "text": "More current flows along its surfaces and edges, where backscattering is suppressed",
+          "correct": true
+        },
+        {
+          "text": "It becomes a superconductor at room temperature below 6 nm",
+          "correct": false
+        },
+        {
+          "text": "Thinner wires contain more free electrons per atom",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIn this topological semimetal, surface and edge conduction dominates in narrow ribbons and resists scattering, even from roughness and oxidation.\u003c/p\u003e"
+    },
+    {
+      "id": "card_518a26#2",
+      "format": "flip",
+      "prompt": "Is niobium phosphide ready to replace copper in chips?",
+      "back_html": "\u003cp\u003eNot yet. The researchers say additional work is needed on durability, temperature behaviour and other materials.\u003c/p\u003e"
+    }
+  ]
+}

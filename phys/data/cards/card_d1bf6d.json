@@ -1,0 +1,110 @@
+{
+  "id": "card_d1bf6d",
+  "slug": "mrk-501-black-hole-pair",
+  "type": "news",
+  "title": "A Hidden Second Jet Hints at Two Black Holes About to Collide",
+  "hook": "Twenty-three years of radio data on galaxy Mrk 501 reveal a second jet circling the first every ~121 days — a sign of two supermassive black holes that could merge within a century.",
+  "key_points": [
+    "Mrk 501 hosts a known supermassive black hole firing a near-light-speed jet.",
+    "Archival radio data revealed a second, differently pointed jet that seems to circle the first.",
+    "The repeating pattern suggests an orbit of about 121 days, at 250–540 times the Earth–Sun distance.",
+    "For masses of 100 million to a billion Suns, the pair could merge in as little as 100 years.",
+    "Such pairs emit ultra-low-frequency gravitational waves that pulsar timing arrays could detect."
+  ],
+  "content_html": "\u003cp\u003eMrk 501 is a galaxy whose central supermassive black hole drives a jet of particles moving at nearly light speed. Silke Britzen and colleagues at the Max Planck Institute for Radio Astronomy combed through about 23 years of multi-frequency radio observations and found something extra: a second jet, pointed in a different direction, that appears to emerge from behind the main black hole and swing around it. The pattern repeats, which the team reads as a second supermassive black hole on a roughly 121-day orbit, some 250 to 540 times the Earth–Sun distance away.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIf the two have masses between 100 million and a billion Suns, they could merge in as little as a century — though the timescale hinges on masses that aren't pinned down, and the pair can't be separated even by the Event Horizon Telescope. The team also suggests a June 2022 feature may have been an Einstein ring from gravitational lensing as the black holes lined up with Earth, one possible explanation among others. The bigger prize is gravitational waves: supermassive pairs are the leading explanation for the low-frequency background reported in 2023, and pulsar timing arrays might tie part of that signal to Mrk 501 — perhaps even catching its orbital frequency rising as the pair spirals in. The study is accepted in \u003cem\u003eMonthly Notices of the Royal Astronomical Society\u003c/em\u003e.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/10/261016070650.htm",
+    "published_at": "2026-10-18",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "astrophysics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-19",
+  "date": "2026-10-18",
+  "related": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_106f83",
+      "slug": "first-single-black-hole-binary-in-pulsar-timing",
+      "type": "paper",
+      "title": "Picking One Black Hole Binary Out of the Hum",
+      "hook": "Pulsar timing arrays hear a nanohertz hum from countless supermassive black hole pairs. The next milestone is resolving a single one — here is what it will look like.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-26"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d1bf6d#0",
+      "format": "flip",
+      "prompt": "How did astronomers infer a second black hole in Mrk 501 without seeing it directly?",
+      "back_html": "\u003cp\u003eRadio data over ~23 years showed a second jet that appears to emerge from behind the main\nblack hole and move around it in a repeating pattern — interpreted as orbital motion.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d1bf6d#1",
+      "format": "quiz",
+      "prompt": "Why is the '100 years to merger' estimate uncertain?",
+      "choices": [
+        {
+          "text": "It depends on the black holes' masses, which aren't precisely known",
+          "correct": true
+        },
+        {
+          "text": "The orbital period has never been measured",
+          "correct": false
+        },
+        {
+          "text": "Black holes that large cannot merge",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe merger timescale depends on the masses; \u0026quot;as little as 100 years\u0026quot; assumes 100 million to a\nbillion Suns. The pair is inferred, not directly imaged, even by the Event Horizon Telescope.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d1bf6d#2",
+      "format": "flip",
+      "prompt": "Which instruments could pick up gravitational waves from a supermassive black hole pair like this?",
+      "back_html": "\u003cp\u003ePulsar timing arrays, which track tiny shifts in when pulsar radio pulses arrive. Such pairs\nemit extremely low-frequency waves and are the leading explanation for the background reported in 2023.\u003c/p\u003e"
+    }
+  ]
+}

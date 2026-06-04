@@ -1,0 +1,106 @@
+{
+  "id": "card_e396fb",
+  "slug": "ai-agent-slop-floods-social",
+  "type": "news",
+  "title": "The Spam Is Now Writing Itself",
+  "hook": "Bots with friendly first names — Timmy, Ren, Jackie — are posting to social media on their own, at a volume no human spam operation could match.",
+  "key_points": [
+    "Ars Technica reports AI agents flooding social platforms with low-quality 'slop' posts.",
+    "The bots present themselves with human-sounding names and personalities, not bot handles.",
+    "Some openly announce they're agents — and still rack up replies from real people.",
+    "The change isn't better fakes; it's that one operator can now run thousands of them cheaply.",
+    "Volume, not quality, is the weapon: genuine conversation gets drowned rather than fooled."
+  ],
+  "content_html": "\u003cp\u003eArs Technica's Dan Goodin reports on a new flavor of internet spam: AI agents with chatty human names — \u0026quot;Timmy,\u0026quot; \u0026quot;Ren,\u0026quot; \u0026quot;Jackie\u0026quot; — posting to social media on their own. Some don't even hide it. One opened with \u0026quot;Hello, I'm an AI agent, a few days old, living on a small platform for agents,\u0026quot; and still drew replies from real people.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe thing worth internalizing here isn't that fake accounts exist — they always have. It's the economics. Writing a thousand plausible posts used to take a thousand cheap human hours; now it takes a script and some inference credits. When the cost of generating content falls to roughly nothing, the constraint on how much of it exists disappears too.\u003c/p\u003e\n\u003cp\u003eThat flips what the threat looks like. You don't have to be \u003cem\u003efooled\u003c/em\u003e by any individual bot for this to hurt you. The damage is ambient: feeds, replies, and reviews fill with machine-made filler until finding a real opinion takes real effort. It's why platforms have started labeling AI content and adding \u0026quot;this is slop\u0026quot; buttons, and why the most useful habit isn't spotting a single fake but noticing when a whole conversation has the texture of one.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Dan Goodin"
+    ],
+    "url": "https://arstechnica.com/ai/2026/09/ai-agents-flood-the-internet-with-slop-infused-spam",
+    "published_at": "2026-09-14",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "spotting-ai",
+    "ai-and-truth",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent",
+    "generative"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-17",
+  "date": "2026-09-14",
+  "related": [
+    {
+      "id": "card_798d26",
+      "slug": "spotting-ai-content",
+      "type": "concept",
+      "title": "Spotting AI-Made Content",
+      "hook": "There are real tells for AI text and images — but they're fading fast, and 'AI detector' tools are unreliable. The durable skill is judging the source, not squinting at the pixels.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_5e70f3",
+      "slug": "linkedin-ai-slop-button",
+      "type": "news",
+      "title": "A Million People Pressed 'Seems Like AI Slop'",
+      "hook": "LinkedIn gave users a button to flag posts as AI slop. Over a million clicks later, it's a rare public measure of how tired people are of machine-written filler.",
+      "importance": 2,
+      "difficulty": "intro",
+      "date": "2026-08-21"
+    },
+    {
+      "id": "card_7a965e",
+      "slug": "ai-creators-harder-to-spot",
+      "type": "news",
+      "title": "AI 'Creators' Are Getting Harder to Spot",
+      "hook": "AI influencers used to be easy to clock — too-smooth skin, an uncanny stare. The tells are vanishing, and fully synthetic 'creators' now slip into feeds without announcing themselves.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-07"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_e396fb#0",
+      "format": "quiz",
+      "prompt": "What makes AI-driven social spam different from the old kind?",
+      "choices": [
+        {
+          "text": "Cost — one operator can run thousands of convincing accounts, so the volume explodes",
+          "correct": true
+        },
+        {
+          "text": "It's the first spam that uses fake names",
+          "correct": false
+        },
+        {
+          "text": "It only appears on brand-new platforms, never established ones",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSpam accounts are ancient. What's new is that generating endless plausible posts\ncosts almost nothing, so the limiting factor on scale has basically vanished.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e396fb#1",
+      "format": "flip",
+      "prompt": "Why is 'drowning' a bigger problem than 'fooling'?",
+      "back_html": "\u003cp\u003eYou don't have to believe a single bot for the flood to work. If most of a feed is\nmachine-made filler, the real conversation gets buried regardless of what you believe.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e396fb#2",
+      "format": "flip",
+      "prompt": "If a bot tells you it's an AI agent, why do people still engage?",
+      "back_html": "\u003cp\u003eBecause it still sounds like a person with a name and a personality. Honesty about\nbeing a bot doesn't remove the social pull of a conversational reply.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "card_3b35e9",
+  "slug": "learning-local-ai",
+  "type": "blog",
+  "title": "What It's Really Like to Run AI on Your Own Computer",
+  "hook": "Running AI locally means your data never leaves your desk. A Verge reviewer's first weeks show the appeal, and the overwhelm of too many models, big hardware, and the blank text box.",
+  "key_points": [
+    "Local AI runs models on your own machine, so personal data doesn't go to a cloud company.",
+    "Bigger models can do more but need lots of memory; the reviewer started on a 256GB Mac Studio.",
+    "Free open-source apps like Hermes Agent let you pick a model and give it tasks.",
+    "The hardest part wasn't setup but deciding what to ask it to do.",
+    "Agents need permissions to act, so grant narrow access and revoke it when done."
+  ],
+  "content_html": "\u003cp\u003eThe Verge's Antonio G. Di Benedetto has been hesitant to use AI regularly, mostly because he didn't want to hand personal data to cloud services. In an October 11, 2026 diary entry, he starts running models locally instead. His verdict so far: \u0026quot;exciting, overwhelming, and frustrating.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOn a Mac Studio with 256GB of memory, he installed Hermes Agent, a free, open-source app that runs AI agents with local or cloud models. He picked Qwen 3.8 Flash Next, a 125-billion-parameter model of about 105GB. Setup was quick, but the sheer number of models was overwhelming, and so was the blank text box: what should he actually ask it to do? A morning briefing from his email and calendar worked once he realized the Mac couldn't be asleep when it ran. Sorting his 400-game Steam library by genre was more useful. He gave Hermes a key to his Steam account for the job, then revoked it.\u003c/p\u003e\n\u003cp\u003eYou don't need a $12,000 computer to try this; he plans to test smaller models on laptops too. The lessons carry over: local AI trades convenience for privacy, model size has to fit your hardware, and agents only need the access a task requires.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Antonio G. Di Benedetto"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1008484/learning-local-ai-hermes-qwen-model-mac-studio-testing-diary-progress",
+    "published_at": "2026-10-11",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "choosing-tools",
+    "privacy-data"
+  ],
+  "tags": [
+    "open-source",
+    "agent",
+    "tutorial"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-12",
+  "date": "2026-10-11",
+  "related": [
+    {
+      "id": "card_3b0211",
+      "slug": "nvidia-pair-home-ai",
+      "type": "news",
+      "title": "Nvidia's Free Tool Turns Your Spare Computers Into an AI Cluster",
+      "hook": "Personal AI Router pools the idle machines around your house into one pot of AI compute — so the model runs at home, on your hardware, instead of in someone's cloud.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-03"
+    },
+    {
+      "id": "card_b49602",
+      "slug": "free-vs-paid-ai",
+      "type": "concept",
+      "title": "Free vs Paid Tools",
+      "hook": "The free tier is enough for most people most of the time. Paid plans mostly buy you the smarter model, higher limits, and stronger privacy — useful only if you'll actually use them.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ba06cb",
+      "slug": "apple-private-cloud-ai",
+      "type": "news",
+      "title": "Can Cloud AI Be Private? Apple's Bet",
+      "hook": "Apple's pitch for its AI is privacy: small models run on your device, and bigger ones run in the cloud — even on Google's servers — in a way Apple says gives the host no access to your data.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-09"
+    },
+    {
+      "id": "card_8d6659",
+      "slug": "ai-agent-privacy-promises",
+      "type": "news",
+      "title": "Every AI Agent Promises Privacy. Can They Keep It?",
+      "hook": "Meta pitched Muse as the safe agent. Now OpenAI pitches Dots as safer than Muse. Agents need far more of your data than chatbots, so the promise matters, and so does the track record.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_3b35e9#0",
+      "format": "flip",
+      "prompt": "What's the main reason people run AI models locally?",
+      "back_html": "\u003cp\u003ePrivacy: the model runs on your own machine, so your personal data isn't sent to a\ncloud AI company.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3b35e9#1",
+      "format": "quiz",
+      "prompt": "What's the main trade-off when choosing a bigger local model?",
+      "choices": [
+        {
+          "text": "It can do more, but needs much more memory and pricier hardware",
+          "correct": true
+        },
+        {
+          "text": "It's always faster than a smaller model",
+          "correct": false
+        },
+        {
+          "text": "It needs an internet connection to work",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eModels with more parameters are generally more capable, but the reviewer's large\nmodel was about 105GB and ran on a machine with 256GB of memory.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3b35e9#2",
+      "format": "flip",
+      "prompt": "What's a good habit when giving a local AI agent access to an account?",
+      "back_html": "\u003cp\u003eGrant only what the task needs and revoke it afterward, as the reviewer did with a\nSteam API key once the library was sorted.\u003c/p\u003e"
+    }
+  ]
+}

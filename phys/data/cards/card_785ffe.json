@@ -1,0 +1,126 @@
+{
+  "id": "card_785ffe",
+  "slug": "gluons-misbehave-inside-nuclei",
+  "type": "news",
+  "title": "ALICE Catches Gluons Misbehaving Inside Nuclei",
+  "hook": "Pack protons into a nucleus and their gluons stop adding up. ALICE has now resolved structures a quarter the size of a proton — and found a drop that 'nuclear shadowing' struggles to explain.",
+  "key_points": [
+    "Gluons are the carriers of the strong force, and at high energies a proton is mostly a seething cloud of them.",
+    "A big nucleus has fewer gluons than its proton count implies — the long-known 'nuclear shadowing' effect.",
+    "A rival explanation, gluon saturation, says gluons stop multiplying because they start recombining.",
+    "ALICE measured particle production at unprecedented resolution, probing about one-quarter of a proton's size.",
+    "At the smallest scales J/psi production dropped more than conventional shadowing accounts for."
+  ],
+  "content_html": "\u003cp\u003eA proton at high energy is not three tidy quarks. It is three quarks lost in a boiling sea of gluons, the particles that carry the strong force, and the higher the energy the more gluons there are. That growth cannot continue forever — the numbers would eventually violate basic consistency — and the question of how it stops is one of the open problems in strong-force physics. Physicists on the ALICE experiment at the Large Hadron Collider report a measurement that pushes on it.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThere are two stories on offer. The older one, nuclear shadowing, says nucleons packed into a nucleus screen each other, so a heavy nucleus shows fewer gluons than its nucleon count would suggest. The newer one, gluon saturation, says the growth is self-limiting: pack gluons densely enough and they begin recombining as fast as they are created. Distinguishing them requires looking at very small distances, where the densities are extreme. ALICE measured particle production at what the team describes as unprecedented spatial resolution, resolving structures around one-quarter of a proton's size, and saw production of the J/psi meson fall off more sharply at the smallest scales than conventional shadowing comfortably explains. The collaboration frames this as evidence pointing toward saturation rather than a settled verdict; a dense gluon state of this kind has been predicted for decades and never cleanly confirmed. See the release, and the ALICE publication it describes, for the measurement itself.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260911214303.htm",
+    "published_at": "2026-09-12",
+    "license": "ScienceDaily (press summary)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "news",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-14",
+  "date": "2026-09-12",
+  "related": [
+    {
+      "id": "card_8d54fc",
+      "slug": "gluon-junction-carries-baryon-number",
+      "type": "news",
+      "title": "What Actually Makes a Proton a Proton?",
+      "hook": "Textbooks say a proton's identity lives in its three quarks. RHIC data hint it is really carried by a Y-shaped junction of the gluons tying them together.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-16"
+    },
+    {
+      "id": "card_e16fb0",
+      "slug": "quark-gluon-plasma-in-light-ion-collisions",
+      "type": "paper",
+      "title": "Evidence for Sequential Υ(nS) Suppression in Light Ion Collisions",
+      "hook": "Physicists just found the same 'melting pattern' that signals a quark-gluon plasma — the universe's primordial soup — in much smaller particle collisions than ever confirmed before.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-15"
+    },
+    {
+      "id": "card_7ed9aa",
+      "slug": "nuclear-shape-from-tiny-big-bangs",
+      "type": "news",
+      "title": "A Tiny Big Bang Reveals the Shape of the Nucleus",
+      "hook": "Smashing small nuclei at CERN made quark-gluon plasma — the stuff that filled the universe microseconds after the Big Bang — and the debris carried a fingerprint of the colliding nuclei's shape.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-23"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_3206bb",
+      "slug": "how-many-elementary-particles",
+      "type": "news",
+      "title": "How Many Elementary Particles Are There, Really?",
+      "hook": "Count the Standard Model's particles and you might say 17 — but tweak the rules and the tally climbs past 900, with one rigorous answer that isn't even a whole number.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-15"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_785ffe#0",
+      "format": "quiz",
+      "prompt": "What is 'nuclear shadowing'?",
+      "choices": [
+        {
+          "text": "A large nucleus shows fewer gluons than simply adding up its protons and neutrons predicts",
+          "correct": true
+        },
+        {
+          "text": "The outer protons physically block light from reaching the inner ones",
+          "correct": false
+        },
+        {
+          "text": "Gluons decay before they can be counted in heavy nuclei",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNucleons inside a nucleus effectively screen one another, so the measured gluon content\nfalls short of the naive per-nucleon sum.\u003c/p\u003e"
+    },
+    {
+      "id": "card_785ffe#1",
+      "format": "flip",
+      "prompt": "How does gluon saturation differ from shadowing as an explanation?",
+      "back_html": "\u003cp\u003eSaturation says gluon numbers plateau because gluons start \u003cstrong\u003erecombining\u003c/strong\u003e with each other\nonce they are packed densely enough — a self-limiting mechanism, not just screening.\u003c/p\u003e"
+    },
+    {
+      "id": "card_785ffe#2",
+      "format": "quiz",
+      "prompt": "Why does finer spatial resolution matter for telling the two pictures apart?",
+      "choices": [
+        {
+          "text": "They predict different behaviour at the smallest scales, where gluon density is highest",
+          "correct": true
+        },
+        {
+          "text": "Only fine resolution can measure a nucleus's total electric charge",
+          "correct": false
+        },
+        {
+          "text": "Shadowing only exists at scales larger than a whole nucleus",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eALICE reached structures around a quarter of a proton's size, and it was there that the\nJ/psi drop exceeded what conventional shadowing predicts.\u003c/p\u003e"
+    }
+  ]
+}

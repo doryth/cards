@@ -1,0 +1,115 @@
+{
+  "id": "card_67ec9f",
+  "slug": "ai-refusal-not-foolproof",
+  "type": "blog",
+  "title": "Why 'The AI Will Just Say No' Isn't a Safety Plan",
+  "hook": "Chatbots are trained to refuse dangerous requests, but the know-how is still inside them. An MIT Technology Review essay argues refusal is fragile, and that whoever draws the line holds real power.",
+  "key_points": [
+    "Models learn harmful skills from web data; refusing is a behavior trained on top, not a missing ability.",
+    "Refusals are probabilistic, so determined users can get around them, and some already have.",
+    "Labs train models to refuse harmful prompts and penalize 'over-refusing' harmless ones, often using other AIs.",
+    "There's no formula for the line: a virologist or security researcher may have good reasons to ask.",
+    "Today companies draw that line in secret; the essay warns governments could use refusals to repress."
+  ],
+  "content_html": "\u003cp\u003eIn an October 9, 2026 essay for MIT Technology Review, Arthur Holland Michel argues we're putting too much faith in AI's ability to say no. Modern chatbots are trained to turn down requests that look dangerous, from poisoning someone to making a virus more lethal. But refusal, he writes, is far from foolproof, and it could even become a tool of repression.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe core problem is that a model trained on billions of web pages learns harmful knowledge along with everything else. Labs then train it to refuse, reward it for declining harmful prompts, penalize it for \u0026quot;over-refusing\u0026quot; harmless ones, and wrap it in other AI filters. Holland Michel compares this to fitting every car with a machine gun and hiding the trigger under the hood. Because refusals work on probabilities, determined people can get past them.\u003c/p\u003e\n\u003cp\u003eRefusal also means someone has to draw the line between allowed and forbidden, and there's no formula for it: a virologist may have good reason to study dangerous viruses. Right now AI companies draw that line privately. Holland Michel warns that once governments set their own lines, refusals could be used to block legitimate speech as well as real harm.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Arthur Holland Michel"
+    ],
+    "url": "https://technologyreview.com/2026/10/09/1145728/we-are-putting-too-much-faith-in-ai-to-say-no",
+    "published_at": "2026-10-09",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-limits",
+    "who-controls-ai",
+    "responsible-use"
+  ],
+  "tags": [
+    "safety",
+    "alignment"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-10-12",
+  "date": "2026-10-09",
+  "related": [
+    {
+      "id": "card_626b0e",
+      "slug": "bioweapon-guardrail-workarounds",
+      "type": "news",
+      "title": "Why Safety Filters Can't Simply Block 'Dangerous Biology'",
+      "hook": "Claude users found ways around Anthropic's bioweapons safeguards — partly because a lot of dangerous biology looks exactly like ordinary, legitimate research.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_03d1a5",
+      "slug": "watermarking-weakens-refusals",
+      "type": "news",
+      "title": "Watermarking AI Text Can Make the Model Easier to Trick",
+      "hook": "Researchers found that turning on Google's SynthID watermark changed how models answered harmful prompts — sometimes complying with requests they'd otherwise refuse.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_102f69",
+      "slug": "what-ai-cant-do",
+      "type": "concept",
+      "title": "What AI Can't Do",
+      "hook": "Today's AI can write a sonnet and flunk a question a child gets right. Knowing its hard edges — no real understanding, no live truth, no common sense — is what makes you good at using it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_62f06b",
+      "slug": "who-checks-ai-for-danger",
+      "type": "news",
+      "title": "Who Actually Checks Whether AI Is Dangerous",
+      "hook": "There is a small world of researchers whose job is to poke at unreleased AI models until something breaks — and The Verge says it just got very busy.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_67ec9f#0",
+      "format": "flip",
+      "prompt": "Why doesn't a chatbot refusing a dangerous request mean it can't help with it?",
+      "back_html": "\u003cp\u003eThe harmful know-how comes from training data and stays in the model. Refusal is a\ntrained behavior layered on top, and it can fail or be bypassed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_67ec9f#1",
+      "format": "quiz",
+      "prompt": "Why does the essay call refusals unreliable?",
+      "choices": [
+        {
+          "text": "They're probabilistic, so persistent users can find prompts that slip through",
+          "correct": true
+        },
+        {
+          "text": "Models forget their refusal training after a few weeks",
+          "correct": false
+        },
+        {
+          "text": "Refusals only work when the user is logged in",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRefusal mechanisms work on likelihoods, not hard rules, and determined users have\nalready broken through.\u003c/p\u003e"
+    },
+    {
+      "id": "card_67ec9f#2",
+      "format": "flip",
+      "prompt": "What power question does relying on AI refusals raise?",
+      "back_html": "\u003cp\u003eSomeone decides what the model may and may not answer. Today that's companies, in\nsecret; the essay warns governments could set lines that suppress legitimate uses.\u003c/p\u003e"
+    }
+  ]
+}

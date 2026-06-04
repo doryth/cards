@@ -1,0 +1,114 @@
+{
+  "id": "card_970b08",
+  "slug": "gompertz-law-of-birth",
+  "type": "paper",
+  "title": "Birth Follows the Same Aging Law as Death",
+  "hook": "Death risk climbs exponentially with age. Measure birth the same way, as a risk among the not-yet-born, and it climbs at nearly the same pace.",
+  "key_points": [
+    "The Gompertz law: in mammals, adult death risk rises roughly exponentially with age.",
+    "Fertility looks hump-shaped, so it never seemed to follow a comparable law.",
+    "Treating birth as a 'hazard' among those not yet born reveals Gompertz behavior from about age 20.",
+    "That range covers almost nine in ten human births; in seven wild primates birth and death hazards largely run in parallel.",
+    "The authors propose an evolutionary mechanism in which each process shapes selection on the other."
+  ],
+  "content_html": "\u003cp\u003eBiologists have known for two centuries that adult death risk rises roughly exponentially with age, a pattern called the Gompertz law. Fertility never seemed to follow anything as tidy; it rises and falls in a hump. In an arXiv preprint, Annette Baudisch and colleagues argue the mismatch was in how birth was measured. If you count the risk of a birth among those who have not yet given it, the way death risk is counted among the living, the birth hazard follows the Gompertz law too, from about age 20 onward.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn matched human cohorts, the birth and death hazards rose at nearly the same pace, and in seven wild primate species they largely ran in parallel. The authors propose an evolutionary mechanism: each process controls how quickly natural selection on the other fades with age, which pushes them toward shared patterns. If that holds, they suggest, shared laws of birth and death may be widespread across life and point to common underlying causes of aging.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Annette Baudisch",
+      "Paola Vázquez-Castillo",
+      "Silvio C. Patricio"
+    ],
+    "url": "https://arxiv.org/abs/2612.18549",
+    "published_at": "2026-12-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "evolution",
+    "reproduction"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-17",
+  "date": "2026-12-11",
+  "related": [
+    {
+      "id": "card_89dd5d",
+      "slug": "natural-selection",
+      "type": "concept",
+      "title": "Natural Selection",
+      "hook": "No designer, no goal — just heritable variation, a struggle to survive, and the slow accumulation of whatever happens to work. That's how life adapts.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_24c30d",
+      "slug": "butterflies-that-barely-age",
+      "type": "news",
+      "title": "The Butterfly That Barely Ages",
+      "hook": "Most animals fall apart with age. Heliconius butterflies barely do — outliving close relatives several times over with little decline, hinting that lifespan is something evolution can dial up.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-22"
+    },
+    {
+      "id": "card_896d6c",
+      "slug": "population-dynamics",
+      "type": "concept",
+      "title": "Population Dynamics",
+      "hook": "No population grows forever. Food, space, and predators set a ceiling — and the dance between growth and limits drives booms, crashes, and balance.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_89dd5d",
+      "slug": "natural-selection",
+      "type": "concept",
+      "title": "Natural Selection",
+      "hook": "No designer, no goal — just heritable variation, a struggle to survive, and the slow accumulation of whatever happens to work. That's how life adapts.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_970b08#0",
+      "format": "flip",
+      "prompt": "What is the Gompertz law?",
+      "back_html": "\u003cp\u003eIn mammals, the risk of dying rises \u003cstrong\u003eroughly exponentially with adult age\u003c/strong\u003e.\u003c/p\u003e"
+    },
+    {
+      "id": "card_970b08#1",
+      "format": "quiz",
+      "prompt": "What reframing revealed a Gompertz-like 'law of birth'?",
+      "choices": [
+        {
+          "text": "Measuring the risk of birth among those not yet born, like death risk among the living",
+          "correct": true
+        },
+        {
+          "text": "Counting total births per woman over a lifetime",
+          "correct": false
+        },
+        {
+          "text": "Tracking how fertility declines after menopause",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eFertility curves are hump-shaped, but a birth \u003cem\u003ehazard\u003c/em\u003e defined like a death hazard rises\nexponentially from about age 20.\u003c/p\u003e"
+    },
+    {
+      "id": "card_970b08#2",
+      "format": "flip",
+      "prompt": "Why might birth and death share a pace of aging?",
+      "back_html": "\u003cp\u003eThe authors argue evolution links them: each process sets \u003cstrong\u003ehow fast selection on the\nother weakens with age\u003c/strong\u003e, favoring shared patterns.\u003c/p\u003e"
+    }
+  ]
+}

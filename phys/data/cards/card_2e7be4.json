@@ -1,0 +1,117 @@
+{
+  "id": "card_2e7be4",
+  "slug": "prethermal-shortcut-quantum-advantage-claim",
+  "type": "paper",
+  "title": "One GPU Matches a 74-Qubit Quantum Advantage Challenge",
+  "hook": "An IBM processor simulated a driven magnet that supercomputers couldn't. A new classical method matches the measured results in under an hour on one GPU — by skipping the hard part entirely.",
+  "key_points": [
+    "The experiment drove a Floquet Ising magnet on 51 and 74 IBM qubits and measured its magnetization.",
+    "Tensor networks and Fugaku-scale Pauli-path simulations failed to settle the late-time results.",
+    "Key insight: at late times the system is prethermal, so local observables look like a thermal state.",
+    "A thermal state has short-range correlations, so small patches of qubits capture the observables.",
+    "The parameter-free GPU method reproduces magnetization and two correlators to about 3–4%."
+  ],
+  "content_html": "\u003cp\u003eA recent experiment on an IBM superconducting processor drove a Floquet Ising magnet — a chain of\nspins kicked periodically — on 51 and 74 qubits, and measured its magnetization to percent-level\nprecision. Leading classical methods couldn't keep up: tensor networks didn't converge, and sparse\nPauli-path simulations on the Fugaku supercomputer stayed truncation-dependent. It was posted as a\npublic challenge on the Quantum Advantage Tracker. Youkang Wang, Xiao-Yong Wei and Qing Li now meet\nit with a single GPU in under an hour.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir trick is not a better way to simulate the full quantum state — it's noticing that you don't\nneed to. At late times the driven system is in a prethermal state: local observables take the values\nof a thermal (Gibbs) state of an effective Hamiltonian at the energy of the initial state. Thermal\nstates have short-range correlations, so small patches of qubits capture them. Turning that known\nphysics into a parameter-free algorithm, they reproduce the measured magnetization to 0.016 and two\ncorrelators to 0.008 — 3–4% agreement. Like other dequantization results, it doesn't diminish the\nexperiment; it sharpens where a genuine quantum edge has to come from.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Youkang Wang",
+      "Xiao-Yong Wei",
+      "Qing Li"
+    ],
+    "url": "https://arxiv.org/abs/2612.04039",
+    "published_at": "2026-12-02",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "efficiency"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-07",
+  "date": "2026-12-02",
+  "related": [
+    {
+      "id": "card_cf6284",
+      "slug": "laptop-beats-77-qubit-chemistry-run",
+      "type": "paper",
+      "title": "A Laptop Redoes a 77-Qubit Chemistry Experiment in Under a Minute",
+      "hook": "One of the largest quantum-chemistry runs ever took 77 qubits and a supercomputer's worth of post-processing. A new classical algorithm reproduces it on a laptop — and does better.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_363e98",
+      "slug": "shallow-circuit-quantum-advantage",
+      "type": "paper",
+      "title": "Quantum Advantage From an Extremely Shallow Circuit",
+      "hook": "A proof of quantumness you can check on a laptop, run by a quantum circuit only log-log-deep — no mid-circuit measurements, no feed-forward, just run the circuit and sample.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_2e7be4#0",
+      "format": "quiz",
+      "prompt": "Why could the classical method skip computing the full time-evolved quantum state?",
+      "choices": [
+        {
+          "text": "At late times the system is prethermal, so local observables match a thermal state",
+          "correct": true
+        },
+        {
+          "text": "The quantum processor was too noisy for its results to mean anything",
+          "correct": false
+        },
+        {
+          "text": "The circuit had so few gates that its output was trivial",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOnce the driven magnet settles into a prethermal state, local quantities equal those of a thermal\nstate of an effective Hamiltonian — which has short-range correlations small patches can capture.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2e7be4#1",
+      "format": "flip",
+      "prompt": "Why did earlier classical methods struggle with this experiment?",
+      "back_html": "\u003cp\u003eThey tracked the evolving state or observable, whose entanglement and operator spreading grow\nwith time — so the cost blows up at late times.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2e7be4#2",
+      "format": "flip",
+      "prompt": "What's the broader lesson for quantum advantage claims?",
+      "back_html": "\u003cp\u003eHardness of simulating the whole state doesn't mean the \u003cem\u003emeasured quantities\u003c/em\u003e are hard. Known\nphysics can give a shortcut straight to them.\u003c/p\u003e"
+    }
+  ]
+}

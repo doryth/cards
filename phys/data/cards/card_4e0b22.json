@@ -1,0 +1,127 @@
+{
+  "id": "card_4e0b22",
+  "slug": "desi-primordial-feature-was-a-tension",
+  "type": "paper",
+  "title": "A 3-Sigma Echo from Inflation That Wasn't",
+  "hook": "DESI galaxy maps showed a 3-sigma hint of ripples left over from inflation — until the cosmology was allowed to vary and the signal vanished. A lesson in where false signals come from.",
+  "key_points": [
+    "Some inflation models leave oscillations — 'features' — in the primordial power spectrum.",
+    "Using DESI DR1 power spectrum and, for the first time, bispectrum, the team bounds such wiggles to a few percent.",
+    "Fixing the background to Planck's cosmology yields a ~3-sigma preference for a logarithmic oscillation.",
+    "Letting cosmological parameters vary makes the preference disappear.",
+    "The authors attribute it to the known DESI–Planck distance-scale tension, not to inflation."
+  ],
+  "content_html": "\u003cp\u003eInflation — the burst of expansion thought to seed all cosmic structure — usually leaves a smooth spectrum of density ripples. Some versions, though, stamp faint oscillations on top: \u0026quot;features\u0026quot; that would be a direct window onto physics at enormous energies. Shi-Fan Chen, Anton Chudaykin, Mikhail Ivanov, Oliver Philcox and Mario Ballardini hunted for them in DESI's first data release, using the galaxy power spectrum and, for the first time in such a search, the bispectrum too.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAllowing the standard cosmological parameters to vary, they find no features, and bound the amplitude of both linear and logarithmic oscillations to a few percent across a wide range of frequencies — percent-level precision except near frequencies that mimic the baryon acoustic oscillations.\u003c/p\u003e\n\u003cp\u003eThe instructive part comes when they pin the background to Planck's 2018 cosmology. Then a roughly 3-sigma preference appears for a logarithmic feature, driven mostly by one galaxy sample whose wiggle lines up with the apparent BAO scale. Free the cosmology and it vanishes. The authors read it as the known distance-scale mismatch between DESI and Planck leaking into the feature search — a reminder that fixing \u0026quot;known\u0026quot; parameters can manufacture a signal out of a tension.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Shi-Fan Chen",
+      "Anton Chudaykin",
+      "Mikhail M. Ivanov",
+      "Oliver H. E. Philcox",
+      "Mario Ballardini"
+    ],
+    "url": "https://arxiv.org/abs/2610.10530",
+    "published_at": "2026-10-07",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-08",
+  "date": "2026-10-07",
+  "related": [
+    {
+      "id": "card_897aa7",
+      "slug": "desi-dr2-unified-tracer-bao",
+      "type": "paper",
+      "title": "Merging DESI's Galaxy Catalogs Into One Cosmic Ruler",
+      "hook": "DESI surveys different galaxy types that overlap in space. Weighting them into a single catalog avoids double-counting the same volume — and the evolving-dark-energy hint survives.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_461ffa",
+      "slug": "cosmic-microwave-background",
+      "type": "concept",
+      "title": "The Cosmic Microwave Background",
+      "hook": "The oldest light we can see is a faint glow filling all of space — released when the infant universe first cooled enough to become transparent, about 380,000 years after the Big Bang.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_0ac579",
+      "slug": "hubble-tension",
+      "type": "paper",
+      "title": "The Hubble Tension: Cosmology's Stubborn Crisis",
+      "hook": "Two trustworthy ways of measuring how fast the universe expands keep disagreeing — and a decade of cross-checks has only hardened the gap into a genuine crisis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    },
+    {
+      "id": "card_1d07ca",
+      "slug": "is-dark-energy-evolving",
+      "type": "paper",
+      "title": "Is Dark Energy Changing Over Time?",
+      "hook": "For decades dark energy looked like a constant. New galaxy-survey data hints it may evolve — and that would shift even our measured value of the cosmic expansion rate.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-03"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_461ffa",
+      "slug": "cosmic-microwave-background",
+      "type": "concept",
+      "title": "The Cosmic Microwave Background",
+      "hook": "The oldest light we can see is a faint glow filling all of space — released when the infant universe first cooled enough to become transparent, about 380,000 years after the Big Bang.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_4e0b22#0",
+      "format": "flip",
+      "prompt": "What is a 'primordial feature' that this DESI analysis searched for?",
+      "back_html": "\u003cp\u003eAn oscillation — linear or logarithmic in wavenumber — imprinted on the primordial\npower spectrum by some inflation models.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4e0b22#1",
+      "format": "quiz",
+      "prompt": "Why did the 3-sigma logarithmic feature disappear?",
+      "choices": [
+        {
+          "text": "It only appeared with cosmology fixed to Planck; varying the parameters removed it",
+          "correct": true
+        },
+        {
+          "text": "Adding the bispectrum cancelled it out",
+          "correct": false
+        },
+        {
+          "text": "A newer DESI data release failed to see it",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe preference vanishes once cosmological parameters are marginalized over, pointing\nto the DESI–Planck distance-scale tension rather than a primordial signal.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4e0b22#2",
+      "format": "flip",
+      "prompt": "What general lesson do the authors draw for feature searches?",
+      "back_html": "\u003cp\u003eMarginalize over the background cosmology. Fixing it can turn a known tension between\ndatasets into a fake primordial signal.\u003c/p\u003e"
+    }
+  ]
+}

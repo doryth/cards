@@ -1,0 +1,109 @@
+{
+  "id": "card_82bc8d",
+  "slug": "symmetric-black-hole-pileups",
+  "type": "paper",
+  "title": "Crash Black Holes Symmetrically and They Barely Make Waves",
+  "hook": "Put black holes at the corners of a polygon or polyhedron and let them fall together. Symmetry cancels the recoil — and in 3D, it nearly silences the gravitational waves too.",
+  "key_points": [
+    "Simulations of several black holes falling head-on from rest, using full numerical relativity (the BSSN formulation).",
+    "Perfectly symmetric arrangements produce no gravitational kick: the merged remnant stays put.",
+    "Flat polygon arrangements radiate mostly in a single axisymmetric quadrupole mode (l = 2, m = 0).",
+    "Polyhedral arrangements cancel nearly all quadrupole radiation, suppressing amplitudes to ~10⁻⁴ or below.",
+    "Breaking the symmetry switches on the other (m ≠ 0) modes — matching what the quadrupole approximation predicts."
+  ],
+  "content_html": "\u003cp\u003eMost black hole mergers involve two objects. Chen-Kai Qiao and Shu-Yuan Liu report on arXiv a numerical-relativity study of what happens when several black holes, starting at rest, fall together head-on — in symmetric arrangements like the corners of a regular polygon or polyhedron, and in lopsided ones.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe headline is that symmetry strongly constrains the gravitational waves. Symmetric configurations give the merged remnant no kick, since there is no preferred direction for radiated momentum. Flat polygon arrangements radiate mainly in the axisymmetric quadrupole mode (l = 2, m = 0). For polyhedra, the quadrupole modes nearly vanish altogether and wave amplitudes drop to about 10⁻⁴ or below — consistent with the quadrupole approximation, under which a sufficiently symmetric mass distribution has no changing quadrupole moment to radiate. Only when the symmetry is broken do the m ≠ 0 modes become significant. It's an idealized setup, but a clean illustration of how geometry dictates what gravity can radiate.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Chen-Kai Qiao",
+      "Shu-Yuan Liu"
+    ],
+    "url": "https://arxiv.org/abs/2610.09336",
+    "published_at": "2026-10-07",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 2,
+  "difficulty": "core",
+  "created_at": "2026-10-08",
+  "date": "2026-10-07",
+  "related": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_3776ab",
+      "slug": "conservation-of-momentum",
+      "type": "concept",
+      "title": "Conservation of Momentum",
+      "hook": "Fire a gun and it kicks back; push off a friend on skates and you both glide apart. Total momentum never changes unless an outside force interferes.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_82bc8d#0",
+      "format": "flip",
+      "prompt": "Why does a perfectly symmetric multi-black-hole collision produce no kick?",
+      "back_html": "\u003cp\u003eSymmetry cancels any net direction: radiation carries equal momentum every way, so the\nmerged remnant receives no recoil.\u003c/p\u003e"
+    },
+    {
+      "id": "card_82bc8d#1",
+      "format": "quiz",
+      "prompt": "Which arrangement nearly silences gravitational waves in these simulations?",
+      "choices": [
+        {
+          "text": "Black holes at the vertices of a regular polyhedron",
+          "correct": true
+        },
+        {
+          "text": "Black holes at the corners of a flat regular polygon",
+          "correct": false
+        },
+        {
+          "text": "Two unequal black holes in a head-on collision",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePolyhedral setups cancel nearly all l = 2 quadrupole modes, pushing amplitudes to ~10⁻⁴;\npolygons still radiate strongly in the l = 2, m = 0 mode.\u003c/p\u003e"
+    }
+  ]
+}

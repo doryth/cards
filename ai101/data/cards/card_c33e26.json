@@ -1,0 +1,119 @@
+{
+  "id": "card_c33e26",
+  "slug": "wikimedia-hardware-costs-tripled",
+  "type": "news",
+  "title": "AI's Hunger for Chips Tripled Wikipedia's Hardware Bill",
+  "hook": "Wikipedia doesn't run a chatbot, but it's paying for the AI boom anyway: component shortages tripled its hardware costs while AI bots hammer its servers.",
+  "key_points": [
+    "The Wikimedia Foundation says its hardware costs have tripled over the past year.",
+    "It now spends about $13 million a year on hardware, up from $4–5 million before.",
+    "The cause: a shortage of RAM and other parts, driven by demand from AI data centers.",
+    "AI bots scraping the site add strain on the 2,500 servers Wikimedia runs itself.",
+    "The AI boom's costs spill onto organizations that aren't building AI at all."
+  ],
+  "content_html": "\u003cp\u003eThe Wikimedia Foundation, the nonprofit behind Wikipedia, says its hardware costs have tripled over the past year, The Verge reported on December 15, 2026. Price hikes from the ongoing shortage of RAM and other components mean its hardware purchases now cost about $13 million a year, up from $4 to $5 million in earlier years.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWikimedia runs about 2,500 of its own servers, \u003ca href=\"https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices\"\u003eArs Technica notes\u003c/a\u003e, so it feels component prices directly. Demand from AI data centers is pushing those prices up. On top of that, AI bots scraping Wikipedia add load to the very servers that now cost more.\u003c/p\u003e\n\u003cp\u003eThe point for everyone else: AI's footprint isn't only electricity and water. It shows up in the price of the parts that the rest of the internet, and the rest of the economy, also needs.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Stevie Bonifield"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "published_at": "2026-12-15",
+    "license": "© The Verge (linked, not reproduced); see also Ars Technica coverage"
+  },
+  "topic_ids": [
+    "ai-energy",
+    "who-controls-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "efficiency"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-17",
+  "date": "2026-12-15",
+  "related": [
+    {
+      "id": "card_4361fb",
+      "slug": "ai-chips-raise-car-prices",
+      "type": "news",
+      "title": "AI Data Centers Are Making Your Next Car a Bit Pricier",
+      "hook": "AI data centers are buying up memory chips that carmakers need too. One report says the shortage could add about $300 to the price of a new car by 2027.",
+      "importance": 2,
+      "difficulty": "intro",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "card_186d6c",
+      "slug": "wikimedia-training-vs-regurgitation",
+      "type": "news",
+      "title": "Wikipedia's Middle Ground: Let AI Learn, Don't Let It Copy",
+      "hook": "In the big AI copyright cases, Wikipedia's operator argues for a split ruling: training models on copyrighted work should be legal, but chatbots repeating that work back to users should not.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-30"
+    },
+    {
+      "id": "card_a14611",
+      "slug": "bots-outnumber-humans",
+      "type": "news",
+      "title": "Bots Now Outnumber Humans Online",
+      "hook": "For the first time, bots outnumber humans on the internet, according to Cloudflare's yearly review. The web has never been busier — or felt lonelier.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-12-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_c33e26#0",
+      "format": "flip",
+      "prompt": "How is the AI boom raising Wikipedia's costs?",
+      "back_html": "\u003cp\u003eAI data centers drive a shortage of RAM and other parts, tripling Wikimedia's\nhardware bill, while AI bots scraping the site strain its servers.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c33e26#1",
+      "format": "quiz",
+      "prompt": "Roughly how much does Wikimedia now spend on hardware per year?",
+      "choices": [
+        {
+          "text": "About $13 million, up from $4–5 million",
+          "correct": true
+        },
+        {
+          "text": "About $1 million, down from $4 million",
+          "correct": false
+        },
+        {
+          "text": "The same as before; only bandwidth costs rose",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWikimedia says its hardware purchases now cost about $13 million a year,\nroughly triple earlier years.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c33e26#2",
+      "format": "quiz",
+      "prompt": "What's the broader lesson of Wikimedia's situation?",
+      "choices": [
+        {
+          "text": "AI's costs spill onto groups that aren't building AI at all",
+          "correct": true
+        },
+        {
+          "text": "Wikipedia is training its own large AI model",
+          "correct": false
+        },
+        {
+          "text": "Hardware is getting cheaper thanks to AI",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWikimedia isn't in the AI race, yet it pays higher prices for parts and\nabsorbs traffic from AI bots.\u003c/p\u003e"
+    }
+  ]
+}

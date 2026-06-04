@@ -1,0 +1,114 @@
+{
+  "id": "card_d28d24",
+  "slug": "big-bang-nucleosynthesis-tests-nanograv-phase-transitions",
+  "type": "paper",
+  "title": "Primordial Deuterium Pushes Back on a NANOGrav Explanation",
+  "hook": "A violent phase transition in the early universe could explain NANOGrav's gravitational-wave hum — but deuterium made minutes after the Big Bang may rule out the simplest version.",
+  "key_points": [
+    "Supercooled first-order phase transitions reheat the universe unevenly, leaving large temperature patches.",
+    "If matter's baryon excess already existed, those patches become uneven baryon densities.",
+    "Big Bang nucleosynthesis, via precise deuterium abundances, is sensitive to such unevenness.",
+    "For transitions between roughly 0.01 and 100 GeV, long, high-latent-heat transitions are disfavored.",
+    "This disfavors NANOGrav-compatible transitions unless the baryon excess is created during or after them."
+  ],
+  "content_html": "\u003cp\u003ePulsar timing arrays like NANOGrav have detected a low-frequency gravitational-wave background, and one proposed source is a supercooled first-order phase transition in the early universe — bubbles of a new vacuum forming, expanding and colliding. Masanori Tanaka points out a side effect: that bubbling reheats the universe unevenly, leaving large temperature patches.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIf the universe's excess of matter over antimatter already existed before the transition, those temperature contrasts carry over into uneven baryon densities, which the nuclear reactions of Big Bang nucleosynthesis would then record. Extending an earlier formalism with bubble statistics and proton and neutron diffusion, the paper finds that for nucleation temperatures between about 0.01 and 100 GeV, precise deuterium measurements disfavor transitions with large latent heat and long duration — including regions that fit the NANOGrav signal. The bound relies on the baryon excess predating the transition and on the fluctuation spectrum holding to small scales; the implication is that such models need baryons made during or after the transition. See \u003cem\u003ePrimordial Helium Anchors the Big Bang\u003c/em\u003e for how light elements test early-universe physics.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Masanori Tanaka"
+    ],
+    "url": "https://arxiv.org/abs/2609.28348",
+    "published_at": "2026-09-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-24",
+  "date": "2026-09-23",
+  "related": [
+    {
+      "id": "card_cbdb38",
+      "slug": "primordial-helium-anchors-the-big-bang",
+      "type": "paper",
+      "title": "Measuring Helium to Free Cosmology from Theory",
+      "hook": "Cosmologists usually assume standard Big Bang nucleosynthesis when reading the CMB. A sharp new measurement of primordial helium lets them stop assuming — and get the same precision anyway.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_67d2a9",
+      "slug": "stochastic-gravitational-wave-background-limits",
+      "type": "paper",
+      "title": "Closing In on the Gravitational-Wave Hum",
+      "hook": "Every merger the universe has ever had leaves a faint background rumble. LIGO-Virgo-KAGRA still can't hear it — but their new limit is now within a factor of a few of where it should be.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d28d24#0",
+      "format": "flip",
+      "prompt": "Why does a supercooled phase transition create inhomogeneity?",
+      "back_html": "\u003cp\u003eIts \u003cstrong\u003estochastic reheating\u003c/strong\u003e as bubbles form and collide leaves large temperature contrasts,\nwhich can transfer onto the baryon-to-photon ratio.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d28d24#1",
+      "format": "quiz",
+      "prompt": "Which observation constrains these phase transitions in this paper?",
+      "choices": [
+        {
+          "text": "Precise measurements of primordial deuterium abundance",
+          "correct": true
+        },
+        {
+          "text": "The polarization of the cosmic microwave background",
+          "correct": false
+        },
+        {
+          "text": "The spin distribution of merging black holes",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eUneven baryon densities at nucleosynthesis change the light elements produced; deuterium is\nmeasured precisely enough to disfavor long transitions with sizable latent heat.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d28d24#2",
+      "format": "flip",
+      "prompt": "What escape route remains for phase-transition explanations of NANOGrav?",
+      "back_html": "\u003cp\u003eThe baryon asymmetry \u003cstrong\u003ecannot simply predate\u003c/strong\u003e the transition — it must be generated during it\nor after reheating, so no big baryon inhomogeneity gets imprinted.\u003c/p\u003e"
+    }
+  ]
+}

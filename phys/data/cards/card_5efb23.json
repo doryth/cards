@@ -1,0 +1,107 @@
+{
+  "id": "card_5efb23",
+  "slug": "cryogenic-muon-detector-for-qubits",
+  "type": "paper",
+  "title": "A Cheap Muon Detector to Catch Cosmic Rays Hitting Qubits",
+  "hook": "Cosmic muons punch through shielding and trigger correlated errors in superconducting qubits. A cheap detector working at 10 millikelvin can flag those hits, and it found a strange double pulse.",
+  "key_points": [
+    "Ionizing radiation causes correlated errors in superconducting qubits, a headache for error correction.",
+    "Cosmic muons can only be partly shielded at ground level, but they can be tagged as they pass.",
+    "The detector pairs two plastic scintillators read by silicon photomultipliers, counting coincidences.",
+    "Its muon rate stayed steady from room temperature down to 10 mK and matched predictions.",
+    "Below about 8 K each muon made two pulses, likely from a superconducting layer inside the sensor."
+  ],
+  "content_html": "\u003cp\u003eSuperconducting qubits are fragile, and a single burst of ionizing radiation can knock several of them out at once — correlated errors that standard error correction struggles with. Cosmic muons are part of that background and can't be fully shielded at ground level. Tengiz Ibrayev, Laura Manenti and colleagues built a low-cost, compact muon detector that sits inside the cryostat so muon hits can be tagged and either thrown out or fed into error correction.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe detector uses two plastic scintillator modules, each read by a silicon photomultiplier, and counts a muon only when both fire together. The team characterized the sensors from room temperature down to 10 millikelvin; the coincidence rate held steady and agreed with analytic and Monte Carlo predictions. The surprise: below about 8 K, each muon produced two pulses, one narrow and one broad. Tracking how this changes with temperature and magnetic fields up to 4.5 tesla matches the behavior of a type-II superconductor, likely a thin manufacturing layer inside the photomultiplier. How it creates the second pulse is not yet understood, though an outside reference detector confirmed muons are still counted reliably.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Tengiz Ibrayev",
+      "Danish Khan",
+      "Alex Herscovics",
+      "Laura Manenti",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2610.20132",
+    "published_at": "2026-10-14",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-15",
+  "date": "2026-10-14",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_43f2b8",
+      "slug": "cosmic-muons-measure-ocean-tides",
+      "type": "paper",
+      "title": "Cosmic-Ray Muons Weigh the Tide",
+      "hook": "A muon detector in an undersea tunnel counts fewer cosmic muons at high tide — because more seawater sits overhead. The result tracks tide gauges and resolves meter-scale changes.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-04"
+    },
+    {
+      "id": "card_d3d2bb",
+      "slug": "cosmic-muons-as-a-random-number-source",
+      "type": "paper",
+      "title": "Turning Cosmic Rays Into Random Numbers",
+      "hook": "Muons rain down from the sky in unpredictable directions. Point a telescope at them and you have a physical random number generator — one useful for closing a loophole in Bell tests.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-25"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5efb23#0",
+      "format": "flip",
+      "prompt": "Why put a muon detector inside a quantum computer's cryostat?",
+      "back_html": "\u003cp\u003eCosmic muons cause correlated qubit errors and can't be fully shielded. Tagging them lets\naffected data be vetoed or the hits fed into error correction.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5efb23#1",
+      "format": "quiz",
+      "prompt": "How does the detector tell a muon apart from random noise?",
+      "choices": [
+        {
+          "text": "It requires both scintillator modules to fire together (coincidence)",
+          "correct": true
+        },
+        {
+          "text": "It measures the muon's electric charge with a magnet",
+          "correct": false
+        },
+        {
+          "text": "It waits for a qubit error and works backward",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTwo scintillator modules, each read by a silicon photomultiplier, run in coincidence: a muon\ncrossing both triggers them at once, while noise rarely does.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5efb23#2",
+      "format": "flip",
+      "prompt": "What surprising effect appeared below about 8 K?",
+      "back_html": "\u003cp\u003eEach muon produced two pulses, one narrow and one broad. Its temperature and magnetic-field\ndependence points to a superconducting layer in the sensor; the mechanism is still unknown.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "card_5c2922",
+  "slug": "wavefunction-branching-without-an-environment",
+  "type": "paper",
+  "title": "A Quantum System That Decoheres Itself",
+  "hook": "Textbook decoherence needs an outside environment to carry information away. But an isolated system also looks classical — so where does the information go? Into its own microscopic degrees.",
+  "key_points": [
+    "Standard decoherence explains classical behaviour via entanglement with an external environment.",
+    "That leaves isolated many-body systems unexplained, even though they also behave classically at large scales.",
+    "The authors study a chaotic kicked top of N qubits: the collective spin is the 'macroscopic' description.",
+    "The microscopic permutation sector acts as an internal bath that decoheres the collective spin.",
+    "Starting from closed unitary dynamics, they derive and numerically confirm an effective Lindblad equation for the collective spin.",
+    "In the thermodynamic limit the dynamics become a classical chaotic Fokker-Planck equation, restoring quantum-classical correspondence past the Ehrenfest time."
+  ],
+  "content_html": "\u003cp\u003eDecoherence is usually told as a story about leakage: a quantum system interacts with its surroundings, the surroundings end up holding a record of which branch the system is in, and interference between branches becomes unobservable. It is a good story, but it has a hole. An isolated many-body system — no environment, purely unitary evolution — is also expected to look classical at macroscopic scales. If nothing is outside, where does the record go?\u003c/p\u003e",
+  "extra_html": "\u003cp\u003ePilatowsky-Cameo, Cotler, Ranard and Riedel answer: inside. They study a weakly disordered, 3-local chaotic kicked top made of N qubits, and split it conceptually rather than physically. The collective spin sector is the \u0026quot;macroscopic\u0026quot; description — the thing an observer would actually track. The permutation sector, the microscopic degrees of freedom invisible to that description, plays the part of the bath. Nothing is traced out that is not already inaccessible.\u003c/p\u003e\n\u003cp\u003eFrom closed unitary dynamics they derive, and numerically confirm, an effective Lindblad equation for the collective spin — the same master-equation machinery normally reserved for open systems, emerging here from a system that is closed. In the thermodynamic limit the reduced dynamics converge to a classical chaotic Fokker-Planck equation on the spherical phase space with vanishingly small diffusion, which restores quantum-classical correspondence well past the Ehrenfest time, the point where semiclassical approximations usually break down under chaos.\u003c/p\u003e\n\u003cp\u003eThe picture that comes out is branching. Chaotic evolution splits the pure many-body wavefunction into components tracking distinct classical trajectories, and each branch stamps a nearly orthogonal record into the permutation sector. Those records are what prevent the branches from interfering, so the histories stay consistent — decoherence with no outside at all.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Saúl Pilatowsky-Cameo",
+      "Jordan Cotler",
+      "Daniel Ranard",
+      "C. Jess Riedel"
+    ],
+    "url": "https://arxiv.org/abs/2609.19254",
+    "published_at": "2026-09-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-21",
+  "date": "2026-09-16",
+  "related": [
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4de1cb",
+      "slug": "random-circuits-as-chaos-models",
+      "type": "resource",
+      "title": "Lecture Notes: Random Circuits as Models of Quantum Chaos",
+      "hook": "Why do isolated quantum systems come to thermal equilibrium at all? These free summer-school notes build the answer out of random quantum circuits — the Ising model of many-body chaos.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-21"
+    },
+    {
+      "id": "card_27cb5d",
+      "slug": "observers-stuck-inside-the-world",
+      "type": "paper",
+      "title": "What an Observer Inside the World Can't Know",
+      "hook": "Physics is written from an imaginary vantage point outside the world. Put the observer inside it and hard limits on knowledge appear — even in a classical, deterministic toy universe.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-26"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5c2922#0",
+      "format": "quiz",
+      "prompt": "What gap in standard decoherence theory does this paper address?",
+      "choices": [
+        {
+          "text": "Isolated systems have no external environment, yet still behave classically at large scales",
+          "correct": true
+        },
+        {
+          "text": "Decoherence predicts the wrong rate for large objects",
+          "correct": false
+        },
+        {
+          "text": "Decoherence cannot be derived from unitary dynamics at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe usual story requires an outside environment to carry away information. An isolated\nmany-body system has none, so the decohering bath must come from within.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5c2922#1",
+      "format": "flip",
+      "prompt": "In the kicked-top model, what plays the role of the environment?",
+      "back_html": "\u003cp\u003eThe \u003cstrong\u003emicroscopic permutation sector\u003c/strong\u003e — degrees of freedom invisible to the macroscopic\ncollective-spin description, which acts as an internal bath.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5c2922#2",
+      "format": "quiz",
+      "prompt": "What keeps the branches of the wavefunction from re-interfering?",
+      "choices": [
+        {
+          "text": "They acquire nearly orthogonal microscopic records in the internal bath",
+          "correct": true
+        },
+        {
+          "text": "The chaotic dynamics destroys the branches entirely",
+          "correct": false
+        },
+        {
+          "text": "Energy conservation forbids branches from recombining",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDistinct classical trajectories leave distinct microscopic imprints; near-orthogonal\nrecords suppress interference and keep the corresponding histories consistent.\u003c/p\u003e"
+    }
+  ]
+}

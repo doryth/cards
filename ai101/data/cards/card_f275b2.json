@@ -1,0 +1,110 @@
+{
+  "id": "card_f275b2",
+  "slug": "google-cc-family-agent",
+  "type": "news",
+  "title": "Google's Family AI Agent Wants Everyone's Calendar",
+  "hook": "Google is testing 'CC', an experimental agent that multiple family members feed data to so it can plan and run errands for the household. Shared convenience, shared exposure.",
+  "key_points": [
+    "Google announced an experimental AI agent called 'CC' aimed at families.",
+    "Multiple family members can share data with it so it can make plans and complete tasks.",
+    "A household agent is only as useful as the calendars, messages and habits it can see.",
+    "Shared access means one person's opt-in exposes information about everyone else in the household.",
+    "It's experimental — worth watching how consent and visibility are handled before it ships broadly."
+  ],
+  "content_html": "\u003cp\u003eGoogle announced an experimental AI agent called \u0026quot;CC\u0026quot; built for families rather than individuals. The pitch: several household members share their data with it, and in exchange it can plan trips, coordinate schedules and carry out tasks on behalf of the group.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe interesting thing about household agents isn't the feature list, it's the consent shape. A personal assistant sees your stuff because you told it to. A family assistant works better the more of everyone's stuff it sees — and the person who sets it up is rarely the only person affected. A teenager's calendar, a partner's messages and a grandparent's appointments all become useful context to the same system.\u003c/p\u003e\n\u003cp\u003eNone of that makes the idea bad; coordination is genuinely hard and genuinely worth automating. But it's a good habit, when any shared-account AI feature arrives, to ask two questions before switching it on: who in this household can see what the agent has learned, and who was actually asked. Google is calling this one experimental, so both answers may still change.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Ryan Whitwam"
+    ],
+    "url": "https://arstechnica.com/google/2026/09/google-announces-new-experimental-cc-ai-agent-for-families",
+    "published_at": "2026-09-17",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-and-kids",
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-21",
+  "date": "2026-09-17",
+  "related": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d42f22",
+      "slug": "google-home-agent-access",
+      "type": "news",
+      "title": "Google Is Letting Outside AI Agents Run Your Smart Home",
+      "hook": "Google Home is opening its doors: third-party AI agents can now see your devices and your home's data, and act on them — no longer just Google's own assistant.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f275b2#0",
+      "format": "quiz",
+      "prompt": "What makes Google's 'CC' agent different from a personal assistant app?",
+      "choices": [
+        {
+          "text": "Multiple family members share data with it so it can plan for the household",
+          "correct": true
+        },
+        {
+          "text": "It runs entirely offline with no data sharing at all",
+          "correct": false
+        },
+        {
+          "text": "It is designed only for children under 13",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eCC is pitched at families: several members contribute data so the agent can make plans\nand complete tasks for the group rather than one person.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f275b2#1",
+      "format": "flip",
+      "prompt": "What's the privacy catch in a shared household AI agent?",
+      "back_html": "\u003cp\u003eIt's only useful if it can see calendars, messages and habits — and one member's\nopt-in exposes information about everyone else who shares the household.\u003c/p\u003e"
+    }
+  ]
+}

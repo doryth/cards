@@ -1,0 +1,96 @@
+{
+  "id": "card_763477",
+  "slug": "nuclear-asteroid-deflection-aim-matters",
+  "type": "news",
+  "title": "Nuking an Asteroid? Which Side You Hit Matters Fivefold",
+  "hook": "A nuclear burst can nudge a threatening asteroid by vaporizing its surface — but real asteroids aren't spheres. Simulations show the push varies almost fivefold with the direction of the blast.",
+  "key_points": [
+    "X-rays from a nuclear burst vaporize surface rock; the escaping vapor acts like a rocket and shifts the orbit.",
+    "Sandia's model builds the asteroid from 3D flyby imagery rather than assuming a sphere.",
+    "In one case the velocity change was 3.9 mm/s from one direction but 0.8 mm/s from another.",
+    "Spin changes varied by a factor of 17 depending on blast direction for another asteroid.",
+    "Catch: it needs accurate all-around shape data, which a newly found threat might not have."
+  ],
+  "content_html": "\u003cp\u003eIf a large asteroid were ever on course for Earth with little warning, a nuclear explosion near it is one deflection option. The burst's X-rays heat the surface, vaporizing rock that sprays off and shoves the asteroid onto a new path. New simulations from Sandia National Laboratories, published in \u003cem\u003eIcarus\u003c/em\u003e, show that the details matter a lot.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eNathan Moore and colleagues combined two Sandia codes, ALEGRA and the Monte Carlo gas solver SPARTA, and reconstructed asteroids from 3D spacecraft flyby imagery instead of treating them as spheres. Varying the yield, distance and direction of the burst, they map where material vaporizes and estimate the push, spin change and surface damage — with an algorithm they say runs over 1,600 times faster than earlier approaches. In one case the velocity change was 3.9 mm/s from one direction and 0.8 mm/s from another; for a different body the change in spin varied seventeenfold. \u0026quot;Pick the right side and you win,\u0026quot; Moore says. The catch: you need good shape data from every direction, and the model doesn't yet cover whole-body fragmentation. Via ScienceDaily.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "authors": [
+      "Nathan W. Moore",
+      "Michael A. Gallis",
+      "D. Gregory Tipton",
+      "et al."
+    ],
+    "url": "https://sciencedaily.com/releases/2026/11/261106174532.htm",
+    "published_at": "2026-11-08",
+    "license": "ScienceDaily (link only)"
+  },
+  "topic_ids": [
+    "gravity-orbits",
+    "momentum-collisions"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-09",
+  "date": "2026-11-08",
+  "related": [
+    {
+      "id": "card_14081f",
+      "slug": "hera-reaches-dart-asteroids",
+      "type": "news",
+      "title": "Hera Arrives to Inspect the Asteroid DART Hit",
+      "hook": "In 2022 NASA rammed a spacecraft into an asteroid moon and shifted its orbit more than predicted. Europe's Hera is now closing in to find out exactly what the punch did.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "card_e49be0",
+      "slug": "how-orbits-work",
+      "type": "concept",
+      "title": "How Orbits Work: Falling and Missing the Ground",
+      "hook": "A satellite in orbit is falling the whole time — it just moves sideways so fast that the Earth keeps curving away beneath it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_763477#0",
+      "format": "flip",
+      "prompt": "How does a nuclear burst push an asteroid without hitting it?",
+      "back_html": "\u003cp\u003eIts X-rays heat and vaporize surface material; the ejected vapor carries momentum away, so the\nasteroid recoils onto a new trajectory.\u003c/p\u003e"
+    },
+    {
+      "id": "card_763477#1",
+      "format": "quiz",
+      "prompt": "Why did blast direction change the deflection so much in Sandia's simulations?",
+      "choices": [
+        {
+          "text": "Real asteroids have irregular shapes, so different sides vaporize and push differently",
+          "correct": true
+        },
+        {
+          "text": "X-rays travel faster in some directions through space than others",
+          "correct": false
+        },
+        {
+          "text": "The asteroid's gravity reflects X-rays from its leading side",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRidges and depressions change how much surface is heated and which way the vapor leaves, giving a\nnearly fivefold spread in velocity change.\u003c/p\u003e"
+    },
+    {
+      "id": "card_763477#2",
+      "format": "flip",
+      "prompt": "Which physics principle makes vapor ejection change the asteroid's motion?",
+      "back_html": "\u003cp\u003eConservation of momentum: vapor blasted one way pushes the asteroid the other way, like rocket\nexhaust.\u003c/p\u003e"
+    }
+  ]
+}

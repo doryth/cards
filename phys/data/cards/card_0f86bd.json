@@ -1,0 +1,124 @@
+{
+  "id": "card_0f86bd",
+  "slug": "doubly-charmed-omega-cc",
+  "type": "paper",
+  "title": "A Baryon With Two Charm Quarks and a Strange One",
+  "hook": "Almost every baryon you have heard of holds at most one heavy quark. LHCb has now nailed down one carrying two charm quarks at once, at 8.7 sigma.",
+  "key_points": [
+    "LHCb reports the doubly charmed baryon Omega_cc+, seen in its decay to Omega_c0 and a pion.",
+    "Global significance is 8.7 sigma — comfortably past the 5 sigma discovery bar.",
+    "Its mass is measured at 3725.9 MeV/c^2, with about 1 MeV statistical uncertainty.",
+    "The peak behaves like a weakly decaying particle, as a genuine baryon should.",
+    "Data: 6.3 inverse femtobarns from the upgraded LHCb detector in 2024 at 13.6 TeV.",
+    "Doubly heavy baryons test QCD in a regime between ordinary hadrons and quarkonium."
+  ],
+  "content_html": "\u003cp\u003eMost baryons — protons and neutrons included — are made of three light quarks, and even the exotic ones usually carry at most a single heavy quark. The doubly charmed family is the rare exception, and LHCb has now added a member: the Omega_cc+, built from two charm quarks and a strange quark.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe collaboration searched 6.3 inverse femtobarns of proton-proton collisions taken with the upgraded LHCb detector in 2024 at 13.6 TeV, looking in the Omega_c0 plus pion channel. A peak appears with a global significance of 8.7 sigma, and it behaves the way a weakly decaying particle should rather than like a fleeting resonance. Its mass comes out at 3725.9 MeV/c^2, with roughly 1 MeV of statistical uncertainty and smaller systematic, lifetime-dependent, and external-input terms on top.\u003c/p\u003e\n\u003cp\u003eWhy care about a baryon with two charm quarks? Because it sits in an awkward middle ground for the strong force. Light hadrons and heavy quarkonium are each well served by their own approximations; a system with two heavy quarks orbited by one light one is neither, so measuring its mass gives lattice QCD and quark models a target they cannot easily fudge.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "LHCb collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2609.21921",
+    "published_at": "2026-09-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_3206bb",
+      "slug": "how-many-elementary-particles",
+      "type": "news",
+      "title": "How Many Elementary Particles Are There, Really?",
+      "hook": "Count the Standard Model's particles and you might say 17 — but tweak the rules and the tally climbs past 900, with one rigorous answer that isn't even a whole number.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-15"
+    },
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_978967",
+      "slug": "fully-charmed-tetraquark-family",
+      "type": "paper",
+      "title": "From One Predicted Particle to a Whole Family",
+      "hook": "Four charm quarks bound together were a theorist's conjecture for decades. LHC experiments have not just found one — they've found a family, complete with interference between its members.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-30"
+    },
+    {
+      "id": "card_13b1bf",
+      "slug": "the-force-on-a-quark",
+      "type": "paper",
+      "title": "Measuring the force that traps a quark inside the proton",
+      "hook": "Nobody has ever seen a free quark. A sharpened reconstruction of the actual force tugging on one inside the proton comes out looking like a string pulled at constant tension.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-24"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_0f86bd#0",
+      "format": "flip",
+      "prompt": "What makes a doubly charmed baryon a useful test of the strong force?",
+      "back_html": "\u003cp\u003eTwo heavy quarks plus one light one sits between ordinary light hadrons and quarkonium,\nso it probes QCD in a regime neither of those covers.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0f86bd#1",
+      "format": "quiz",
+      "prompt": "LHCb quotes 8.7 sigma for the Omega_cc+ structure. What does that number mean here?",
+      "choices": [
+        {
+          "text": "The chance of background alone faking the peak is negligible — past the 5 sigma discovery bar",
+          "correct": true
+        },
+        {
+          "text": "The particle's mass is known to 8.7 parts per million",
+          "correct": false
+        },
+        {
+          "text": "The baryon lives for 8.7 nanoseconds",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSigma measures how unlikely the observed excess is under a background-only hypothesis.\nParticle physics calls 5 sigma a discovery; 8.7 is well beyond it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0f86bd#2",
+      "format": "flip",
+      "prompt": "Why does 'consistent with a weakly decaying particle' matter for this claim?",
+      "back_html": "\u003cp\u003eA real baryon of this kind should decay through the \u003cstrong\u003eweak\u003c/strong\u003e force, giving it a relatively\nlong life. A structure decaying any faster would more likely be a resonance or artifact.\u003c/p\u003e"
+    }
+  ]
+}

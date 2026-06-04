@@ -1,0 +1,81 @@
+{
+  "id": "card_647d4e",
+  "slug": "data-centers-air-pollution-deaths",
+  "type": "news",
+  "title": "Data Centers' Power Demand Linked to an Estimated 650 US Deaths in a Year",
+  "hook": "The pollution from powering America's data centers may have caused about 650 premature deaths in 2023 — and the hardest-hit places are often far from the servers.",
+  "key_points": [
+    "MIT modeling estimates data center electricity caused about 650 premature US deaths in 2023.",
+    "Most (513) were tied to fine particulate pollution (PM2.5); 137 to smog.",
+    "That's about 5.3% of the premature deaths linked to electricity production.",
+    "Per-person impact was highest in Iowa, Nevada, South Dakota, and Kansas — not the data center hubs.",
+    "It's a model estimate that assumes data centers run around the clock."
+  ],
+  "content_html": "\u003cp\u003ePowering America's data centers carries a health cost that's easy to miss. MIT researchers led by Noelle Selin estimate that air pollution from the electricity data centers consumed contributed to about 650 premature deaths across the United States in 2023 — roughly 5.3% of premature deaths linked to electricity production. The study appears in Environmental Research Letters.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe team tracked hour-by-hour output from more than 10,000 generators, fed the resulting nitrogen oxide and sulfur dioxide emissions into an atmospheric chemistry model, and applied standard estimates of how pollution affects mortality. About 513 deaths were linked to fine particulate matter and 137 to smog.\u003c/p\u003e\n\u003cp\u003eSurprisingly, the heaviest per-person burden fell on Iowa, Nevada, South Dakota, and Kansas, while Virginia and Texas — the biggest demand centers — had rates about half those of most Midwestern states. That's because the pollution comes from power plants and travels downwind. It's a model estimate that assumes round-the-clock operation; Selin argues air quality should be weighed alongside land and energy prices when siting new data centers.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/11/261130075012.htm",
+    "published_at": "2026-12-05",
+    "license": "© ScienceDaily (educational use)"
+  },
+  "topic_ids": [
+    "health-news"
+  ],
+  "tags": [],
+  "importance": 2,
+  "difficulty": "core",
+  "created_at": "2026-12-07",
+  "date": "2026-12-05",
+  "related": [
+    {
+      "id": "card_1b56e6",
+      "slug": "embassy-air-monitors-pollution",
+      "type": "news",
+      "title": "Turn Off the Air Monitors, and the Air Gets Dirtier",
+      "hook": "U.S. embassies stopped publishing local air-quality data in 2025. A new study finds pollution around them then rose 24–33% — measurement itself was doing the work.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-15"
+    },
+    {
+      "id": "card_26dbd1",
+      "slug": "air-pollution-arthritis-flares",
+      "type": "news",
+      "title": "Dirty Air May Trigger Arthritis Flares",
+      "hook": "Fine particles from smoke, soot, and dust were linked to worse rheumatoid arthritis and more painful flares — making air quality a possible part of disease management.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-05"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_647d4e#0",
+      "format": "flip",
+      "prompt": "Why can communities far from data centers bear much of the health burden?",
+      "back_html": "\u003cp\u003eThe harm comes from the \u003cstrong\u003epower plants\u003c/strong\u003e supplying the electricity and where their pollution\ndrifts — not from the data centers themselves. Midwestern states saw the highest per-person rates.\u003c/p\u003e"
+    },
+    {
+      "id": "card_647d4e#1",
+      "format": "quiz",
+      "prompt": "Which pollutant accounted for most of the estimated deaths?",
+      "choices": [
+        {
+          "text": "Fine particulate matter (PM2.5)",
+          "correct": true
+        },
+        {
+          "text": "Carbon dioxide",
+          "correct": false
+        },
+        {
+          "text": "Indoor radon",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAbout 513 of the roughly 650 estimated deaths were tied to PM2.5; the other 137 to smog.\u003c/p\u003e"
+    }
+  ]
+}

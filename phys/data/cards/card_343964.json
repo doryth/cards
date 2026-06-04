@@ -1,0 +1,111 @@
+{
+  "id": "card_343964",
+  "slug": "ai-controls-fusion-plasma",
+  "type": "news",
+  "title": "An AI Referee for Fusion Plasma",
+  "hook": "A fusion plasma can tear itself off course faster than a human can blink. An AI in the control loop saw one instability coming 200 milliseconds early.",
+  "key_points": [
+    "Princeton researchers tested an AI system that monitors and adjusts fusion plasma on millisecond timescales.",
+    "Plasma instabilities can develop far faster than a human operator can perceive and respond.",
+    "In one experiment the system predicted a damaging instability roughly 200 milliseconds before it appeared.",
+    "It then changed the plasma conditions so the instability never formed, rather than reacting after the fact.",
+    "Prediction plus actuation is the key step: forecasting alone does not keep a reactor running."
+  ],
+  "content_html": "\u003cp\u003eFusion reactors work by holding a plasma hotter than the Sun's core inside a magnetic bottle, and the plasma is constantly looking for ways out. Some of its escape routes — tearing modes and other instabilities — develop in milliseconds, which puts them well outside human reaction time. That makes plasma control less a matter of good operators and more a matter of good automation.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003ePrinceton researchers report testing an AI system that watches the plasma state and adjusts it on those timescales. In one experiment described by ScienceDaily, the system predicted a damaging instability about 200 milliseconds before it would have appeared, and then changed the plasma conditions so it never formed at all.\u003c/p\u003e\n\u003cp\u003eThe important detail is that it acted rather than just warned. Plenty of work has shown that machine learning can forecast disruptions from diagnostic data; a reactor needs a controller that closes the loop — forecast, actuate, re-measure — inside the window where intervention still helps. That is the capability being demonstrated here, on a real device rather than in simulation.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260903064215.htm",
+    "published_at": "2026-09-06",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "atomic-nuclear",
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-09-07",
+  "date": "2026-09-06",
+  "related": [
+    {
+      "id": "card_d1ba32",
+      "slug": "nuclear-fusion",
+      "type": "concept",
+      "title": "Nuclear Fusion",
+      "hook": "The same reaction that powers every star — squeezing light nuclei together — could one day give Earth nearly limitless clean energy, if we can hold a sun in a box.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d37946",
+      "slug": "ai-superconductor-discovery",
+      "type": "news",
+      "title": "AI Just Helped Find Two New Superconductors",
+      "hook": "Machine learning helped physicists find two new superconductors and sketch a faster route toward physics' biggest prize in the field: a superconductor that works at room temperature.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-07"
+    },
+    {
+      "id": "card_2b3958",
+      "slug": "ai-model-neutron-star-nucleosynthesis",
+      "type": "news",
+      "title": "An AI Shortcut for How Star Mergers Forge Heavy Elements",
+      "hook": "Simulating how neutron star collisions forge gold and other heavy elements normally needs a huge nuclear calculation at every step. A neural network now approximates it almost for free.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-08"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_d1ba32",
+      "slug": "nuclear-fusion",
+      "type": "concept",
+      "title": "Nuclear Fusion",
+      "hook": "The same reaction that powers every star — squeezing light nuclei together — could one day give Earth nearly limitless clean energy, if we can hold a sun in a box.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_343964#0",
+      "format": "flip",
+      "prompt": "Why does fusion plasma control need something faster than a human operator?",
+      "back_html": "\u003cp\u003eDisruptive instabilities grow on \u003cstrong\u003emillisecond\u003c/strong\u003e timescales — far quicker than a person can\nnotice a reading and turn a knob. By the time a human reacts, the plasma is already gone.\u003c/p\u003e"
+    },
+    {
+      "id": "card_343964#1",
+      "format": "quiz",
+      "prompt": "What made the Princeton demonstration more than a forecasting result?",
+      "choices": [
+        {
+          "text": "The system also adjusted the plasma so the predicted instability never formed",
+          "correct": true
+        },
+        {
+          "text": "It ran entirely on data recorded from past experiments",
+          "correct": false
+        },
+        {
+          "text": "It replaced the tokamak's magnetic confinement with software",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePrediction is only half of control. The system closed the loop by acting on its own\nforecast — changing conditions ahead of the instability instead of logging it afterwards.\u003c/p\u003e"
+    },
+    {
+      "id": "card_343964#2",
+      "format": "flip",
+      "prompt": "How much warning did the AI get before the instability appeared?",
+      "back_html": "\u003cp\u003eAbout \u003cstrong\u003e200 milliseconds\u003c/strong\u003e — a fifth of a second, which is a long time for an automated\ncontroller and no time at all for a human.\u003c/p\u003e"
+    }
+  ]
+}

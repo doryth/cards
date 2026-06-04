@@ -1,0 +1,89 @@
+{
+  "id": "card_c4e6cc",
+  "slug": "pulsars-rule-out-nearby-dark-objects",
+  "type": "paper",
+  "title": "Could a Dark Black Hole Be Sneaking Up on Us? Pulsars Say No",
+  "hook": "A silent black hole passing near the Solar System would tug the whole system — and that tug would show up in pulsar timing. 52 pulsars see no such intruder.",
+  "key_points": [
+    "A dark compact object (black hole or quiet neutron star) near us would be hard to see directly.",
+    "Its gravity would accelerate the Solar System's barycentre; the changing acceleration imprints on pulsar timing.",
+    "The team built a Bayesian search and analysed 52 pulsars from the International Pulsar Timing Array DR2.",
+    "No signal: a 1-solar-mass object approaching at 100 km/s is excluded within 0.14 pc (95% credibility).",
+    "Equal-sensitivity data would catch such an object ~1000 years before it could reach us."
+  ],
+  "content_html": "\u003cp\u003eHow close could a black hole or a dim neutron star be without anyone noticing? Direct detection is\nunlikely, and microlensing or astrometry only look along particular lines of sight. Daniel Williams,\nGraham Woan and Norman Gray use a different trick: a massive object passing nearby would accelerate the\nSolar System's barycentre, and the changing acceleration would leave a pattern in the arrival times of\npulses from distant pulsars.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey built a Bayesian method to look for this signature and applied it to 52 pulsars from the\nInternational Pulsar Timing Array's second data release. Nothing showed up. At 95% credibility, they\nexclude a one-solar-mass object approaching at 100 km/s within 0.14 parsecs. A dataset of equal\nsensitivity would spot such an object from 90% of directions once it came within about 0.1 pc —\nroughly 1000 years before it could reach us.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Daniel Williams",
+      "Graham Woan",
+      "Norman Gray"
+    ],
+    "url": "https://arxiv.org/abs/2612.13556",
+    "published_at": "2026-12-08",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-10",
+  "date": "2026-12-08",
+  "related": [
+    {
+      "id": "card_106f83",
+      "slug": "first-single-black-hole-binary-in-pulsar-timing",
+      "type": "paper",
+      "title": "Picking One Black Hole Binary Out of the Hum",
+      "hook": "Pulsar timing arrays hear a nanohertz hum from countless supermassive black hole pairs. The next milestone is resolving a single one — here is what it will look like.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-26"
+    },
+    {
+      "id": "card_0c4530",
+      "slug": "planet-nine",
+      "type": "news",
+      "title": "The Hunt for Planet Nine Gets Stranger",
+      "hook": "A hidden giant planet far past Neptune would explain the odd orbits of distant icy worlds. New observations show those orbits behaving more normally than expected — deepening the mystery.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-08"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_c4e6cc#0",
+      "format": "flip",
+      "prompt": "How can pulsar timing detect an invisible object near the Solar System?",
+      "back_html": "\u003cp\u003eThe object's gravity accelerates the Solar System's centre of mass; the rate of change of that\nacceleration shifts the arrival times of pulses from many pulsars in a recognizable way.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c4e6cc#1",
+      "format": "quiz",
+      "prompt": "What advantage does pulsar timing have over microlensing for this search?",
+      "choices": [
+        {
+          "text": "It covers the whole surrounding volume, not just particular lines of sight",
+          "correct": true
+        },
+        {
+          "text": "It can see the object's light directly",
+          "correct": false
+        },
+        {
+          "text": "It only works for objects already inside the Solar System",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMicrolensing and astrometry are sensitive only along specific lines of sight, while a timing array\nresponds to an object's pull from any direction.\u003c/p\u003e"
+    }
+  ]
+}

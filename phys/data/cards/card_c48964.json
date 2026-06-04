@@ -1,0 +1,129 @@
+{
+  "id": "card_c48964",
+  "slug": "thousand-ion-3d-crystal-qubits",
+  "type": "paper",
+  "title": "A 3D Crystal of 1,200 Ions Becomes an Optical Qubit Register",
+  "hook": "Trapped ions naturally stack into dense 3D crystals, but their jiggling had made them impossible to control with light. Cooling 3,600 vibration modes at once changed that.",
+  "key_points": [
+    "Trapped ions self-assemble into 3D Coulomb crystals, a dense qubit array with no need to rearrange atoms.",
+    "An optical transition couples to nearly all 3N vibration modes, so a warm crystal acts like a noisy bath.",
+    "The team cooled about 3,600 modes of a 1,200-ion crystal below one phonon each, with a cooling band spanning five octaves.",
+    "The crystal then supported global initialization, coherent control and collective readout, with 21.6 ms ensemble coherence.",
+    "Frequency uncertainty dropped from 389 Hz for one ion to 12 Hz for over a thousand, near the projection-noise limit."
+  ],
+  "content_html": "\u003cp\u003eMost quantum processors are flat: qubits on a chip, atoms in a 2D grid, ions in a line. Ions in a trap, though, will happily arrange themselves into a three-dimensional Coulomb crystal on their own, packing many qubits densely with no rearrangement. The catch is vibration. A crystal of N ions has 3N collective modes, and an optical qubit transition couples to nearly all of them. Unless every mode is cold, the crystal behaves like a noisy heat bath. A team led by Yiheng Lin and Jiangfeng Du reports getting past that.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey cooled about 3,600 vibrational modes of a crystal of more than 1,200 ions to below a single phonon of occupation each. To do it, they used a continuous cooling band spanning over five octaves of the vibrational spectrum, from roughly 50 kHz to 2.1 MHz. With the crystal quiet, it works as a register of optical qubits. The team showed global initialization, coherent manipulation and collective detection, with ensemble optical coherence of 21.6 milliseconds.\u003c/p\u003e\n\u003cp\u003eThe metrology payoff is immediate: the uncertainty on the optical transition frequency fell from 389 Hz for a single ion to 12 Hz for more than a thousand, approaching projection-noise scaling. The authors see a route to larger crystals with phonon-mediated interactions, enabling entanglement-enhanced clocks and 3D quantum simulation. Shaped illumination could let them control different regions of the crystal separately.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yue Li",
+      "Yuxiang Huang",
+      "Yi Li",
+      "Chang-Ling Zou",
+      "Yiheng Lin",
+      "Jiangfeng Du"
+    ],
+    "url": "https://arxiv.org/abs/2610.17583",
+    "published_at": "2026-10-13",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-15",
+  "date": "2026-10-13",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_2374ab",
+      "slug": "collective-quantum-logic-spectroscopy",
+      "type": "paper",
+      "title": "Letting One Ion Read Out a Whole Ensemble",
+      "hook": "Many of the most interesting ions for atomic clocks cannot be laser-cooled or read out directly. Quantum logic spectroscopy borrows a helper ion to do both — and this work maps how far it scales.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "card_399f1f",
+      "slug": "below-threshold-logical-adder",
+      "type": "paper",
+      "title": "Encoded Arithmetic Beats Bare Qubits on a Trapped-Ion Computer",
+      "hook": "A quantum computer added numbers using error-detecting codes, and for small adders the encoded version failed far less often than the plain one. Bigger adders sat right at the edge.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-09"
+    },
+    {
+      "id": "card_641645",
+      "slug": "aubry-andre-lattice-clock",
+      "type": "paper",
+      "title": "Disorder by Design Keeps Atoms Still in a Clock Built for Space",
+      "hook": "In free fall, atoms in an optical lattice clock tunnel between sites and blur the ticking. Adding a second, mismatched lattice pins them in place, with up to 100 times longer coherence.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-12"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_c48964#0",
+      "format": "flip",
+      "prompt": "Why had coherent optical control of 3D ion crystals been out of reach?",
+      "back_html": "\u003cp\u003eThe optical transition couples to nearly all 3N collective vibration modes. Unless they\nare all cold, those modes act as a thermally occupied bath that scrambles the qubits.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c48964#1",
+      "format": "quiz",
+      "prompt": "What made the 1,200-ion crystal usable as a qubit register?",
+      "choices": [
+        {
+          "text": "Cooling about 3,600 vibration modes below single-phonon occupation",
+          "correct": true
+        },
+        {
+          "text": "Rearranging the ions into a flat 2D layer",
+          "correct": false
+        },
+        {
+          "text": "Switching the qubits from optical to microwave transitions",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA continuous cooling band covering 50 kHz to 2.1 MHz quieted essentially every mode, so\nlight could address the whole crystal coherently without rearranging it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c48964#2",
+      "format": "flip",
+      "prompt": "Why did measuring over a thousand ions sharpen the frequency uncertainty?",
+      "back_html": "\u003cp\u003eAveraging many ions together reduces quantum projection noise. The uncertainty fell from\n389 Hz for one ion to 12 Hz for the ensemble, close to the expected scaling.\u003c/p\u003e"
+    }
+  ]
+}

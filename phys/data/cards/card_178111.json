@@ -1,0 +1,105 @@
+{
+  "id": "card_178111",
+  "slug": "aperiodic-tile-twists-light",
+  "type": "news",
+  "title": "The Tile That Never Repeats Also Twists Light",
+  "hook": "The 'hat' that solved a famous tiling puzzle has a second life in optics: etched at nanoscale, it scatters laser light into chiral pinwheels because it has no mirror symmetry.",
+  "key_points": [
+    "The Smith hat, found in 2023, is an aperiodic monotile — one shape that tiles a plane with no repeating pattern, settling the einstein problem.",
+    "A University of Tokyo team patterned the hat tiling into silicon nitride films by electron-beam lithography, then lit it with a laser.",
+    "The diffraction patterns came out as pinwheel shapes — chiral, because the tiling has no mirror symmetry.",
+    "Response depended on both the direction and the polarization of the incoming light.",
+    "Mirroring the physical structure flipped the optical behavior to match, confirming the chirality is structural.",
+    "Suggested uses: controlling polarization and steering light in optical devices."
+  ],
+  "content_html": "\u003cp\u003eIn 2023 mathematicians finally answered the einstein problem — German for \u0026quot;one stone,\u0026quot; nothing to do with Albert — by finding the Smith hat: a single tile shape that covers a surface forever without the pattern ever repeating. It looked like a pure geometry result. A group at the University of Tokyo's Institute of Industrial Science has now shown it also does something interesting to light.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe team, with Yuto Moritake as lead author and Masaya Notomi as senior author, used electron-beam lithography to write the hat tiling into silicon nitride films at nanoscale, then illuminated the patterns with laser light. The diffraction came out as distinctive pinwheel shapes. As Moritake put it, \u0026quot;the diffraction patterns themselves become chiral because the structure lacks mirror symmetry\u0026quot; — the tiling has a handedness, and the scattered light picks it up. The optical response varied with both the direction and the polarization of the incoming light, and mirroring the structure flipped the behavior to match, which is the clean check that the effect is geometric rather than material. The work appeared in \u003cem\u003eNature Communications\u003c/em\u003e in 2026; the authors point toward polarization control and light-steering devices as where it might lead.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "authors": [
+      "Yuto Moritake",
+      "Masaya Notomi"
+    ],
+    "url": "https://sciencedaily.com/releases/2026/09/260914102432.htm",
+    "published_at": "2026-09-15",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "light-optics",
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-17",
+  "date": "2026-09-15",
+  "related": [
+    {
+      "id": "card_b295fe",
+      "slug": "twisted-light-tells-molecules-apart",
+      "type": "news",
+      "title": "Twisted Laser Beams Can Tell Left-Handed Molecules From Right",
+      "hook": "Many molecules come in mirror-image pairs that are chemically near-identical — and notoriously hard to tell apart. Corkscrewed light does it by breaking them.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-28"
+    },
+    {
+      "id": "card_065911",
+      "slug": "poisson-spot-optical-skyrmions",
+      "type": "news",
+      "title": "A 200-Year-Old Shadow Trick Makes Tiny Swirls of Light",
+      "hook": "Physicists used the Poisson spot — the bright dot that proved light is a wave two centuries ago — to create swirling light patterns called optical skyrmions, no exotic materials required.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-13"
+    },
+    {
+      "id": "card_af8914",
+      "slug": "reflection-and-refraction",
+      "type": "concept",
+      "title": "Reflection \u0026 Refraction",
+      "hook": "A straw looks bent in a glass of water — not because the straw bends, but because light does when it changes speed.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_178111#0",
+      "format": "flip",
+      "prompt": "What makes the Smith hat mathematically famous?",
+      "back_html": "\u003cp\u003eIt is an \u003cstrong\u003eaperiodic monotile\u003c/strong\u003e: a single shape that covers the plane without the\npattern ever repeating. Its 2023 discovery solved the long-open einstein problem.\u003c/p\u003e"
+    },
+    {
+      "id": "card_178111#1",
+      "format": "quiz",
+      "prompt": "Why were the diffraction patterns from the nanoscale hat tiling chiral?",
+      "choices": [
+        {
+          "text": "The tiling has no mirror symmetry, so its scattered light inherits a handedness",
+          "correct": true
+        },
+        {
+          "text": "The silicon nitride film is itself an optically active material",
+          "correct": false
+        },
+        {
+          "text": "The laser used was circularly polarized to begin with",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe handedness comes from the geometry: lacking mirror symmetry, the structure\nscatters into pinwheel patterns — and mirroring the structure reverses the effect.\u003c/p\u003e"
+    },
+    {
+      "id": "card_178111#2",
+      "format": "flip",
+      "prompt": "What experimental check showed the chirality came from the structure itself?",
+      "back_html": "\u003cp\u003eMirroring the physical pattern reversed the optical behavior. The response also\ndepended on the direction and polarization of the incoming light.\u003c/p\u003e"
+    }
+  ]
+}

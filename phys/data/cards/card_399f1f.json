@@ -1,0 +1,116 @@
+{
+  "id": "card_399f1f",
+  "slug": "below-threshold-logical-adder",
+  "type": "paper",
+  "title": "Encoded Arithmetic Beats Bare Qubits on a Trapped-Ion Computer",
+  "hook": "A quantum computer added numbers using error-detecting codes, and for small adders the encoded version failed far less often than the plain one. Bigger adders sat right at the edge.",
+  "key_points": [
+    "Sandia researchers ran ripple-carry adders on Quantinuum's Helios-1 using small error-detecting codes ([[8,3,2]] and [[4,2,2]]).",
+    "Uncomputing a scratch qubit acts as a free 'algorithmic check' that raises the effective fault distance at many circuit locations.",
+    "Encoded one-bit addition failed at about 6 × 10⁻⁵, versus about 3.5 × 10⁻³ for the same circuit unencoded.",
+    "Two- and three-bit adders also improved; four- and five-bit adders ran just above threshold.",
+    "Error detection discards bad runs rather than fixing them, so it is a stepping stone toward full error correction."
+  ],
+  "content_html": "\u003cp\u003eError correction is supposed to make quantum computers more reliable, but the extra qubits and gates it requires can easily add more errors than they remove. The crossover point is the threshold. Jacob Nelson, Andrew Landahl and Andrew Baczewski at Sandia report running actual arithmetic, ripple-carry addition of classical numbers up to five bits, on Quantinuum's Helios-1 trapped-ion machine with the logic encoded in small error-detecting codes. For the shortest adders, the encoded version clearly won.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe architecture uses [[8,3,2]] and [[4,2,2]] codes, which can flag a single error and discard the run rather than repair it. The team added an \u0026quot;algorithmic check\u0026quot;: the adder uncomputes a workspace qubit, which should land back in a known state, so a mismatch reveals a fault. Together with the codes, that raises the effective fault distance at many circuit locations from two to four.\u003c/p\u003e\n\u003cp\u003eWith burst-error filtering, one-bit addition showed a single logical failure, for an estimated rate of (6.0 ± 5.9) × 10⁻⁵, compared with (3.5 ± 1.3) × 10⁻³ when the same addition ran unencoded. Two- and three-bit adders also improved. The four- and five-bit adders ran just above threshold, which marks where today's hardware and codes stop paying off. Detection codes aren't full fault tolerance, since they throw away failed shots, but they show encoded logic doing real computational work better than bare qubits.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jacob S. Nelson",
+      "Andrew J. Landahl",
+      "Andrew D. Baczewski"
+    ],
+    "url": "https://arxiv.org/abs/2610.14202",
+    "published_at": "2026-10-09",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-15",
+  "date": "2026-10-09",
+  "related": [
+    {
+      "id": "card_90cbf9",
+      "slug": "what-counts-as-a-scalable-logical-qubit",
+      "type": "paper",
+      "title": "What Should Count as a Logical Qubit?",
+      "hook": "Every quantum company now announces 'logical qubits'. Troyer, Nayak and Martinis argue the term has become useless without four specific requirements attached.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d0f1bd",
+      "slug": "neural-decoder-doubles-code-threshold",
+      "type": "paper",
+      "title": "Teaching a Neural Net to Read Quantum Error Syndromes",
+      "hook": "A decoder that passes soft beliefs up and down a code's concatenation levels — with small neural nets learning only how to combine them — nearly doubles the noise a code can tolerate.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-28"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_399f1f#0",
+      "format": "flip",
+      "prompt": "What does 'below threshold' mean for this encoded adder?",
+      "back_html": "\u003cp\u003eThe encoded circuit fails less often than the same circuit run on bare physical qubits,\nso the extra encoding overhead pays for itself instead of adding net errors.\u003c/p\u003e"
+    },
+    {
+      "id": "card_399f1f#1",
+      "format": "quiz",
+      "prompt": "What is the 'algorithmic check' in this experiment?",
+      "choices": [
+        {
+          "text": "Uncomputing a workspace qubit, which should return to a known state if no error occurred",
+          "correct": true
+        },
+        {
+          "text": "Running the adder twice and comparing outputs",
+          "correct": false
+        },
+        {
+          "text": "Checking the sum against a classical computer after the run",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA correctly uncomputed scratch qubit ends in a known state, so a wrong value flags an\nerror. Combined with the codes, it raises the fault distance at many locations from two to four.\u003c/p\u003e"
+    },
+    {
+      "id": "card_399f1f#2",
+      "format": "flip",
+      "prompt": "Why didn't the four- and five-bit adders get below threshold?",
+      "back_html": "\u003cp\u003eLonger circuits pile up more opportunities for error. On this hardware they ran just\nabove threshold, so encoding did not yet beat the unencoded version at that size.\u003c/p\u003e"
+    }
+  ]
+}

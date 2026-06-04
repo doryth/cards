@@ -1,0 +1,106 @@
+{
+  "id": "card_1cd161",
+  "slug": "signal-blocks-ai-screen-reading",
+  "type": "news",
+  "title": "Signal Is Blocking AI Assistants From Reading Your Chats",
+  "hook": "Phone AI assistants increasingly 'look' at your screen to help you. Signal says that undermines its privacy promise, so it's blocking screenshots to keep AI agents out of your messages.",
+  "key_points": [
+    "Signal now restricts screenshots on Android and iOS to stop AI agents reading users' messages.",
+    "Assistants like Gemini and Siri can analyze what's on your screen to learn about you.",
+    "Signal's president says this undermines the app's ability to guarantee privacy on its own.",
+    "End-to-end encryption protects messages in transit, not once they're displayed on your screen.",
+    "It shows a new tension: AI built into the OS versus apps that promise confidentiality."
+  ],
+  "content_html": "\u003cp\u003eSignal is restricting screenshots on Android and iOS to stop AI agents from reading users' messages, The Verge reported on November 20, 2026. AI built into phone operating systems, like Gemini and Siri, can analyze what's on screen to learn more about the user. According to The Verge, Signal's president says this is \u0026quot;undermining Signal's ability to independently guarantee privacy.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe conflict is easy to miss at first. End-to-end encryption scrambles a message while it travels, so nobody in between can read it. On your own phone, though, the message has to be decrypted for you to read it, and an assistant that watches your screen sees what you see. Encryption can't protect against software running on the same device.\u003c/p\u003e\n\u003cp\u003eBlocking screenshots is a blunt tool, and it may also get in the way of people who take screenshots for legitimate reasons. Still, the move signals something larger. As phone makers build agents that \u0026quot;see\u0026quot; everything, apps that promise privacy will have to push back, and users will have to choose which promise they care about more.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jess Weatherbed"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
+    "published_at": "2026-11-20",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-agents",
+    "ai-news"
+  ],
+  "tags": [
+    "agent",
+    "safety",
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-11-23",
+  "date": "2026-11-20",
+  "related": [
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_8d6659",
+      "slug": "ai-agent-privacy-promises",
+      "type": "news",
+      "title": "Every AI Agent Promises Privacy. Can They Keep It?",
+      "hook": "Meta pitched Muse as the safe agent. Now OpenAI pitches Dots as safer than Muse. Agents need far more of your data than chatbots, so the promise matters, and so does the track record.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_1cd161#0",
+      "format": "quiz",
+      "prompt": "Why would an encrypted messaging app worry about AI assistants?",
+      "choices": [
+        {
+          "text": "Encryption protects messages in transit, but an AI that reads your screen sees them after they're decrypted",
+          "correct": true
+        },
+        {
+          "text": "AI assistants can break end-to-end encryption mathematically",
+          "correct": false
+        },
+        {
+          "text": "AI assistants send every message to Signal's servers",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOnce a message is shown on your screen, any OS-level agent that analyzes the\nscreen can read it, encryption or not.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1cd161#1",
+      "format": "flip",
+      "prompt": "What is Signal doing to keep AI agents out of users' messages?",
+      "back_html": "\u003cp\u003eRestricting screenshots on Android and iOS, so OS-level AI that analyzes\non-screen content can't capture its chats.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1cd161#2",
+      "format": "flip",
+      "prompt": "What bigger tension does Signal's move reveal?",
+      "back_html": "\u003cp\u003eAI agents built into the operating system want to see everything on screen,\nwhile privacy apps need to guarantee that nobody else sees their content.\u003c/p\u003e"
+    }
+  ]
+}

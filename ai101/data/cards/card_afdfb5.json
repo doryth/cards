@@ -1,0 +1,119 @@
+{
+  "id": "card_afdfb5",
+  "slug": "nudify-ads-real-girls-photos",
+  "type": "news",
+  "title": "Nudify Ads Used Real Photos of Young Girls",
+  "hook": "Ads on Facebook and Instagram promoted a nudify app using real photos of young girls — some taken from Instagram itself. Meta was slow to pull them.",
+  "key_points": [
+    "Ars Technica reports real photos of young girls appeared in nudify-app ads on Facebook and Instagram.",
+    "Some of the images were reportedly pulled from girls' own Instagram pictures.",
+    "Meta dragged its feet removing the ads after they were flagged.",
+    "The harm loop closes on one platform: photos posted there, scraped there, advertised back there.",
+    "This is a step beyond earlier nudify-ad cases, which targeted adult public figures."
+  ],
+  "content_html": "\u003cp\u003eArs Technica reports that ads on Facebook and Instagram promoting a nudify app — software that generates fake nude images — contained real photos of young girls, with some of the pictures reportedly taken from the girls' own Instagram posts. Meta was slow to remove the ads after they were flagged.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eEarlier reporting had already found Meta carrying nudify ads aimed at adult public figures. This is a different order of harm: the subjects are children, and they didn't stumble into a fringe corner of the internet — their own photos were repurposed as advertising for a tool built to sexualize them.\u003c/p\u003e\n\u003cp\u003eThe structural failure is worth naming plainly, because it's the same one every time. Meta hosted the original photos. Meta sold the ad slot. Meta reviewed the creative. And the ads still ran, coming down only after journalists and advocates pushed. Rules against this content exist on paper; the enforcement is reactive, which means the damage happens first and the takedown follows.\u003c/p\u003e\n\u003cp\u003eFor parents, the practical implication is uncomfortable but simple: publicly posted photos of children are raw material for these tools, and platform policy is not currently a reliable barrier. Ars Technica has the reporting and Meta's response.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Ashley Belanger"
+    ],
+    "url": "https://arstechnica.com/tech-policy/2026/09/real-photos-of-young-girls-were-in-nudify-app-ads-on-facebook-instagram",
+    "published_at": "2026-09-08",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "deepfakes",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "generative"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-09-10",
+  "date": "2026-09-08",
+  "related": [
+    {
+      "id": "card_b6b786",
+      "slug": "meta-nudify-app-ads",
+      "type": "news",
+      "title": "Meta Ran Ads for an App That 'Nudifies' Politicians",
+      "hook": "Nudify apps don't spread in the shadows — they buy advertising. Meta ran ads for one, including a deepfake video resembling a US politician.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_1dd856",
+      "slug": "sf-nudify-apps-app-stores",
+      "type": "news",
+      "title": "San Francisco Tells Apple and Google: Stop Selling 'Nudify' Apps",
+      "hook": "Apps that use AI to digitally strip clothes from a photo have been sitting in the App Store and Google Play, taking a cut of the profits. San Francisco just gave both companies 28 days to pull them.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-17"
+    },
+    {
+      "id": "card_22f22c",
+      "slug": "hugging-face-nudify-models",
+      "type": "news",
+      "title": "Seven of Nine Top Image Models Agreed to Undress People",
+      "hook": "A European watchdog tested the most popular image-editing models on Hugging Face. Most complied with requests to strip clothes off photos of women — and, the report says, children.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-28"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_afdfb5#0",
+      "format": "flip",
+      "prompt": "What makes this nudify-ad case worse than earlier ones?",
+      "back_html": "\u003cp\u003eThe ads used real photos of young girls — reportedly taken from their own\nInstagram pictures — rather than images of adult public figures.\u003c/p\u003e"
+    },
+    {
+      "id": "card_afdfb5#1",
+      "format": "quiz",
+      "prompt": "Why is it notable that the source images came from Instagram?",
+      "choices": [
+        {
+          "text": "The whole harm loop ran on one platform: photos posted, taken, then advertised back",
+          "correct": true
+        },
+        {
+          "text": "Instagram photos are higher resolution than other sources",
+          "correct": false
+        },
+        {
+          "text": "It means the girls had consented to the ads",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMeta hosted the original pictures, hosted the ad that misused them, and was\nslow to remove it — the failure is end-to-end on a single service.\u003c/p\u003e"
+    },
+    {
+      "id": "card_afdfb5#2",
+      "format": "quiz",
+      "prompt": "What does 'Meta dragged its feet' point to as the underlying problem?",
+      "choices": [
+        {
+          "text": "Enforcement is reactive — banned ads run and get pulled only after complaints",
+          "correct": true
+        },
+        {
+          "text": "Meta has no policy against this content",
+          "correct": false
+        },
+        {
+          "text": "Advertisers cannot be identified",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePolicies existed. The gap is between written rules and review in practice,\nso violating ads are served first and removed later, if at all.\u003c/p\u003e"
+    }
+  ]
+}

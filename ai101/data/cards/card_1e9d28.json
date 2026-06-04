@@ -1,0 +1,126 @@
+{
+  "id": "card_1e9d28",
+  "slug": "llms-dont-reason-graepel",
+  "type": "blog",
+  "title": "An AlphaGo Builder Argues Chatbots Don't Really Reason",
+  "hook": "One of the people behind AlphaGo's famous Move 37 says today's language models only have fast intuition. Real reasoning, he argues, needs a visible record of what the system believes and doubts.",
+  "key_points": [
+    "Thore Graepel, a core AlphaGo team member now at UCL, wrote the essay for MIT Technology Review.",
+    "AlphaGo paired fast intuition with slow deliberate search; he says LLMs have only the fast part.",
+    "LLMs keep no open ledger of hypotheses, confidence, and evidence that they update as they go.",
+    "Knowledge and reasoning are blended inside the model's weights instead of kept separate.",
+    "Research shows models can invent a 'reasoning' explanation after reaching an answer.",
+    "His fix: systems with an inspectable record of what's settled, doubted, and still open."
+  ],
+  "content_html": "\u003cp\u003eThore Graepel, chair of machine learning at University College London and a core member of DeepMind's original AlphaGo team, argues in MIT Technology Review that language models don't truly reason, however convincing they sound. He opens with AlphaGo's famous Move 37 against Lee Sedol in 2016, a move that looked absurd until it won.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAlphaGo, he explains, combined two things: fast intuitive hunches from a neural network, and slow, deliberate search through possible futures. That echoes Daniel Kahneman's \u0026quot;System 1\u0026quot; and \u0026quot;System 2\u0026quot; thinking. Today's LLMs, in his view, are all System 1, fast pattern completion one word at a time. He lists three gaps: no explicit record of the hypotheses they're weighing and how confident they are; knowledge and reasoning tangled together in the model's weights; and a tendency to make up a tidy reasoning chain after already reaching the answer.\u003c/p\u003e\n\u003cp\u003eWhat he wants instead are systems that keep an inspectable record of what's settled, what's doubtful, what's been ruled out, and what's still open, then reason by moves that shrink that uncertainty. He calls it \u0026quot;the scientific method on steroids.\u0026quot; It's one expert's argument, not settled science, but it's a useful lens: when a chatbot shows its work, the steps may not be how it actually got there.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Thore Graepel"
+    ],
+    "url": "https://technologyreview.com/2026/10/02/1145639/dont-be-fooled-llms-dont-reason",
+    "published_at": "2026-10-02",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-limits",
+    "ai-hype"
+  ],
+  "tags": [
+    "reasoning",
+    "nlp"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-10-02",
+  "related": [
+    {
+      "id": "card_102f69",
+      "slug": "what-ai-cant-do",
+      "type": "concept",
+      "title": "What AI Can't Do",
+      "hook": "Today's AI can write a sonnet and flunk a question a child gets right. Knowing its hard edges — no real understanding, no live truth, no common sense — is what makes you good at using it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_80583f",
+      "slug": "why-ai-makes-things-up",
+      "type": "concept",
+      "title": "When AI Makes Things Up",
+      "hook": "AI 'hallucinations' aren't glitches — they're the technology working as designed. A model that always predicts a plausible next word will sometimes produce a plausible falsehood.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_993110",
+      "slug": "ai-for-science-needs-reasoning",
+      "type": "blog",
+      "title": "AI for Science Needs Reasoning, Not Just Data",
+      "hook": "AlphaFold-style wins need a data mountain most fields will never have. The argument: the next leap comes from AI that imitates a researcher's reasoning, not one that memorizes measurements.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-10"
+    },
+    {
+      "id": "card_d29646",
+      "slug": "hype-or-real",
+      "type": "concept",
+      "title": "Hype or Real?",
+      "hook": "AI coverage swings between 'this changes everything' and 'it's all a bubble.' The truth is usually in between — and a few questions help you judge any big AI claim for yourself.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_102f69",
+      "slug": "what-ai-cant-do",
+      "type": "concept",
+      "title": "What AI Can't Do",
+      "hook": "Today's AI can write a sonnet and flunk a question a child gets right. Knowing its hard edges — no real understanding, no live truth, no common sense — is what makes you good at using it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_1e9d28#0",
+      "format": "quiz",
+      "prompt": "In Graepel's comparison, what did AlphaGo have that language models lack?",
+      "choices": [
+        {
+          "text": "Slow, deliberate search on top of fast intuition",
+          "correct": true
+        },
+        {
+          "text": "Far more training data than any chatbot",
+          "correct": false
+        },
+        {
+          "text": "The ability to understand human language",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAlphaGo combined intuitive hunches from one network with a deliberate search through\npossible moves. He argues LLMs only do the fast, intuitive pattern-completion part.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1e9d28#1",
+      "format": "flip",
+      "prompt": "What is the 'epistemic state' Graepel says language models are missing?",
+      "back_html": "\u003cp\u003eAn open ledger of the hypotheses being considered, how confident the system is in each,\nthe evidence it's weighing, and what's still unresolved — updated as it goes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1e9d28#2",
+      "format": "flip",
+      "prompt": "Why shouldn't you fully trust a chatbot's step-by-step explanation of its answer?",
+      "back_html": "\u003cp\u003eResearch shows models can make up a reasoning chain after reaching a conclusion, so the\nsteps they show may not be the path they actually took.\u003c/p\u003e"
+    }
+  ]
+}

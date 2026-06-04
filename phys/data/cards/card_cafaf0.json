@@ -1,0 +1,116 @@
+{
+  "id": "card_cafaf0",
+  "slug": "why-single-photons-make-fringes",
+  "type": "paper",
+  "title": "Why Single Photons Still Build Interference Fringes",
+  "hook": "A single photon has no definite phase — yet fired one at a time through two slits, photons build a clean fringe pattern. The resolution: 'phase' means two different things.",
+  "key_points": [
+    "A photon-number state has a completely undetermined phase, which seems to rule out interference.",
+    "Yet single photons sent one by one through two slits still build up fringes.",
+    "The phase of a mode is set by the optical setup — slit spacing, path lengths.",
+    "The phase of the quantum state is a separate thing: it describes what excites that mode.",
+    "Only the mode's phase determines where the fringes fall."
+  ],
+  "content_html": "\u003cp\u003eSend photons through a double slit one at a time and, dot by dot, an interference pattern appears.\nBut a state with an exact number of photons has a completely undetermined phase — so where do\nphase-dependent fringes come from? In lecture notes on arXiv, Andrea Aiello works the answer out from first principles.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe notes start from Maxwell's equations, expand the light field in modes, quantize it, and define\nwhat a photodetector actually measures. The punchline is that the word \u0026quot;phase\u0026quot; is doing double\nduty. One is the phase of a mode — fixed by the optical setup, such as slit positions and path\nlengths. The other is the phase of the quantum state that puts photons into that mode. Only the\nmode's phase decides where the bright and dark fringes fall, so an undetermined state phase is no\nobstacle. Full calculations and worked problems are included. Notes at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Andrea Aiello"
+    ],
+    "url": "https://arxiv.org/abs/2611.34554",
+    "published_at": "2026-11-25",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "tutorial",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-26",
+  "date": "2026-11-25",
+  "related": [
+    {
+      "id": "card_3d6a44",
+      "slug": "is-light-a-wave-or-particle",
+      "type": "concept",
+      "title": "Is Light a Wave or a Particle?",
+      "hook": "Light behaves like a wave in some experiments and like a stream of particles in others — and the surprising answer is that it's both.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_fbcad2",
+      "slug": "classical-probability-double-slit",
+      "type": "paper",
+      "title": "Can Classical Probability Alone Explain the Double-Slit Pattern?",
+      "hook": "The double-slit interference pattern is physics' go-to symbol of quantum weirdness. A theoretical study shows classical probability alone can reproduce it, given the right ingredients.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-13"
+    },
+    {
+      "id": "card_b64f9a",
+      "slug": "two-photon-interference-hbt-hom",
+      "type": "paper",
+      "title": "Two-Particle Interference: Hanbury Brown–Twiss and Hong–Ou–Mandel",
+      "hook": "Two landmark quantum optics experiments depend on particles interfering with each other, not just themselves. A new review argues the two effects are closely related.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-21"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_3d6a44",
+      "slug": "is-light-a-wave-or-particle",
+      "type": "concept",
+      "title": "Is Light a Wave or a Particle?",
+      "hook": "Light behaves like a wave in some experiments and like a stream of particles in others — and the surprising answer is that it's both.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_cafaf0#0",
+      "format": "quiz",
+      "prompt": "What sets where single-photon interference fringes appear?",
+      "choices": [
+        {
+          "text": "The phase of the mode, fixed by the optical setup",
+          "correct": true
+        },
+        {
+          "text": "The phase of the photon's quantum state",
+          "correct": false
+        },
+        {
+          "text": "The time between successive photons",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe mode's phase comes from the geometry of the apparatus. The state's phase can be fully\nundetermined and the fringes still appear.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cafaf0#1",
+      "format": "flip",
+      "prompt": "What's the apparent paradox with single photons and interference?",
+      "back_html": "\u003cp\u003eA photon-number state has a completely undetermined phase — so how can photons sent one\nat a time add up to a phase-dependent fringe pattern?\u003c/p\u003e"
+    },
+    {
+      "id": "card_cafaf0#2",
+      "format": "flip",
+      "prompt": "What two meanings of 'phase' do the notes separate?",
+      "back_html": "\u003cp\u003eThe \u003cstrong\u003ephase of a mode\u003c/strong\u003e (set by the setup) and the \u003cstrong\u003ephase of the quantum state\u003c/strong\u003e that\nexcites that mode. Mixing them up creates the paradox.\u003c/p\u003e"
+    }
+  ]
+}

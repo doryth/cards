@@ -1,0 +1,108 @@
+{
+  "id": "card_7ece25",
+  "slug": "powering-ai-architecture-problem",
+  "type": "news",
+  "title": "When 3 Gigawatts of AI Vanish in Seconds",
+  "hook": "One faulty transmission line near Washington, DC knocked more than 3 gigawatts of data centers off the grid in seconds. Packing AI into a few giant clusters makes the grid fragile.",
+  "key_points": [
+    "On July 22, 2026, a transmission line fault in Ashburn, Virginia dropped 3+ gigawatts of data center load in seconds.",
+    "Ashburn is the world's largest data center cluster — so one fault hits an enormous amount of computing at once.",
+    "Two years earlier, a single failed surge arrester knocked out roughly 60 Virginia facilities and 1,500 megawatts.",
+    "MIT Technology Review's argument: AI's power problem isn't only how much, but how it's arranged.",
+    "Grids are built for load that's spread out; huge concentrated loads behave in ways they weren't designed for."
+  ],
+  "content_html": "\u003cp\u003eOn July 22, 2026, a fault on a single transmission line in Ashburn, Virginia — the heart of the world's largest cluster of data centers — knocked more than 3 gigawatts of electricity demand off the grid in a matter of seconds. And as MIT Technology Review reports, it wasn't the first time: two years earlier, one failed surge arrester dropped roughly 60 Virginia facilities and about 1,500 megawatts at once.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMost conversations about AI and energy are about the total: how many power plants all this computing will need. This piece makes a different point. Electric grids were built for demand that's spread thinly across millions of homes and businesses, where no single failure moves much of the total. AI's buildout does the opposite — it concentrates enormous, hungry loads into a handful of places. When something goes wrong there, a huge block of demand disappears (or reappears) almost instantly, and the grid has to absorb the shock. So the question isn't only how much power AI needs, but where and how it's arranged. MIT Technology Review has the full argument.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Ricardo De Azevedo"
+    ],
+    "url": "https://technologyreview.com/2026/09/10/1141649/powering-ai-is-an-architecture-problem",
+    "published_at": "2026-09-10",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-energy",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "efficiency"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-10",
+  "date": "2026-09-10",
+  "related": [
+    {
+      "id": "card_debb47",
+      "slug": "data-centers-flex-the-grid",
+      "type": "news",
+      "title": "A Fix for AI's Power Crunch: Flexible Data Centers",
+      "hook": "AI's data centers are straining electric grids. One promising fix: build them to flex — easing off power when the grid is stressed, in exchange for getting connected far sooner.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-16"
+    },
+    {
+      "id": "card_db3a20",
+      "slug": "texas-pauses-data-center-grid",
+      "type": "news",
+      "title": "Texas Hits Pause on Plugging In New AI Data Centers",
+      "hook": "The state that marketed itself as the AI 'epicenter' has stopped connecting new data centers to its power grid — because the demand they bring is more than the grid can absorb.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7ece25#0",
+      "format": "quiz",
+      "prompt": "Why did one transmission line fault knock 3+ gigawatts of computing off the grid at once?",
+      "choices": [
+        {
+          "text": "Because so many data centers are packed into a single cluster around Ashburn, Virginia",
+          "correct": true
+        },
+        {
+          "text": "Because data centers all share one power cable worldwide",
+          "correct": false
+        },
+        {
+          "text": "Because AI models draw more power during thunderstorms",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAshburn hosts the world's largest data center cluster. Concentrating that much load\nin one place means a single local fault takes out an enormous amount of computing.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7ece25#1",
+      "format": "flip",
+      "prompt": "What does it mean to call AI's power demand an 'architecture problem'?",
+      "back_html": "\u003cp\u003eThe issue isn't just the total electricity used — it's how that demand is arranged.\nGrids were designed for load spread across many places, not for a few giant clusters.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7ece25#2",
+      "format": "quiz",
+      "prompt": "What earlier Virginia incident does the article cite as a warning sign?",
+      "choices": [
+        {
+          "text": "A single failed surge arrester that dropped ~60 facilities and 1,500 megawatts",
+          "correct": true
+        },
+        {
+          "text": "A cyberattack that shut down every data center in the state",
+          "correct": false
+        },
+        {
+          "text": "A heat wave that melted the region's power lines",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTwo years before the 2026 fault, one small failed component took out roughly 60\nVirginia facilities and 1,500 megawatts — showing the fragility isn't a one-off.\u003c/p\u003e"
+    }
+  ]
+}

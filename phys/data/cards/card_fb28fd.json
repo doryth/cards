@@ -1,0 +1,124 @@
+{
+  "id": "card_fb28fd",
+  "slug": "earth-sized-black-hole-telescope",
+  "type": "news",
+  "title": "How to Turn the Earth Into a Black Hole Camera",
+  "hook": "No single dish could see a black hole's shadow. The Event Horizon Telescope links radio dishes worldwide with atomic clocks into one planet-sized telescope — and next wants a movie.",
+  "key_points": [
+    "Resolution improves with shorter wavelengths and wider telescope spacing, so the EHT observes at ~230 GHz with dishes spread across the globe.",
+    "Each site timestamps its radio recordings with a hydrogen maser clock; combined later, they act like one Earth-sized dish (VLBI).",
+    "Sagittarius A*'s ring spans about 50 microarcseconds, which Doeleman likens to reading a quarter in Los Angeles from New York.",
+    "Each new site adds many baselines, since N sites give N(N-1) connections, so filling in sparse coverage pays off fast.",
+    "Sgr A* was harder than M87*: matter orbits it in ~30 minutes, so the source changes during a single night.",
+    "Next goal: black hole movies by the early 2030s, which could reveal spin, magnetic fields, and rule out mimickers."
+  ],
+  "content_html": "\u003cp\u003eNo single telescope can see a black hole's shadow. On Quanta Magazine's \u003cem\u003eThe Joy of Why\u003c/em\u003e podcast, Janna Levin and Steven Strogatz talk with astrophysicist Shep Doeleman of the Event Horizon Telescope (EHT) about how the team got around that limit. They linked radio observatories across the globe into one virtual dish as wide as the Earth. That dish produced the first images of the black holes M87* and Sagittarius A*. Doeleman says both rings match the size Einstein's general relativity predicts.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe trick is very long baseline interferometry. Each site records radio waves from the same target and timestamps them with a hydrogen maser clock that drifts by about one second every 10 million years. The recordings are later combined, crest to crest and trough to trough, as though a single huge telescope had collected them. Doeleman calls this \u0026quot;the secret that allows you to turn the Earth into a telescope.\u0026quot; Resolution depends on wavelength and dish separation, so the team pushed to high frequencies around 230 GHz, which also see through surrounding gas and dust. The Milky Way's black hole, Sgr A*, about 4 million solar masses and 27,000 light-years away, was the harder target. Matter orbits it in roughly 30 minutes, compared with days for the six-billion-solar-mass M87*, so it changes during a single night of observing.\u003c/p\u003e\n\u003cp\u003eThe next goal is a movie. Doeleman wants to add dishes in places like Chile, Mexico, the Canary Islands, and on Kilimanjaro. Because N sites give N(N-1) connections, each new site fills in the sparse coverage quickly. He also wants to cut processing from the roughly two years the first image took to days. He hopes for movies by the early 2030s. Watching matter swirl around the black hole could reveal its spin, trace its magnetic fields through polarized light, and help rule out objects that only mimic black holes.\u003c/p\u003e",
+  "source": {
+    "name": "Quanta Magazine",
+    "authors": [
+      "Janna Levin",
+      "Steven Strogatz"
+    ],
+    "url": "https://quantamagazine.org/how-do-you-take-a-picture-of-a-black-hole-20261029",
+    "published_at": "2026-10-29",
+    "license": "© Quanta Magazine"
+  },
+  "topic_ids": [
+    "astrophysics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-29",
+  "date": "2026-10-29",
+  "related": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1a992a",
+      "slug": "coloring-the-black-hole-image",
+      "type": "paper",
+      "title": "The Black Hole Photo Wasn't Really a Photo",
+      "hook": "The iconic orange ring of the first black hole image wasn't captured — it was built from noisy data through countless judgment calls, and the real evidence is that reasonable choices all agree.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "card_55fadc",
+      "slug": "black-hole-or-white-hole-shadow",
+      "type": "paper",
+      "title": "Could We Tell a White Hole From a Black Hole?",
+      "hook": "Some quantum-gravity models say a black hole eventually bounces into a white hole. Ray-tracing says the two would leave very different fingerprints in an image.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_fb28fd#0",
+      "format": "flip",
+      "prompt": "Why does imaging a black hole's shadow need telescopes spread across the whole Earth?",
+      "back_html": "\u003cp\u003eResolution improves with shorter wavelength and wider telescope separation. The shadow is\nonly ~50 microarcseconds across, so only a planet-wide baseline can resolve it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_fb28fd#1",
+      "format": "quiz",
+      "prompt": "What lets separate radio dishes be combined as if they were one giant telescope?",
+      "choices": [
+        {
+          "text": "Timestamping each site's recordings with atomic clocks so the waves can be lined up later",
+          "correct": true
+        },
+        {
+          "text": "Physically linking the dishes with fiber so they observe in real time",
+          "correct": false
+        },
+        {
+          "text": "Pointing every dish at a different part of the black hole and stitching the patches",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIn VLBI, each site records the same source with a hydrogen maser clock's timestamps.\nLater, the crests and troughs are aligned, so the sites act like one Earth-sized dish.\u003c/p\u003e"
+    },
+    {
+      "id": "card_fb28fd#2",
+      "format": "quiz",
+      "prompt": "Why was Sagittarius A* harder to image than M87*?",
+      "choices": [
+        {
+          "text": "Matter orbits it in about 30 minutes, so it changes appearance during one observing night",
+          "correct": true
+        },
+        {
+          "text": "It is much farther away than M87*",
+          "correct": false
+        },
+        {
+          "text": "It is far more massive, so its ring is too large to fit in the field of view",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSgr A* is closer and smaller than M87*, with orbital timescales of ~30 minutes instead of\ndays. The source shifts within a night, which rules out a simple stacked image.\u003c/p\u003e"
+    },
+    {
+      "id": "card_fb28fd#3",
+      "format": "flip",
+      "prompt": "What could a black hole movie reveal that a still image can't?",
+      "back_html": "\u003cp\u003eWatching matter orbit could measure the black hole's spin (via orbital timescales),\nmap magnetic fields through polarized light, and help rule out black hole mimickers.\u003c/p\u003e"
+    }
+  ]
+}

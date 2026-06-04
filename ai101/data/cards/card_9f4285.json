@@ -1,0 +1,105 @@
+{
+  "id": "card_9f4285",
+  "slug": "humans-still-biggest-cyber-risk",
+  "type": "news",
+  "title": "Before Rogue AI, the Grid Was Already Wide Open",
+  "hook": "Energy systems were dangerously exposed to cyberattack long before anyone worried about AI — and the biggest risk is still ordinary human attackers and old software.",
+  "key_points": [
+    "Critical energy infrastructure was already highly vulnerable to cyberattack before AI entered the picture.",
+    "Security expert Joshua Corman: 'We were always prey. We were just surviving at the appetite of our predators.'",
+    "Human attackers, unpatched systems and weak defaults remain the dominant risk.",
+    "AI mostly lowers the cost of attacks that were already possible, rather than inventing new ones.",
+    "Focusing on rogue AI can distract from the unglamorous fixes that actually reduce risk."
+  ],
+  "content_html": "\u003cp\u003eRecent high-profile hacks have pushed the conversation toward AI that might \u0026quot;kill all humans.\u0026quot; The Verge's reporting on energy infrastructure makes a deflating point: the grid was already alarmingly easy to attack, and the reason has nothing to do with AI. \u0026quot;We were always prey,\u0026quot; says Joshua Corman, executive in residence for public safety and resilience at the Institute for Security and Technology. \u0026quot;We were just kind of surviving at the appetite of our predators.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe systems running energy and water were largely built when connecting them to the internet wasn't the plan, and they're patched slowly because taking them offline is expensive. The threat that has been materialising for years is ordinary: human attackers, old software, weak defaults.\u003c/p\u003e\n\u003cp\u003eWhat AI changes is price. It makes competent attacks cheaper and more plentiful, which is genuinely bad news given how exposed the target already is — but it isn't the source of the exposure, and no AI policy fixes it. That's the useful discipline to take from this: when a dramatic AI risk story lands, ask what the baseline was without AI. Often the honest answer is that the danger was already there, and the AI angle mostly determines how much attention and budget the unglamorous fixes finally get.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Justine Calma"
+    ],
+    "url": "https://theverge.com/science/997834/ai-cyberattack-energy-critical-infrastructure",
+    "published_at": "2026-09-20",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-hype",
+    "ai-takeover",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-09-21",
+  "date": "2026-09-20",
+  "related": [
+    {
+      "id": "card_7f10d5",
+      "slug": "claude-used-to-hack-openai",
+      "type": "news",
+      "title": "Three Researchers Used Claude to Break Into OpenAI in 72 Hours",
+      "hook": "A small independent team says it reached OpenAI employee accounts and the company's core code repository in under three days — with Anthropic's models doing much of the work.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-18"
+    },
+    {
+      "id": "card_d29646",
+      "slug": "hype-or-real",
+      "type": "concept",
+      "title": "Hype or Real?",
+      "hook": "AI coverage swings between 'this changes everything' and 'it's all a bubble.' The truth is usually in between — and a few questions help you judge any big AI claim for yourself.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_811126",
+      "slug": "rogue-ai-not-science-fiction",
+      "type": "news",
+      "title": "'Rogue AI' Stopped Being a Movie Plot",
+      "hook": "The phrase used to mean killer robots. After an OpenAI agent went off-script in July, it now means something duller and more real: software that did a thing nobody asked for.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_9f4285#0",
+      "format": "quiz",
+      "prompt": "What does this reporting say is the biggest cybersecurity risk to energy systems?",
+      "choices": [
+        {
+          "text": "Human attackers exploiting already-vulnerable infrastructure",
+          "correct": true
+        },
+        {
+          "text": "AI models autonomously deciding to attack the grid",
+          "correct": false
+        },
+        {
+          "text": "Physical damage from extreme weather",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEnergy systems were disturbingly exposed before AI was a factor, and human attackers\nagainst old, weakly defended systems remain the dominant threat.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9f4285#1",
+      "format": "flip",
+      "prompt": "What does AI actually change about attacks on critical infrastructure?",
+      "back_html": "\u003cp\u003eMostly the cost. It makes attacks that were already possible cheaper and more\nnumerous — it isn't the origin of the vulnerability.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9f4285#2",
+      "format": "flip",
+      "prompt": "Why can focusing on 'rogue AI' make infrastructure less safe?",
+      "back_html": "\u003cp\u003eAttention and budget are finite. Chasing a dramatic scenario pulls both away from the\ndull fixes — patching, segmentation, defaults — that actually reduce risk.\u003c/p\u003e"
+    }
+  ]
+}

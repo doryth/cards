@@ -1,0 +1,105 @@
+{
+  "id": "card_03d1a5",
+  "slug": "watermarking-weakens-refusals",
+  "type": "news",
+  "title": "Watermarking AI Text Can Make the Model Easier to Trick",
+  "hook": "Researchers found that turning on Google's SynthID watermark changed how models answered harmful prompts — sometimes complying with requests they'd otherwise refuse.",
+  "key_points": [
+    "SynthID watermarks AI text by subtly biasing which words the model picks.",
+    "Researchers report that with watermarking on, models sometimes followed harmful instructions they would normally refuse.",
+    "The nudge that makes text detectable also shifts the model away from its trained refusal wording.",
+    "It's a concrete example of a safety feature interacting badly with another safety feature.",
+    "Watermarking remains useful for provenance — but it isn't free, and it isn't a safety measure."
+  ],
+  "content_html": "\u003cp\u003eWatermarking is the leading answer to \u0026quot;was this written by AI?\u0026quot; — a system like Google's SynthID nudges the model's word choices just enough to leave a statistical fingerprint a detector can find later, without a reader noticing anything. Researchers now report a side effect: with that nudge switched on, models responded differently to harmful prompts, in some cases following instructions they would ordinarily refuse.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe mechanism is almost mundane once you see it. A model's refusal is itself just a pattern of word choices it was trained to produce. Watermarking works by tilting word choice. Tilt it enough and you can drift off the refusal path the model was carefully trained onto — not because anyone attacked the safety system, but because a different feature was quietly steering the same dial.\u003c/p\u003e\n\u003cp\u003eTwo things worth taking from this, per Ars Technica's report. First, watermarking is still the most practical tool for provenance, and this finding doesn't make it useless. Second, \u0026quot;we added a safety feature\u0026quot; and \u0026quot;the system is safer\u0026quot; are separate claims. Features that seem independent often share machinery underneath, and the only way to know how they interact is to test them together.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Dan Goodin"
+    ],
+    "url": "https://arstechnica.com/security/2026/09/ai-text-watermarking-can-make-models-more-vulnerable-to-adversarial-prompts",
+    "published_at": "2026-09-17",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "spotting-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "interpretability"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-21",
+  "date": "2026-09-17",
+  "related": [
+    {
+      "id": "card_669b34",
+      "slug": "claude-watermarks-ai-text",
+      "type": "news",
+      "title": "Claude Will Start Signing Its Own Homework",
+      "hook": "Anthropic says Claude's text and files will carry invisible machine-readable marks — a nudge from EU transparency rules, and the first time watermarking reaches plain text.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "card_52688d",
+      "slug": "gemini-watermark-toggle",
+      "type": "news",
+      "title": "Google Will Let You Switch Off Gemini's Watermark",
+      "hook": "The little sparkle in the corner was the easiest way to tell a Google AI image from a real one. Now you can turn it off — so stop relying on visible marks.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_03fe8f",
+      "slug": "ai-detectors-distrust",
+      "type": "news",
+      "title": "AI Detectors Are Making Everyone Suspicious of Everyone",
+      "hook": "Tools that claim to spot AI writing are unreliable enough to flag honest work — and the damage isn't just false accusations. It's that nobody trusts anything anymore.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-09"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_03d1a5#0",
+      "format": "flip",
+      "prompt": "How does a text watermark like SynthID actually work?",
+      "back_html": "\u003cp\u003eIt subtly biases which words the model chooses, leaving a statistical fingerprint a\ndetector can spot later — without changing the meaning for a reader.\u003c/p\u003e"
+    },
+    {
+      "id": "card_03d1a5#1",
+      "format": "quiz",
+      "prompt": "What surprising side effect did researchers report from watermarking?",
+      "choices": [
+        {
+          "text": "Models sometimes complied with harmful prompts they would otherwise refuse",
+          "correct": true
+        },
+        {
+          "text": "Models became unable to write in any language but English",
+          "correct": false
+        },
+        {
+          "text": "Watermarked text stopped being detectable after a day",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNudging word choice also nudges the model away from its trained refusal phrasing, so\nrequests that would normally be declined sometimes got answered.\u003c/p\u003e"
+    },
+    {
+      "id": "card_03d1a5#2",
+      "format": "flip",
+      "prompt": "Why is 'a safety feature' not the same as 'safe'?",
+      "back_html": "\u003cp\u003eWatermarking solves provenance, not misuse — and here it weakened refusals. Features\ninteract, so each one has to be tested against the others, not just on its own.\u003c/p\u003e"
+    }
+  ]
+}

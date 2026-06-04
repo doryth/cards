@@ -1,0 +1,131 @@
+{
+  "id": "card_a0f6be",
+  "slug": "microcomb-engine-controls-bec",
+  "type": "paper",
+  "title": "A Chip-Scale Laser Comb Steers a Bose-Einstein Condensate",
+  "hook": "Cold-atom experiments usually need a table full of lasers. A hybrid chip-based comb engine now does the job — referenced, amplified, and controlling an ultracold quantum gas.",
+  "key_points": [
+    "Cold atoms need very stable light, but compact lasers, combs, and amplifiers were developed separately.",
+    "Electrically driven III-V lasers self-injection lock to high-Q silicon nitride microresonators at 780 nm.",
+    "Locking the comb to a rubidium transition cut long-term drift from over 200 MHz to about 100 kHz.",
+    "One comb tooth is amplified to 102 mW while keeping its coherence.",
+    "The light builds an optical lattice and drives Raman transitions in a rubidium condensate."
+  ],
+  "content_html": "\u003cp\u003eUltracold atoms power quantum sensors, simulators and computers, but controlling them takes exceptionally stable laser light — usually from bulky lab setups. Chip-scale lasers and microresonator frequency combs exist, yet they have mostly lived as separate pieces. Wei Sun, Junqiu Liu and colleagues report a hybrid-integrated \u0026quot;microcomb engine\u0026quot; at 780 nm that joins them up and uses the result on a real quantum gas.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eElectrically driven III-V semiconductor lasers self-injection lock to high-Q silicon nitride microresonators, producing coherent combs with 20 and 100 GHz spacings. Referencing the comb to a rubidium-85 transition reduced long-term drift from more than 200 MHz to around 100 kHz over 2,000 seconds, and one selected tooth was amplified to 102 mW without degrading its coherence. With that light, the team formed an optical lattice, drove two-photon Raman transitions and prepared spin-orbit-coupled states in a rubidium-87 Bose-Einstein condensate — a step toward portable cold-atom devices. See \u003cem\u003eHow Lasers Work\u003c/em\u003e for background.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Wei Sun",
+      "Xiaoying Yan",
+      "Jinbao Long",
+      "Sanli Huang",
+      "Zhixin Duan",
+      "Zhenyuan Shang",
+      "Zeying Zhong",
+      "Jiahao Sun",
+      "Yue Hu",
+      "Shichang Li",
+      "Baoqi Shi",
+      "Yi-Han Luo",
+      "Shuyi Li",
+      "Hao Tan",
+      "Chen Shen",
+      "Zhichuan Niu",
+      "Shengjun Yang",
+      "Junqiu Liu"
+    ],
+    "url": "https://arxiv.org/abs/2609.28294",
+    "published_at": "2026-09-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "light-optics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-24",
+  "date": "2026-09-23",
+  "related": [
+    {
+      "id": "card_65937b",
+      "slug": "how-lasers-work",
+      "type": "concept",
+      "title": "How Lasers Work",
+      "hook": "A flashlight sprays a jumble of colors every which way. A laser does the opposite: one pure color, marching in perfect step, in a beam so tight it can reach the Moon.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_02ca0c",
+      "slug": "absolute-zero",
+      "type": "concept",
+      "title": "Absolute Zero: The Coldest Possible Temperature",
+      "hook": "There's no limit to how hot things can get, but cold has a floor. At absolute zero, −273°C, particle motion bottoms out — and you can get achingly close but never quite reach it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_293b43",
+      "slug": "kiloqubit-neutral-atom-register",
+      "type": "paper",
+      "title": "A Defect-Free Array of 1024 Atoms, Held by Light",
+      "hook": "Atoms are trapped one per laser spot, then shuffled by moving tweezers until every site in a 32x32 grid is filled — pushing neutral-atom qubits past the kiloqubit mark.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-12"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_65937b",
+      "slug": "how-lasers-work",
+      "type": "concept",
+      "title": "How Lasers Work",
+      "hook": "A flashlight sprays a jumble of colors every which way. A laser does the opposite: one pure color, marching in perfect step, in a beam so tight it can reach the Moon.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_a0f6be#0",
+      "format": "flip",
+      "prompt": "What integration gap does this microcomb engine close?",
+      "back_html": "\u003cp\u003eIt combines \u003cstrong\u003efrequency synthesis, atomic referencing, and power amplification\u003c/strong\u003e in one hybrid\nintegrated source — pieces previously built separately.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a0f6be#1",
+      "format": "quiz",
+      "prompt": "Why lock the microcomb to a rubidium transition?",
+      "choices": [
+        {
+          "text": "To suppress long-term frequency drift so the light stays matched to the atoms",
+          "correct": true
+        },
+        {
+          "text": "To increase the output power of each comb tooth",
+          "correct": false
+        },
+        {
+          "text": "To cool the silicon nitride chip to cryogenic temperatures",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAbsolute referencing cut drift from over 200 MHz to about 100 kHz over 2,000 s — the stability\ncold-atom control demands.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a0f6be#2",
+      "format": "flip",
+      "prompt": "What did the team actually do with the chip-derived light?",
+      "back_html": "\u003cp\u003eBuilt an \u003cstrong\u003eoptical lattice\u003c/strong\u003e, drove coherent two-photon Raman transitions, and prepared\nspin-orbit-coupled states in a rubidium Bose-Einstein condensate.\u003c/p\u003e"
+    }
+  ]
+}

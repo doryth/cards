@@ -1,0 +1,105 @@
+{
+  "id": "card_f46cf7",
+  "slug": "moving-lens-effect",
+  "type": "paper",
+  "title": "Catching a Gravitational Lens in Motion",
+  "hook": "When a galaxy cluster bends light while racing across the sky, relativity says it nudges the color of that light. Compare two lensed images and you could clock the cluster's sideways speed.",
+  "key_points": [
+    "A gravitational lens moving across the sky slightly shifts the wavelengths of the light it bends — the moving lens effect.",
+    "It's far smaller than cosmological redshift or ordinary Doppler shifts, so it can't be seen in a single image.",
+    "Comparing different strongly lensed images of the same source cancels the big shifts and isolates the tiny one.",
+    "For a fast cluster falling into another, lensed spectra could differ by up to about 1 part in a million.",
+    "Measuring it could tell whether merging subclusters are heading apart for the first time or swinging back together."
+  ],
+  "content_html": "\u003cp\u003eTelescopes easily measure how fast things move toward or away from us: the light shifts redder or\nbluer. Motion \u003cem\u003eacross\u003c/em\u003e the sky is much harder to see at cosmic distances. Relativity offers a\nloophole: a massive lens drifting sideways slightly changes the wavelengths of the light it bends.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn an arXiv preprint, Wittman, Stancioli and Hopp assess whether this moving lens effect is within\nreach of optical spectroscopy. It's tiny next to cosmological and Doppler shifts, but those hit\nevery lensed image of a source alike, so comparing images can isolate it. For a fast, massive lens\nsuch as a cluster plunging into another, the images could differ by up to about one part in a\nmillion. Using Keck spectra of the merging cluster RM J001938.7+033557.3 as a case study, plus\npredictions for merging clusters in standard cosmology, they argue the measurement would break a\nkey ambiguity in merger models: subclusters heading out after their first pass versus ones that\nhave already turned around. Paper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "David Wittman",
+      "Rodrigo Stancioli",
+      "Christopher Hopp"
+    ],
+    "url": "https://arxiv.org/abs/2609.38457",
+    "published_at": "2026-09-29",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-01",
+  "date": "2026-09-29",
+  "related": [
+    {
+      "id": "card_3dea3c",
+      "slug": "merging-clusters-probe-dark-matter",
+      "type": "paper",
+      "title": "Cluster Collisions as Dark Matter Labs",
+      "hook": "Smash two galaxy clusters together and the gas gets stuck while the dark matter sails through. How far it sails is a direct measurement of whether dark matter interacts with itself.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-17"
+    },
+    {
+      "id": "card_2e441b",
+      "slug": "doppler-effect",
+      "type": "concept",
+      "title": "The Doppler Effect",
+      "hook": "A siren drops in pitch the instant it passes you. Move toward a wave source and its waves bunch up higher; move apart and they stretch out lower.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_9735f4",
+      "slug": "general-relativity",
+      "type": "concept",
+      "title": "General Relativity: Gravity Is Geometry",
+      "hook": "Einstein's biggest idea: gravity isn't a force pulling objects, it's the bending of spacetime by mass and energy. Matter curves space; curved space steers matter.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_f46cf7#0",
+      "format": "flip",
+      "prompt": "What is the moving lens effect?",
+      "back_html": "\u003cp\u003eA relativistic shift in the wavelength of lensed light caused by the lens's \u003cstrong\u003esideways\nmotion across the sky\u003c/strong\u003e, not its motion toward or away from us.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f46cf7#1",
+      "format": "quiz",
+      "prompt": "Why compare several lensed images of one source to detect it?",
+      "choices": [
+        {
+          "text": "The large cosmological and Doppler shifts are shared and cancel, leaving the tiny difference",
+          "correct": true
+        },
+        {
+          "text": "Each image is brighter, so the effect becomes larger",
+          "correct": false
+        },
+        {
+          "text": "Only multiple images contain any redshift at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe effect is orders of magnitude smaller than other shifts on the same photons. Those shifts\nare common to every image, so the image-to-image difference isolates the moving-lens signal.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f46cf7#2",
+      "format": "flip",
+      "prompt": "What could measuring the effect reveal about a cluster merger?",
+      "back_html": "\u003cp\u003eThe subclusters' \u003cstrong\u003esky-plane motion\u003c/strong\u003e — enough to tell whether they're outbound after first\nclose pass or have already turned around and are coming back.\u003c/p\u003e"
+    }
+  ]
+}

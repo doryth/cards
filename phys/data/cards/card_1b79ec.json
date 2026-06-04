@@ -1,0 +1,110 @@
+{
+  "id": "card_1b79ec",
+  "slug": "two-electrons-beat-x-ray-cutoff",
+  "type": "news",
+  "title": "Two Electrons Push Laser-Made X-Rays Past Their Textbook Limit",
+  "hook": "Laser-driven X-ray sources were thought to hit a hard energy ceiling set by one electron's round trip. In helium, two electrons returning together blew past it.",
+  "key_points": [
+    "High-harmonic generation: a laser rips an electron off an atom, flings it back, and the crash releases a high-energy photon.",
+    "The single-electron picture predicts a cutoff energy — beyond it, emission should become extremely weak.",
+    "Timed UV pulses pulled both of helium's electrons off and brought them back at the same moment, pooling their energy into one photon.",
+    "The spectrum showed a second, weaker plateau at photon energies well above the predicted cutoff.",
+    "It appeared in helium but not argon or neon, pointing to helium's strongly correlated electron pair as the cause."
+  ],
+  "content_html": "\u003cp\u003eShine an intense laser on atoms and they can glow in X-rays. The textbook mechanism, high-harmonic generation, is a three-step dance: the laser's field tears an electron away, accelerates it, and swings it back into its parent atom, where the collision releases a photon. Because one electron can only gain so much energy per trip, theory predicts a hard \u0026quot;cutoff\u0026quot; — photons above it should be extremely weak.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA team from TU Wien and UC San Diego, led by Tenio and Dimitar Popmintchev, found a way around that ceiling. Hitting helium with intense ultraviolet pulses, they stripped off both of its electrons in succession and timed things so the pair returned to the atom simultaneously. \u0026quot;The energy of two electrons is then released all at once,\u0026quot; Dimitar Popmintchev explained — yielding single photons well beyond the single-electron limit, seen as a second, fainter plateau in the spectrum. Argon and neon showed no such plateau; the researchers attribute helium's success to its unusually strong correlation between its two electrons, which play out on attosecond timescales. The study appears in \u003cem\u003eNature Photonics\u003c/em\u003e (2026). It isn't a broken law of physics so much as a broken assumption — that electrons in this process act alone — and it hands researchers a new probe of how electrons cooperate.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/10/261027063713.htm",
+    "published_at": "2026-10-28",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "light-optics",
+    "modern-physics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-29",
+  "date": "2026-10-28",
+  "related": [
+    {
+      "id": "card_65937b",
+      "slug": "how-lasers-work",
+      "type": "concept",
+      "title": "How Lasers Work",
+      "hook": "A flashlight sprays a jumble of colors every which way. A laser does the opposite: one pure color, marching in perfect step, in a beam so tight it can reach the Moon.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_80e637",
+      "slug": "electromagnetic-spectrum",
+      "type": "concept",
+      "title": "The Electromagnetic Spectrum",
+      "hook": "Radio, microwaves, the warmth of sunlight, the colors you see, and a hospital X-ray are all the same thing — electromagnetic waves, differing only in wavelength.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e9988d",
+      "slug": "the-photoelectric-effect",
+      "type": "concept",
+      "title": "The Photoelectric Effect",
+      "hook": "Shine the wrong color of light on a metal and nothing happens, no matter how bright. Switch to a bluer color and electrons fly off instantly. That puzzle proved light comes in packets.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d6127d",
+      "slug": "inside-the-atom",
+      "type": "concept",
+      "title": "Inside the Atom",
+      "hook": "An atom is almost entirely empty space wrapped around a tiny, dense nucleus — and the number of protons in that nucleus is what makes an atom gold instead of oxygen.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_1b79ec#0",
+      "format": "flip",
+      "prompt": "In high-harmonic generation, where does the X-ray photon's energy come from?",
+      "back_html": "\u003cp\u003eThe laser pulls an electron off its atom, accelerates it, and drives it back. When it\n\u003cstrong\u003erecollides with the parent atom\u003c/strong\u003e, the energy it picked up is released as light.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1b79ec#1",
+      "format": "quiz",
+      "prompt": "How did the helium experiment get photons above the single-electron cutoff?",
+      "choices": [
+        {
+          "text": "Both electrons were removed and returned at the same time, releasing their energy together",
+          "correct": true
+        },
+        {
+          "text": "A much more powerful laser gave a single electron more energy per trip",
+          "correct": false
+        },
+        {
+          "text": "Heavier atoms like argon and neon were used to hold electrons more tightly",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePulses timed so both of helium's electrons came back simultaneously let their energy\ncombine into one higher-energy photon. Argon and neon did not show the effect.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1b79ec#2",
+      "format": "flip",
+      "prompt": "Why did the effect show up in helium but not in argon or neon?",
+      "back_html": "\u003cp\u003eHelium's two electrons are \u003cstrong\u003estrongly correlated\u003c/strong\u003e — their motions can't be treated as\nindependent — and that cooperation is what lets them beat the single-electron limit.\u003c/p\u003e"
+    }
+  ]
+}

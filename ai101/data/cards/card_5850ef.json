@@ -1,0 +1,106 @@
+{
+  "id": "card_5850ef",
+  "slug": "ai-songs-bot-streaming-fraud",
+  "type": "news",
+  "title": "AI Songs + 10,000 Bots = $8 Million in Stolen Royalties",
+  "hook": "One man flooded streaming services with AI-made songs, then had thousands of bots play them on repeat. It worked for years — and now it's earned him 18 months in prison.",
+  "key_points": [
+    "A North Carolina man used AI to churn out songs, then bots to stream them and collect royalties.",
+    "The scheme pulled in about $8 million before he was caught; he now gets 18 months in prison.",
+    "It's the first US criminal case of AI-driven music streaming royalty fraud.",
+    "AI made the hard part cheap: endless 'new' tracks, so fake plays didn't pile up on a few songs.",
+    "Prosecutors said the money came out of royalties meant for real songwriters and performers."
+  ],
+  "content_html": "\u003cp\u003eArs Technica reports that Michael Smith of North Carolina has been sentenced to 18 months in prison for a scheme that used AI-generated songs and roughly 10,000 bot accounts to collect about $8 million in music streaming royalties. Prosecutors called it the first US criminal case of its kind.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe recipe was simple. Streaming services pay rights holders per play, so Smith uploaded a vast catalog of AI-made tracks and had bots stream them over and over — enough, per the headline, to out-stream Taylor Swift. AI mattered because it made songs nearly free to produce: with a huge catalog, the fake plays could be spread thin instead of piling suspiciously onto a handful of tracks. Smith pleaded guilty to conspiracy to commit wire fraud and agreed to forfeit more than $8 million. His defense argued no artist suffered noticeable harm; prosecutors countered that the money came out of royalties owed to working songwriters and performers. It's why platforms like Tidal and Spotify are now labeling — and in some cases demonetizing — fully AI-made music.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Ashley Belanger"
+    ],
+    "url": "https://arstechnica.com/tech-policy/2026/10/outstreaming-taylor-swift-is-easy-with-10k-bots-and-ai-songs-fraudster-admits",
+    "published_at": "2026-10-07",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-scams",
+    "ai-ownership",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "generative",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-08",
+  "date": "2026-10-07",
+  "related": [
+    {
+      "id": "card_6a2743",
+      "slug": "tidal-ai-music-royalties",
+      "type": "news",
+      "title": "Tidal Won't Pay Royalties on Fully AI-Made Songs",
+      "hook": "Tidal isn't banning AI music — but starting July 15, any track it identifies as 100% AI-generated stops earning royalties and gets tagged so listeners know what they're hearing.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-29"
+    },
+    {
+      "id": "card_11daca",
+      "slug": "spotify-ai-persona-labels",
+      "type": "news",
+      "title": "Spotify Will Badge AI Artists — and Stop Recommending Them",
+      "hook": "From mid-September, artists that 'do not represent a real person' get an AI Persona badge, and Spotify keeps them out of your recommendations. Labeling plus demotion, not a ban.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "card_4830ed",
+      "slug": "ai-scams",
+      "type": "concept",
+      "title": "AI Scams \u0026 Staying Safe",
+      "hook": "AI didn't invent scams — it just made them cheaper, faster, and far more convincing. The good news: the habits that beat them haven't changed.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5850ef#0",
+      "format": "quiz",
+      "prompt": "What role did AI play in the streaming royalty scheme?",
+      "choices": [
+        {
+          "text": "It mass-produced songs, so fake plays could be spread across a huge catalog",
+          "correct": true
+        },
+        {
+          "text": "It hacked streaming services to edit their payment records",
+          "correct": false
+        },
+        {
+          "text": "It cloned a famous artist's voice to impersonate them",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAI supplied the volume of \u0026quot;new\u0026quot; tracks; bots supplied the fake listening.\nSpreading plays thinly across many songs made them harder to spot.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5850ef#1",
+      "format": "flip",
+      "prompt": "Why isn't bot-streaming fraud a victimless crime?",
+      "back_html": "\u003cp\u003eProsecutors argued the royalties it collected came out of money meant for\nreal songwriters and performers whose music was actually being played.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5850ef#2",
+      "format": "flip",
+      "prompt": "What makes this case a first?",
+      "back_html": "\u003cp\u003eIt's the first US criminal prosecution for royalty fraud built on\nAI-generated music and bot streams.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "card_e87e2e",
+  "slug": "single-atom-nuclear-spin-flipped-by-stm",
+  "type": "news",
+  "title": "Flipping the Nuclear Spin of a Single Atom With a Microscope Tip",
+  "hook": "A scanning tunneling microscope flipped the magnetic spin inside one atom's nucleus — something it should not have been able to touch. Nobody yet knows why it works.",
+  "key_points": [
+    "Delft researchers flipped the nuclear spin of a single atom using radio-frequency signals from an STM tip.",
+    "They drove electron and nuclear spins at once, each at its own frequency, in a double magnetic resonance scheme.",
+    "Nuclear spin frequencies are a hundred to a thousand times lower than the electron's.",
+    "The flips happened even when the two spins were largely disentangled, contrary to expectations.",
+    "Nuclear spins are well shielded from noise, which makes them candidates for quantum memory.",
+    "The mechanism is still unexplained; the authors call it an early advance, not a working memory."
+  ],
+  "content_html": "\u003cp\u003eThe nucleus of an atom carries a tiny magnetic spin, and because it is so well hidden from the outside world it is a tempting place to store quantum information. The catch is that the same shielding makes it hard to reach. Researchers at Delft University of Technology have now flipped that spin in a single atom directly, using radio-frequency signals delivered through the tip of a scanning tunneling microscope.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe team, reporting in \u003cem\u003eNature Communications\u003c/em\u003e, adapted a double magnetic resonance technique: two signals at once, one tuned to the atom's electron spin and one to its nuclear spin. Each responds only at its own frequency, and the nuclear \u0026quot;note\u0026quot; is a hundred to a thousand times lower. Previously, the nuclear spin had only been detected indirectly, through its hyperfine coupling to the electron.\u003c/p\u003e\n\u003cp\u003eThe surprise is that the nuclear spin flipped even in conditions where the electron and nuclear spins were largely disentangled — according to study author Otte it \u0026quot;should not be sensitive at all\u0026quot; to the microscope's electrical signals. The physical mechanism remains unclear. The authors frame the result as an early experimental step toward writing, storing and reading quantum information in nuclear spins, not a ready-to-use quantum memory.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily (Delft University of Technology)",
+    "authors": [
+      "Vennema",
+      "Mier",
+      "Stolte",
+      "Edens",
+      "Lee",
+      "Otte"
+    ],
+    "url": "https://sciencedaily.com/releases/2026/11/261114202232.htm",
+    "published_at": "2026-11-15",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "atomic-nuclear",
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-16",
+  "date": "2026-11-15",
+  "related": [
+    {
+      "id": "card_d6127d",
+      "slug": "inside-the-atom",
+      "type": "concept",
+      "title": "Inside the Atom",
+      "hook": "An atom is almost entirely empty space wrapped around a tiny, dense nucleus — and the number of protons in that nucleus is what makes an atom gold instead of oxygen.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_c46f00",
+      "slug": "cold-atom-comagnetometer-sixty-second-coherence",
+      "type": "paper",
+      "title": "Two Ytterbium Isotopes That Cancel Out Magnetic Noise",
+      "hook": "A comagnetometer runs two spin species side by side so the stray magnetic field cancels and only new physics survives. This one holds coherence for a full minute in a cold-atom lattice.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_e87e2e#0",
+      "format": "flip",
+      "prompt": "Why are nuclear spins attractive for quantum memory?",
+      "back_html": "\u003cp\u003eThey are relatively well shielded from environmental noise, so information stored\nin them should survive longer than in the more exposed electron spin.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e87e2e#1",
+      "format": "quiz",
+      "prompt": "What made the Delft result surprising?",
+      "choices": [
+        {
+          "text": "The nuclear spin flipped even when it was largely disentangled from the electron spin, though it shouldn't respond to the STM's signals",
+          "correct": true
+        },
+        {
+          "text": "The nuclear spin resonated at a higher frequency than the electron spin",
+          "correct": false
+        },
+        {
+          "text": "The atom's nucleus was split apart by the microscope tip",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe nuclear spin was expected to be insensitive to the tip's electrical signals and\nreachable only via its coupling to the electron. It flipped anyway — and the\nmechanism is still unclear.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e87e2e#2",
+      "format": "flip",
+      "prompt": "How can one signal address the nuclear spin without disturbing the electron spin?",
+      "back_html": "\u003cp\u003eEach spin responds only at its own resonance frequency, and the nuclear one sits a\nhundred to a thousand times lower than the electron's — so each can be driven\nseparately.\u003c/p\u003e"
+    }
+  ]
+}

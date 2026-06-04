@@ -1,0 +1,109 @@
+{
+  "id": "card_f6f593",
+  "slug": "openai-safety-lead-quits",
+  "type": "news",
+  "title": "OpenAI's Safety Report Writer Quits and Says the Culture Is Broken",
+  "hook": "David Robinson led the safety reports that came with OpenAI's big model launches. Now he's resigned and is warning that 'ship it and fix it later' gets more dangerous as models get stronger.",
+  "key_points": [
+    "David Robinson wrote the safety reports accompanying every major OpenAI model release.",
+    "He resigned and published an essay in The Atlantic explaining why.",
+    "Per coverage, he says OpenAI has thrived on trial and error, and failures grow riskier with power.",
+    "He criticizes 'iterative deployment': release first, adjust guardrails as problems appear.",
+    "Insider warnings are worth weighing, but they're one person's view, not a verdict."
+  ],
+  "content_html": "\u003cp\u003eDavid Robinson used to write the safety reports that accompanied every major model release at OpenAI. The Verge's Terrence O'Brien reports that he has resigned and is speaking out in an essay in The Atlantic. O'Brien acknowledges it's easy to feel cynical about a stream of insiders warning of AI's dangers, but argues this one is worth hearing.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAccording to coverage of the essay, Robinson says the company's culture is \u0026quot;broken.\u0026quot; OpenAI, he writes, has thrived by trial and error, and that approach becomes more dangerous as models get more powerful. He takes aim at \u0026quot;iterative deployment\u0026quot;: shipping models and tightening guardrails as problems appear. He calls for far stronger safeguards and more humility across the industry.\u003c/p\u003e\n\u003cp\u003eFor everyday users, the story is a reminder that \u0026quot;safety\u0026quot; at AI companies is a job done by specific people under deadline pressure, and that what those people say when they leave is one of the few windows the public gets into the process.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Terrence O'Brien"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1004408/openai-safety-quits-sounding-the-alarm",
+    "published_at": "2026-10-03",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "who-controls-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "alignment"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-05",
+  "date": "2026-10-03",
+  "related": [
+    {
+      "id": "card_62f06b",
+      "slug": "who-checks-ai-for-danger",
+      "type": "news",
+      "title": "Who Actually Checks Whether AI Is Dangerous",
+      "hook": "There is a small world of researchers whose job is to poke at unreleased AI models until something breaks — and The Verge says it just got very busy.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_73c0f7",
+      "slug": "ai-race-blocks-safety-sharing",
+      "type": "news",
+      "title": "Racing China on AI May Mean Not Hearing China's Warnings",
+      "hook": "The White House is doubling down on 'winning the AI race.' Experts warn that framing may keep China from sharing the safety intel both countries would need if something goes wrong.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-23"
+    },
+    {
+      "id": "card_773134",
+      "slug": "openai-ipo-waits-on-safety",
+      "type": "news",
+      "title": "OpenAI Puts Its IPO on Hold Until Its Models Are Safer",
+      "hook": "Sam Altman says OpenAI won't go public until it can make better promises about model safety. No timeline — and meanwhile it's reportedly raising another $30 billion privately.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "card_737672",
+      "slug": "who-controls-ai",
+      "type": "concept",
+      "title": "Who Controls AI?",
+      "hook": "The most powerful AI models are built by a handful of giant companies, because training them costs a fortune. Who holds that power — and whether 'open' AI can balance it — shapes everything.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_f6f593#0",
+      "format": "flip",
+      "prompt": "What is 'iterative deployment,' and why does Robinson worry about it?",
+      "back_html": "\u003cp\u003eReleasing models and adjusting safety guardrails as problems show up. He argues trial\nand error gets more dangerous as models grow more capable.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f6f593#1",
+      "format": "quiz",
+      "prompt": "How should a beginner weigh a high-profile insider's warning about an AI company?",
+      "choices": [
+        {
+          "text": "Take it seriously as informed testimony, while remembering it's one person's view",
+          "correct": true
+        },
+        {
+          "text": "Dismiss it, since former employees always complain",
+          "correct": false
+        },
+        {
+          "text": "Treat it as proof the company's AI is dangerous",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRobinson worked on OpenAI's safety reports, so his view is informed. It's still one\nperspective, and worth comparing with others.\u003c/p\u003e"
+    }
+  ]
+}

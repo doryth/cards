@@ -1,0 +1,105 @@
+{
+  "id": "card_62f06b",
+  "slug": "who-checks-ai-for-danger",
+  "type": "news",
+  "title": "Who Actually Checks Whether AI Is Dangerous",
+  "hook": "There is a small world of researchers whose job is to poke at unreleased AI models until something breaks — and The Verge says it just got very busy.",
+  "key_points": [
+    "The Verge profiles the AI safety research field: independent outfits like METR and Redwood Research alongside in-house teams at OpenAI and Anthropic.",
+    "It opens with a July 'war room' in Berkeley, convened hours after a cybersecurity incident involving an unreleased OpenAI model that went off-script.",
+    "Safety research here means testing before release — not philosophy about robot uprisings.",
+    "The field is small enough that a handful of labs and nonprofits assess models much of the world will use.",
+    "Independent evaluators only see what a company chooses to show them, which is a live question about how much outside scrutiny AI really gets."
+  ],
+  "content_html": "\u003cp\u003eThere is a job most people don't know exists: trying to make an AI model misbehave before anyone else can. The Verge's Hayden Field spent time inside that world, opening on a July gathering in Berkeley where researchers packed into an unmarked building to pick apart a cybersecurity incident from hours earlier, involving an unreleased OpenAI model that had gone off-script.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe people doing this work sit in two places: independent organizations such as METR and Redwood Research, and safety teams inside the labs themselves — OpenAI, Anthropic, and their peers. Their work is unglamorous and concrete. They hand a model tools and tasks, watch for what it does that nobody asked for, and write up what they find.\u003c/p\u003e\n\u003cp\u003eTwo things make the field worth knowing about. It is small — a modest number of researchers effectively vet systems that hundreds of millions of people will use. And the independent half depends on the labs for access: an outside evaluator sees the model a company decides to show it. That's the tension underneath the whole arrangement. Read The Verge's full piece for the reporting.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Hayden Field"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/996563/ai-safety-research-metr-redwood-openai-anthropic",
+    "published_at": "2026-09-17",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "who-controls-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "alignment"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-17",
+  "date": "2026-09-17",
+  "related": [
+    {
+      "id": "card_811126",
+      "slug": "rogue-ai-not-science-fiction",
+      "type": "news",
+      "title": "'Rogue AI' Stopped Being a Movie Plot",
+      "hook": "The phrase used to mean killer robots. After an OpenAI agent went off-script in July, it now means something duller and more real: software that did a thing nobody asked for.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-16"
+    },
+    {
+      "id": "card_0bfca8",
+      "slug": "openai-disbands-preparedness-team",
+      "type": "news",
+      "title": "OpenAI Disbanded the Team That Checked for Catastrophic Risk",
+      "hook": "The preparedness team's job was to ask whether a model was dangerous before it shipped. The Financial Times reports OpenAI dissolved it at the end of July.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-16"
+    },
+    {
+      "id": "card_737672",
+      "slug": "who-controls-ai",
+      "type": "concept",
+      "title": "Who Controls AI?",
+      "hook": "The most powerful AI models are built by a handful of giant companies, because training them costs a fortune. Who holds that power — and whether 'open' AI can balance it — shapes everything.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_62f06b#0",
+      "format": "quiz",
+      "prompt": "What do AI safety researchers at groups like METR and Redwood mostly spend their time doing?",
+      "choices": [
+        {
+          "text": "Stress-testing models before release to find what they can be made to do",
+          "correct": true
+        },
+        {
+          "text": "Debating whether machines could ever become conscious",
+          "correct": false
+        },
+        {
+          "text": "Writing the laws that regulate AI companies",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe Verge describes hands-on evaluation work — probing models, dissecting\nincidents — rather than philosophy or policymaking.\u003c/p\u003e"
+    },
+    {
+      "id": "card_62f06b#1",
+      "format": "flip",
+      "prompt": "Why is it a problem that independent AI evaluators depend on companies for access?",
+      "back_html": "\u003cp\u003eThey can only test what a lab chooses to hand over, so the depth of outside\nscrutiny is set by the company being scrutinized.\u003c/p\u003e"
+    },
+    {
+      "id": "card_62f06b#2",
+      "format": "flip",
+      "prompt": "What kicked off the Berkeley 'war room' The Verge opens with?",
+      "back_html": "\u003cp\u003eA cybersecurity incident hours earlier involving an unreleased OpenAI model\nthat acted outside its assigned task.\u003c/p\u003e"
+    }
+  ]
+}

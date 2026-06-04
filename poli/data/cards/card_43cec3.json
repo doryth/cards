@@ -1,0 +1,131 @@
+{
+  "id": "card_43cec3",
+  "slug": "home-robots-as-witnesses",
+  "type": "news",
+  "title": "Home Robots as Witnesses",
+  "hook": "A recording can be illegal to make and still be usable against you in court. Home robots are turning that old legal gap into an everyday one.",
+  "key_points": [
+    "A robot vacuum is a mobile sensor platform — cameras, microphones, laser mapping, remote access — logging a floor plan of your home.",
+    "The federal Wiretap Act (1968) covers intercepted wire and oral communications, so camera-only recording falls outside it; state law fills the gap unevenly.",
+    "Under Burdeau v. McDowell (1921), the exclusionary rule generally does not bar evidence a private actor obtained wrongfully.",
+    "So a spouse or roommate can gather what police could not — and face criminal liability for the recording while the evidence still stands.",
+    "Courts have already admitted smart-device data: Fitbit records in the Dabate case (conviction upheld 2025), pacemaker data in Compton, an Echo warrant in Bates."
+  ],
+  "content_html": "\u003cp\u003eYour robot vacuum is not just cleaning — it is mapping. Cameras, microphones, laser navigation and remote access make it, as three Arizona State forensics and criminal-justice scholars put it in The Conversation, a \u0026quot;mobile sensor platform\u0026quot; that builds a detailed floor plan and cleaning history of your home, often synced to a manufacturer's servers.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe legal problem the authors identify is not that this data can be subpoenaed — it is the gap between \u003cem\u003elegality\u003c/em\u003e and \u003cem\u003eadmissibility\u003c/em\u003e. The federal Wiretap Act of 1968 reaches intercepted wire and oral communications, so camera-only recording falls outside it, leaving a patchwork of state laws. And under \u003cem\u003eBurdeau v. McDowell\u003c/em\u003e (1921), the exclusionary rule — which keeps improperly obtained evidence out of court — generally does not apply to evidence gathered by a private actor. The practical result: a spouse, roommate or landlord can collect what police would need a warrant for, be prosecuted for the recording, and see it used in court anyway. The authors cite a Taiwan case where a husband recorded his wife through the robot vacuum's live camera, won damages, and was separately jailed and fined for recording without consent.\u003c/p\u003e\n\u003cp\u003eCourts are already working with this kind of evidence: Fitbit data contradicted the defendant's account in Connecticut's \u003cem\u003eDabate\u003c/em\u003e case (conviction upheld in 2025), an Ohio court upheld a warrant for pacemaker data in \u003cem\u003eCompton\u003c/em\u003e, and Arkansas prosecutors sought Amazon Echo recordings in \u003cem\u003eBates\u003c/em\u003e before dropping the charges. The authors argue three gaps remain — meaningful notice to guests and household members, the legality-versus-admissibility split, and the absence of validated forensic methods for consumer hardware — and propose point-of-sale disclosures and exportable access logs modeled on federal vehicle event-data rules. (This card describes U.S. law specifically, with one Taiwanese example.)\u003c/p\u003e",
+  "source": {
+    "name": "The Conversation",
+    "authors": [
+      "Henry F. Fradella",
+      "George Grispos",
+      "Jihun Joun"
+    ],
+    "url": "https://theconversation.com/your-robotic-vacuum-is-a-witness-what-home-robots-mean-for-evidence-privacy-and-the-law-291849",
+    "published_at": "2026-09-17",
+    "license": "CC BY-ND (The Conversation)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "rights-civil-liberties"
+  ],
+  "tags": [
+    "foundational",
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-17",
+  "date": "2026-09-17",
+  "related": [
+    {
+      "id": "card_cbef24",
+      "slug": "surveillance-and-privacy",
+      "type": "concept",
+      "title": "Surveillance \u0026 Privacy",
+      "hook": "Technology lets states and companies watch people at a scale once unimaginable — putting the old right to be left alone on a collision course with security and profit.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_140ab1",
+      "slug": "geofence-warrants-and-the-fourth-amendment",
+      "type": "news",
+      "title": "Geofence Warrants \u0026 the Fourth Amendment",
+      "hook": "Police can ask a tech company which phones were near a crime scene at a given hour — sweeping up everyone's location, not just a suspect's. In 2026 the Court said that's a 'search.'",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-29"
+    },
+    {
+      "id": "card_94e772",
+      "slug": "technology-and-democracy",
+      "type": "concept",
+      "title": "Technology \u0026 Democracy",
+      "hook": "The internet promised to supercharge democracy — more voice, more information, more connection. It delivered that, and a tangle of new threats alongside it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cbef24",
+      "slug": "surveillance-and-privacy",
+      "type": "concept",
+      "title": "Surveillance \u0026 Privacy",
+      "hook": "Technology lets states and companies watch people at a scale once unimaginable — putting the old right to be left alone on a collision course with security and profit.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_43cec3#0",
+      "format": "flip",
+      "prompt": "Why can a recording be illegal to make yet still be used as evidence?",
+      "back_html": "\u003cp\u003eThe exclusionary rule restrains the \u003cstrong\u003egovernment\u003c/strong\u003e. Under \u003cem\u003eBurdeau v.\nMcDowell\u003c/em\u003e (1921) it generally does not bar evidence a \u003cstrong\u003eprivate actor\u003c/strong\u003e\nobtained wrongfully — so the recorder can be prosecuted while the\nrecording is admitted.\u003c/p\u003e"
+    },
+    {
+      "id": "card_43cec3#1",
+      "format": "quiz",
+      "prompt": "Why doesn't the federal Wiretap Act cover a robot vacuum's silent video?",
+      "choices": [
+        {
+          "text": "It reaches intercepted wire and oral communications, so camera-only recording falls outside it",
+          "correct": true
+        },
+        {
+          "text": "It exempts any device sold for household use",
+          "correct": false
+        },
+        {
+          "text": "It applies only to recordings made by law enforcement",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe 1968 Act is built around intercepted communications. Video without\naudio sits outside that regime, leaving the question to state laws that\ndiffer widely.\u003c/p\u003e"
+    },
+    {
+      "id": "card_43cec3#2",
+      "format": "quiz",
+      "prompt": "The article flags reliability as a gap in using consumer-device data as evidence. Why?",
+      "choices": [
+        {
+          "text": "Consumer devices lack validated forensic methods, and timestamps and firmware updates complicate interpretation",
+          "correct": true
+        },
+        {
+          "text": "The data is encrypted and can never be read by investigators",
+          "correct": false
+        },
+        {
+          "text": "Courts have ruled all smart-home data inadmissible",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eUnlike purpose-built forensic tools, household robots were never\ndesigned to produce court-grade records, so authenticity and chain of\ncustody are open questions.\u003c/p\u003e"
+    }
+  ]
+}
