@@ -1,0 +1,122 @@
+{
+  "id": "card_051cfd",
+  "slug": "desi-measures-scale-of-homogeneity",
+  "type": "paper",
+  "title": "Zoom Out Far Enough and the Universe Turns Smooth",
+  "hook": "Galaxies clump into walls and filaments, but zoom out past a few hundred million light-years and the lumps average away. DESI measured where that happens.",
+  "key_points": [
+    "The cosmological principle says the universe is uniform on large enough scales.",
+    "DESI counted galaxies and quasars in spheres of growing size across nearly 5 million objects.",
+    "The homogeneity scale is where the distribution comes within 1% of perfectly uniform.",
+    "Galaxy homogeneity scales ranged from about 94 to 143 h⁻¹ Mpc, depending on tracer and redshift.",
+    "The underlying matter's homogeneity scale shrinks with redshift, matching ΛCDM predictions.",
+    "The authors call this strong evidence for the cosmological principle across 0.1 \u003c z \u003c 2.1."
+  ],
+  "content_html": "\u003cp\u003eUp close, the universe is lumpy: galaxies gather into clusters, walls, and filaments around vast voids. Cosmology's standard model rests on the cosmological principle — that on large enough scales, matter is spread evenly. Cullan Howlett and colleagues in the DESI collaboration used the survey's first data release to measure where that smoothness kicks in.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eCounting galaxies and quasars in ever-larger spheres across nearly 5 million objects and six redshift slices, they found every tracer transitions to homogeneity, with galaxy homogeneity scales from roughly 94 to 143 h⁻¹ megaparsecs. Reconstructing the underlying matter, the scale shrinks steadily with redshift, just as ΛCDM predicts. A ~10% North–South offset turned out to be mostly an artifact of how DESI assigns fibers, and toy-model tests showed the method would catch an inhomogeneous universe in all but finely tuned cases. The authors conclude the data strongly support the cosmological principle.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Cullan Howlett",
+      "L. Giani",
+      "Elizabeth G. O'Brien",
+      "A. Whitford",
+      "Tamara M. Davis",
+      "DESI Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2610.38083",
+    "published_at": "2026-10-27",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-02",
+  "date": "2026-10-27",
+  "related": [
+    {
+      "id": "card_897aa7",
+      "slug": "desi-dr2-unified-tracer-bao",
+      "type": "paper",
+      "title": "Merging DESI's Galaxy Catalogs Into One Cosmic Ruler",
+      "hook": "DESI surveys different galaxy types that overlap in space. Weighting them into a single catalog avoids double-counting the same volume — and the evolving-dark-energy hint survives.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_18636c",
+      "slug": "cosmic-dipole-anomaly",
+      "type": "news",
+      "title": "Is the Universe Actually Lopsided?",
+      "hook": "Cosmology's standard model assumes the universe looks the same in every direction on the largest scales. A contested analysis argues the distribution of distant galaxies quietly fails that test.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-07"
+    },
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_051cfd#0",
+      "format": "flip",
+      "prompt": "What is the 'scale of homogeneity'?",
+      "back_html": "\u003cp\u003eThe size of region beyond which matter looks uniformly spread out — here defined\nas where galaxy counts come within 1% of a perfectly homogeneous distribution.\u003c/p\u003e"
+    },
+    {
+      "id": "card_051cfd#1",
+      "format": "quiz",
+      "prompt": "How does the matter homogeneity scale change with redshift in the DESI data?",
+      "choices": [
+        {
+          "text": "It decreases with redshift, as ΛCDM predicts",
+          "correct": true
+        },
+        {
+          "text": "It increases with redshift, contradicting ΛCDM",
+          "correct": false
+        },
+        {
+          "text": "It never appears — the universe stays lumpy at all scales",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAll tracers reach homogeneity, and the reconstructed matter scale shrinks\nmonotonically with redshift, in excellent agreement with ΛCDM.\u003c/p\u003e"
+    },
+    {
+      "id": "card_051cfd#2",
+      "format": "quiz",
+      "prompt": "What explained most of the ~10% offset between North and South Galactic Cap measurements?",
+      "choices": [
+        {
+          "text": "How DESI assigned its spectroscopic fibers to targets",
+          "correct": true
+        },
+        {
+          "text": "A real difference between the two halves of the universe",
+          "correct": false
+        },
+        {
+          "text": "Dust in the Milky Way's disk",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors traced the offset largely to fiber-assignment effects, which their\nsimulations reproduce.\u003c/p\u003e"
+    }
+  ]
+}

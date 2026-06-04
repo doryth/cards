@@ -1,0 +1,117 @@
+{
+  "id": "card_d0e047",
+  "slug": "speech-clock-brain-aging",
+  "type": "news",
+  "title": "Your Voice May Reveal How Fast Your Brain Is Aging",
+  "hook": "An AI 'speech clock' estimates your age from how you talk. When your voice sounds older than you are, your brain and body tend to look older too.",
+  "key_points": [
+    "Machine learning read hundreds of speech features (speed, pauses, pitch, vocabulary) to predict a person's age from their voice.",
+    "The gap between voice age and real age tracked brain-imaging age, DNA methylation clocks, and poorer cognition.",
+    "Gaps were smallest in healthy adults and grew larger in Alzheimer's disease and frontotemporal dementia.",
+    "People who had faced more social adversity over their lives also tended to show older-sounding speech.",
+    "A separate Penn State team is building an AI screen that flags dementia signs from speech in under a minute.",
+    "Both are research tools, not diagnostic tests yet: the speech clock study was a one-time snapshot, not a long-term follow-up."
+  ],
+  "content_html": "\u003cp\u003eHow you talk — your pace, pauses, pitch, and word choice — may carry a readout of how fast you're aging. A team led by Agustin Ibanez at Trinity College Dublin's Global Brain Health Institute trained an AI \u0026quot;speech clock\u0026quot; on 2,928 Spanish speakers across five Latin American countries and found that people whose speech sounded older than their age also looked older on brain and biological markers (Science Advances, 2026).\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe model estimates age from hundreds of speech features. The gap between that estimate and a person's real age lined up with brain age measured by imaging, with three DNA methylation \u0026quot;epigenetic clocks\u0026quot;, and with worse cognitive scores. Healthy adults had the smallest gaps; people with mild cognitive impairment, Alzheimer's, and especially frontotemporal dementia had progressively larger ones. In Alzheimer's, faster speech aging went with higher blood levels of p-tau217, a marker of the disease. Speech also seemed to reflect lifelong social hardship.\u003c/p\u003e\n\u003cp\u003eThe authors are clear that this \u0026quot;is not yet a diagnostic tool for dementia\u0026quot;: the study was a snapshot, and it still needs long-term follow-up and testing in other languages. In a parallel effort, Penn State researchers led by Hui Yang are developing an AI screen that looks for dementia signs in \u003ca href=\"https://sciencedaily.com/releases/2026/12/261215225746.htm\"\u003espeech transcripts in under a minute\u003c/a\u003e, aimed at assisted-living and memory-care settings where paper screening takes 10 to 15 minutes of staff time. They also stress that the tool is meant to support clinicians, not replace them.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily (Trinity College Dublin)",
+    "authors": [
+      "Hernan Hernandez",
+      "Agustin Ibanez"
+    ],
+    "url": "https://sciencedaily.com/releases/2026/12/261213035442.htm",
+    "published_at": "2026-12-18",
+    "license": "© ScienceDaily (educational use)"
+  },
+  "topic_ids": [
+    "healthy-aging",
+    "health-news"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-21",
+  "date": "2026-12-18",
+  "related": [
+    {
+      "id": "card_2ead17",
+      "slug": "keeping-your-brain-healthy",
+      "type": "concept",
+      "title": "Keeping Your Brain Healthy",
+      "hook": "No pill prevents dementia, but the habits that protect your heart turn out to protect your brain too.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-05"
+    },
+    {
+      "id": "card_cafbdc",
+      "slug": "half-of-dementia-risk-is-modifiable",
+      "type": "news",
+      "title": "Nearly Half of Dementia Risk Is Something You Can Change",
+      "hook": "A long-term brain study tied smoking, high blood pressure, heart disease, and high blood lipids to the damage behind vascular dementia — risks that are all treatable.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-06"
+    },
+    {
+      "id": "card_10c5d9",
+      "slug": "what-slows-biological-aging",
+      "type": "news",
+      "title": "What Actually Moves Your Biological Age: Drugs and Habits, Not Supplements",
+      "hook": "A Yale review of 51 human studies found that a few prescription drugs, and diet paired with exercise, lowered epigenetic aging markers. Over-the-counter supplements mostly didn't.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_d0e047#0",
+      "format": "flip",
+      "prompt": "What is the 'speech age gap'?",
+      "back_html": "\u003cp\u003eThe difference between the age an AI model \u003cstrong\u003epredicts from your speech\u003c/strong\u003e and your actual age.\nA larger gap (older-sounding speech) was linked to older brain and body markers.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d0e047#1",
+      "format": "quiz",
+      "prompt": "Why can't the speech clock yet predict who will develop dementia?",
+      "choices": [
+        {
+          "text": "The study was cross-sectional: a single snapshot, with no follow-up over time",
+          "correct": true
+        },
+        {
+          "text": "Speech showed no link at all to Alzheimer's disease",
+          "correct": false
+        },
+        {
+          "text": "The model only worked on a few dozen people",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIt measured people once. Showing that a large gap \u003cstrong\u003epredicts\u003c/strong\u003e decline needs longitudinal\nfollow-up, plus testing in more languages and more natural speaking situations.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d0e047#2",
+      "format": "quiz",
+      "prompt": "What makes speech attractive as an aging marker compared with brain scans or blood tests?",
+      "choices": [
+        {
+          "text": "It can be collected remotely, repeatedly, and cheaply",
+          "correct": true
+        },
+        {
+          "text": "It is already more accurate than brain imaging",
+          "correct": false
+        },
+        {
+          "text": "It replaces the need for a clinician's assessment",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA voice recording costs almost nothing and can be repeated at home. The researchers frame it as\na possible \u003cstrong\u003ecomplement\u003c/strong\u003e to expensive measures, not a replacement for clinicians.\u003c/p\u003e"
+    }
+  ]
+}

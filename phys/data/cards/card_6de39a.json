@@ -1,0 +1,114 @@
+{
+  "id": "card_6de39a",
+  "slug": "inflation-in-a-superconducting-circuit",
+  "type": "paper",
+  "title": "Testing Inflation's Quantum Origin on a Chip",
+  "hook": "Every galaxy may have grown from quantum jitters stretched by inflation — but that quantum origin has never been verified. A proposed superconducting circuit could replay it in the lab.",
+  "key_points": [
+    "In standard cosmology, large-scale structure grew from quantum fluctuations amplified during inflation.",
+    "That quantum origin has not been confirmed by observations of the universe.",
+    "The proposal: modulate the magnetic flux through a ring of SQUIDs to mimic inflation's dynamics in 1D.",
+    "The circuit reproduces the amplification and squeezing of vacuum fluctuations.",
+    "Microwave measurements could test a predicted link between the power spectrum and entanglement."
+  ],
+  "content_html": "\u003cp\u003eThe standard story of cosmic structure starts tiny: during inflation, quantum fluctuations were\nstretched to astronomical scales and later seeded galaxies. The story fits the data, but its\n\u003cem\u003equantum\u003c/em\u003e part has never actually been verified — the sky shows us the pattern, not the entanglement\nbehind it. Haruna Katayama and Tomohiro Fujita propose bringing that physics into the lab.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir design is a ring-shaped array of dc-SQUIDs (superconducting loops sensitive to magnetic flux).\nBy modulating the flux, they show the one-dimensional circuit reproduces the equations governing\nfluctuations in (3+1)-dimensional inflation, including the amplification and squeezing of vacuum\nfluctuations. As a first target they derive a consistency relation connecting the observable power\nspectrum to the underlying quantum entanglement, and show both can be measured with two-port\nmicrowave quadrature measurements. It's a proposal, not yet an experiment — but it points to a way of\ntesting a quantum claim about the universe that telescopes can't easily reach.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Haruna Katayama",
+      "Tomohiro Fujita"
+    ],
+    "url": "https://arxiv.org/abs/2612.04815",
+    "published_at": "2026-12-03",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-07",
+  "date": "2026-12-03",
+  "related": [
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_98effc",
+      "slug": "gravitational-waves-constrain-inflation-black-holes",
+      "type": "paper",
+      "title": "Hunting Inflation's Fingerprints in LIGO's Noise",
+      "hook": "If inflation made primordial black holes, it also had to make a background hum of gravitational waves. Four LIGO-Virgo-KAGRA runs found no hum — ruling out more than black hole searches do.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_6de39a#0",
+      "format": "flip",
+      "prompt": "Why build a lab analogue of inflation instead of just observing the sky?",
+      "back_html": "\u003cp\u003eInflation's quantum properties — like the entanglement of its fluctuations — are hard to access\nin cosmic observations. A controllable circuit lets you measure them directly.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6de39a#1",
+      "format": "quiz",
+      "prompt": "What does the proposed circuit modulate to mimic inflation?",
+      "choices": [
+        {
+          "text": "The magnetic flux through a ring-shaped array of dc-SQUIDs",
+          "correct": true
+        },
+        {
+          "text": "The temperature of a superconducting wire",
+          "correct": false
+        },
+        {
+          "text": "The frequency of a laser trapping cold atoms",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eChanging the applied flux reproduces the equations governing inflationary fluctuations,\nincluding amplification and squeezing of vacuum fluctuations.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6de39a#2",
+      "format": "flip",
+      "prompt": "What prediction would the experiment test first?",
+      "back_html": "\u003cp\u003eA quantum consistency relation linking the observable power spectrum to the underlying\nentanglement — both accessible via two-port microwave measurements.\u003c/p\u003e"
+    }
+  ]
+}

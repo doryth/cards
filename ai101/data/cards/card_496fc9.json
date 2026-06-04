@@ -1,0 +1,99 @@
+{
+  "id": "card_496fc9",
+  "slug": "when-ai-makes-discovery",
+  "type": "news",
+  "title": "When Can We Say AI Made a Scientific Discovery?",
+  "hook": "Anthropic now runs a biology lab where Claude agents come up with ideas and humans run the experiments. So who made the discovery?",
+  "key_points": [
+    "Anthropic announced it launched a molecular biology lab earlier this year.",
+    "In it, Claude agents read about and propose ideas on hard biology problems.",
+    "Human scientists then run experiments to test what the agents propose.",
+    "MIT Technology Review asks when credit for a discovery should go to the AI.",
+    "Coming up with a hypothesis and proving it are different steps — both matter for credit."
+  ],
+  "content_html": "\u003cp\u003eAnthropic recently announced that earlier this year it launched a molecular biology lab where Claude agents read about and conjecture on hard biology problems, and human scientists run experiments on what they propose. In MIT Technology Review's The Algorithm newsletter, James O'Donnell uses it to ask a question that's getting harder to dodge: when can we actually say AI made a scientific discovery?\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eScience has many steps: spotting a question, proposing a hypothesis, designing an experiment, running it, and interpreting the result. In setups like Anthropic's, the AI does some of those steps and people do others. That makes headlines like \u0026quot;AI discovers X\u0026quot; slippery. A useful habit when you see one is to ask which part the AI did, and who checked it.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "James O'Donnell"
+    ],
+    "url": "https://technologyreview.com/2026/09/28/1145230/when-can-we-say-ai-made-a-scientific-discovery",
+    "published_at": "2026-09-28",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-hype",
+    "ai-news",
+    "ai-healthcare"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-01",
+  "date": "2026-09-28",
+  "related": [
+    {
+      "id": "card_282b12",
+      "slug": "claude-crispr-like-discovery",
+      "type": "news",
+      "title": "Anthropic Says Claude Found a Crispr-Like Enzyme System",
+      "hook": "The first result from Anthropic's new wet lab: Claude, the company says, 'autonomously discovered' a gene-editing-style enzyme system. Big if confirmed — and a claim to hold loosely until it is.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-23"
+    },
+    {
+      "id": "card_63018c",
+      "slug": "claude-science-launch",
+      "type": "news",
+      "title": "Anthropic Launches Claude Science, an AI Lab Assistant for Researchers",
+      "hook": "Anthropic's new Claude Science autonomously runs experiments for researchers — the same 'give it a goal, let it work' approach behind Claude Code, now aimed at biology and chemistry.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-30"
+    },
+    {
+      "id": "card_639acb",
+      "slug": "openai-math-advisory-panel",
+      "type": "news",
+      "title": "After a Math Fiasco, OpenAI Asks Mathematicians for Help",
+      "hook": "OpenAI turned a string of impressive math results into a reputational crisis. Now it's set up an independent panel of mathematicians to advise AI companies on how to do better.",
+      "importance": 2,
+      "difficulty": "intro",
+      "date": "2026-09-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_496fc9#0",
+      "format": "flip",
+      "prompt": "How does work split between AI and humans in Anthropic's biology lab?",
+      "back_html": "\u003cp\u003eClaude agents read about and propose ideas on hard biology problems; human\nscientists run the experiments to test them.\u003c/p\u003e"
+    },
+    {
+      "id": "card_496fc9#1",
+      "format": "quiz",
+      "prompt": "Why is crediting an AI with a 'discovery' tricky?",
+      "choices": [
+        {
+          "text": "Proposing an idea and proving it in experiments are separate steps, often done by different parties",
+          "correct": true
+        },
+        {
+          "text": "AI systems are legally banned from doing science",
+          "correct": false
+        },
+        {
+          "text": "AI ideas are never tested by anyone",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWhen the AI proposes and humans test, both contribute — so \u0026quot;AI made a discovery\u0026quot;\ndepends on which step you count.\u003c/p\u003e"
+    }
+  ]
+}

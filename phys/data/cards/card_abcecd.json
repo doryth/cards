@@ -1,0 +1,116 @@
+{
+  "id": "card_abcecd",
+  "slug": "pulsar-timing-new-physics-fades",
+  "type": "paper",
+  "title": "Realistic Black Hole Models Weaken the Case for New Physics in the Cosmic Hum",
+  "hook": "The nanohertz gravitational-wave hum seemed to favor exotic early-universe physics. Model the black hole binaries properly and much of that preference melts away.",
+  "key_points": [
+    "Pulsar timing arrays see a nHz gravitational-wave background; supermassive black hole binaries likely make at least part of it.",
+    "Realistic binary population models are too slow to fit directly, so most analyses used a simple power law.",
+    "The authors built binaryfog, a surrogate about a million times faster than direct computation.",
+    "With it, the preference for a dark-sector phase transition drops from 2.8σ to 1.5σ; three other exotic models fall similarly.",
+    "The verdict hinges on how fast binaries merge: if they need more than about 6.5 Gyr, new physics climbs back above 3σ."
+  ],
+  "content_html": "\u003cp\u003ePulsar timing arrays such as NANOGrav have found evidence for a background of nanohertz gravitational waves. Pairs of supermassive black holes spiralling together are the expected source, but more exotic physics in the early universe could also contribute. Separating the two has been hard, because realistic models of the black hole population are too slow to plug into statistical fits. In a new paper, Torsten Bringmann, Chris Gordon and Carlo Tasillo tackle that bottleneck.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir tool, binaryfog, emulates up-to-date population models (the same kind NANOGrav uses) about a million times faster than direct calculation. Letting six astrophysical parameters float, they refit four popular new-physics scenarios: a dark-sector phase transition, cosmic superstrings, inflationary gravitational waves and domain walls. Against the realistic binary background instead of a plain power law, the preference for a phase transition falls from 2.8σ to 1.5σ, and the other three behave similarly.\u003c/p\u003e\n\u003cp\u003eThe black-holes-only explanation has a requirement of its own: binaries must merge within about 2 billion years of their host galaxies merging, which needs some efficient way past the \u0026quot;final parsec\u0026quot; problem. If they take longer than about 6.5 billion years, the authors find the case for a phase transition climbs back above 3σ. The open astrophysics question, not the data alone, decides how exotic the hum really is.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Torsten Bringmann",
+      "Chris Gordon",
+      "Carlo Tasillo"
+    ],
+    "url": "https://arxiv.org/abs/2611.23371",
+    "published_at": "2026-11-17",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-17",
+  "related": [
+    {
+      "id": "card_18c9b5",
+      "slug": "pulsar-timing-background-prior-volume",
+      "type": "paper",
+      "title": "Is the Nanohertz Hum Too Loud — or Is It the Priors?",
+      "hook": "The gravitational-wave background in pulsar timing data looked louder than black hole binaries can explain. A new analysis says much of that excess comes from the statistics, not the sky.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-20"
+    },
+    {
+      "id": "card_d28d24",
+      "slug": "big-bang-nucleosynthesis-tests-nanograv-phase-transitions",
+      "type": "paper",
+      "title": "Primordial Deuterium Pushes Back on a NANOGrav Explanation",
+      "hook": "A violent phase transition in the early universe could explain NANOGrav's gravitational-wave hum — but deuterium made minutes after the Big Bang may rule out the simplest version.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-23"
+    },
+    {
+      "id": "card_106f83",
+      "slug": "first-single-black-hole-binary-in-pulsar-timing",
+      "type": "paper",
+      "title": "Picking One Black Hole Binary Out of the Hum",
+      "hook": "Pulsar timing arrays hear a nanohertz hum from countless supermassive black hole pairs. The next milestone is resolving a single one — here is what it will look like.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-26"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_abcecd#0",
+      "format": "quiz",
+      "prompt": "Why did earlier analyses compare new-physics models against a simple power law?",
+      "choices": [
+        {
+          "text": "Realistic black hole binary population models were too slow to compute inside fits",
+          "correct": true
+        },
+        {
+          "text": "The power law is known to be the exact spectrum of binary black holes",
+          "correct": false
+        },
+        {
+          "text": "Pulsar data can only constrain the slope of the spectrum",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eFull population models were prohibitively slow, so the power law stood in. The binaryfog\nsurrogate makes the realistic, \u0026quot;bent\u0026quot; spectra fast enough to use.\u003c/p\u003e"
+    },
+    {
+      "id": "card_abcecd#1",
+      "format": "flip",
+      "prompt": "What happens to the evidence for an early-universe phase transition with realistic binary models?",
+      "back_html": "\u003cp\u003eIt drops from \u003cstrong\u003e2.8σ to 1.5σ\u003c/strong\u003e, and cosmic strings, inflationary waves and domain walls weaken\nin a similar way.\u003c/p\u003e"
+    },
+    {
+      "id": "card_abcecd#2",
+      "format": "flip",
+      "prompt": "What astrophysical unknown could still revive the new-physics case?",
+      "back_html": "\u003cp\u003eHow quickly binaries merge after their galaxies do. If merging takes longer than about 6.5 Gyr,\nthe phase-transition preference rises above 3σ.\u003c/p\u003e"
+    }
+  ]
+}

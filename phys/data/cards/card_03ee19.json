@@ -1,0 +1,102 @@
+{
+  "id": "card_03ee19",
+  "slug": "swimmers-flip-the-turbulence-cascade",
+  "type": "news",
+  "title": "Brine Shrimp Can Reverse the Flow of Energy in Turbulence",
+  "hook": "In flat, two-dimensional turbulence, energy is supposed to flow from small swirls to big ones. Tiny swimming shrimp showed that their body angle alone can send it the other way.",
+  "key_points": [
+    "In 2D turbulence, energy usually cascades upward: small eddies feed larger ones, the reverse of 3D flows.",
+    "Pittsburgh researchers put brine shrimp in a thin saltwater film with opposing flows.",
+    "A shrimp angled under 45 degrees to the stretching direction pushed energy from small scales to large.",
+    "Above 45 degrees, the energy flowed the other way, from large scales to small ones.",
+    "Centimeter-long rods reproduced the effect, so it comes from shape and orientation, not biology."
+  ],
+  "content_html": "\u003cp\u003eTurbulence has a few rules that physicists treat as settled. One is that in a thin,\neffectively two-dimensional fluid, energy cascades \u0026quot;upward\u0026quot;: small eddies merge and feed larger\nones, the reverse of what happens in ordinary 3D turbulence. Xinyu Si and Lei Fang at the\nUniversity of Pittsburgh, with Filippo De Lillo and Guido Boffetta in Turin, found that a\nswimming object can flip that rule, as Stephen Ornes reports for Quanta Magazine.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe team placed brine shrimp (\u0026quot;sea monkeys\u0026quot;) in a shallow saltwater film driven by opposing\nflows and tracked how energy moved across scales around each animal. The deciding factor was\ngeometry. When a shrimp swam at less than 45 degrees to the direction in which the flow\nstretched hardest, energy went from small scales to large ones. Above 45 degrees, it went from\nlarge to small. Follow-up experiments with centimeter-long rods showed the same behavior, so the\neffect comes from orientation, not biology. The researchers suggest that steering energy this\nway could break up transport barriers in a flow for a tiny fraction of the energy needed to\nmaintain them, with possible uses in mixing and pollution control. The results appeared in PNAS\nNexus (2024) and Science Advances (2025).\u003c/p\u003e",
+  "source": {
+    "name": "Quanta Magazine",
+    "authors": [
+      "Stephen Ornes"
+    ],
+    "url": "https://quantamagazine.org/sea-monkeys-show-scientists-how-to-rewrite-a-rule-of-turbulence-20261002",
+    "published_at": "2026-10-02",
+    "license": "© Quanta Magazine"
+  },
+  "topic_ids": [
+    "fluids-pressure"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-10-02",
+  "related": [
+    {
+      "id": "card_778211",
+      "slug": "turbulence-in-quantum-gases",
+      "type": "paper",
+      "title": "Turbulence, but every whirlpool is the same size",
+      "hook": "Stir a superfluid and it can't swirl however it likes — circulation comes in fixed, indivisible units. That makes ultracold gases the cleanest lab for physics' oldest unsolved problem.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "card_e88976",
+      "slug": "navier-stokes-blowup-found",
+      "type": "news",
+      "title": "A Millennium Prize Problem Falls — With an AI's Help",
+      "hook": "The Navier-Stokes equations describe every fluid you have ever stirred. Mathematicians at OpenAI say they can sometimes blow up — and the result is as contested as it is big.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-09-08"
+    },
+    {
+      "id": "card_3c005f",
+      "slug": "surface-tension",
+      "type": "concept",
+      "title": "Surface Tension: Water's Stretchy Skin",
+      "hook": "Water acts like it's wrapped in an invisible elastic skin — strong enough to let a bug walk across a pond and pull a droplet into a near-perfect sphere.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_03ee19#0",
+      "format": "flip",
+      "prompt": "Which way does energy usually flow between scales in two-dimensional turbulence?",
+      "back_html": "\u003cp\u003eUpward, from small eddies to larger ones. That is the opposite of three-dimensional\nturbulence, where big swirls break down into smaller ones.\u003c/p\u003e"
+    },
+    {
+      "id": "card_03ee19#1",
+      "format": "quiz",
+      "prompt": "What decided which direction a swimming shrimp pushed energy through the flow?",
+      "choices": [
+        {
+          "text": "Its body angle relative to the direction of maximum stretching",
+          "correct": true
+        },
+        {
+          "text": "How fast it beat its legs",
+          "correct": false
+        },
+        {
+          "text": "The salt concentration of the water film",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBelow about 45 degrees, energy flowed from small scales to large; above 45 degrees, it\nreversed. Plain rods showed the same effect.\u003c/p\u003e"
+    },
+    {
+      "id": "card_03ee19#2",
+      "format": "flip",
+      "prompt": "Why does it matter that inert rods reproduced the shrimp result?",
+      "back_html": "\u003cp\u003eIt shows the reversal comes from an elongated object's orientation in the flow, not from\nanything special about living swimmers, so it can be engineered.\u003c/p\u003e"
+    }
+  ]
+}

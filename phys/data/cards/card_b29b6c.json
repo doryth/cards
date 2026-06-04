@@ -1,0 +1,103 @@
+{
+  "id": "card_b29b6c",
+  "slug": "dissipation-purifies-entanglement-mediator",
+  "type": "paper",
+  "title": "When Noise Is the Ingredient, Not the Enemy",
+  "hook": "No coherent drive, however strong, can clean up a hot, mixed quantum spin — unitary evolution preserves purity. A theory study shows dissipation can, and that it makes robust entanglement possible.",
+  "key_points": [
+    "Two spin qubits are entangled through a shared high-spin (S=5/2) magnetic impurity that starts out thermally mixed.",
+    "Coherent driving can never purify that mediator: unitary evolution exactly preserves a state's purity.",
+    "A dissipative channel (optical pumping) can purify it, up to a purity of about 0.8 set by the pumping cycle.",
+    "Entanglement peaks at a finite pump rate: pump harder and the same channel leaks decoherence into the qubits.",
+    "At realistic pumping, entanglement (negativity) rises from 0.18 to 0.64 at 12 K and stays above 0.6 up to 30 K."
+  ],
+  "content_html": "\u003cp\u003eQuantum engineers usually treat dissipation — the leaking of a system's energy and information into its environment — as the enemy. A theory paper posted November 13, 2026 by Ellen Martins Fernandes and Fabricio Macedo de Souza argues that, in one common setup, dissipation is exactly what you need. The scenario: two spin qubits that become entangled by both talking to a single magnetic impurity, a high-spin (S=5/2) \u0026quot;mediator\u0026quot; that starts out hot and thermally mixed. A messy mediator makes for weak entanglement, so the question is how to clean it up.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe first answer is a clean no-go: no coherent drive, however strong or well tuned, can make the mediator purer than its thermal starting point, because unitary evolution preserves purity exactly. A dissipative process — here, optical pumping, with rates the authors take from measurements on a single manganese spin — can purify it, up to a purity of about 0.8 set by the pumping cycle. But more is not always better. Entanglement peaks at a finite pumping rate and then falls, because the same channel that cleans the mediator also leaks decoherence into the qubits. At the experimental pumping rate, the authors find that one 80 ns pulse purifies the mediator for far longer than the entangling dynamics take, raising the qubits' entanglement from 0.18 to 0.64 at 12 K and keeping it above 0.6 up to 30 K. These are model predictions, not a measurement. The broader lesson carries over: purity is something only an open, dissipative process can supply.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Ellen Martins Fernandes",
+      "Fabricio Macedo de Souza"
+    ],
+    "url": "https://arxiv.org/abs/2611.18489",
+    "published_at": "2026-11-13",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 2,
+  "difficulty": "deep",
+  "created_at": "2026-11-16",
+  "date": "2026-11-13",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_629c25",
+      "slug": "simple-recipe-for-entangled-states",
+      "type": "news",
+      "title": "A Simpler Recipe for Entangled Atoms",
+      "hook": "Highly entangled quantum states usually demand elaborate hardware. A team found you can coax atoms into them by gently nudging their energy levels instead.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-06"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b29b6c#0",
+      "format": "quiz",
+      "prompt": "Why can't a coherent drive purify a thermally mixed quantum spin?",
+      "choices": [
+        {
+          "text": "Unitary evolution exactly preserves a state's purity",
+          "correct": true
+        },
+        {
+          "text": "The drive is never strong enough at finite temperature",
+          "correct": false
+        },
+        {
+          "text": "Coherent drives only work on spin-1/2 systems",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAny coherent (unitary) evolution leaves purity unchanged, no matter how strong or\nresonant the drive. Only a non-unitary, dissipative process can make the state purer.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b29b6c#1",
+      "format": "flip",
+      "prompt": "Why does entanglement peak at a finite pumping rate instead of growing with stronger pumping?",
+      "back_html": "\u003cp\u003eThe dissipative channel that purifies the mediator also \u003cstrong\u003eleaks decoherence\u003c/strong\u003e to the\nqubits through the same coupling that entangles them, so too much pumping hurts.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b29b6c#2",
+      "format": "flip",
+      "prompt": "What role does the high-spin impurity play in this scheme?",
+      "back_html": "\u003cp\u003eIt's the \u003cstrong\u003emediator\u003c/strong\u003e: the two spin qubits become entangled through their coupling to\nit, so its purity limits how much entanglement they can share.\u003c/p\u003e"
+    }
+  ]
+}

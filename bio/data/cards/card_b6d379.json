@@ -1,0 +1,140 @@
+{
+  "id": "card_b6d379",
+  "slug": "super-compensatory-mutations",
+  "type": "paper",
+  "title": "Super Compensators: Mutations That Rescue Broken Proteins",
+  "hook": "About a tenth of protein-breaking mutations can be fixed by a second change — and a special class of 'super compensators' makes proteins more robust to future damage.",
+  "key_points": [
+    "Analysis of ~400,000 variants of one enzyme (IGPD) from a deep mutational scan.",
+    "Roughly one-tenth of nonfunctional missense variants regained function with an additional substitution.",
+    "Rescuing substitutions sat mostly at solvent-exposed positions with weak local contacts.",
+    "'Super compensators' boost fitness across many genetic backgrounds and buffer the effects of other mutations.",
+    "They put proteins on flatter parts of the fitness landscape and recur across other proteins' datasets."
+  ],
+  "content_html": "\u003cp\u003eMost mutations that break a protein are a dead end — but not always. Jiang, Carey and colleagues, in eLife, mined a public deep mutational scanning dataset covering about 400,000 amino-acid variants of the enzyme IGPD to ask how often a second mutation can rescue a broken one.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAbout one-tenth of nonfunctional missense variants could regain function through additional substitutions, mostly at solvent-exposed positions with weak local contacts. Among these, the authors identified \u0026quot;super compensatory\u0026quot; substitutions that raise fitness across many genetic backgrounds and buffer the effects of other mutations, placing proteins on locally flatter regions of the fitness landscape. Similar super compensators showed up in datasets for other proteins, suggesting a widespread way that proteins stay evolvable and robust despite a steady rain of mutations.\u003c/p\u003e",
+  "source": {
+    "name": "eLife",
+    "authors": [
+      "Jiang W",
+      "Yin H",
+      "Khan SS",
+      "Abuduhaibaier Y",
+      "Carey LB"
+    ],
+    "url": "https://doi.org/10.7554/elife.112072",
+    "published_at": "2026-12-02",
+    "license": "© the authors"
+  },
+  "topic_ids": [
+    "evolution",
+    "molecules-of-life"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-10",
+  "date": "2026-12-02",
+  "related": [
+    {
+      "id": "card_80bbc5",
+      "slug": "mutations",
+      "type": "concept",
+      "title": "Mutations: When DNA Changes",
+      "hook": "Every time a cell copies its DNA, tiny typos can slip in — most do nothing at all, a few cause disease, and rare ones fuel evolution.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_280170",
+      "slug": "proteins-the-workhorses",
+      "type": "concept",
+      "title": "Proteins: The Cell's Workhorses",
+      "hook": "Strings of amino acids fold into intricate shapes that become almost every working machine in the cell — from enzymes to muscle.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_8c50b5",
+      "slug": "beyond-neutral-theory",
+      "type": "news",
+      "title": "Rethinking Neutral Evolution",
+      "hook": "A long-held idea says most genetic changes that stick around are neutral. A big new study reports beneficial mutations may be far more common than that.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-05-29"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_80bbc5",
+      "slug": "mutations",
+      "type": "concept",
+      "title": "Mutations: When DNA Changes",
+      "hook": "Every time a cell copies its DNA, tiny typos can slip in — most do nothing at all, a few cause disease, and rare ones fuel evolution.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_280170",
+      "slug": "proteins-the-workhorses",
+      "type": "concept",
+      "title": "Proteins: The Cell's Workhorses",
+      "hook": "Strings of amino acids fold into intricate shapes that become almost every working machine in the cell — from enzymes to muscle.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_b6d379#0",
+      "format": "flip",
+      "prompt": "What is a compensatory mutation?",
+      "back_html": "\u003cp\u003eA second mutation that \u003cstrong\u003erestores function\u003c/strong\u003e lost to an earlier, harmful mutation —\nin this study, about one-tenth of nonfunctional variants could be rescued this way.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b6d379#1",
+      "format": "quiz",
+      "prompt": "What makes a 'super compensator' different from an ordinary compensatory mutation?",
+      "choices": [
+        {
+          "text": "It boosts fitness across many genetic backgrounds and buffers other mutations' effects",
+          "correct": true
+        },
+        {
+          "text": "It only fixes one specific broken variant",
+          "correct": false
+        },
+        {
+          "text": "It always destroys the protein's original function",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSuper compensators act broadly, making the protein more tolerant of mutations — a\nflatter, more robust region of the fitness landscape.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b6d379#2",
+      "format": "quiz",
+      "prompt": "Where in the protein did most rescuing substitutions occur?",
+      "choices": [
+        {
+          "text": "At solvent-exposed residues with weak local contacts",
+          "correct": true
+        },
+        {
+          "text": "Deep in the protein core, packed tightly against neighbors",
+          "correct": false
+        },
+        {
+          "text": "Only in the active site",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors found rescues were predominantly on the surface, at positions with weak\ncontacts to nearby residues.\u003c/p\u003e"
+    }
+  ]
+}

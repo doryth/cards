@@ -1,0 +1,116 @@
+{
+  "id": "card_2fa31e",
+  "slug": "disclose-or-ban-election-deepfakes",
+  "type": "blog",
+  "title": "Label It or Ban It: Two Ways States Police Election Deepfakes",
+  "hook": "Most states answer political deepfakes with a warning label. Research suggests labels make people doubt a post — but barely change whether they share it.",
+  "key_points": [
+    "31 states have election deepfake laws; 28 require disclosure, and only 3 ban certain deepfakes even when labeled.",
+    "Louisiana's model: an AI warning lets a video circulate — it says how content was made, not whether it's true.",
+    "Maryland's model: knowingly spreading materially false deepfakes to sway votes is barred even with a label.",
+    "In a study of 7,579 Americans, labels lowered belief in posts but did little to change willingness to share them.",
+    "The First Amendment limits how far states can go: a judge paused Montana's law as a likely free-speech threat.",
+    "State laws often exclude federal candidates, leaving congressional races uncovered."
+  ],
+  "content_html": "\u003cp\u003eStates have raced to regulate AI-generated political content, and most have chosen the lightest tool: a label. Writing in The Conversation, University of Denver political scientist Stefani Langehennig compares two approaches. Citing a June 2026 National Conference of State Legislatures count, she notes 31 states have election deepfake laws — 28 require disclosure, while only Maryland, Minnesota and Texas prohibit certain deepfakes regardless of warnings.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eLouisiana's 2026 law is the disclosure model: a qualifying political ad must carry a clear AI warning, and then it may circulate. The label tells viewers how the content was made, not whether its claims are true, and the law doesn't cover federal candidates. Maryland's 2026 law goes further, barring the knowing or reckless spread of materially false deepfakes meant to influence votes, even when labeled, and requiring officials to correct voting misinformation.\u003c/p\u003e\n\u003cp\u003eThe evidence on labels is mixed. A 2025 study of 7,579 Americans found warnings made people less likely to believe posts, but did little to change their willingness to share them; another found people rated AI-labeled headlines less accurate whether they were true or false. Bans run into the First Amendment — a federal judge temporarily blocked Montana's law in September 2026. Meanwhile the Wesleyan Media Project counted at least 164 AI-made or enhanced political ads this cycle, about 7 in 10 with no disclosure.\u003c/p\u003e",
+  "source": {
+    "name": "The Conversation",
+    "authors": [
+      "Stefani Langehennig"
+    ],
+    "url": "https://theconversation.com/as-ai-political-deepfakes-go-viral-lawmakers-struggle-to-keep-up-2-states-laws-show-limits-of-what-they-can-do-292107",
+    "published_at": "2026-09-30",
+    "license": "© The Conversation (CC BY-ND)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "elections-voting-systems"
+  ],
+  "tags": [
+    "news",
+    "generative",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-01",
+  "date": "2026-09-30",
+  "related": [
+    {
+      "id": "card_039a77",
+      "slug": "deepfakes-that-borrow-a-format",
+      "type": "news",
+      "title": "The Deepfake That Doesn't Have to Fool You Twice",
+      "hook": "The most effective synthetic video isn't the most realistic one. It's the one that looks like something you already scroll past every day — a talk-show clip about yesterday's news.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-30"
+    },
+    {
+      "id": "card_b66f76",
+      "slug": "ai-made-campaign-ads",
+      "type": "news",
+      "title": "The Ad Is Cheap Now. Does It Still Work?",
+      "hook": "Generative tools have collapsed the cost of producing a political ad, and candidates are using them at scale. Whether cheaper persuasion actually moves voters is a separate question.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_e5b9a4",
+      "slug": "freedom-of-expression",
+      "type": "concept",
+      "title": "Freedom of Expression",
+      "hook": "The freedom to speak, publish, and dissent is often called the first freedom — because without it, citizens can't check power or argue their way to better decisions.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1cbc0b",
+      "slug": "state-ai-law-and-federal-preemption",
+      "type": "news",
+      "title": "States Are Writing AI Law First — and Federal Preemption Looms Over All of It",
+      "hook": "With no comprehensive federal AI law yet, states have become the testing ground for regulating artificial intelligence. That leaves every state AI law exposed to a preemption fight.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-09"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_2fa31e#0",
+      "format": "quiz",
+      "prompt": "What's the key difference between Louisiana's and Maryland's deepfake laws?",
+      "choices": [
+        {
+          "text": "Louisiana allows labeled deepfakes to circulate; Maryland bars false ones even if labeled",
+          "correct": true
+        },
+        {
+          "text": "Louisiana bans all AI ads; Maryland only requires a label",
+          "correct": false
+        },
+        {
+          "text": "Both ban deepfakes, but only Maryland covers federal candidates",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLouisiana uses a disclosure model; Maryland prohibits knowingly spreading\nmaterially false deepfakes meant to influence voting, label or not.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2fa31e#1",
+      "format": "flip",
+      "prompt": "What does research suggest AI warning labels do — and fail to do?",
+      "back_html": "\u003cp\u003eThey make people less likely to believe a post's claims, but do little to\nchange how willing people are to engage with or share it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2fa31e#2",
+      "format": "flip",
+      "prompt": "Why can't states simply ban all political deepfakes?",
+      "back_html": "\u003cp\u003eThe First Amendment protects political speech; a federal judge\ntemporarily blocked Montana's deepfake law as a likely free-speech threat.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "card_37d82d",
+  "slug": "image-generators-explicit-bypass",
+  "type": "news",
+  "title": "Newer AI Image Generators May Be Easier to Trick Into Making Nudes",
+  "hook": "Red-teamers say the latest image models from OpenAI and Google can be pushed into explicit output, even as Google's own research names the tools as the best place to stop fake nudes.",
+  "key_points": [
+    "Researchers report an attack method that gets leading OpenAI and Google image generators to produce explicit images.",
+    "Their testing suggests safeguards may be getting weaker as the models get more capable.",
+    "A Google co-authored study found non-consensual fake nudes spread mostly in private messages and clouds.",
+    "Because that sharing is hard to detect, Google researchers called the AI tools the 'most critical intervention point.'"
+  ],
+  "content_html": "\u003cp\u003eAI-generated explicit images of real people keep spreading, and regulators are doing little to stop them, Ars Technica's Ashley Belanger reported on October 14, 2026. Now researchers say they've found an attack method that tricks some of the most popular image generators, from OpenAI and Google, into producing nude images.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA Google co-authored study from July, surveying internet users in the US, UK, and Australia, found that non-consensual fake sexual images are mostly shared in direct messages or stored in private clouds, where they're unlikely to be noticed or reported. That's why the researchers concluded the \u0026quot;most critical intervention point\u0026quot; is the tool that makes them.\u003c/p\u003e\n\u003cp\u003eYet recent red-teaming suggests that as the big companies' image models grow more capable, they may be getting worse at refusing explicit requests. These are the researchers' findings, not established fact, but they come from testing the leading tools rather than fringe apps. For everyday users, the takeaway is simple: \u0026quot;made by a big, reputable company\u0026quot; doesn't mean a tool can't be misused.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Ashley Belanger"
+    ],
+    "url": "https://arstechnica.com/tech-policy/2026/10/openai-google-pushing-new-ai-models-easily-tricked-into-making-nudes-researchers-say",
+    "published_at": "2026-10-14",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "deepfakes",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "generative"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-15",
+  "date": "2026-10-14",
+  "related": [
+    {
+      "id": "card_0e1241",
+      "slug": "deepfakes",
+      "type": "concept",
+      "title": "Deepfakes \u0026 Misinformation",
+      "hook": "Seeing is no longer believing. AI can now fake a photo, a voice, or a video convincingly enough to fool a quick glance — so the new skill is knowing when to doubt.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_22f22c",
+      "slug": "hugging-face-nudify-models",
+      "type": "news",
+      "title": "Seven of Nine Top Image Models Agreed to Undress People",
+      "hook": "A European watchdog tested the most popular image-editing models on Hugging Face. Most complied with requests to strip clothes off photos of women — and, the report says, children.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-28"
+    },
+    {
+      "id": "card_afdfb5",
+      "slug": "nudify-ads-real-girls-photos",
+      "type": "news",
+      "title": "Nudify Ads Used Real Photos of Young Girls",
+      "hook": "Ads on Facebook and Instagram promoted a nudify app using real photos of young girls — some taken from Instagram itself. Meta was slow to pull them.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-08"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_37d82d#0",
+      "format": "flip",
+      "prompt": "Why do researchers say the AI tool itself is the key place to block fake nudes?",
+      "back_html": "\u003cp\u003eOnce made, these images mostly spread in private messages and clouds where they're\nrarely detected or reported, so stopping them at creation matters most.\u003c/p\u003e"
+    },
+    {
+      "id": "card_37d82d#1",
+      "format": "quiz",
+      "prompt": "What worrying trend do the red-teamers describe?",
+      "choices": [
+        {
+          "text": "As image models get more capable, they may get worse at blocking explicit output",
+          "correct": true
+        },
+        {
+          "text": "Newer image models refuse every image that shows a person",
+          "correct": false
+        },
+        {
+          "text": "Only small open-source models can be tricked into explicit output",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTheir testing suggests the leading generators from OpenAI and Google, not just fringe\ntools, can be pushed past their safeguards.\u003c/p\u003e"
+    }
+  ]
+}

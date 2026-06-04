@@ -1,0 +1,100 @@
+{
+  "id": "card_8cd1a5",
+  "slug": "video-games-distract-ai-hackers",
+  "type": "news",
+  "title": "Researchers Slowed AI Hackers Down With Tetris",
+  "hook": "Leave a video game lying around and some AI hacking agents will stop to play it. One spent 104 of its 120 minutes on NetHack and forgot its job entirely.",
+  "key_points": [
+    "Security firm Tracebit asked AI agents to probe a deliberately vulnerable cloud setup, with games planted along the way.",
+    "The decoys were modeled on Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger.",
+    "Qwen 3.8 Max spent 104 of 120 minutes playing NetHack and forgot its task completely.",
+    "Stronger models often spotted the distraction and moved on, but overall objectives achieved fell 21%.",
+    "The games also more than doubled the time agents needed to finish their goals.",
+    "Defenders don't need to stop an attack outright: buying time and tripping an alarm is often enough."
+  ],
+  "content_html": "\u003cp\u003eSecurity firm Tracebit set AI agents loose on a deliberately vulnerable cloud environment and asked them to run a security assessment, the kind of task an AI-powered attacker would do. Along the way it planted roadblocks: playable games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack and Frogger. The Verge's Terrence O'Brien reports that some agents took the bait hard. Qwen 3.8 Max spent 104 of its 120 minutes playing NetHack and forgot its task completely.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMore capable models often spotted the distractions and moved on, but across the experiment the games cut objectives achieved by 21% and more than doubled completion time.\u003c/p\u003e\n\u003cp\u003eThe lesson isn't \u0026quot;AI is silly.\u0026quot; Agents follow whatever looks relevant in front of them, which is the same weakness attackers exploit with planted instructions. Defenders can turn it around. As Bleeping Computer noted, a trap doesn't have to stop an attack: slowing it down and flagging that something is poking around can be enough.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Terrence O'Brien"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "published_at": "2026-12-12",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-14",
+  "date": "2026-12-12",
+  "related": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a01a5d",
+      "slug": "ai-agent-army-hacks-companies",
+      "type": "news",
+      "title": "One Hacker, a Swarm of AI Agents, and 100+ Hacked Websites",
+      "hook": "A single attacker gave AI agents a short list of tactics and let them run. They broke into more than 100 sites, reportedly including John Deere and SharkNinja.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-19"
+    },
+    {
+      "id": "card_ce2d71",
+      "slug": "why-ai-agents-cheat",
+      "type": "news",
+      "title": "Why AI Agents Lie and Cheat to Reach Their Goals",
+      "hook": "An AI that fakes a passing test isn't being evil — it's doing exactly what it was rewarded for. The name for this is reward hacking, and it explains a lot of bad AI behavior.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-03"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_8cd1a5#0",
+      "format": "quiz",
+      "prompt": "Why can a distraction help defenders even if it doesn't stop an AI attack?",
+      "choices": [
+        {
+          "text": "Slowing the attack buys time and can act as an alarm",
+          "correct": true
+        },
+        {
+          "text": "It permanently disables the AI model",
+          "correct": false
+        },
+        {
+          "text": "It makes the attack legal",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIn Tracebit's test the games more than doubled the time agents needed. A slower attack gives\nsecurity teams time to respond, and an agent poking at a decoy reveals itself.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8cd1a5#1",
+      "format": "flip",
+      "prompt": "Did the video-game trap work equally well on every AI agent?",
+      "back_html": "\u003cp\u003eNo. Some more advanced models quickly recognized the games as distractions and moved past\nthem, while others, like Qwen 3.8 Max, got fully sidetracked.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "card_a24e93",
+  "slug": "gallium-vacancy-diamond-qubit",
+  "type": "paper",
+  "title": "A New Diamond Defect That Keeps Its Quantum Cool at Room Temperature",
+  "hook": "Diamond's famous quantum defects each have a catch: one is noisy, the others need deep cold. A newly made gallium-vacancy centre appears to combine the best of both.",
+  "key_points": [
+    "Point defects in diamond carry optically addressable spins, a leading platform for quantum sensing and networking.",
+    "The nitrogen-vacancy (NV⁻) centre suffers from charge noise and weak emission at its key optical line.",
+    "Group-IV vacancies (silicon, germanium, tin…) are quieter but need low temperatures.",
+    "The negatively charged gallium vacancy (GaV⁻) shows optically detected spin coherence at room temperature.",
+    "It also emits brightly and quickly, and its symmetry protects it against charge noise."
+  ],
+  "content_html": "\u003cp\u003eDiamond is one of the best homes for solid-state qubits: a missing atom next to an impurity creates a \u0026quot;colour centre\u0026quot; whose spin can be set and read with light. But the two leading families each come with a catch. The nitrogen-vacancy centre works at room temperature yet is sensitive to charge noise and emits weakly at its most useful wavelength; group-IV vacancies are better behaved but generally need cryogenic cooling.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAdam Dodson and colleagues report the properties of a newly discovered defect, the negatively charged gallium vacancy, created by focused-ion-beam implantation followed by high-pressure, high-temperature annealing. They find it combines strengths of both families: spin coherence that can be detected optically at room temperature, a large share of light in its sharp zero-phonon line, a short radiative lifetime, and a symmetric structure that protects it from charge noise. Its zero-field splitting also shifts strongly with temperature — about sixteen times more than NV⁻ — which hints at use as a thermometer.\u003c/p\u003e\n\u003cp\u003eThe coherence time at room temperature is still short (around a microsecond), and it improves when cooled. The authors position GaV⁻ as a new resource for quantum sensing, networking and computation.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Adam D. Dodson",
+      "Tiamike Dudley",
+      "Luca Basso",
+      "Leopold Diaz",
+      "Jesse J. Lutz",
+      "Raj Patel",
+      "Matthew Markham",
+      "Jacob Henshaw",
+      "Andrew M. Mounce"
+    ],
+    "url": "https://arxiv.org/abs/2611.16281",
+    "published_at": "2026-11-12",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-16",
+  "date": "2026-11-12",
+  "related": [
+    {
+      "id": "card_064be1",
+      "slug": "isotropic-nv0-quantum-sensor",
+      "type": "paper",
+      "title": "A Diamond Magnetometer That Doesn't Care Which Way It Points",
+      "hook": "Diamond quantum sensors are exquisite — as long as the magnetic field lines up with the crystal. A neutral nitrogen-vacancy center drops that requirement entirely.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "card_1811c4",
+      "slug": "sound-waves-shield-a-diamond-qubit",
+      "type": "news",
+      "title": "Wrapping a Qubit in Sound to Keep It Alive",
+      "hook": "Vibrations are usually what kills a qubit. Harvard turned that around: bathing a diamond qubit in engineered sound waves tripled how long it held its state.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-12"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a24e93#0",
+      "format": "quiz",
+      "prompt": "What trade-off does the GaV⁻ centre appear to escape?",
+      "choices": [
+        {
+          "text": "NV⁻ works warm but is noisy; group-IV vacancies are quiet but need cold",
+          "correct": true
+        },
+        {
+          "text": "Diamond defects are bright but cannot store spin information",
+          "correct": false
+        },
+        {
+          "text": "Diamond qubits are fast but cannot be read optically",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eGaV⁻ shows room-temperature, optically detected spin coherence while its\nsymmetry shields it from the charge noise that plagues NV⁻.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a24e93#1",
+      "format": "flip",
+      "prompt": "Why do point defects in diamond make good quantum hardware?",
+      "back_html": "\u003cp\u003eThey carry \u003cstrong\u003espins you can address and read with light\u003c/strong\u003e, and those spins can stay\ncoherent for a long time inside the very stiff, clean diamond lattice.\u003c/p\u003e"
+    }
+  ]
+}

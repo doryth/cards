@@ -1,0 +1,99 @@
+{
+  "id": "card_576ea6",
+  "slug": "judge-publishes-ai-prompts",
+  "type": "news",
+  "title": "Drowning in AI Complaints, a Judge Wrote People Better Prompts",
+  "hook": "Long, error-filled AI complaints were slowing down UK employment tribunals. Instead of banning chatbots, a senior judge published rules to paste into them. They work well outside court, too.",
+  "key_points": [
+    "Judge Barry Clarke leads the employment tribunals in England and Wales.",
+    "His guidance offers 20 rules people can paste into a chatbot before drafting a claim.",
+    "They tell the AI not to invent laws, cases, or facts, and to write in plain English.",
+    "One prompt asks the chatbot to argue the employer's side, so users see the weak spots in their case.",
+    "The guidance doesn't ban AI, but witnesses must confirm it didn't shape the substance of their evidence."
+  ],
+  "content_html": "\u003cp\u003ePeople without lawyers are using chatbots to write their workplace complaints, and UK employment tribunals are struggling with the result: documents that are too long and sometimes wrong. So Judge Barry Clarke, who leads the tribunals in England and Wales, published guidance with ready-made prompts, as Ars Technica's Nate Anderson reported on December 23, 2026. One instruction made the headline: \u0026quot;Avoid Americanisms.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe guidance includes 20 rules to paste in at the start of a chat, according to coverage by Arageek. They're worth borrowing for any serious letter:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\u003cstrong\u003eDon't invent anything.\u003c/strong\u003e No made-up laws, cases, or facts.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eUse plain English\u003c/strong\u003e, and keep it short.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eSkip the sympathy.\u003c/strong\u003e Don't assume the user is right.\u003c/li\u003e\n\u003cli\u003e\u003cstrong\u003eArgue the other side.\u003c/strong\u003e One prompt has the chatbot make the employer's case.\u003c/li\u003e\n\u003c/ul\u003e\n\u003cp\u003eGood prompts don't replace checking. The guidance warns that these tools invent legal authorities and misstate the law, and witnesses must confirm that AI didn't create or influence the substance of their evidence. New word limits are coming as well.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Nate Anderson"
+    ],
+    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+    "published_at": "2026-12-23",
+    "license": "© Ars Technica (linked, not reproduced); see also Arageek coverage"
+  },
+  "topic_ids": [
+    "talking-to-ai",
+    "responsible-use",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "tutorial"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-12-28",
+  "date": "2026-12-23",
+  "related": [
+    {
+      "id": "card_a0b7eb",
+      "slug": "talking-to-ai",
+      "type": "concept",
+      "title": "Talking to AI",
+      "hook": "The difference between a useless answer and a great one is usually the question. Give the AI context, an example, and a clear job — and treat it as a conversation, not a vending machine.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_494e8d",
+      "slug": "prompting-mistakes",
+      "type": "concept",
+      "title": "Common Prompting Mistakes",
+      "hook": "Most 'AI is useless' moments trace back to a handful of fixable habits: asking too vaguely, dumping everything at once, and accepting the first draft as final.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_44f5ff",
+      "slug": "hidden-prompts-court-filings",
+      "type": "news",
+      "title": "He Hid Instructions in a Court Filing to Trick the AI",
+      "hook": "Suspecting the court was using AI to read his case, a man buried instructions inside his filings to sway the outcome. It didn't work — but the tactic is now everywhere.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-14"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_576ea6#0",
+      "format": "flip",
+      "prompt": "Why ask a chatbot to argue the other side of your case?",
+      "back_html": "\u003cp\u003eLeft alone, a chatbot may assume you're right. Asking for the opposing argument shows you the weak spots before someone else does.\u003c/p\u003e"
+    },
+    {
+      "id": "card_576ea6#1",
+      "format": "quiz",
+      "prompt": "What problem was the judge's prompt guidance meant to fix?",
+      "choices": [
+        {
+          "text": "Long, inaccurate AI-written documents slowing cases down",
+          "correct": true
+        },
+        {
+          "text": "Lawyers refusing to let clients use chatbots",
+          "correct": false
+        },
+        {
+          "text": "Tribunals using AI to decide cases",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWithout good prompts, chatbots write too much and make things up. The rules push them to be brief, plain, and factual.\u003c/p\u003e"
+    }
+  ]
+}

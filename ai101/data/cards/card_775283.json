@@ -1,0 +1,108 @@
+{
+  "id": "card_775283",
+  "slug": "congress-ai-chip-export-bill",
+  "type": "news",
+  "title": "Congress Votes to Keep the Best AI Chips Out of China",
+  "hook": "Lawmakers from both parties agreed on something: the most powerful AI chips shouldn't go to China. President Trump calls the bill \"misguided\" but says he'll let it become law.",
+  "key_points": [
+    "Congress passed the Export Controls Modernization Act; Trump says he won't sign it but will let it become law.",
+    "It would ban exports of the most advanced AI chips to China for at least 18 months.",
+    "Congress would get 15 days' notice before licenses are granted for less powerful chips.",
+    "It also requires chip trackers and restricts sales of advanced chipmaking equipment.",
+    "China calls the package \"coercion,\" and Ars Technica says it complicates the US-China trade truce."
+  ],
+  "content_html": "\u003cp\u003eCongress has passed what it calls the \u0026quot;strongest package of export controls of all time,\u0026quot; and China calls it \u0026quot;coercion,\u0026quot; Ars Technica's Ashley Belanger reported on December 22, 2026. The bill targets the advanced chips needed to build powerful AI. Belanger writes that it makes President Trump's trade truce with China a lot harder to keep.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eNPR reports that the Export Controls Modernization Act cleared the Senate over a weekend and passed the House unanimously, then went to the president. It would ban exports of the most advanced AI chips to China and other countries of concern, with that limit lasting at least 18 months. For less powerful chips, Congress would get 15 days' notice before a license is granted. The bill also requires chip trackers, blocks sales of advanced chipmaking equipment to adversaries, and bars \u0026quot;distillation,\u0026quot; or training a rival model on the answers of a US one.\u003c/p\u003e\n\u003cp\u003ePresident Trump said on December 27 that he won't sign the bill but will let it become law, The Verge's Emma Roth \u003ca href=\"https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act\"\u003ereported\u003c/a\u003e. That's possible because a bill left unsigned for 10 days while Congress is in session takes effect anyway. Trump argues it will damage relations with China and speed up China's own chipmaking.\u003c/p\u003e\n\u003cp\u003eWriting the limits into law gives Congress a bigger say in which chips can be sold. Whether they work is less certain: one expert told NPR that chip tracking has its limits.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Ashley Belanger"
+    ],
+    "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
+    "published_at": "2026-12-22",
+    "license": "© Ars Technica (linked, not reproduced); see also NPR and The Verge coverage"
+  },
+  "topic_ids": [
+    "who-controls-ai",
+    "ai-regulation",
+    "ai-news"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-12-28",
+  "date": "2026-12-22",
+  "related": [
+    {
+      "id": "card_4a9056",
+      "slug": "nvidia-stops-china-chip-sales",
+      "type": "news",
+      "title": "Nvidia Quietly Stops Shipping Its AI Chips to China",
+      "hook": "Jensen Huang fought for the right to sell Nvidia's H200 chips in China. A week after he resigned, Nvidia says it has stopped shipping them.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-18"
+    },
+    {
+      "id": "card_d336b8",
+      "slug": "chip-tracking-anti-smuggling",
+      "type": "news",
+      "title": "Should AI Chips Report Where They Are? Nvidia Privately Said It Could Work",
+      "hook": "A US bill would require advanced AI chips to prove their location so they can't be smuggled to China. The industry called it infeasible. Nvidia, privately, reportedly said it was doable.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-12"
+    },
+    {
+      "id": "card_7f4f3f",
+      "slug": "deepseek-own-chips",
+      "type": "news",
+      "title": "Cut Off From Nvidia, DeepSeek Plans to Build Its Own Chips",
+      "hook": "US export controls were meant to slow Chinese AI by choking off advanced chips. DeepSeek's answer: stop depending on Nvidia and Huawei, and start making its own silicon.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-07"
+    },
+    {
+      "id": "card_6045bc",
+      "slug": "asml-chipmaking-machine",
+      "type": "news",
+      "title": "The $400 Million Machine Behind Every AI Chip",
+      "hook": "Every AI chip starts on a machine most people have never heard of: a $400-million, bus-sized contraption from a single Dutch company that the whole industry depends on.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_775283#0",
+      "format": "flip",
+      "prompt": "Why do governments fight over AI chips?",
+      "back_html": "\u003cp\u003eBuilding powerful AI takes huge numbers of advanced chips, so controlling who can buy them is a way to influence who can build it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_775283#1",
+      "format": "quiz",
+      "prompt": "How would the bill treat less powerful AI chips?",
+      "choices": [
+        {
+          "text": "Congress gets 15 days' notice before export licenses are granted",
+          "correct": true
+        },
+        {
+          "text": "They are banned for good",
+          "correct": false
+        },
+        {
+          "text": "They can be sold with no oversight",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe outright ban covers the most advanced chips. Lesser ones can still be licensed, with notice to Congress.\u003c/p\u003e"
+    }
+  ]
+}

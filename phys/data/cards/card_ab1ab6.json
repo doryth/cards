@@ -1,0 +1,127 @@
+{
+  "id": "card_ab1ab6",
+  "slug": "aaronson-ambainis-conjecture-proved",
+  "type": "paper",
+  "title": "Proof Lands: Quantum Speedups Really Do Need Structure",
+  "hook": "A famous quantum computing conjecture now has an elementary proof. On unstructured problems, a classical computer can mimic any quantum query algorithm on most inputs.",
+  "key_points": [
+    "The conjecture: every bounded, low-degree polynomial on the discrete cube has at least one influential variable.",
+    "Aaronson and Ambainis showed it would let a classical algorithm with poly(T) queries mimic any T-query quantum one on most inputs.",
+    "The new proof gives an explicit bound: some variable has influence at least about (ε/d)^7 for variance ε and degree d.",
+    "Consequence: superpolynomial quantum speedups in the query model need structure, such as a promise on the inputs.",
+    "The author describes the proof as elementary, built from steps inspired by earlier work."
+  ],
+  "content_html": "\u003cp\u003eQuantum computers famously beat classical ones on some problems by huge margins. Scott\nAaronson and Andris Ambainis conjectured that this needs special structure. Their conjecture is a\nclaim about polynomials: every bounded, low-degree polynomial on the discrete cube has a variable\nwith real \u0026quot;influence\u0026quot; on its value. They showed it would imply something much bigger. Any quantum\nalgorithm making T queries could be mimicked on most inputs by a classical algorithm making only\npolynomially many more queries. In a paper posted to arXiv on 6 November 2026, David Turturean\nreports a proof.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe result is quantitative. A degree-d function with values in [-1, 1] has a variable of influence\nat least a constant times Var(f)^(5/2)/d^6. In the original formulation that becomes (ε/d)^7. The\nauthor describes the proof as elementary, with steps inspired by earlier work.\u003c/p\u003e\n\u003cp\u003eThe takeaway is the one Aaronson and Ambainis predicted. In the query model, a superpolynomial\nquantum speedup can't come from an unstructured \u0026quot;find something in this black box\u0026quot; task. It needs\nstructure, like a promise that the input has a special form.\nAn earlier result proved the same conclusion only for parallel, low-depth algorithms.\nThis one covers all query algorithms. As with any fresh proof of a famous problem, expect the\ncommunity to check it carefully.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "David Turturean"
+    ],
+    "url": "https://arxiv.org/abs/2611.09773",
+    "published_at": "2026-11-06",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-11-09",
+  "date": "2026-11-06",
+  "related": [
+    {
+      "id": "card_9ababf",
+      "slug": "quantum-speedups-need-structure-or-depth",
+      "type": "paper",
+      "title": "Why Quantum Speedups Need Structure",
+      "hook": "A long-standing conjecture says quantum computers can't beat classical ones on unstructured problems. It's now settled for parallel algorithms — and depth is the deciding resource.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b1fdb9",
+      "slug": "quantum-proofs-more-powerful",
+      "type": "news",
+      "title": "Quantum Proofs Really Are More Powerful Than Classical Ones",
+      "hook": "For 20+ years it was open whether a 'quantum-shaped' proof gives a quantum computer more power than checking an ordinary one. Researchers just found strong evidence that it does.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-06"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_ab1ab6#0",
+      "format": "flip",
+      "prompt": "What does the Aaronson-Ambainis conjecture, now proved, imply about quantum speedups?",
+      "back_html": "\u003cp\u003eOn most inputs, any T-query quantum algorithm can be mimicked by a classical one using poly(T)\nqueries. So superpolynomial speedups in the query model need structure, like a promise on the inputs.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ab1ab6#1",
+      "format": "quiz",
+      "prompt": "The conjecture itself is a statement about what kind of mathematical object?",
+      "choices": [
+        {
+          "text": "Bounded low-degree polynomials on the discrete cube, which must have an influential variable",
+          "correct": true
+        },
+        {
+          "text": "Quantum error-correcting codes, which must have a minimum distance",
+          "correct": false
+        },
+        {
+          "text": "Random quantum circuits, which must be hard to simulate classically",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIt says every bounded, low-degree polynomial on {-1,1}^n has a variable with non-negligible\ninfluence. Aaronson and Ambainis showed this implies the classical-simulation result for quantum queries.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ab1ab6#2",
+      "format": "quiz",
+      "prompt": "Does this result rule out exponential quantum speedups altogether?",
+      "choices": [
+        {
+          "text": "No, speedups remain possible when the problem has structure, such as a promise on the inputs",
+          "correct": true
+        },
+        {
+          "text": "Yes, quantum computers can never beat classical ones by more than a polynomial",
+          "correct": false
+        },
+        {
+          "text": "No, but only because it applies just to parallel quantum algorithms",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe result covers unstructured problems in the query model. Structured problems, where the inputs\nare promised to have a special form, can still show large quantum speedups.\u003c/p\u003e"
+    }
+  ]
+}

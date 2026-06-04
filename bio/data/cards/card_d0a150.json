@@ -1,0 +1,113 @@
+{
+  "id": "card_d0a150",
+  "slug": "worm-deletes-most-of-its-dna",
+  "type": "news",
+  "title": "The Worm That Throws Away 61% of Its Own DNA",
+  "hook": "Early in development, this worm deletes about 61% of its genome from nearly every cell. Only two cells keep the full copy.",
+  "key_points": [
+    "The worm systematically removes around 61% of its DNA during early development.",
+    "Just two cells in the embryo preserve the complete genome.",
+    "It breaks the usual rule that nearly every cell in a body carries the same DNA.",
+    "Most animals silence genes they don't need; this one physically discards the sequence.",
+    "Researchers hope the mechanism could inspire new genome-editing tools."
+  ],
+  "content_html": "\u003cp\u003eAlmost every cell in your body carries the same DNA. Scientists have found a worm that ignores\nthat rule: during early development it systematically deletes around 61% of its genome, keeping\nthe full version in just two cells.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMost animals make different cell types by switching genes on and off while leaving the DNA in\nplace. A few organisms go further and cut sequence out for good, a process known as programmed\nDNA elimination. The logic only works if some cells are spared: body cells die with the animal,\nbut the next generation needs a complete set of instructions.\u003c/p\u003e\n\u003cp\u003eAccording to ScienceDaily's summary, the researchers think that understanding how the worm\nremoves so much DNA in a controlled way could point toward new genome-editing technologies.\nThat is a hope for now, not a tool.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/12/261218015837.htm",
+    "published_at": "2026-12-21",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "dna-genetics",
+    "reproduction"
+  ],
+  "tags": [],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-28",
+  "date": "2026-12-21",
+  "related": [
+    {
+      "id": "card_3c048e",
+      "slug": "epigenetics",
+      "type": "concept",
+      "title": "Epigenetics: Switching Genes On and Off",
+      "hook": "Two cells can carry identical DNA yet behave completely differently — because chemical tags decide which genes are switched on, without touching the code itself.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_0de52e",
+      "slug": "from-embryo-to-baby",
+      "type": "concept",
+      "title": "From Embryo to Baby",
+      "hook": "A single fertilized cell becomes trillions of specialized ones in nine months — dividing, folding, and organizing itself into a heartbeat, a brain, and a body ready to be born.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_fda1b0",
+      "slug": "genome-not-a-blueprint",
+      "type": "blog",
+      "title": "The Genome Isn't a Blueprint",
+      "hook": "We love to call DNA the 'code of life,' but a Quanta essay argues the genome is a tangled, 3D physical object — and that messiness may trip up the AI now trying to read it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    },
+    {
+      "id": "card_9fc450",
+      "slug": "crispr-gene-editing",
+      "type": "concept",
+      "title": "CRISPR: Molecular Scissors for DNA",
+      "hook": "Borrowed from a bacterial immune system, CRISPR lets scientists find a precise spot in the genome and cut it — turning gene editing into something almost routine.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1bc8aa",
+      "slug": "what-is-dna",
+      "type": "concept",
+      "title": "What Is DNA?",
+      "hook": "A four-letter chemical code, coiled into a double helix, carries the full instruction manual for building and running a living thing.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d0a150#0",
+      "format": "flip",
+      "prompt": "How does this worm's strategy differ from how most animals switch off unneeded genes?",
+      "back_html": "\u003cp\u003eMost animals \u003cstrong\u003esilence\u003c/strong\u003e genes but keep the DNA in every cell. This worm physically\n\u003cstrong\u003edeletes\u003c/strong\u003e about 61% of its genome from most cells.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d0a150#1",
+      "format": "quiz",
+      "prompt": "Why must a few cells keep the worm's full genome?",
+      "choices": [
+        {
+          "text": "So the complete set of instructions can be passed to the next generation",
+          "correct": true
+        },
+        {
+          "text": "So the other cells can borrow the missing genes when needed",
+          "correct": false
+        },
+        {
+          "text": "So the deleted DNA can be stitched back in at adulthood",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBody cells die with the animal, but a lineage that lost most of its DNA in every cell\nwould have no full genome left to hand down.\u003c/p\u003e"
+    }
+  ]
+}

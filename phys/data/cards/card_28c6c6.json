@@ -1,0 +1,105 @@
+{
+  "id": "card_28c6c6",
+  "slug": "weak-magnetism-in-neutron-decay",
+  "type": "paper",
+  "title": "Weak Magnetism Finally Seen in Neutron Decay",
+  "hook": "Gell-Mann predicted 'weak magnetism' in beta decay nearly 70 years ago. Combining existing neutron data the right way now confirms it in the simplest decay of all — at over 5 sigma.",
+  "key_points": [
+    "Weak magnetism is a predicted consequence of the conserved vector current (CVC) hypothesis, introduced by Gell-Mann.",
+    "In free neutron decay it had never been observed: the beta asymmetry alone can't separate it from the axial-to-vector ratio.",
+    "The authors break that degeneracy by combining asymmetry data with the neutron lifetime and superallowed nuclear decays.",
+    "Current data give a weak-magnetism strength matching the CVC prediction and rule out its absence at 5.1 sigma.",
+    "The significance holds between 5.0 and 6.1 sigma across choices of the internally tense neutron datasets."
+  ],
+  "content_html": "\u003cp\u003eWhen a free neutron decays into a proton, electron, and antineutrino, the weak force does the work — but the CVC hypothesis, introduced by Murray Gell-Mann nearly seven decades ago, says part of that interaction should mirror electromagnetism, including a \u0026quot;weak magnetism\u0026quot; term. It has been seen in nuclei, yet never in the free neutron, the cleanest beta-decay system there is.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe obstacle, as Camarasa-Domene, González-Alonso, and Novoa-Brunet explain in a new preprint, is that the beta asymmetry — the preferred direction electrons fly relative to the neutron's spin — mixes the weak-magnetism term with the axial-to-vector coupling ratio, so neither can be read off alone. Their fix is to pull in two independent data sets: the neutron lifetime and the rates of superallowed 0+ to 0+ nuclear decays. Together these lift the degeneracy. Existing data then yield a weak-magnetism strength consistent with the CVC prediction and exclude zero at 5.1 sigma, a result that stays between 5.0 and 6.1 sigma however the authors handle the known tensions among neutron measurements. They call it the first observation of weak magnetism in free neutron decay, nearly seven decades after the prediction.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Miriam Camarasa-Domene",
+      "Martín González-Alonso",
+      "Martín Novoa-Brunet"
+    ],
+    "url": "https://arxiv.org/abs/2610.26792",
+    "published_at": "2026-10-19",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-22",
+  "date": "2026-10-19",
+  "related": [
+    {
+      "id": "card_a1831a",
+      "slug": "radioactivity",
+      "type": "concept",
+      "title": "Radioactivity and Half-Life",
+      "hook": "You can't predict when a single unstable atom will decay, yet a huge sample decays on a clock so precise we use it to date rocks billions of years old.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_cf2cf7",
+      "slug": "the-four-fundamental-forces",
+      "type": "concept",
+      "title": "The Four Fundamental Forces",
+      "hook": "Every push and pull in the universe — from falling apples to exploding stars — comes down to just four basic forces. Two you feel daily; two hide inside the atom.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_28c6c6#0",
+      "format": "flip",
+      "prompt": "Why had weak magnetism never been seen in free neutron decay?",
+      "back_html": "\u003cp\u003eThe relevant observable, the \u003cstrong\u003ebeta asymmetry\u003c/strong\u003e, can't separate the weak-magnetism\nterm from the axial-to-vector coupling ratio — the two are degenerate.\u003c/p\u003e"
+    },
+    {
+      "id": "card_28c6c6#1",
+      "format": "quiz",
+      "prompt": "How did the authors break that degeneracy?",
+      "choices": [
+        {
+          "text": "By combining beta-asymmetry data with the neutron lifetime and superallowed nuclear decay data",
+          "correct": true
+        },
+        {
+          "text": "By building a new neutron trap with a stronger magnetic field",
+          "correct": false
+        },
+        {
+          "text": "By fitting only the energy dependence of the asymmetry",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAdding lifetime and superallowed-decay information pins down the other parameter.\nThe paper notes the energy-dependence analysis would improve things only a few percent.\u003c/p\u003e"
+    },
+    {
+      "id": "card_28c6c6#2",
+      "format": "flip",
+      "prompt": "What does the result say about Gell-Mann's CVC prediction?",
+      "back_html": "\u003cp\u003eThe extracted weak-magnetism strength \u003cstrong\u003eagrees with the CVC prediction\u003c/strong\u003e, and its\nabsence is excluded at about 5 sigma — a first observation in free neutron decay.\u003c/p\u003e"
+    }
+  ]
+}

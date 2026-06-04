@@ -1,0 +1,124 @@
+{
+  "id": "card_325684",
+  "slug": "spin-glass-forms-one-flip-at-a-time",
+  "type": "paper",
+  "title": "Filming a Glass Freeze, One Spin at a Time",
+  "hook": "Theory says a frozen spin glass organizes its states into a family tree. A Stanford-led team watched that tree grow, branch and merge in real time — spin flip by spin flip.",
+  "key_points": [
+    "Glasses freeze into a rugged energy landscape with many nearly equal valleys instead of one ordered state.",
+    "Mean-field theory predicts the frozen configurations form a tree-like hierarchy called ultrametricity.",
+    "The team imaged all 15 spins of a cavity-mediated spin glass every 25 microseconds across hundreds of replicas.",
+    "The hierarchy appears soon after the glass transition, then evolves through sparse single-spin flips that split and merge branches.",
+    "Weakly constrained spins do the branching; a rigid backbone of strongly constrained spins stays fixed once ordered."
+  ],
+  "content_html": "\u003cp\u003eA glass is matter that freezes without settling into order: its energy landscape is rugged, full of nearly equivalent valleys, and the system gets stuck in one. For magnetic \u003cem\u003espin glasses\u003c/em\u003e, mean-field theory makes a striking prediction — the frozen configurations organize into a nested, tree-like hierarchy known as ultrametricity. That tree had been seen in static snapshots, but never watched as it forms.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA team led by Benjamin Lev at Stanford (arXiv, December 2026) built a 15-spin spin glass whose interactions are mediated by an optical cavity and imaged every spin nondestructively every 25 microseconds, across hundreds of independent runs (\u0026quot;replicas\u0026quot;) of its roughly ten-millisecond life. The hierarchy appeared soon after the spins were driven through the glass transition; afterwards, sparse single-spin flips split, shifted and merged its branches. Loosely constrained spins did the branching while a strongly constrained backbone, predictable from the measured couplings, stayed locked.\u003c/p\u003e\n\u003cp\u003eThe authors note that ideas about memory and rejuvenation in glasses can now be tested flip by flip — and since this system also stores associative memories, it links glass formation to neural-network-style computation on rugged landscapes.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "David Atri Schuller",
+      "Giulia Z. Socolof",
+      "Surya Ganguli",
+      "Sarang Gopalakrishnan",
+      "Jonathan Keeling",
+      "Benjamin L. Lev",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2612.29433",
+    "published_at": "2026-12-17",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "heat-thermo",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-21",
+  "date": "2026-12-17",
+  "related": [
+    {
+      "id": "card_3ad16a",
+      "slug": "states-of-matter",
+      "type": "concept",
+      "title": "States of Matter",
+      "hook": "Solid, liquid, gas, plasma — the difference is how tightly particles are bound. Add heat and matter changes state, but during the change the temperature holds still.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_3ad16a",
+      "slug": "states-of-matter",
+      "type": "concept",
+      "title": "States of Matter",
+      "hook": "Solid, liquid, gas, plasma — the difference is how tightly particles are bound. Add heat and matter changes state, but during the change the temperature holds still.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_325684#0",
+      "format": "flip",
+      "prompt": "What is 'ultrametricity' in a spin glass?",
+      "back_html": "\u003cp\u003eThe prediction that a glass's frozen configurations organize into a \u003cstrong\u003etree-like hierarchy\u003c/strong\u003e\n— families of similar states nested inside broader families.\u003c/p\u003e"
+    },
+    {
+      "id": "card_325684#1",
+      "format": "quiz",
+      "prompt": "How did the hierarchy evolve after the spins were driven through the glass transition?",
+      "choices": [
+        {
+          "text": "It formed quickly, then changed through sparse single-spin flips that split, moved and merged branches",
+          "correct": true
+        },
+        {
+          "text": "It never formed because the system was driven and dissipative",
+          "correct": false
+        },
+        {
+          "text": "It formed slowly and only after all spins flipped together",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe tree appeared soon after the transition; later dynamics were individual flips reshaping it —\neven though the glass was driven and dissipative.\u003c/p\u003e"
+    },
+    {
+      "id": "card_325684#2",
+      "format": "quiz",
+      "prompt": "Which spins were responsible for the branching?",
+      "choices": [
+        {
+          "text": "Weakly constrained spins; the strongly constrained backbone stayed put",
+          "correct": true
+        },
+        {
+          "text": "The strongly constrained backbone spins",
+          "correct": false
+        },
+        {
+          "text": "All spins contributed equally",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA rigid backbone, predicted from the measured couplings, did not branch once ordered; the loosely\nheld spins carried the splitting.\u003c/p\u003e"
+    }
+  ]
+}

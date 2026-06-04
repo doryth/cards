@@ -1,0 +1,109 @@
+{
+  "id": "card_7fd5fe",
+  "slug": "sound-carries-heat-in-liquids",
+  "type": "paper",
+  "title": "In Liquids, Heat Travels With Sound",
+  "hook": "A century-old formula says a liquid conducts heat in proportion to its speed of sound — it works remarkably well, yet most textbooks skip it.",
+  "key_points": [
+    "Bridgman's formula, about 100 years old, ties a liquid's thermal conductivity to its sound velocity.",
+    "Its implication: sound-like vibrations (phonons) are the main carriers of heat in a liquid.",
+    "Behnia argues its empirical success is under-appreciated and absent from well-known textbooks.",
+    "The review links it to the Euler equations of fluid flow and the paradox of the heat equation.",
+    "It also asks how the formula fares across the crossover from classical to quantum liquids."
+  ],
+  "content_html": "\u003cp\u003eHow does heat move through a liquid like water? A formula proposed by Percy Bridgman about a\nhundred years ago gives a strikingly simple answer: a liquid's thermal conductivity is\nproportional to its speed of sound. That implies heat is carried by phonons — the same sound-like\nvibrations that carry heat in solids.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn a review, physicist Kamran Behnia argues the formula's empirical success has been\nunder-appreciated, and notes it isn't mentioned in a well-known condensed-matter textbook. He\ntraces its origin, its links to the Euler equations of fluid dynamics, and its bearing on a\nlong-standing paradox of the ordinary heat equation, and asks what happens to it across the\ncrossover from classical to quantum liquids.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Kamran Behnia"
+    ],
+    "url": "https://arxiv.org/abs/2610.31127",
+    "published_at": "2026-10-22",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "heat-thermo",
+    "waves-sound"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-26",
+  "date": "2026-10-22",
+  "related": [
+    {
+      "id": "card_52d8f2",
+      "slug": "heat-transfer",
+      "type": "concept",
+      "title": "Three Ways Heat Moves",
+      "hook": "Heat travels three ways: conduction through contact, convection by circulating fluid, and radiation across empty space. Most warming you feel mixes all three.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a621bf",
+      "slug": "sound-waves",
+      "type": "concept",
+      "title": "Sound Waves",
+      "hook": "Sound is just air being squeezed and stretched — which is also why there's no sound in the vacuum of space.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_3ad16a",
+      "slug": "states-of-matter",
+      "type": "concept",
+      "title": "States of Matter",
+      "hook": "Solid, liquid, gas, plasma — the difference is how tightly particles are bound. Add heat and matter changes state, but during the change the temperature holds still.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_52d8f2",
+      "slug": "heat-transfer",
+      "type": "concept",
+      "title": "Three Ways Heat Moves",
+      "hook": "Heat travels three ways: conduction through contact, convection by circulating fluid, and radiation across empty space. Most warming you feel mixes all three.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_7fd5fe#0",
+      "format": "flip",
+      "prompt": "What does the Bridgman formula relate in a liquid?",
+      "back_html": "\u003cp\u003eIts \u003cstrong\u003ethermal conductivity\u003c/strong\u003e and its \u003cstrong\u003espeed of sound\u003c/strong\u003e — the formula makes them\nproportional.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7fd5fe#1",
+      "format": "quiz",
+      "prompt": "If heat conduction tracks sound speed, what carries heat in a liquid?",
+      "choices": [
+        {
+          "text": "Phonons — sound-like vibrations of the liquid",
+          "correct": true
+        },
+        {
+          "text": "Free electrons moving through the liquid",
+          "correct": false
+        },
+        {
+          "text": "Infrared radiation passing between molecules",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe proportionality designates phonons — collective vibrations, the quanta of sound — as the\nheat carriers in a liquid.\u003c/p\u003e"
+    }
+  ]
+}

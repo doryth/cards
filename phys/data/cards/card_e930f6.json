@@ -1,0 +1,101 @@
+{
+  "id": "card_e930f6",
+  "slug": "mars-rotor-blades-go-supersonic",
+  "type": "news",
+  "title": "Mars Helicopter Blades Break the Sound Barrier",
+  "hook": "Martian air is so thin that a helicopter's blades must spin almost at the speed of sound. NASA just pushed them past it — and got 30% more lift.",
+  "key_points": [
+    "Mars's atmosphere is ~1% as dense as Earth's, so rotors must spin very fast to push enough air for lift.",
+    "Sound is also slower there — about 869 km/h vs ~1,223 km/h at sea level on Earth — so blade tips near Mach 1 sooner.",
+    "Ingenuity capped its rotors at 2,700 rpm, keeping tips around Mach 0.7 for safety.",
+    "In JPL's Mars-atmosphere chamber, a three-blade rotor hit 3,750 rpm; added headwind pushed tips to Mach 1.08.",
+    "The blades survived and lift capability rose by 30%, opening room for heavier science payloads."
+  ],
+  "content_html": "\u003cp\u003eIngenuity proved in 2021 that powered flight on Mars is possible, but it was a lightweight demo. Carrying real instruments needs more lift, and on Mars that runs straight into the sound barrier.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe problem is twofold. The Martian atmosphere is about 1% as dense as Earth's, so rotors must spin extremely fast to move enough air. And because that air is cold and mostly carbon dioxide, the speed of sound is lower — roughly 869 km/h versus about 1,223 km/h at sea level on Earth. Ingenuity's rotors were limited to 2,700 rpm, keeping their tips near Mach 0.7 with a margin against gusts.\u003c/p\u003e\n\u003cp\u003eIn 137 runs this March in JPL's 25-Foot Space Simulator, filled with a thin CO₂ atmosphere, engineers spun a three-blade rotor built by AeroVironment to 3,750 rpm (tips at Mach 0.98), then added simulated headwind to push the tips to Mach 1.08. The blades held together and lift capability rose by 30%, according to NASA. The work feeds into SkyFall, a planned mission to deliver three next-generation helicopters to Mars in December 2028.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/11/261117033920.htm",
+    "published_at": "2026-11-17",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "fluids-pressure",
+    "waves-sound",
+    "astrophysics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-19",
+  "date": "2026-11-17",
+  "related": [
+    {
+      "id": "card_4447be",
+      "slug": "how-planes-fly",
+      "type": "concept",
+      "title": "How Planes Fly",
+      "hook": "A wing throws air downward, and by Newton's third law the air pushes the wing up. Forget the old 'air must rejoin' story — lift is about deflected air.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a621bf",
+      "slug": "sound-waves",
+      "type": "concept",
+      "title": "Sound Waves",
+      "hook": "Sound is just air being squeezed and stretched — which is also why there's no sound in the vacuum of space.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e40f9b",
+      "slug": "atmospheric-pressure",
+      "type": "concept",
+      "title": "Atmospheric Pressure",
+      "hook": "Air has weight, and the whole column of it above you presses down — about 101 kPa at sea level. That push is what makes straws and suction cups work.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_e930f6#0",
+      "format": "flip",
+      "prompt": "Why must a Mars helicopter's rotors spin so much faster than on Earth?",
+      "back_html": "\u003cp\u003eMars's air is about \u003cstrong\u003e1%\u003c/strong\u003e as dense as Earth's, so each blade pass pushes far fewer molecules —\nthe only way to get enough lift is to spin much faster.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e930f6#1",
+      "format": "quiz",
+      "prompt": "Why do rotor tips approach Mach 1 at lower speeds on Mars than on Earth?",
+      "choices": [
+        {
+          "text": "The cold CO₂ atmosphere has a lower speed of sound",
+          "correct": true
+        },
+        {
+          "text": "Mars's weaker gravity lowers the speed of sound",
+          "correct": false
+        },
+        {
+          "text": "Thin air makes sound travel faster, not slower",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSound travels about 869 km/h on Mars versus ~1,223 km/h at sea level on Earth, because the\natmosphere is colder and mostly carbon dioxide.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e930f6#2",
+      "format": "flip",
+      "prompt": "What did pushing the blade tips past Mach 1 buy in the JPL tests?",
+      "back_html": "\u003cp\u003eAbout \u003cstrong\u003e30% more lift capability\u003c/strong\u003e — with the blades intact — which could let future\nhelicopters carry heavier instruments and fly farther.\u003c/p\u003e"
+    }
+  ]
+}

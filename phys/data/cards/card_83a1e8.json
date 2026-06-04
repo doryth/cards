@@ -1,0 +1,102 @@
+{
+  "id": "card_83a1e8",
+  "slug": "auditing-quantum-attacks-on-elliptic-curves",
+  "type": "paper",
+  "title": "What Would It Really Take to Break Elliptic-Curve Keys?",
+  "hook": "Headlines about quantum code-breaking mix up qubit types, curves and runtimes. One audit re-costs 20 attack circuits under the same rules, and the rankings shuffle.",
+  "key_points": [
+    "The audit re-costs 20 circuit variants from 11 studies (2017-2026) under one fault-tolerant model.",
+    "Google's figure of under 500,000 physical qubits holds only with leaner assumptions than the audit's default.",
+    "Fewer logical qubits need not mean fewer physical ones: a 1,193-qubit circuit ranks 3rd logically, 13th physically.",
+    "That same circuit would need about 6-11 years across its 22 runs.",
+    "P-256 and secp256k1 need nearly the same number of qubits, but P-256 takes about 1.5-1.9 times as long."
+  ],
+  "content_html": "\u003cp\u003eEstimates of the quantum computer needed to break 256-bit elliptic curves, the math guarding much of the internet and major cryptocurrencies, fell sharply in 2026. But the numbers were hard to compare. Some counted logical qubits, others physical; some quoted a single lucky run, others the expected time. Konstantinos Karagiannis put them on one scale.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe audit applies one fault-tolerant model, with three versions of surface-code error correction, to circuits from 11 studies. Google's estimate of under 500,000 physical qubits turns out to be consistent, but only with a leaner layout, a looser error budget or denser storage than the audit assumes by default.\u003c/p\u003e\n\u003cp\u003eThe broader lesson is that a single headline number hides the trade-offs. A design with very few logical qubits can still need many physical ones and take years. A proposed 21-second attack comes out at about 7.3 million physical qubits across 13 machines. If every machine must run without a fault, each attempt succeeds only 4% of the time. This is a single-author preprint about machines that do not exist yet, with code and data included for checking.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Konstantinos Karagiannis"
+    ],
+    "url": "https://arxiv.org/abs/2612.44965",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_524c6e",
+      "slug": "quantum-key-theft-within-block-time",
+      "type": "paper",
+      "title": "Quantum Fleets Could Crack Crypto Keys Before a Block Closes",
+      "hook": "Shor's algorithm has a slow setup phase that doesn't need your key. Split the fast part across a networked fleet and a private key could fall in ~21 seconds — inside a cryptocurrency's block time.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "card_f6a56e",
+      "slug": "cheaper-quantum-rsa-2048-factoring",
+      "type": "paper",
+      "title": "Shaving the Gate Cost of Quantum RSA-2048 Factoring",
+      "hook": "Breaking RSA-2048 on a quantum computer keeps getting cheaper on paper. Two circuit tricks cut the costliest gate count by up to 46% at the same logical-qubit budget.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "card_cdd348",
+      "slug": "quantum-resource-estimates-need-error-bars",
+      "type": "paper",
+      "title": "How Many Qubits to Break RSA? Probably Not One Number",
+      "hook": "Headline qubit counts for breaking encryption assume error rates real hardware hasn't hit. Feed in measured rates and the estimates grow — and spread out — dramatically.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-07"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_83a1e8#0",
+      "format": "quiz",
+      "prompt": "Why can a circuit with fewer logical qubits still be a worse attack?",
+      "choices": [
+        {
+          "text": "Logical qubits are noisier than physical qubits",
+          "correct": false
+        },
+        {
+          "text": "It can only attack RSA keys",
+          "correct": false
+        },
+        {
+          "text": "It can need more physical qubits overall and far longer runtimes",
+          "correct": true
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe 1,193-logical-qubit design ranks 13th in physical qubits and needs roughly 6-11 years over its runs.\u003c/p\u003e"
+    },
+    {
+      "id": "card_83a1e8#1",
+      "format": "flip",
+      "prompt": "What makes published quantum-attack estimates hard to compare directly?",
+      "back_html": "\u003cp\u003eThey mix \u003cstrong\u003elogical and physical\u003c/strong\u003e qubits, different curves, single-shot and expected runtimes, and different error-correction designs.\u003c/p\u003e"
+    },
+    {
+      "id": "card_83a1e8#2",
+      "format": "flip",
+      "prompt": "Why is the 21-second attack less alarming under this audit?",
+      "back_html": "\u003cp\u003eIt needs about 7.3 million physical qubits across 13 machines, and succeeds only 4% of the time per attempt if every machine must be fault-free.\u003c/p\u003e"
+    }
+  ]
+}

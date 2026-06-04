@@ -1,0 +1,109 @@
+{
+  "id": "card_a5b09a",
+  "slug": "prime-video-ai-lip-sync",
+  "type": "news",
+  "title": "Prime Video Uses AI to Match Lips to the Dub",
+  "hook": "The uncanny mismatch between a dubbed voice and an actor's mouth is a century-old annoyance. Amazon is now editing the mouth to fit the words.",
+  "key_points": [
+    "Prime Video launched an AI feature that aligns an actor's mouth with human-dubbed audio.",
+    "The dubbing itself is still done by people — AI only fixes the visual sync.",
+    "It debuts on the English dub of the German series Maxton Hall.",
+    "Amazon says it plans to expand the feature to additional titles.",
+    "The same technique that fixes a dub is the technique behind video deepfakes."
+  ],
+  "content_html": "\u003cp\u003eAmazon's Prime Video has launched a feature that uses AI to line up an actor's mouth with \u0026quot;human-dubbed\u0026quot; audio. It's available first on the English dub of the German series Maxton Hall, with Amazon saying it plans to expand to additional titles.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eNote the division of labor, because Amazon is being careful about it: humans still perform the dub. The AI isn't generating a voice, it's retouching the picture so the lips match what the voice says. That targets a specific, long-standing irritation — the reason dubbed films feel slightly off even when the translation is excellent — rather than trying to replace the voice actors.\u003c/p\u003e\n\u003cp\u003eIt's also worth being clear-eyed that this is deepfake technology working for you. Reshaping a real performer's filmed mouth to fit words they never said is exactly the capability that powers fabricated videos of politicians. The difference here is entirely contextual: the actor consented, the studio commissioned it, the purpose is disclosed. That's a reminder that the technique itself is neutral, and the guardrails that matter are permission and honesty about what's been altered.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/tech/991809/amazon-prime-video-ai-lip-sync-dubbing",
+    "published_at": "2026-09-09",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-translation",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "vision",
+    "generative"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-10",
+  "date": "2026-09-09",
+  "related": [
+    {
+      "id": "card_cef5ae",
+      "slug": "breaking-language-barriers",
+      "type": "concept",
+      "title": "Breaking Language Barriers",
+      "hook": "AI translation has gone from comically bad to genuinely useful — text, speech, even live signs through your camera. Good enough to travel and connect; not yet good enough for the contract.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4a4a6c",
+      "slug": "live-voice-translation",
+      "type": "news",
+      "title": "AI Now Translates Your Voice, Live",
+      "hook": "Google's Gemini 3.5 Live Translate turns one spoken language into another almost in real time — and tries to keep your tone, pacing, and pitch, so it still sounds like you.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-09"
+    },
+    {
+      "id": "card_283451",
+      "slug": "netflix-gene-wilder-ai-voice",
+      "type": "news",
+      "title": "Netflix Recreated Gene Wilder's Voice With AI — Estate Approved",
+      "hook": "Gene Wilder died in 2016. Netflix just brought his voice back with AI for a Willy Wonka reality show — with his widow's blessing, and mixed reactions from fans.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-30"
+    },
+    {
+      "id": "card_0e1241",
+      "slug": "deepfakes",
+      "type": "concept",
+      "title": "Deepfakes \u0026 Misinformation",
+      "hook": "Seeing is no longer believing. AI can now fake a photo, a voice, or a video convincingly enough to fool a quick glance — so the new skill is knowing when to doubt.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a5b09a#0",
+      "format": "flip",
+      "prompt": "What exactly does Prime Video's new AI feature do?",
+      "back_html": "\u003cp\u003eIt adjusts an actor's mouth movements to line up with dubbed audio. The\nvoice work is still human-dubbed; AI only fixes the visual mismatch.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a5b09a#1",
+      "format": "quiz",
+      "prompt": "Why is this feature technically close to a deepfake?",
+      "choices": [
+        {
+          "text": "Both alter a real person's face on video to match audio they didn't speak",
+          "correct": true
+        },
+        {
+          "text": "Both require the actor to re-record their lines",
+          "correct": false
+        },
+        {
+          "text": "Both work only on animated footage",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe underlying capability — reshaping a filmed mouth to fit arbitrary\nspeech — is identical. Consent and disclosure are what separate the uses.\u003c/p\u003e"
+    }
+  ]
+}

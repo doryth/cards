@@ -1,0 +1,100 @@
+{
+  "id": "card_4b93c2",
+  "slug": "no-stationary-multi-black-hole-vacuum",
+  "type": "paper",
+  "title": "Why Black Holes Can't Just Hover Side by Side",
+  "hook": "Could several black holes sit together in empty space, spinning but never changing? A new proof says no smooth arrangement exists, closing a loophole in a uniqueness theorem.",
+  "key_points": [
+    "The proof covers smooth, stationary, isolated vacuum spacetimes with non-degenerate horizons.",
+    "An earlier uniqueness theorem assumed a single connected horizon; this work removes that assumption.",
+    "Several black holes create a topological obstacle that could break a key step of the original proof.",
+    "The authors sidestep it by borrowing a transformation from a richer theory with extra fields.",
+    "The final step rests on the positive mass theorem, through an inequality linking mass and capacity."
+  ],
+  "content_html": "\u003cp\u003eGeneral relativity says an undisturbed black hole in empty space is remarkably simple. But what about two or three of them, posed so that everything balances and nothing ever changes? Ruling that out has been a long-standing piece of unfinished business. Yishen Huang and colleagues now report a proof that no smooth configuration of this kind exists.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir note extends their own earlier uniqueness theorem, which had assumed a connected horizon, meaning just one black hole. With several, the topology of the space around them can block a mathematical step the proof relied on. The team avoids the snag by working in a larger theory that adds electromagnetic and other fields, then using a transformation there that leaves the troublesome piece untouched.\u003c/p\u003e\n\u003cp\u003eThe result has fine print: it applies to vacuum, to spacetimes that flatten out far away, and to \u0026quot;non-degenerate\u0026quot; horizons, which excludes extremal black holes. It complements \u003ca href=\"https://arxiv.org/abs/2608.23325\"\u003eanother 2026 proof\u003c/a\u003e that treats the axially symmetric case by showing the force between horizons always attracts.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yishen Huang",
+      "Jiongyue Li",
+      "Junbin Li",
+      "Xi-Ping Zhu"
+    ],
+    "url": "https://arxiv.org/abs/2612.44998",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_7744ba",
+      "slug": "kerr-uniqueness-proved",
+      "type": "paper",
+      "title": "Why the Universe Only Allows One Black Hole at Rest",
+      "hook": "Could two black holes sit perfectly still beside each other forever? A new proof says no — in the stationary vacuum case, the pull between them is always attractive, so Kerr stands alone.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_afc85f",
+      "slug": "binary-wormholes-cannot-inspiral",
+      "type": "paper",
+      "title": "What Happens When Two Wormholes Collide",
+      "hook": "The first full 3D simulations of wormhole pairs find they never spiral in like black holes. They merge into a black hole, fly apart, or collapse within a few orbits.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-09"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_4b93c2#0",
+      "format": "quiz",
+      "prompt": "What did the new proof remove from the earlier theorem?",
+      "choices": [
+        {
+          "text": "The assumption that there is only one connected horizon",
+          "correct": true
+        },
+        {
+          "text": "The assumption that spacetime is empty of matter",
+          "correct": false
+        },
+        {
+          "text": "The assumption that horizons are non-degenerate",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDropping connectedness extends the result to several black holes. The vacuum and non-degeneracy conditions remain.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4b93c2#1",
+      "format": "flip",
+      "prompt": "Why is the case of several black holes harder than one?",
+      "back_html": "\u003cp\u003eThe space around several horizons can have a \u003cstrong\u003etopological obstruction\u003c/strong\u003e that blocks a step the single-horizon proof relied on.\u003c/p\u003e"
+    }
+  ]
+}

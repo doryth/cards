@@ -1,0 +1,100 @@
+{
+  "id": "card_b6b43d",
+  "slug": "meerkat-hydrogen-intensity-mapping",
+  "type": "news",
+  "title": "Mapping the Universe by Its Faintest Radio Whisper",
+  "hook": "Instead of picking out galaxies one by one, MeerKAT measured the blended hydrogen glow of all of them at once — a shortcut to 3D maps of the cosmos far bigger than we can build galaxy-by-galaxy.",
+  "key_points": [
+    "Astronomers detected an extremely faint hydrogen radio signal from billions of light-years away.",
+    "The instrument was MeerKAT, South Africa's radio array and a precursor to the Square Kilometre Array.",
+    "The technique, intensity mapping, sums the hydrogen emission of many galaxies instead of resolving each one.",
+    "Neutral hydrogen radiates at 21 cm, so its redshift encodes distance — giving depth to the map.",
+    "The detection shows much larger 3D maps of cosmic structure are within reach."
+  ],
+  "content_html": "\u003cp\u003eTo map the universe in three dimensions you need distances to enormous numbers of galaxies, and the standard approach — find a galaxy, measure it, repeat — runs out of steam fast when the galaxies are billions of light-years away and individually far too faint to see. Intensity mapping sidesteps that. It stops trying to resolve galaxies at all and instead measures the blended radio glow of hydrogen gas from all of them together.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAstronomers using South Africa's MeerKAT array have now pulled off exactly that detection, catching an exceptionally faint hydrogen signal from billions of light-years away. The trick works because neutral hydrogen emits at a fixed radio wavelength of 21 centimetres; the amount that wavelength has been stretched by cosmic expansion tells you how far the signal travelled, so a single measurement carries both structure and depth. ScienceDaily reports the successful detection as a proof of concept for building much larger 3D maps of the cosmos — the kind of survey volume that constrains how structure grew and what dark energy is doing. MeerKAT is a precursor to the Square Kilometre Array, so the technique has a much bigger instrument waiting for it.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260907201556.htm",
+    "published_at": "2026-09-08",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "cosmology",
+    "astrophysics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-10",
+  "date": "2026-09-08",
+  "related": [
+    {
+      "id": "card_897aa7",
+      "slug": "desi-dr2-unified-tracer-bao",
+      "type": "paper",
+      "title": "Merging DESI's Galaxy Catalogs Into One Cosmic Ruler",
+      "hook": "DESI surveys different galaxy types that overlap in space. Weighting them into a single catalog avoids double-counting the same volume — and the evolving-dark-energy hint survives.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_9018a5",
+      "slug": "ai-model-sharpens-supernova-distances",
+      "type": "news",
+      "title": "An AI Framework Could Turn Millions of Exploding Stars Into a Dark Energy Map",
+      "hook": "A new AI framework models a supernova, its host galaxy, and the dust between them all at once — squeezing spectroscopic-grade distances out of ordinary images alone.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-29"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b6b43d#0",
+      "format": "quiz",
+      "prompt": "What makes intensity mapping different from a conventional galaxy survey?",
+      "choices": [
+        {
+          "text": "It measures the combined hydrogen glow of many galaxies at once instead of resolving them individually",
+          "correct": true
+        },
+        {
+          "text": "It uses visible light rather than radio waves",
+          "correct": false
+        },
+        {
+          "text": "It only works on galaxies close enough to photograph",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIndividually, these distant galaxies are far too faint to detect. Adding their\nemission together turns an impossible measurement into a possible one — at the cost\nof seeing structure rather than individual objects.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b6b43d#1",
+      "format": "flip",
+      "prompt": "Why is hydrogen the right thing to look for when mapping large volumes of the universe?",
+      "back_html": "\u003cp\u003eIt is everywhere, and neutral hydrogen emits at a known radio wavelength (21 cm).\nBecause that known wavelength arrives redshifted, the signal carries distance\ninformation — which is what turns a flat image into a 3D map.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b6b43d#2",
+      "format": "flip",
+      "prompt": "What does this detection demonstrate for the future?",
+      "back_html": "\u003cp\u003eThat the technique works at cosmological distances with current instruments — so\nfar larger 3D maps of the universe's structure should soon be practical.\u003c/p\u003e"
+    }
+  ]
+}

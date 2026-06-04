@@ -1,0 +1,118 @@
+{
+  "id": "card_827ed2",
+  "slug": "lawyer-fined-fake-witnesses",
+  "type": "news",
+  "title": "A Lawyer Was Fined $5,000 for Witnesses AI Invented",
+  "hook": "New Mexico's Supreme Court fined a defense lawyer and held him in contempt after his murder appeal cited witnesses and police testimony that ChatGPT had made up.",
+  "key_points": [
+    "Attorney Stephen Aarons was fined $5,000 and held in contempt over an appeal filed in a murder case.",
+    "The filing cited AI-fabricated witnesses and fake police testimony.",
+    "The court faulted him for failing to verify the factual and legal claims he submitted.",
+    "He told reporters he didn't know AI could hallucinate facts.",
+    "The tool sounds authoritative whether or not the thing it cites exists."
+  ],
+  "content_html": "\u003cp\u003eNew Mexico's Supreme Court fined defense attorney Stephen Aarons $5,000 and held him in contempt in September 2026 after an appeal he filed in a client's murder conviction turned out to contain witnesses and police testimony that never existed. Reuters reported the court faulted him for failing to \u0026quot;verify the factual claims and legal\u0026quot; material in the filing. His own explanation, as quoted by Ars Technica: \u0026quot;I didn't know that AI could hallucinate facts.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThis is what a hallucination looks like outside a demo. A chatbot asked to help draft a legal argument will produce something that reads like a legal argument — the right shape, the right tone, names and quotes in the right places — regardless of whether those names and quotes correspond to anything real. Nothing in the output flags the difference.\u003c/p\u003e\n\u003cp\u003eThe court's reasoning is the part worth carrying with you: the penalty landed on the human, not the software. If you put your name on something, you own every claim in it. Using AI to draft is fine; using it as a source of facts you haven't checked is the trap. Verify anything that matters — a citation, a statistic, a quote — against something you can actually open.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/994207/chatgpt-new-mexico-lawyer-fined-murder-appeal",
+    "published_at": "2026-09-11",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "hallucinations",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-09-14",
+  "date": "2026-09-11",
+  "related": [
+    {
+      "id": "card_80583f",
+      "slug": "why-ai-makes-things-up",
+      "type": "concept",
+      "title": "When AI Makes Things Up",
+      "hook": "AI 'hallucinations' aren't glitches — they're the technology working as designed. A model that always predicts a plausible next word will sometimes produce a plausible falsehood.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_74281d",
+      "slug": "fact-checking-ai",
+      "type": "concept",
+      "title": "How to Fact-Check AI",
+      "hook": "You can't tell a true AI answer from a made-up one by reading it — both sound equally sure. So build a habit: for anything that matters, verify it somewhere that isn't the AI.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_44f5ff",
+      "slug": "hidden-prompts-court-filings",
+      "type": "news",
+      "title": "He Hid Instructions in a Court Filing to Trick the AI",
+      "hook": "Suspecting the court was using AI to read his case, a man buried instructions inside his filings to sway the outcome. It didn't work — but the tactic is now everywhere.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-14"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_827ed2#0",
+      "format": "quiz",
+      "prompt": "Why did the court punish the lawyer rather than blame the AI tool?",
+      "choices": [
+        {
+          "text": "He failed to verify the factual and legal claims he submitted",
+          "correct": true
+        },
+        {
+          "text": "He was not licensed to use AI software in court",
+          "correct": false
+        },
+        {
+          "text": "He refused to disclose which chatbot he used",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe court held him in contempt for not verifying what he filed. Responsibility\nfor a document stays with the person who signs it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_827ed2#1",
+      "format": "flip",
+      "prompt": "What did the lawyer say he didn't know about AI?",
+      "back_html": "\u003cp\u003eThat AI could hallucinate facts — invent witnesses, testimony, and citations\nthat sound real but don't exist.\u003c/p\u003e"
+    },
+    {
+      "id": "card_827ed2#2",
+      "format": "quiz",
+      "prompt": "What's the practical lesson for anyone using AI for real-world documents?",
+      "choices": [
+        {
+          "text": "Check every fact and citation against a real source before you rely on it",
+          "correct": true
+        },
+        {
+          "text": "Ask the chatbot to confirm its own sources are real",
+          "correct": false
+        },
+        {
+          "text": "Only worry about hallucinations in very long documents",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA model produces confident-sounding text whether or not what it cites exists,\nso verification has to come from outside the tool.\u003c/p\u003e"
+    }
+  ]
+}

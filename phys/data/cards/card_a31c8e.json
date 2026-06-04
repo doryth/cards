@@ -1,0 +1,92 @@
+{
+  "id": "card_a31c8e",
+  "slug": "ion-simulator-particle-creation",
+  "type": "news",
+  "title": "Making Matter on a Quantum Computer",
+  "hook": "A 13-ion quantum simulator recreated a process in which particles form out of extreme conditions like those just after the Big Bang — a hint that quantum hardware could become a cosmology lab.",
+  "key_points": [
+    "The team used a quantum simulator built from 13 trapped ions.",
+    "It reproduced a particle-forming process linked to the extreme physics of the early universe.",
+    "Such processes are very hard to calculate on classical computers, which is why simulators are attractive.",
+    "The result suggests quantum computers could help study how matter formed and evolved after the Big Bang."
+  ],
+  "content_html": "\u003cp\u003eResearchers have used a quantum simulator made of 13 trapped ions to recreate a process in which particles form — the kind of \u0026quot;matter popping into existence\u0026quot; associated with the extreme physics of the early universe, ScienceDaily reports.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eNobody can rerun the Big Bang, and the quantum field dynamics that govern particle creation are notoriously hard to calculate with ordinary computers. A quantum simulator sidesteps that by building a small, controllable system that obeys the same kind of rules and then watching what it does. Thirteen ions is tiny, so this is a demonstration rather than a new cosmological result — but it points toward quantum hardware as a tool for studying how matter formed and evolved in the universe's first moments.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260925005416.htm",
+    "published_at": "2026-09-26"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "cosmology"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-28",
+  "date": "2026-09-26",
+  "related": [
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_03b2ab",
+      "slug": "where-quantum-computing-helps-science",
+      "type": "paper",
+      "title": "Where Quantum Computers Will Actually Help",
+      "hook": "A sober audit of quantum computing's scientific promise: the bottleneck isn't qubit count, it's whether anyone can show a chemically meaningful gain after paying all the costs.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-17"
+    },
+    {
+      "id": "card_46f944",
+      "slug": "antimatter",
+      "type": "concept",
+      "title": "Antimatter",
+      "hook": "Every particle has a mirror twin with opposite charge, and when the two meet they vanish in a flash of pure energy — yet the universe is almost entirely matter, and nobody fully knows why.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a31c8e#0",
+      "format": "flip",
+      "prompt": "Why use a quantum simulator to study particle creation in the early universe?",
+      "back_html": "\u003cp\u003eWe can't rerun the Big Bang, and these processes are hard to compute classically. A\ncontrollable quantum system can recreate the process directly and let physicists watch it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a31c8e#1",
+      "format": "quiz",
+      "prompt": "What hardware did the particle-creation simulation run on?",
+      "choices": [
+        {
+          "text": "A quantum simulator made of 13 trapped ions",
+          "correct": true
+        },
+        {
+          "text": "A particle collider running at record energy",
+          "correct": false
+        },
+        {
+          "text": "A classical supercomputer running lattice simulations",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe experiment used 13 ions as a quantum simulator — a small, controllable stand-in for the\nextreme physics it mimics.\u003c/p\u003e"
+    }
+  ]
+}

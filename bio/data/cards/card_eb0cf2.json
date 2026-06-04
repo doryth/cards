@@ -1,0 +1,117 @@
+{
+  "id": "card_eb0cf2",
+  "slug": "limits-of-protein-fold-diversity",
+  "type": "paper",
+  "title": "Why Nature Uses Only a Sliver of All Possible Protein Shapes",
+  "hook": "Proteins could in principle fold into a vast variety of shapes, yet nature uses only a small fraction of them. Physics, or the accidents of evolutionary history?",
+  "key_points": [
+    "A protein's 'fold' is how its helices and sheets are arranged in 3D; many arrangements are possible in principle.",
+    "Natural proteins adopt only a small fraction of all possible folds.",
+    "The central question: is that limit set by biophysical constraints or by evolutionary contingency?",
+    "Structure prediction, protein design, and cryo-EM have opened new views of the full 'fold space'.",
+    "This review by Sahakyan and Koonin argues evolutionary processes help limit which folds emerge."
+  ],
+  "content_html": "\u003cp\u003eA protein's function depends on its 3D shape, or \u0026quot;fold\u0026quot; — how its helices and sheets are packed together. There are many ways those pieces could be arranged, yet the folds we actually find in living things are surprisingly limited.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn a review on arXiv, Harutyun Sahakyan and Eugene Koonin ask why. Is the number of natural folds capped by the physics of what can fold stably, or by the accidents of evolutionary history? Drawing on recent advances in structure prediction, protein design, and cryo-electron microscopy, they present evidence that natural proteins occupy only a small fraction of possible fold space, and discuss how evolutionary processes limit which new folds arise. It's a nice example of evolution shaping not just organisms but the molecular toolkit itself. If folds are new to you, start with the card on proteins as the workhorses of the cell.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Harutyun Sahakyan",
+      "Eugene V. Koonin"
+    ],
+    "url": "https://arxiv.org/abs/2611.33104",
+    "published_at": "2026-11-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "molecules-of-life",
+    "evolution"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-30",
+  "date": "2026-11-24",
+  "related": [
+    {
+      "id": "card_280170",
+      "slug": "proteins-the-workhorses",
+      "type": "concept",
+      "title": "Proteins: The Cell's Workhorses",
+      "hook": "Strings of amino acids fold into intricate shapes that become almost every working machine in the cell — from enzymes to muscle.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_89dd5d",
+      "slug": "natural-selection",
+      "type": "concept",
+      "title": "Natural Selection",
+      "hook": "No designer, no goal — just heritable variation, a struggle to survive, and the slow accumulation of whatever happens to work. That's how life adapts.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_280170",
+      "slug": "proteins-the-workhorses",
+      "type": "concept",
+      "title": "Proteins: The Cell's Workhorses",
+      "hook": "Strings of amino acids fold into intricate shapes that become almost every working machine in the cell — from enzymes to muscle.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_eb0cf2#0",
+      "format": "flip",
+      "prompt": "What is the core puzzle about protein folds that this review addresses?",
+      "back_html": "\u003cp\u003eNatural proteins use only a \u003cstrong\u003esmall fraction of possible folds\u003c/strong\u003e. Is that\nbecause of \u003cstrong\u003ebiophysical constraints\u003c/strong\u003e or \u003cstrong\u003eevolutionary contingency\u003c/strong\u003e?\u003c/p\u003e"
+    },
+    {
+      "id": "card_eb0cf2#1",
+      "format": "quiz",
+      "prompt": "Which tools have given researchers new insight into the space of possible protein folds?",
+      "choices": [
+        {
+          "text": "Structure prediction, protein design, and cryo-electron microscopy",
+          "correct": true
+        },
+        {
+          "text": "DNA sequencing alone",
+          "correct": false
+        },
+        {
+          "text": "Light microscopy of living cells",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePredicting structures, designing new proteins, and imaging them with cryo-EM\nlet scientists compare natural folds with what's physically possible.\u003c/p\u003e"
+    },
+    {
+      "id": "card_eb0cf2#2",
+      "format": "quiz",
+      "prompt": "What does 'evolutionary contingency' mean as an explanation for limited fold diversity?",
+      "choices": [
+        {
+          "text": "Folds reflect the history of what evolved from earlier proteins, not just what physics allows",
+          "correct": true
+        },
+        {
+          "text": "Every physically possible fold is used somewhere in nature",
+          "correct": false
+        },
+        {
+          "text": "Proteins choose their fold at random each time they are made",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEvolution builds on existing proteins, so the folds we see partly reflect\nhistorical paths rather than an exhaustive search of all possible shapes.\u003c/p\u003e"
+    }
+  ]
+}

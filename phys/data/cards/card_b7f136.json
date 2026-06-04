@@ -1,0 +1,143 @@
+{
+  "id": "card_b7f136",
+  "slug": "quantum-back-action-on-a-40-kilogram-mirror",
+  "type": "paper",
+  "title": "Dodging Heisenberg on a 40-Kilogram Mirror",
+  "hook": "Watching something precisely enough kicks it — that's quantum back-action, and in LIGO it kicks 40 kilograms of glass. The team just cancelled almost half of that kick.",
+  "key_points": [
+    "Any continuous position measurement trades readout imprecision against measurement back-action, bounded by the uncertainty principle.",
+    "In LIGO both noise sources dominate much of the detection band, making it an ideal testbed.",
+    "The team trapped the differential motion of LIGO's 40-kg mirrors into a sub-hertz-linewidth optomechanical mode.",
+    "In that band, radiation-pressure back-action — photons physically pushing the mirror — dominates the motion.",
+    "Engineering the quantum state entering the interferometer's dark port correlates imprecision and back-action so they partly cancel.",
+    "Observed motion near resonance dropped by about 47%, demonstrating back-action evasion on a macroscopic object."
+  ],
+  "content_html": "\u003cp\u003eHeisenberg's uncertainty principle has an operational sting that is easy to forget: if you measure a position precisely enough, the measurement itself disturbs the thing you are measuring. In an interferometer, the disturbance is concrete — photons bouncing off a mirror push it. Turn up the laser power to see more clearly and you push harder. That trade-off between readout imprecision and measurement back-action sets a floor on how well anything can be watched, and in LIGO it is not an abstraction: the two noise sources dominate much of the gravitational-wave detection band.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eKabagöz, Oelker, Ganapathy, Mavalvala, Sudhir and the LIGO collaboration turned the detector into an experiment on that floor. They trapped the differential motion of LIGO's 40-kilogram mirrors into an optomechanical mode with a linewidth below one hertz, placing it in a band where radiation-pressure back-action is the dominant driver of the mirrors' motion — the quantum kick, not the classical noise, is what moves them.\u003c/p\u003e\n\u003cp\u003eThen they cancelled part of it. By engineering the quantum state of the light entering the interferometer's dark port, they induced correlations between the imprecision noise and the back-action noise, so the two partly subtract rather than add. Observed motion near resonance fell by roughly 47%. The authors also lay out a framework separating the imprecision, back-action and correlation contributions, which is what lets them attribute the suppression rather than just report it. The result is quantum back-action evasion and reservoir engineering demonstrated not on a tabletop micro-oscillator but on a 40-kilogram piece of glass — a useful reminder that \u0026quot;macroscopic\u0026quot; and \u0026quot;quantum-limited\u0026quot; are not opposites.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Begüm Kabagöz",
+      "Eric Oelker",
+      "Dhruva Ganapathy",
+      "Nergis Mavalvala",
+      "Vivishek Sudhir",
+      "LIGO Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2609.19317",
+    "published_at": "2026-09-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-09-21",
+  "date": "2026-09-16",
+  "related": [
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_001a65",
+      "slug": "ligo-a-sharp-upgrade",
+      "type": "paper",
+      "title": "LIGO's Next Upgrade Is Mostly About Heavier Mirrors",
+      "hook": "The proposed A-sharp detector wrings more out of room-temperature LIGO — heavier test masses, better suspensions, more laser power — enough to catch neutron star mergers before they collide.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-12"
+    },
+    {
+      "id": "card_dc491e",
+      "slug": "squeezing-a-levitated-nanoparticle",
+      "type": "paper",
+      "title": "Squeezing a Speck of Glass at Room Temperature",
+      "hook": "Quantum-squeezed mechanical motion normally demands a dilution fridge. This team squeezed a levitated nanoparticle 11 dB below vacuum noise in 250 nanoseconds — in a room-temperature vacuum chamber.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b7f136#0",
+      "format": "quiz",
+      "prompt": "What is measurement back-action in an interferometer like LIGO?",
+      "choices": [
+        {
+          "text": "Photons hitting the mirror push it, disturbing the very position being measured",
+          "correct": true
+        },
+        {
+          "text": "Thermal vibrations of the mirror coating at room temperature",
+          "correct": false
+        },
+        {
+          "text": "Seismic noise transmitted through the mirror suspension",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRadiation pressure from the measuring light physically kicks the mirror. Using more light\nreduces readout imprecision but increases this kick — the trade-off the paper attacks.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b7f136#1",
+      "format": "flip",
+      "prompt": "How do you evade back-action rather than just reduce it?",
+      "back_html": "\u003cp\u003eBy engineering the quantum state of the light entering the detector so imprecision noise\nand back-action noise become \u003cstrong\u003ecorrelated\u003c/strong\u003e and partially cancel in the readout.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b7f136#2",
+      "format": "quiz",
+      "prompt": "Why is doing this on LIGO's 40-kg mirrors notable?",
+      "choices": [
+        {
+          "text": "It demonstrates quantum-limited measurement control on a genuinely macroscopic object",
+          "correct": true
+        },
+        {
+          "text": "It is the first time the uncertainty principle has been tested",
+          "correct": false
+        },
+        {
+          "text": "It removes the need for seismic isolation in gravitational-wave detectors",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBack-action evasion is usually a tabletop, microgram-scale trick; here it works on\nkilogram-scale optics, reducing observed motion near resonance by about 47%.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "card_734685",
+  "slug": "metr-anthropic-ai-speeds-ai",
+  "type": "news",
+  "title": "An Outside Audit Finds AI Is Speeding Up Anthropic's Own AI Research",
+  "hook": "A watchdog spent 11 weeks inside Anthropic and found its models improving about twice as fast as a year ago, mostly because AI is now helping build AI. Much of the evidence was redacted.",
+  "key_points": [
+    "METR found Anthropic made 'roughly two years of historical progress over the last year,' based on benchmark scores.",
+    "METR says it is 'confident' the speedup isn't just more computing power; most of it, as of October, 'is due to AI.'",
+    "Staff using Anthropic's best internal model self-reported being about 12 times as productive as without AI.",
+    "For now AI mostly assists human researchers, but METR sees 'some signs' fully autonomous work will grow soon.",
+    "Anthropic redacted 'a majority of the evidence' METR found most informative, citing commercial and safety reasons."
+  ],
+  "content_html": "\u003cp\u003eAI is helping build AI, and at Anthropic it seems to be working. METR, an AI safety research group, spent 11 weeks inside the company. In a report covered by The Verge's Robert Hart, it found Anthropic's models improving roughly twice as fast as a year ago, with most of that speedup coming from AI itself rather than extra computing power.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThis is some of the clearest evidence yet for an idea that has long been mostly theory: AI that speeds up its own development. Staff using Anthropic's most capable internal model said they were about 12 times as productive. METR found no clear sign of the speedup slowing down. For now, humans still do the research with AI's help, but METR warns that fully autonomous contributions may grow soon.\u003c/p\u003e\n\u003cp\u003eThe catch is what the public can't see. Anthropic was allowed to redact the report, and METR says it removed most of the evidence METR considered most informative. Anthropic cofounder Sam McCandlish said sharing what drives the speedup would be commercially sensitive and could hand rivals \u0026quot;a roadmap\u0026quot; to go faster. The timing matters too: Anthropic is preparing to go public, and its CEO has called for labs to slow down.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Robert Hart"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development",
+    "published_at": "2026-11-07",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "agi",
+    "who-controls-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-11-09",
+  "date": "2026-11-07",
+  "related": [
+    {
+      "id": "card_af5b39",
+      "slug": "recursive-self-improvement-doubts",
+      "type": "news",
+      "title": "AI That Improves Itself May Be Further Off Than Promised",
+      "hook": "The industry's boldest claim is that AI will soon upgrade itself without us. The pieces exist — but MIT Technology Review finds the leap is not close.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-18"
+    },
+    {
+      "id": "card_3055ac",
+      "slug": "anthropic-outside-watchdog-access",
+      "type": "news",
+      "title": "Anthropic Lets an Outside Watchdog Look Inside — and Publish Freely",
+      "hook": "Usually AI companies grade their own homework. Anthropic is giving an outside watchdog 'employee-like' access, and the watchdog can publish what it finds without Anthropic's sign-off.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-18"
+    },
+    {
+      "id": "card_62f06b",
+      "slug": "who-checks-ai-for-danger",
+      "type": "news",
+      "title": "Who Actually Checks Whether AI Is Dangerous",
+      "hook": "There is a small world of researchers whose job is to poke at unreleased AI models until something breaks — and The Verge says it just got very busy.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1be62b",
+      "slug": "agi-and-superintelligence",
+      "type": "concept",
+      "title": "AGI \u0026 Superintelligence",
+      "hook": "AGI means AI as broadly capable as a human; superintelligence means far beyond. Both are goals and hypotheses — not products you can buy — and experts deeply disagree on when, or if.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_734685#0",
+      "format": "quiz",
+      "prompt": "What did METR say drove most of Anthropic's recent speedup in AI progress?",
+      "choices": [
+        {
+          "text": "AI itself, helping researchers do the work",
+          "correct": true
+        },
+        {
+          "text": "Simply using far more computing power to train",
+          "correct": false
+        },
+        {
+          "text": "Hiring many more human researchers",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMETR said it is confident the acceleration isn't just scaled-up compute. As of October, it\nfound most of it \u0026quot;is due to AI.\u0026quot;\u003c/p\u003e"
+    },
+    {
+      "id": "card_734685#1",
+      "format": "flip",
+      "prompt": "Why does the report make it hard for the public to judge Anthropic's progress for itself?",
+      "back_html": "\u003cp\u003eAnthropic redacted most of the evidence METR found most informative, so readers have to rely\non METR's judgment rather than checking the evidence themselves.\u003c/p\u003e"
+    },
+    {
+      "id": "card_734685#2",
+      "format": "flip",
+      "prompt": "Is the AI at Anthropic doing research on its own yet?",
+      "back_html": "\u003cp\u003eMostly not. For now the AI mostly helps human researchers, though METR sees \u0026quot;some signs\u0026quot; that\nfully autonomous contributions will soon play a larger role.\u003c/p\u003e"
+    }
+  ]
+}

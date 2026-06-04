@@ -1,0 +1,150 @@
+{
+  "id": "card_874704",
+  "slug": "what-ai-gets-wrong-about-the-court",
+  "type": "blog",
+  "title": "What AI Gets Wrong About the Supreme Court",
+  "hook": "Ask a chatbot about the Supreme Court and you get a confident answer drawn from the loudest writing about it — which is commentary, not the Court's actual work.",
+  "key_points": [
+    "SCOTUSblog examined how AI systems describe the Supreme Court and found recurring distortions in the picture they produce.",
+    "Training text overrepresents the handful of ideologically divisive merits cases; most of the docket is technical and often unanimous or lopsided.",
+    "Models trained on prediction-style commentary describe the Court as a vote-counting body, losing the reasoning that binds future cases.",
+    "Emergency and orders-docket rulings, which are short and often unexplained, are especially easy for a summarizer to mischaracterize.",
+    "Fabricated case names and invented quotations remain a known failure mode, and courts have sanctioned lawyers for filing them.",
+    "The civic risk is compounding: confident summaries about a low-information institution can become the public's default understanding of it."
+  ],
+  "content_html": "\u003cp\u003eSCOTUSblog took a look at how AI systems describe the Supreme Court, and the interesting finding is not that the models are careless — it is that the picture they produce is systematically skewed in a predictable direction.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe skew comes from what gets written about. A term's docket is mostly statutory interpretation, procedure, and jurisdictional questions, a large share of it unanimous or close to it; the handful of cases that split the Court along ideological lines generate a wildly disproportionate share of the commentary. A system trained on that corpus learns the commentary's proportions, not the Court's. It also learns the commentary's frame — much popular legal writing is prediction, counting to five — which flattens judicial work into vote tallies and drops the reasoning. That is backwards: the holding and its logic are what bind lower courts and decide the next case, while the vote count expires with the opinion.\u003c/p\u003e\n\u003cp\u003eTwo failure modes compound this. The emergency docket produces short orders that often explain nothing and decide only whether a rule may operate while litigation continues; summarized without that context, such an order reads like a final ruling on the merits it never reached. And fabrication remains real — models still invent case names and quotations convincingly enough that lawyers have been sanctioned for filing them.\u003c/p\u003e\n\u003cp\u003eThe civic stake is that the Supreme Court is an institution most people encounter only through intermediaries. When the intermediary is fluent, always available, and never signals uncertainty, its distortions do not stay confined to the answer; they become the ambient understanding of how the Court works. (U.S. example, but the same mismatch — training on commentary rather than primary documents — applies to any court or legislature.)\u003c/p\u003e",
+  "source": {
+    "name": "SCOTUSblog",
+    "authors": [
+      "Kelsey Dallas"
+    ],
+    "url": "https://scotusblog.com/2026/09/what-ai-misunderstands-about-the-supreme-court",
+    "published_at": "2026-09-18",
+    "license": "© SCOTUSblog (educational reference)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "branches-separation-of-powers"
+  ],
+  "tags": [
+    "foundational",
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_7da30b",
+      "slug": "how-the-supreme-court-decides",
+      "type": "blog",
+      "title": "How the Supreme Court Decides a Case",
+      "hook": "A top court hears only a sliver of the cases that beg for its attention — and the path from petition to ruling runs through written briefs, a public argument, and a vote taken in secret.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "card_262bb9",
+      "slug": "predicting-the-court-from-oral-argument",
+      "type": "blog",
+      "title": "Can You Predict a Ruling from Oral Argument?",
+      "hook": "Courtroom folk wisdom says the side that gets grilled hardest is the side that loses. Someone finally checked the numbers — and the rule works, but barely better than a coin flip.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "card_ad4830",
+      "slug": "the-shadow-docket",
+      "type": "news",
+      "title": "The Supreme Court's 'Shadow Docket'",
+      "hook": "Most Supreme Court rulings today aren't fully-argued opinions — they're fast, often unsigned orders with little explanation. In the term ending October 2025, those quietly became the majority.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-01"
+    },
+    {
+      "id": "card_7da65b",
+      "slug": "court-coalitions-beyond-swing-justice",
+      "type": "blog",
+      "title": "Beyond the Swing Justice",
+      "hook": "The 'swing vote' is a lazy model of a nine-member court. Sort four terms of close cases and you get two distinct jobs: building narrow majorities, and bridging the dissents nobody won.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-06"
+    },
+    {
+      "id": "card_4c28f1",
+      "slug": "nine-justices-nine-styles",
+      "type": "blog",
+      "title": "Nine Justices, Nine Styles",
+      "hook": "One scholar coded 5,095 questions from a full Supreme Court term and found each justice interrogates lawyers in a signature way — a fingerprint of how they think about the law.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_7da30b",
+      "slug": "how-the-supreme-court-decides",
+      "type": "blog",
+      "title": "How the Supreme Court Decides a Case",
+      "hook": "A top court hears only a sliver of the cases that beg for its attention — and the path from petition to ruling runs through written briefs, a public argument, and a vote taken in secret.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_874704#0",
+      "format": "flip",
+      "prompt": "Why does a model trained on legal commentary describe the Court as more divided than it is?",
+      "back_html": "\u003cp\u003eCommentary clusters on the few ideologically charged cases. The routine,\noften unanimous majority of the docket generates little writing to learn\nfrom.\u003c/p\u003e"
+    },
+    {
+      "id": "card_874704#1",
+      "format": "quiz",
+      "prompt": "What is lost when the Court is described purely in terms of how each justice voted?",
+      "choices": [
+        {
+          "text": "The reasoning — which is the part that binds lower courts and decides future cases",
+          "correct": true
+        },
+        {
+          "text": "The date the opinion was issued",
+          "correct": false
+        },
+        {
+          "text": "The identity of the parties to the case",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA holding is an argument, not a tally. Vote counts predict one outcome;\nreasoning governs every case that comes after.\u003c/p\u003e"
+    },
+    {
+      "id": "card_874704#2",
+      "format": "quiz",
+      "prompt": "Why are emergency-docket rulings especially prone to being mischaracterized by a summarizer?",
+      "choices": [
+        {
+          "text": "They are short, often unexplained, and decide interim posture rather than the merits",
+          "correct": true
+        },
+        {
+          "text": "They are sealed and unavailable to the public",
+          "correct": false
+        },
+        {
+          "text": "They are always decided unanimously",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAn order that merely lets a rule take effect while litigation continues\nreads easily — and wrongly — as a final ruling on the question.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "card_7eab84",
+  "slug": "pangram-literary-world",
+  "type": "news",
+  "title": "The AI Detector Splitting the Literary World",
+  "hook": "Prize-winning stories and a debut novel have been accused of being AI-written. One detection tool, Pangram, keeps turning up in the fight, and not everyone trusts it.",
+  "key_points": [
+    "Pangram, an AI-writing detector, sits at the center of 2026's biggest literary AI disputes.",
+    "Winners of two major story prizes were accused of using AI; both prize bodies cleared them.",
+    "The Verge says Pangram more often misses AI text than wrongly flags human writing.",
+    "Lightly tweaking AI-written prose can be enough to get it past the detector.",
+    "Asking a chatbot to edit your own writing can add AI-sounding patterns to it."
+  ],
+  "content_html": "\u003cp\u003eAI-written prose is turning up in newspapers, magazines, and literary journals, and the argument over how to catch it has turned bitter. The Verge's Gaby Del Valle looked back on the year on December 28, 2026, focusing on Pangram, a detection startup that says it wants to \u0026quot;rebuild trust.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eFans call it an invaluable tool against AI slop. Critics say it fuels witch hunts, and note that several high-profile accusations have targeted writers of color. The winners of the Caine Prize and the Commonwealth Short Story Prize were both accused of using AI. Both were cleared after the institutions investigated, without using Pangram.\u003c/p\u003e\n\u003cp\u003eHow good is it? Pangram pays a bounty for false alarms, and Del Valle reports only two people have qualified. But outside testing by the website XDA suggests wrongful flags may still be an issue, with different versions of the tool giving different verdicts on the same text. Missed AI writing is the more common error.\u003c/p\u003e\n\u003cp\u003eThere's also a gray area. Someone who writes a story and then has a chatbot \u0026quot;edit\u0026quot; it may end up with text that reads as AI. A score can't tell you how that happened, so it works better as a reason to ask questions than as a verdict.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Gaby Del Valle"
+    ],
+    "url": "https://theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "published_at": "2026-12-28",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "spotting-ai",
+    "ai-for-writing",
+    "ai-and-truth",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "nlp"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_03fe8f",
+      "slug": "ai-detectors-distrust",
+      "type": "news",
+      "title": "AI Detectors Are Making Everyone Suspicious of Everyone",
+      "hook": "Tools that claim to spot AI writing are unreliable enough to flag honest work — and the damage isn't just false accusations. It's that nobody trusts anything anymore.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-09"
+    },
+    {
+      "id": "card_151809",
+      "slug": "fanfiction-ai-detection-fight",
+      "type": "news",
+      "title": "Fanfiction Writers Are Hunting for AI — With Unreliable Tools",
+      "hook": "A new movement in the fanfiction community wants to root out AI-written stories. The problem: the detection methods being used are shaky enough that innocent human writers could get falsely accused.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-04"
+    },
+    {
+      "id": "card_798d26",
+      "slug": "spotting-ai-content",
+      "type": "concept",
+      "title": "Spotting AI-Made Content",
+      "hook": "There are real tells for AI text and images — but they're fading fast, and 'AI detector' tools are unreliable. The durable skill is judging the source, not squinting at the pixels.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d0c76a",
+      "slug": "ai-paranoia-undisclosed-ai",
+      "type": "news",
+      "title": "When Studios Hide Their AI Use, Fans Start Seeing It Everywhere",
+      "hook": "Audiences say they won't support entertainment made with AI, so studios often stay quiet about it. That silence is breeding a paranoia where people spot 'AI' that isn't there.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-12-07"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7eab84#0",
+      "format": "quiz",
+      "prompt": "A detector says a story is human-written. What does that tell you?",
+      "choices": [
+        {
+          "text": "Not much: AI text can be tweaked to slip through",
+          "correct": true
+        },
+        {
+          "text": "The story is definitely human-written",
+          "correct": false
+        },
+        {
+          "text": "The author used no AI for editing either",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe Verge says Pangram is more likely to miss AI writing than to flag human work, and that fooling it is fairly easy.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7eab84#1",
+      "format": "flip",
+      "prompt": "How could a writer who drafted their own story still get flagged as AI?",
+      "back_html": "\u003cp\u003eIf they asked a chatbot to edit it, the tool may have rewritten enough to add AI-sounding patterns. It depends how much of the text the AI changed.\u003c/p\u003e"
+    }
+  ]
+}

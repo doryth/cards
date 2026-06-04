@@ -1,0 +1,108 @@
+{
+  "id": "card_f475b2",
+  "slug": "neutron-star-merger-open-questions",
+  "type": "paper",
+  "title": "Five Open Questions About Neutron-Star Mergers",
+  "hook": "Colliding neutron stars may forge much of the universe's gold and power gamma-ray bursts — but how much, and which ones? A Solvay Conference review maps what theory still can't answer.",
+  "key_points": [
+    "Can mergers alone account for the Milky Way's inventory of heavy r-process elements like gold?",
+    "Can neutron-star mergers power long gamma-ray bursts, not just the short ones they're known for?",
+    "Modeling how the stars tidally deform each other during inspiral is still a frontier for waveform accuracy.",
+    "Which binaries produce bright light (electromagnetic counterparts) alongside their gravitational waves?",
+    "Post-merger gravitational waves could reveal physics beyond what the inspiral signal carries."
+  ],
+  "content_html": "\u003cp\u003eWhen two neutron stars (or a neutron star and a black hole) spiral together, they shake spacetime, can launch gamma-ray bursts, and fling out neutron-rich debris where heavy elements form. Since the first such merger was caught in both gravitational waves and light, theory has had to catch up with what the data can now test.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn a review expanding his talk at the 30th Solvay Conference on Physics (arXiv, December 2026), David Radice lays out the open questions: whether mergers alone can explain the Milky Way's stock of rapid-neutron-capture (r-process) elements; whether they can power \u003cem\u003elong\u003c/em\u003e gamma-ray bursts; how well we can model the tidal squeezing of neutron stars during inspiral; which systems produce bright electromagnetic counterparts; and what gravitational waves after the merger can teach beyond the inspiral. He closes with theory goals for the next decade — a useful map of where the field thinks its gaps are, rather than new results.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "David Radice"
+    ],
+    "url": "https://arxiv.org/abs/2612.28985",
+    "published_at": "2026-12-17",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-21",
+  "date": "2026-12-17",
+  "related": [
+    {
+      "id": "card_8869c9",
+      "slug": "supernovae-and-neutron-stars",
+      "type": "concept",
+      "title": "Supernovae \u0026 Neutron Stars",
+      "hook": "When a giant star dies, its core collapses and its outer layers blast away in a supernova that can briefly outshine an entire galaxy — leaving behind something extraordinary.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_49f23a",
+      "slug": "x-ray-flash-neutron-star-merger-magnetar",
+      "type": "news",
+      "title": "A 10-Minute X-ray Flash May Mark a Magnetar's Birth",
+      "hook": "Some mysterious minutes-long X-ray flashes may be the afterglow of two neutron stars merging into a magnetar — giving astronomers a new way to spot these extreme collisions.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "card_2b3958",
+      "slug": "ai-model-neutron-star-nucleosynthesis",
+      "type": "news",
+      "title": "An AI Shortcut for How Star Mergers Forge Heavy Elements",
+      "hook": "Simulating how neutron star collisions forge gold and other heavy elements normally needs a huge nuclear calculation at every step. A neural network now approximates it almost for free.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-08"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_8869c9",
+      "slug": "supernovae-and-neutron-stars",
+      "type": "concept",
+      "title": "Supernovae \u0026 Neutron Stars",
+      "hook": "When a giant star dies, its core collapses and its outer layers blast away in a supernova that can briefly outshine an entire galaxy — leaving behind something extraordinary.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f475b2#0",
+      "format": "quiz",
+      "prompt": "Which question about heavy elements does the review flag as open?",
+      "choices": [
+        {
+          "text": "Whether mergers alone can account for the Galaxy's r-process elements",
+          "correct": true
+        },
+        {
+          "text": "Whether the Sun produces gold in its core",
+          "correct": false
+        },
+        {
+          "text": "Whether hydrogen and helium formed after the first stars",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMergers are a known r-process site; the open question is whether they can supply the \u003cem\u003ewhole\u003c/em\u003e\nGalactic inventory by themselves.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f475b2#1",
+      "format": "flip",
+      "prompt": "Why do theorists care about gravitational waves *after* two neutron stars merge?",
+      "back_html": "\u003cp\u003eThe post-merger signal can reveal physics \u003cstrong\u003ebeyond what the inspiral carries\u003c/strong\u003e — the inspiral\nalone doesn't tell the full story of what the merged remnant does.\u003c/p\u003e"
+    }
+  ]
+}

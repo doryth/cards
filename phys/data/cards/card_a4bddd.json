@@ -1,0 +1,93 @@
+{
+  "id": "card_a4bddd",
+  "slug": "non-abelian-anyons-go-universal",
+  "type": "news",
+  "title": "Anyons Can Do It All",
+  "hook": "Braiding exotic quasiparticles was supposed to be the road to robust quantum computers — but braiding alone isn't enough. Adding fusion on a 54-qubit processor closes the gap to full universality.",
+  "key_points": [
+    "Non-Abelian anyons are exotic quasiparticles whose swaps (braids) change a system's quantum state in a way that depends on order.",
+    "Braiding alone cannot produce every operation a universal quantum computer needs.",
+    "Researchers combined braiding with fusion — merging anyons and reading out the outcome — to fill in the missing operations.",
+    "The demonstration used 54 qubits on Quantinuum's H2 trapped-ion processor.",
+    "It shows anyon-based schemes can, in principle, run any quantum algorithm, not just a restricted set."
+  ],
+  "content_html": "\u003cp\u003eNon-Abelian anyons have long been quantum computing's \u0026quot;dark horse\u0026quot;: quasiparticles whose braids — the paths they trace around each other — encode information in a way that is naturally shielded from local noise. The catch is that braiding by itself doesn't give you every operation a universal quantum computer needs. Researchers now report, via ScienceDaily, that pairing braiding with fusion closes that gap.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe experiment ran on 54 qubits of Quantinuum's H2 processor, which was used to create and manipulate these anyons. Fusion — bringing anyons together and seeing what they combine into — supplied capabilities braiding could not, and together the two primitives cover the full gate set. It is a proof of principle rather than a finished machine, but it removes one of the main theoretical objections to the anyon route: that it might only ever run a restricted set of algorithms.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260924020403.htm",
+    "published_at": "2026-09-25"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-28",
+  "date": "2026-09-25",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_0f143f",
+      "slug": "quantum-fourier-transform-goes-nonabelian",
+      "type": "paper",
+      "title": "The Quantum Fourier Transform Escapes Its Comfort Zone",
+      "hook": "The QFT is efficient on commutative groups and stubbornly expensive on most others. Two new construction recipes cut the cost exponentially for whole families of non-abelian groups.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_90cbf9",
+      "slug": "what-counts-as-a-scalable-logical-qubit",
+      "type": "paper",
+      "title": "What Should Count as a Logical Qubit?",
+      "hook": "Every quantum company now announces 'logical qubits'. Troyer, Nayak and Martinis argue the term has become useless without four specific requirements attached.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a4bddd#0",
+      "format": "flip",
+      "prompt": "What did fusion add that braiding non-Abelian anyons could not provide on its own?",
+      "back_html": "\u003cp\u003eThe missing operations. Braiding by itself only reaches a limited set of gates; combining it\nwith fusion unlocked the full range needed for universal quantum computing.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a4bddd#1",
+      "format": "quiz",
+      "prompt": "What does 'universal' mean for a quantum computing scheme?",
+      "choices": [
+        {
+          "text": "It can perform the full range of operations needed to run any quantum algorithm",
+          "correct": true
+        },
+        {
+          "text": "It works at room temperature on any hardware",
+          "correct": false
+        },
+        {
+          "text": "It is completely immune to all errors",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eUniversality is about the gate set: a universal scheme can build any quantum computation.\nBraiding alone falls short; braiding plus fusion does not.\u003c/p\u003e"
+    }
+  ]
+}

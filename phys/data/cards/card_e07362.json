@@ -1,0 +1,115 @@
+{
+  "id": "card_e07362",
+  "slug": "shor-noise-threshold",
+  "type": "paper",
+  "title": "Shor's Algorithm Has a Knife-Edge Noise Threshold",
+  "hook": "Shor's algorithm could break today's encryption — if the hardware is precise enough. A new proof finds a sharp line: below a tiny noise level it works, above it, it provably fails.",
+  "key_points": [
+    "Shor's factoring and discrete-log algorithms rely on a quantum Fourier transform built from tiny controlled rotations.",
+    "The authors study what happens when noise perturbs those precise rotation gates.",
+    "They prove a sharp threshold: below it, both algorithms still succeed in expected polynomial time.",
+    "Above it, they provably fail to run in polynomial time for a positive-density set of primes.",
+    "The threshold is vanishingly small, so gate precision — not just qubit count — is a real bottleneck."
+  ],
+  "content_html": "\u003cp\u003eShor's algorithm is the reason quantum computers worry cryptographers: it can factor large numbers and solve discrete logarithms efficiently, breaking widely used public-key encryption. But its core step, a quantum Fourier transform, leans on a cascade of very finely tuned rotation gates. Jin-Yi Cai and Ben Young ask a blunt question: how much noise in those rotations can the algorithm tolerate?\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir answer, building on earlier work by the same authors, is a sharp and vanishingly small noise threshold. Below it, Shor's factoring and discrete-log algorithms still succeed in expected polynomial time. Above it, they provably fail to do so whenever the underlying primes fall in a set of positive density — that is, not just for a few unlucky cases. The takeaway is that \u0026quot;enough qubits\u0026quot; is only half the story; the precision of each gate matters too, which is exactly why error correction is central to any real cryptographic threat. This is a theoretical result about noisy gate models, not a statement about any particular machine. See \u003cem\u003eQubits and Quantum Computing\u003c/em\u003e for the background.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jin-Yi Cai",
+      "Ben Young"
+    ],
+    "url": "https://arxiv.org/abs/2609.24316",
+    "published_at": "2026-09-21",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-24",
+  "date": "2026-09-21",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_27b72b",
+      "slug": "factoring-without-entanglement",
+      "type": "paper",
+      "title": "Factoring Six-Digit Numbers Without Entanglement",
+      "hook": "A superconducting circuit factored six-digit integers using no two-qubit gates and no entanglement at all. That is the interesting part — and also the reason it is not a threat to your encryption.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_0f143f",
+      "slug": "quantum-fourier-transform-goes-nonabelian",
+      "type": "paper",
+      "title": "The Quantum Fourier Transform Escapes Its Comfort Zone",
+      "hook": "The QFT is efficient on commutative groups and stubbornly expensive on most others. Two new construction recipes cut the cost exponentially for whole families of non-abelian groups.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-28"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_e07362#0",
+      "format": "flip",
+      "prompt": "Which part of Shor's algorithm does this paper subject to noise?",
+      "back_html": "\u003cp\u003eThe \u003cstrong\u003eprecise controlled rotation gates\u003c/strong\u003e inside its quantum Fourier transform — the step\nthat extracts the hidden period needed for factoring and discrete logs.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e07362#1",
+      "format": "quiz",
+      "prompt": "What does a 'sharp noise threshold' mean for Shor's algorithm here?",
+      "choices": [
+        {
+          "text": "Below a specific noise level it succeeds efficiently; above it, it provably fails to",
+          "correct": true
+        },
+        {
+          "text": "Its success rate declines smoothly and gently as noise grows",
+          "correct": false
+        },
+        {
+          "text": "Noise has no effect as long as enough qubits are available",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors prove a clean dividing line: under the threshold both algorithms run in expected\npolynomial time; over it, they fail to for a positive-density set of primes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e07362#2",
+      "format": "flip",
+      "prompt": "Why does it matter that the threshold is 'vanishingly small'?",
+      "back_html": "\u003cp\u003eIt means the rotation gates must be \u003cstrong\u003eextremely precise\u003c/strong\u003e for Shor's algorithm to work at\nscale — raw qubit count alone isn't enough to threaten encryption.\u003c/p\u003e"
+    }
+  ]
+}

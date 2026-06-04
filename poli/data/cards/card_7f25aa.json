@@ -1,0 +1,97 @@
+{
+  "id": "card_7f25aa",
+  "slug": "a-forecast-that-moves-without-news",
+  "type": "blog",
+  "title": "A Forecast That Moves Without News",
+  "hook": "Ask an AI model twice how the Supreme Court will rule and you may get two different odds, even within the hour. For a forecaster, that is a red flag.",
+  "key_points": [
+    "Good Judgment is comparing human forecasters with three AI models on major Supreme Court cases this term.",
+    "A sound forecast should change for three reasons: time passing, a corrected mistake, or new information.",
+    "In early tests, AI forecasts for the same case sometimes moved more than 10 points with no relevant news.",
+    "Repeating prompts within an hour still produced swings between 10% and 23%.",
+    "The models don't recall past answers, and their output varies. Final accuracy won't be known until the rulings arrive."
+  ],
+  "content_html": "\u003cp\u003eBetween the day the Supreme Court agrees to hear a case and the day it rules, there is usually just one burst of new information: oral argument. So a careful forecaster's odds should mostly sit still. Ryan Adler of the forecasting firm Good Judgment, writing in SCOTUSblog, is testing whether AI models behave that way.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eSince late September 2026 his team has asked models from OpenAI, Google and Anthropic the same questions given to human forecasters, using identical prompts with web search on. In four early rounds covering nine cases, before any arguments were held, each model moved by more than 10 points on at least two cases. Rerunning the prompts within an hour narrowed the average spread but still produced shifts of 10% to 23%.\u003c/p\u003e\n\u003cp\u003eAdler compares this to novice forecasters, who tend to change their numbers constantly. The cause is different: the models don't remember earlier forecasts, and the same prompt can yield different answers. He is withholding the full analysis until the term ends, so this says nothing yet about who predicts better. It does offer a handy habit for reading any AI-generated probability: ask more than once and see whether the number holds.\u003c/p\u003e",
+  "source": {
+    "name": "SCOTUSblog",
+    "authors": [
+      "Ryan Adler"
+    ],
+    "url": "https://scotusblog.com/2026/12/machines-versus-humans-in-forecasting-the-supreme-court",
+    "published_at": "2026-12-23",
+    "license": "© SCOTUSblog (educational reference)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "branches-separation-of-powers"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-28",
+  "date": "2026-12-23",
+  "related": [
+    {
+      "id": "card_874704",
+      "slug": "what-ai-gets-wrong-about-the-court",
+      "type": "blog",
+      "title": "What AI Gets Wrong About the Supreme Court",
+      "hook": "Ask a chatbot about the Supreme Court and you get a confident answer drawn from the loudest writing about it — which is commentary, not the Court's actual work.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-18"
+    },
+    {
+      "id": "card_262bb9",
+      "slug": "predicting-the-court-from-oral-argument",
+      "type": "blog",
+      "title": "Can You Predict a Ruling from Oral Argument?",
+      "hook": "Courtroom folk wisdom says the side that gets grilled hardest is the side that loses. Someone finally checked the numbers — and the rule works, but barely better than a coin flip.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "card_bd6dda",
+      "slug": "prediction-markets-and-politics",
+      "type": "concept",
+      "title": "Prediction Markets in Politics",
+      "hook": "Let people bet real money on who wins, and the prices start to look like odds — a crowd-sourced forecast. But betting on politics invites its own kind of trouble.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7f25aa#0",
+      "format": "flip",
+      "prompt": "What are three good reasons to change a forecast?",
+      "back_html": "\u003cp\u003eTime has passed, you found an error in your earlier forecast, or new information has come in.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7f25aa#1",
+      "format": "quiz",
+      "prompt": "Why does a forecast that swings within an hour look unreliable?",
+      "choices": [
+        {
+          "text": "Nothing relevant changed, so the movement is noise",
+          "correct": true
+        },
+        {
+          "text": "Forecasts should never change once made",
+          "correct": false
+        },
+        {
+          "text": "It proves the final prediction will be wrong",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA shift without new information doesn't reflect the case. It doesn't prove the model will be less accurate in the end, which is still being tested.\u003c/p\u003e"
+    }
+  ]
+}

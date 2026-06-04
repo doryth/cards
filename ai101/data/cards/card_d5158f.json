@@ -1,0 +1,116 @@
+{
+  "id": "card_d5158f",
+  "slug": "medicare-ai-denials-wiser",
+  "type": "news",
+  "title": "Medicare's AI Approval Pilot Is Going Badly for Patients",
+  "hook": "Months into a federal pilot that uses AI to approve or deny seniors' care, documents describe delays, puzzling denials, and patients in pain. The program is expanding anyway.",
+  "key_points": [
+    "WISeR, launched in January, uses AI to approve or deny certain care for people on Medicare.",
+    "Traditional Medicare previously didn't require doctors to get this pre-approval, called prior authorization.",
+    "Federal documents obtained by the EFF describe tech glitches, long delays, puzzling denials, and patients in pain.",
+    "The GAO found officials didn't follow proper procedure setting it up, calling its legality into question.",
+    "Critics say vendors running the AI have an 'incentive to deny as many claims as possible.'"
+  ],
+  "content_html": "\u003cp\u003eIn January, the Trump administration launched WISeR, a pilot that uses AI to approve or deny certain types of care for patients on Medicare. Traditional Medicare hadn't previously required doctors to get this kind of pre-approval, known as prior authorization. Ars Technica's Beth Mole reports that the results have been what she calls \u0026quot;disastrous.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMedia reports soon described technical problems, long delays, puzzling denials, frustrated doctors, and patients in pain. The Electronic Frontier Foundation largely confirmed those reports this month by releasing federal documents it obtained through litigation. One provider called the program \u0026quot;a disgrace to the human race\u0026quot; and described patients crying in pain while they waited for care. The Government Accountability Office found in May that officials hadn't followed proper procedure in setting the program up, which calls its legality into question. Lawmakers are pushing to shut it down, yet it appears set to expand.\u003c/p\u003e\n\u003cp\u003eThis is the pattern the \u0026quot;Being Judged by AI\u0026quot; lane warns about. An automated system makes high-stakes calls about people, the people it judges have little visibility or recourse, and the company running it may profit from saying no. If you or a family member gets a denial, ask how the decision was made and appeal it.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Beth Mole"
+    ],
+    "url": "https://arstechnica.com/health/2026/09/trump-admin-using-ai-to-deny-medical-care-for-seniors-in-disastrous-experiment",
+    "published_at": "2026-09-25",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-hiring",
+    "ai-news",
+    "ai-healthcare"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-09-28",
+  "date": "2026-09-25",
+  "related": [
+    {
+      "id": "card_9dc80c",
+      "slug": "prior-authorization-ai-medicare",
+      "type": "news",
+      "title": "Medicare Is Testing AI to Decide If Your Care Gets Approved",
+      "hook": "A federal pilot is using AI to help decide whether Medicare pays for certain treatments — and the company running it earns more the more claims it turns down.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-18"
+    },
+    {
+      "id": "card_fc554a",
+      "slug": "being-judged-by-ai",
+      "type": "concept",
+      "title": "Being Judged by AI",
+      "hook": "An algorithm may now screen your résumé, score your loan, or rank your rental application before any human sees it. Knowing that — and your rights — is the first step to a fair shot.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_eb781a",
+      "slug": "ai-in-healthcare",
+      "type": "concept",
+      "title": "AI in Healthcare",
+      "hook": "AI can spot a tumor on a scan faster than a tired radiologist and flag patterns no one would catch by eye. It's a powerful assistant to doctors — not a replacement for one.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_9dc80c",
+      "slug": "prior-authorization-ai-medicare",
+      "type": "news",
+      "title": "Medicare Is Testing AI to Decide If Your Care Gets Approved",
+      "hook": "A federal pilot is using AI to help decide whether Medicare pays for certain treatments — and the company running it earns more the more claims it turns down.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-18"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d5158f#0",
+      "format": "flip",
+      "prompt": "What is prior authorization, and what changed for Medicare patients under WISeR?",
+      "back_html": "\u003cp\u003ePrior authorization is getting approval before care is covered. Traditional Medicare\nhadn't required it for these services; WISeR added it, with AI helping decide.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d5158f#1",
+      "format": "quiz",
+      "prompt": "Why do critics worry about who runs the AI in WISeR?",
+      "choices": [
+        {
+          "text": "The vendors have an incentive to deny as many claims as possible",
+          "correct": true
+        },
+        {
+          "text": "The vendors are not allowed to see any medical records",
+          "correct": false
+        },
+        {
+          "text": "The AI is run by the patients' own doctors",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWhen a company profits from turning down claims, an AI it runs can be tuned toward\n\u0026quot;no,\u0026quot; which is why critics call the setup a conflict of interest.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d5158f#2",
+      "format": "flip",
+      "prompt": "What did the federal documents released by the EFF show about WISeR?",
+      "back_html": "\u003cp\u003eProvider feedback describing technical problems, long delays, and patients in pain\nwhile waiting for care, largely confirming earlier media reports.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "card_2c485d",
+  "slug": "dark-matters-fastest-particles",
+  "type": "paper",
+  "title": "How Fast Is the Fastest Dark Matter?",
+  "hook": "To read LZ's odd 248 keV recoil as dark matter, the particle had to be moving near the galaxy's escape speed. So: how fast can dark matter actually get here?",
+  "key_points": [
+    "Heavy nuclear recoils only happen if the incoming particle sits in the fast tail of the halo's speed distribution.",
+    "That tail is the least-constrained part of the local dark matter model, so interpretations hinge on it.",
+    "O'Hare reads the tail off Milky Way analogue galaxies in the IllustrisTNG and FIRE simulations.",
+    "Maximum lab-frame speed on June 16, the event's date, comes out at about 793 km/s.",
+    "That median sits very close to the value the Standard Halo Model already assumes.",
+    "Simulated halos co-rotate with the disk, which skews the speed distribution rather than shifting it."
+  ],
+  "content_html": "\u003cp\u003eLZ's single unexplained 248 keV nuclear recoil only works as a dark matter signal if the particle that caused it was moving very fast — fast enough that, for many models, it must have come from the high-speed tail of the Milky Way's dark matter halo. That tail is exactly the part of the local dark matter distribution we know least about, so the interpretation rests on an astrophysical assumption rather than a particle-physics one.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThis paper takes that assumption seriously and checks it against cosmological simulations. Using Milky Way analogue galaxies drawn from IllustrisTNG and FIRE, Ciaran O'Hare computes the maximum dark matter speed that could have been seen in a detector on June 16, the date of the LZ event. The answer is about 793 km/s, with a 95% containment range across simulations running roughly from 700 to 875 km/s. The median sits very close to what the plain old Standard Halo Model already assumes.\u003c/p\u003e\n\u003cp\u003eThere is a wrinkle worth knowing about. Simulated halos are not isotropic, and they generically spin in the same direction as the galaxy's baryonic disk. You might expect that co-rotation to drag the whole velocity distribution around and reduce the speeds seen in the lab. It does not: the azimuthal distribution is negatively skewed rather than translated, so the fast tail stays where it was. The paper illustrates the consequences for an inelastic dark matter reading of the LZ event.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Ciaran A. J. O'Hare"
+    ],
+    "url": "https://arxiv.org/abs/2609.21444",
+    "published_at": "2026-09-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_6f5fce",
+      "slug": "lz-high-energy-recoil-event",
+      "type": "paper",
+      "title": "LZ's One Unexplained Recoil",
+      "hook": "The world's most sensitive dark matter detector widened its search window and found exactly one hard nuclear recoil where almost no background should be. Not a discovery — but not nothing either.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "card_f8f692",
+      "slug": "lz-higgsino-sideband-tension",
+      "type": "paper",
+      "title": "Check the Sideband Before You Believe the Signal",
+      "hook": "If a TeV Higgsino caused LZ's odd recoil, it should have left companions at higher energies. LZ reports none there — which strains the tidiest explanation.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-03"
+    },
+    {
+      "id": "card_71d6d8",
+      "slug": "exothermic-dark-matter-at-lz",
+      "type": "paper",
+      "title": "Dark Matter That Pays You to Scatter",
+      "hook": "Most explanations of LZ's odd recoil have dark matter climbing uphill into a heavier state. Flip it around — let it fall downhill and release energy — and a much lighter, lighter-touch candidate fits.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-04"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_6f5fce",
+      "slug": "lz-high-energy-recoil-event",
+      "type": "paper",
+      "title": "LZ's One Unexplained Recoil",
+      "hook": "The world's most sensitive dark matter detector widened its search window and found exactly one hard nuclear recoil where almost no background should be. Not a discovery — but not nothing either.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-02"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_2c485d#0",
+      "format": "flip",
+      "prompt": "Why does a very high-energy nuclear recoil depend on the halo's speed tail?",
+      "back_html": "\u003cp\u003eRecoil energy grows with the incoming particle's speed. A 248 keV kick requires a particle\nfrom the rare fast end of the distribution — the part least pinned down by data.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2c485d#1",
+      "format": "quiz",
+      "prompt": "What did the simulated Milky Way analogues say about the Standard Halo Model's fast tail?",
+      "choices": [
+        {
+          "text": "The median maximum lab-frame speed, about 793 km/s, lands close to the fiducial SHM value",
+          "correct": true
+        },
+        {
+          "text": "The SHM badly overestimates how fast dark matter can travel",
+          "correct": false
+        },
+        {
+          "text": "Simulated halos contain no particles above 500 km/s",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe simulations largely vindicate the simple model here — a reassuring null result for\nanyone using the SHM to interpret hard recoils.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2c485d#2",
+      "format": "flip",
+      "prompt": "Simulated dark matter halos spin with the baryonic disk. Why doesn't that lower the maximum speed?",
+      "back_html": "\u003cp\u003eCo-rotation \u003cstrong\u003eskews\u003c/strong\u003e the roughly Gaussian azimuthal velocity distribution negatively rather\nthan shifting the whole thing, so the fast tail survives.\u003c/p\u003e"
+    }
+  ]
+}

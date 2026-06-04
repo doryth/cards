@@ -1,0 +1,124 @@
+{
+  "id": "card_0f1ffe",
+  "slug": "lz-event-rules-out-hawking-dark-matter",
+  "type": "paper",
+  "title": "Evaporating Black Holes Can't Explain LZ",
+  "hook": "Could LZ's lone hard recoil come from dark matter sprayed out by evaporating primordial black holes? No — and the failure turns into one of the tightest limits yet on such black holes.",
+  "key_points": [
+    "LZ saw one 248 keV nuclear recoil but no excess in its main 5.4–50 keV window.",
+    "Ordinary slow halo dark matter can't deliver that much momentum, motivating fast, relativistic particles.",
+    "Evaporating primordial black holes of 10^11–10^13 g would emit such fast dark matter via Hawking radiation.",
+    "But Hawking emission is thermal, so it would also make many low-energy recoils — which LZ doesn't see.",
+    "Turned around, this excludes primordial black holes above a millionth of dark matter near 2×10^11 g."
+  ],
+  "content_html": "\u003cp\u003eLUX-ZEPLIN's single unexplained 248 keV nuclear recoil has become a magnet for theories. One tempting idea: primordial black holes, formed in the early universe and light enough (10^11–10^13 grams) to be evaporating today, would spray out fast dark matter particles via Hawking radiation — exactly the kind of relativistic relic that could kick a xenon nucleus that hard. In a new arXiv paper, Jitumani Kalita tests the idea and finds it fails.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe problem is the shape of the spectrum. Hawking emission is thermal, so any flux energetic enough to cause the 248 keV event would also produce plenty of gentler recoils. LZ saw no unexplained excess in its main 5.4–50 keV search window, so the scenario overproduces events it should have seen, even when the paper lets the scattering run through heavy effective operators or inelastic transitions. Kalita then flips the argument: if such black holes existed in significant numbers, LZ would have noticed. That yields a stringent limit, excluding primordial black holes making up more than about a millionth of the dark matter at masses around 2×10^11 g (90% confidence).\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jitumani Kalita"
+    ],
+    "url": "https://arxiv.org/abs/2609.29462",
+    "published_at": "2026-09-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-28",
+  "date": "2026-09-24",
+  "related": [
+    {
+      "id": "card_6f5fce",
+      "slug": "lz-high-energy-recoil-event",
+      "type": "paper",
+      "title": "LZ's One Unexplained Recoil",
+      "hook": "The world's most sensitive dark matter detector widened its search window and found exactly one hard nuclear recoil where almost no background should be. Not a discovery — but not nothing either.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "card_71d6d8",
+      "slug": "exothermic-dark-matter-at-lz",
+      "type": "paper",
+      "title": "Dark Matter That Pays You to Scatter",
+      "hook": "Most explanations of LZ's odd recoil have dark matter climbing uphill into a heavier state. Flip it around — let it fall downhill and release energy — and a much lighter, lighter-touch candidate fits.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-04"
+    },
+    {
+      "id": "card_449869",
+      "slug": "higgsino-dark-matter-lz-event",
+      "type": "paper",
+      "title": "Could One Odd Recoil Be a Higgsino?",
+      "hook": "LUX-ZEPLIN saw a single 248 keV nuclear recoil it couldn't explain away. Two theorists point out that a TeV-mass Higgsino would produce exactly that kind of event — with no free parameters to tune.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_7b1e60",
+      "slug": "primordial-black-holes-little-red-dots",
+      "type": "paper",
+      "title": "Did Clusters of Primordial Black Holes Seed JWST's Puzzling 'Little Red Dots'?",
+      "hook": "JWST found overweight black holes far too early in the universe for standard theories to explain. One proposal: they were seeded by swarms of black holes born moments after the Big Bang.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-10"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_6f5fce",
+      "slug": "lz-high-energy-recoil-event",
+      "type": "paper",
+      "title": "LZ's One Unexplained Recoil",
+      "hook": "The world's most sensitive dark matter detector widened its search window and found exactly one hard nuclear recoil where almost no background should be. Not a discovery — but not nothing either.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-02"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_0f1ffe#0",
+      "format": "flip",
+      "prompt": "Why can't dark matter boosted by evaporating primordial black holes explain the LZ event?",
+      "back_html": "\u003cp\u003eHawking emission is thermal, so the flux would also produce lots of low-energy recoils —\nbut LZ's 5.4–50 keV window shows no excess.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0f1ffe#1",
+      "format": "quiz",
+      "prompt": "What did the paper turn its negative result into?",
+      "choices": [
+        {
+          "text": "A tight upper limit on how much dark matter can be primordial black holes",
+          "correct": true
+        },
+        {
+          "text": "A detection of Hawking radiation",
+          "correct": false
+        },
+        {
+          "text": "A confirmation that the LZ event is dark matter",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBecause such black holes would overproduce low-energy recoils, LZ's null result excludes\nthem above about a millionth of the dark matter near 2×10^11 g.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0f1ffe#2",
+      "format": "flip",
+      "prompt": "Why do theorists reach for fast, relativistic particles to explain LZ's 248 keV recoil?",
+      "back_html": "\u003cp\u003eThe recoil needs a large momentum transfer that standard slow-moving halo dark matter\nsimply can't deliver.\u003c/p\u003e"
+    }
+  ]
+}

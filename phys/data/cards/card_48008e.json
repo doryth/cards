@@ -1,0 +1,112 @@
+{
+  "id": "card_48008e",
+  "slug": "what-is-quantum-work",
+  "type": "paper",
+  "title": "In Quantum Physics, 'Work' Has Many Definitions",
+  "hook": "Classically, work is force times distance, no arguments. In the quantum world physicists have proposed a whole menu of definitions, and a new review sorts through them.",
+  "key_points": [
+    "In classical physics, work is one of the most clearly defined concepts: force times displacement.",
+    "In quantum mechanics there is no single agreed definition. Many competing notions of quantum work exist.",
+    "A key reason: work is a property of a process, not of a state, so it can't simply be read off as a quantum observable.",
+    "The review surveys the most influential notions and aims to be pedagogically accessible.",
+    "Settling what quantum work means matters for quantum heat engines and quantum thermodynamics generally."
+  ],
+  "content_html": "\u003cp\u003eAsk a classical physicist what work is and you get a crisp answer: force times displacement. The authors of a new review on arXiv, Tara Kalsi, Akira Sone, Marcus Bonança and Sebastian Deffner, point out that the quantum version is more like everyday English, with a long list of near-synonyms and no single winner.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA central difficulty is that work describes a process, the change from one state to another, rather than a property you can measure on one state. Quantum measurements disturb the system, which makes \u0026quot;energy before\u0026quot; and \u0026quot;energy after\u0026quot; tricky to combine. Over the years this has produced a plethora of proposed definitions of quantum work. The review summarizes the notions that have had the most impact, aiming for a presentation that is pedagogical and mostly self-contained. It is a good entry point to a topic that sits under quantum heat engines, quantum batteries and the thermodynamics of small systems.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Tara Kalsi",
+      "Akira Sone",
+      "Marcus V. S. Bonança",
+      "Sebastian Deffner"
+    ],
+    "url": "https://arxiv.org/abs/2611.41705",
+    "published_at": "2026-11-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "heat-thermo",
+    "energy-work"
+  ],
+  "tags": [
+    "paper",
+    "tutorial"
+  ],
+  "importance": 2,
+  "difficulty": "deep",
+  "created_at": "2026-12-04",
+  "date": "2026-11-30",
+  "related": [
+    {
+      "id": "card_7150b9",
+      "slug": "heat-engines-and-efficiency",
+      "type": "concept",
+      "title": "Heat Engines and Why None Are Perfect",
+      "hook": "Every car engine and power plant turns heat into motion — but physics forbids turning all of it. Some heat must always be thrown away, which is why perpetual motion is impossible.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_6ca0c3",
+      "slug": "superconducting-quantum-heat-engine",
+      "type": "news",
+      "title": "A Heat Engine That Runs Near Absolute Zero",
+      "hook": "The first cyclic superconducting quantum heat engine turns a whisper of heat a hair above absolute zero into useful work — and could one day power quantum computers from inside the fridge.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_74d0f8",
+      "slug": "what-really-powers-a-quantum-demon",
+      "type": "paper",
+      "title": "The Quantum Demon Was Cheating in a Different Way Than We Thought",
+      "hook": "The story went: perfectly tell apart overlapping quantum states and you could break the second law. A new analysis says that operation makes things worse — the real culprit is its reverse.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-14"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_7150b9",
+      "slug": "heat-engines-and-efficiency",
+      "type": "concept",
+      "title": "Heat Engines and Why None Are Perfect",
+      "hook": "Every car engine and power plant turns heat into motion — but physics forbids turning all of it. Some heat must always be thrown away, which is why perpetual motion is impossible.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_48008e#0",
+      "format": "flip",
+      "prompt": "How does the idea of work differ between classical and quantum physics?",
+      "back_html": "\u003cp\u003eClassically it has one clear definition, force times displacement. In quantum physics many\ncompeting definitions have been proposed, and none is universally accepted.\u003c/p\u003e"
+    },
+    {
+      "id": "card_48008e#1",
+      "format": "quiz",
+      "prompt": "Why is defining quantum work harder than defining quantum energy?",
+      "choices": [
+        {
+          "text": "Work describes a process between states, not a property of a single state",
+          "correct": true
+        },
+        {
+          "text": "Quantum systems have no well-defined energy levels",
+          "correct": false
+        },
+        {
+          "text": "Work only exists for large classical objects",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEnergy can be measured on a state, but work is about what happens during a process. That is\nwhy it doesn't map onto a single observable and so many definitions exist.\u003c/p\u003e"
+    }
+  ]
+}

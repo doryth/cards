@@ -1,0 +1,105 @@
+{
+  "id": "card_ea22be",
+  "slug": "autonomous-drone-targeting",
+  "type": "news",
+  "title": "Small Models Are Putting Target Selection on the Drone Itself",
+  "hook": "A NATO-backed startup is shrinking AI small enough to run on a drone — so it can identify and attack battlefield targets without a live link to a human.",
+  "key_points": [
+    "Scaleout is adapting compact AI models for autonomous drone reconnaissance and attack missions.",
+    "Running onboard means no radio link is needed at the moment of decision — and jamming can't stop it.",
+    "The company uses decentralized learning across military bases and drones rather than one central model.",
+    "The technical shift is efficiency: models small enough to run on cheap, disposable hardware.",
+    "It moves the 'human in the loop' question from doctrine to engineering — the link may simply not exist."
+  ],
+  "content_html": "\u003cp\u003eArs Technica reports that Scaleout, a NATO-backed startup, is adapting compact AI models so drones can identify and attack battlefield targets on their own, using decentralized learning spread across military bases and the drones themselves.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe headline is autonomy, but the enabling advance is efficiency. For years, \u0026quot;smart\u0026quot; targeting meant a radio link to something powerful elsewhere — a pilot, a ground station, a server. Models small enough to run on the cheap hardware of a disposable drone break that dependency. They also break jamming as a defence, which is exactly why militaries want them.\u003c/p\u003e\n\u003cp\u003eThat dependency was also where human judgment lived. A remotely piloted drone has a person on the other end of the link by construction; an onboard model does not. The debate about \u0026quot;a human in the loop\u0026quot; has mostly been argued as policy, and the point of this story is that it is becoming an engineering fact instead: if there's no link at the moment of the decision, there is no loop to be in. Whatever you think the rules should be, the systems being fielded now are the ones those rules will have to constrain.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Jeremy Hsu"
+    ],
+    "url": "https://arstechnica.com/ai/2026/09/nato-backed-startup-adapts-ai-for-autonomous-drone-recon-and-attack-missions",
+    "published_at": "2026-09-17",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "robots",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "efficiency",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-21",
+  "date": "2026-09-17",
+  "related": [
+    {
+      "id": "card_bd52ba",
+      "slug": "autonomous-weapons-ukraine",
+      "type": "news",
+      "title": "When the Drone Decides: AI and Autonomous Weapons",
+      "hook": "Ukraine reportedly ran a one-time test of fully autonomous drones that chose and struck targets with no human pulling the trigger. The 'killer robot' debate just stopped being hypothetical.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-12"
+    },
+    {
+      "id": "card_4f796d",
+      "slug": "ukraine-drone-ai-fleet",
+      "type": "news",
+      "title": "50,000 Cheap Drones Get AI That Tracks Targets on Its Own",
+      "hook": "A $100 million deal will put US-developed AI onto 50,000 of Ukraine's low-cost kamikaze drones, letting them lock onto targets without a pilot — and laying groundwork for swarms.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-03"
+    },
+    {
+      "id": "card_66e39d",
+      "slug": "robots-and-self-driving",
+      "type": "concept",
+      "title": "Robots \u0026 Self-Driving Cars",
+      "hook": "When AI leaves the screen and gets a body, the rules change. The physical world is messy and unforgiving — which is why self-driving cars and helpful robots arrived slower than promised.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_ea22be#0",
+      "format": "quiz",
+      "prompt": "Why does running the AI model onboard a drone change the ethics, not just the engineering?",
+      "choices": [
+        {
+          "text": "No live link is needed at the moment of decision, so a human may not be in the loop",
+          "correct": true
+        },
+        {
+          "text": "Onboard models are always more accurate than remote ones",
+          "correct": false
+        },
+        {
+          "text": "It makes the drone cheaper to manufacture",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA remotely piloted drone needs a human on the other end of a link. An onboard model\ncan identify and engage without one — the oversight point stops existing.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ea22be#1",
+      "format": "flip",
+      "prompt": "What technical advance makes onboard autonomous targeting practical?",
+      "back_html": "\u003cp\u003eModels small and efficient enough to run on cheap, disposable drone hardware, rather\nthan needing a data center and a radio link back to it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ea22be#2",
+      "format": "flip",
+      "prompt": "What is 'decentralized learning' in this context?",
+      "back_html": "\u003cp\u003eTraining spread across many military bases and drones instead of a single central\nmodel — so the systems can improve without funneling everything to one place.\u003c/p\u003e"
+    }
+  ]
+}

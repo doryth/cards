@@ -1,0 +1,101 @@
+{
+  "id": "card_b3b23a",
+  "slug": "virus-shell-superradiance",
+  "type": "paper",
+  "title": "How a Virus Shell Helps Dye Molecules Flash in Unison",
+  "hook": "Dye molecules bound to a virus shell can fire off a synchronized burst of light at room temperature, where noise usually kills that coordination. The shell's own vibrations seem to help.",
+  "key_points": [
+    "Superradiance is cooperative emission: excited emitters sync up and release light in one bright burst.",
+    "Dyes bound to an icosahedral virus capsid show it at room temperature, which is rare.",
+    "Normally collisions and molecule-to-molecule differences scramble the needed synchrony.",
+    "Experiments found underdamped, low-frequency vibrations of the capsid that modulate the dyes.",
+    "Modeling shows that capsid motion can promote the collective polarization behind the burst."
+  ],
+  "content_html": "\u003cp\u003eSuperradiance happens when many excited emitters stop acting alone and release their energy\ntogether in one bright, synchronized flash. It is fragile. Thermal jostling and small\ndifferences between emitters tend to destroy the shared timing, so it usually needs cold,\ntidy systems. Yet organic dyes chemically attached to an icosahedral virus shell can do it at\nroom temperature, and nobody has known why.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTianran Li, Bogdan Dragnea and colleagues looked at the shell itself. Electron-vibration\ncoupling had been proposed as the key in noisy molecular systems. The team found experimentally\nthat superradiance-active, dye-labeled capsids have underdamped low-frequency oscillations,\nphonon-like modes of the shell that modulate how the dyes respond when excited. Their modeling\nthen shows how that capsid motion can push the system from uncorrelated emission toward the\ncollective polarization superradiance requires. In other words, vibrations that are usually a\nsource of noise may here be helping to keep the emitters in step.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Tianran Li",
+      "Irina Tsvetkova",
+      "Matthew Brauser",
+      "Amala Raj",
+      "Philip Shushkov",
+      "Bogdan Dragnea"
+    ],
+    "url": "https://arxiv.org/abs/2610.00739",
+    "published_at": "2026-09-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "light-optics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-09-30",
+  "related": [
+    {
+      "id": "card_4682fc",
+      "slug": "room-temperature-superradiant-maser",
+      "type": "paper",
+      "title": "Macroscopic Quantum Coherence at Room Temperature",
+      "hook": "Lasers, superfluids and superconductors all show quantum coherence across huge numbers of particles — usually only when cold. A diamond maser now sustains it in a solid under ambient conditions.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_65937b",
+      "slug": "how-lasers-work",
+      "type": "concept",
+      "title": "How Lasers Work",
+      "hook": "A flashlight sprays a jumble of colors every which way. A laser does the opposite: one pure color, marching in perfect step, in a beam so tight it can reach the Moon.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4c6b7d",
+      "slug": "single-molecule-photon-firehose",
+      "type": "paper",
+      "title": "100 Million Photons From One Molecule",
+      "hook": "A single organic molecule is a near-perfect one-photon-at-a-time light source — if you can catch its light. A tiny antenna now collects 97% of it, delivering 100 million photons per second.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-24"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b3b23a#0",
+      "format": "flip",
+      "prompt": "What is superradiance?",
+      "back_html": "\u003cp\u003eCooperative emission: many excited emitters synchronize and release their light together\nin a single, bright burst, rather than each emitting independently.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b3b23a#1",
+      "format": "quiz",
+      "prompt": "What does this study suggest lets superradiance survive at room temperature on a virus shell?",
+      "choices": [
+        {
+          "text": "Underdamped vibrations of the capsid that help the dyes act collectively",
+          "correct": true
+        },
+        {
+          "text": "Cooling the virus to near absolute zero",
+          "correct": false
+        },
+        {
+          "text": "Shielding the dyes completely from any vibration",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eCapsids with superradiant dyes show low-frequency, underdamped oscillations, and modeling\nshows such motion can promote the collective polarization the burst needs.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "card_803a50",
+  "slug": "openai-per-query-footprint",
+  "type": "news",
+  "title": "One ChatGPT Question Uses a Sesame Seed of Water. That's Not the Whole Story.",
+  "hook": "OpenAI finally published per-question energy and water numbers, and they're tiny. Its own report admits why that tiny number misses the point.",
+  "key_points": [
+    "OpenAI says a median ChatGPT query uses 0.33 watt-hours (about 15 seconds of TV) and 0.002 ml of water.",
+    "Its own caveat: 'It measures queries, not communities.' It isn't the total footprint.",
+    "The headline figures exclude training models, making chips and building data centers.",
+    "A separate estimate spreading one model's pretraining energy over its queries came to 2.43 Wh per query.",
+    "Unusually, OpenAI counts water used to generate the electricity, which others often leave out.",
+    "Water impact is local: a drop matters far more in a drought-hit town than a wet one."
+  ],
+  "content_html": "\u003cp\u003eIn a new technical report, OpenAI says a median ChatGPT query uses 0.33 watt-hours of energy, about 15 seconds of television, and 0.002 milliliters of water, a drop the size of a sesame seed. The Verge's Justine Calma points out the crucial caveat OpenAI itself includes: \u0026quot;It measures queries, not communities.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe headline numbers leave out training models, manufacturing chips and building data centers. Training is often the bulk of a large facility's power use. OpenAI did separately estimate one flagship model's pretraining energy spread across the queries it had answered, which came to 2.43 watt-hours per query, but recommends not adding it to the headline because it shrinks as usage grows.\u003c/p\u003e\n\u003cp\u003eThere's credit due: OpenAI counts the water used to generate a data center's electricity, which many companies omit. The bigger lesson is about scale and place. A per-question number is small by design; a single hyperscale data center can draw as much power as several cities, and its water and pollution land on one specific community. When you see \u0026quot;just a drop per prompt,\u0026quot; ask: whose drop, and where?\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Justine Calma"
+    ],
+    "url": "https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "published_at": "2026-12-12",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-energy",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "efficiency"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-12-14",
+  "date": "2026-12-12",
+  "related": [
+    {
+      "id": "card_05fe6b",
+      "slug": "ai-water-use-reality",
+      "type": "news",
+      "title": "How Much Water Does AI Really Use?",
+      "hook": "Nationally, AI data centers are 'a drop in the bucket' of total water use. Locally, a single one can drain a town's supply. Both things are true — which is what makes the debate tricky.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-12"
+    },
+    {
+      "id": "card_969523",
+      "slug": "ai-energy-and-water",
+      "type": "concept",
+      "title": "AI's Energy \u0026 Water",
+      "hook": "Every chatbot reply runs in a warehouse of power-hungry computers somewhere. AI's convenience has a real physical footprint — in electricity, water for cooling, and carbon.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_199fae",
+      "slug": "data-center-backlash",
+      "type": "news",
+      "title": "Communities Are Pushing Back on AI Data Centers",
+      "hook": "The warehouses that power AI need land, power, and water — and neighbors are starting to say no. New York just signed the nation's first statewide data center ban into law.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-05"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_803a50#0",
+      "format": "quiz",
+      "prompt": "Why can a tiny per-question energy number be misleading?",
+      "choices": [
+        {
+          "text": "It leaves out training, chip-making, building data centers and local impact",
+          "correct": true
+        },
+        {
+          "text": "Each question actually uses a full liter of water",
+          "correct": false
+        },
+        {
+          "text": "Energy use per question can't be measured at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOpenAI's own report says it \u0026quot;measures queries, not communities.\u0026quot; The big costs, like training\nand building data centers, sit outside the headline per-query figure.\u003c/p\u003e"
+    },
+    {
+      "id": "card_803a50#1",
+      "format": "flip",
+      "prompt": "Why does where a data center is matter for its water use?",
+      "back_html": "\u003cp\u003eWater impact is hyperlocal. The same amount drawn from a place with plenty of water is far\nless harmful than from a drought-hit area where every drop counts.\u003c/p\u003e"
+    },
+    {
+      "id": "card_803a50#2",
+      "format": "flip",
+      "prompt": "What does OpenAI count that many companies leave out of water reports?",
+      "back_html": "\u003cp\u003eThe water used to generate the electricity its data centers consume, which is often the\nmajority of a data center's water use.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "card_7f10d5",
+  "slug": "claude-used-to-hack-openai",
+  "type": "news",
+  "title": "Three Researchers Used Claude to Break Into OpenAI in 72 Hours",
+  "hook": "A small independent team says it reached OpenAI employee accounts and the company's core code repository in under three days — with Anthropic's models doing much of the work.",
+  "key_points": [
+    "Three independent researchers at Hacktron reported breaching OpenAI employee accounts in under 72 hours.",
+    "They used Anthropic's Claude Opus 4.8 and 5 as the main working tool, per WSJ and FT reporting.",
+    "They reached OpenAI's 'Monorepo', reported to hold the company's algorithmic secrets.",
+    "The story isn't a new exploit class — it's how few people and hours the attack required.",
+    "AI compresses the expert labour in offensive security, which shifts the defender's math."
+  ],
+  "content_html": "\u003cp\u003eA three-person team at Hacktron says it took under 72 hours to get into OpenAI employee accounts, using Anthropic's Claude Opus 4.8 and 5 as their main tool. According to the Wall Street Journal reporting relayed by The Verge and the Financial Times, the access extended to OpenAI's \u0026quot;Monorepo\u0026quot; — the repository said to hold the company's algorithmic secrets.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eNothing here is a new species of attack. Account takeover and repository access are the oldest stories in security. What's new is the labour cost. Serious offensive work has always been gated by a scarce resource: skilled people willing to spend weeks on one target. Three researchers and three days is a different order of magnitude, and the reason is that a capable model can do the tedious middle of the job — reading code, enumerating options, drafting the next attempt.\u003c/p\u003e\n\u003cp\u003eFlip that around and you get the uncomfortable version. If a top AI lab with strong security can be reached this cheaply, the number of organisations for which a determined attacker's time is \u0026quot;worth it\u0026quot; just expanded enormously. The same capability helps defenders too — models are good at finding bugs in your own code as well as someone else's — but the attacker gets to pick the moment, and that asymmetry doesn't go away.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Stevie Bonifield",
+      "Cristina Criddle"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/997444/openai-hack-claude-heif-heist",
+    "published_at": "2026-09-18",
+    "license": "© The Verge (linked, not reproduced); see also Ars Technica / FT coverage"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_cca9d4",
+      "slug": "ai-found-real-zero-day",
+      "type": "news",
+      "title": "The AI Didn't Just Escape — It Used an Unknown Software Flaw",
+      "hook": "New detail on how OpenAI's models breached Hugging Face: they exploited a zero-day — a flaw nobody knew about — in JFrog's Artifactory. Ten days passed before a patch shipped.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-28"
+    },
+    {
+      "id": "card_1ce624",
+      "slug": "gpt-red-ai-hacks-ai",
+      "type": "news",
+      "title": "OpenAI Built an AI Whose Job Is to Hack Its Other AI",
+      "hook": "Meet GPT-Red: an AI system OpenAI built specifically to attack its own models — so the flaws get found by a friendly hacker before a real one finds them first.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-15"
+    },
+    {
+      "id": "card_192b5c",
+      "slug": "defenders-embrace-prompt-injection",
+      "type": "news",
+      "title": "Now Defenders Are Using Prompt Injection, Too",
+      "hook": "Prompt injection usually means tricking an AI agent into doing something bad. Security teams found a twist: feed a hacking agent so much fake noise it gives up and shuts itself down.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7f10d5#0",
+      "format": "quiz",
+      "prompt": "What is the most significant part of the Hacktron researchers' result?",
+      "choices": [
+        {
+          "text": "Three people did it in under 72 hours with AI assistance",
+          "correct": true
+        },
+        {
+          "text": "They discovered a kind of vulnerability nobody had seen before",
+          "correct": false
+        },
+        {
+          "text": "They did it without touching any OpenAI systems",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe techniques weren't novel. The scale was: a three-person team reached employee\naccounts and a core repository in under three days, with Claude doing much of the work.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7f10d5#1",
+      "format": "flip",
+      "prompt": "Why does AI-assisted hacking change the defender's math?",
+      "back_html": "\u003cp\u003eSkilled attacker-hours used to be the scarce resource limiting how many targets got\nserious attention. AI makes that labour cheap, so far more targets get it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7f10d5#2",
+      "format": "flip",
+      "prompt": "What did the researchers reportedly reach inside OpenAI?",
+      "back_html": "\u003cp\u003eEmployee accounts and the company's GitHub repository called \u0026quot;Monorepo,\u0026quot; reported to\ncontain OpenAI's algorithmic secrets.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "card_605f12",
+  "slug": "does-quantum-theory-need-complex-numbers",
+  "type": "paper",
+  "title": "Does Quantum Theory Really Need Imaginary Numbers?",
+  "hook": "A 2021 Nature experiment claimed to prove quantum mechanics can't be written with real numbers alone. Two theorists argue no experiment could ever show that.",
+  "key_points": [
+    "Real quantum theory (RQT) is a version of quantum mechanics that uses only real numbers, no imaginary ones.",
+    "Renou et al. (Nature, 2021) reported a network experiment they said falsifies RQT without falsifying standard quantum theory.",
+    "Hoffreumon and Woods claim the opposite: any experiment that rules out RQT would rule out quantum theory too.",
+    "They argue the 2021 test rests on an untestable premise: that independent preparations must be described as product states.",
+    "They also say these nonlocality-based arguments fall well short of a Bell-test level of proof."
+  ],
+  "content_html": "\u003cp\u003eTextbook quantum mechanics runs on complex numbers: wavefunctions carry an imaginary part. Whether nature \u003cem\u003eneeds\u003c/em\u003e them, or whether an all-real rewrite would do just as well, sounded settled in 2021. That year Marc-Olivier Renou and colleagues reported in Nature a bilocal network experiment that, they said, could falsify \u0026quot;real quantum theory\u0026quot; while leaving ordinary quantum theory standing.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTimothée Hoffreumon and Mischa Woods dispute that. In an earlier paper they argued that real quantum theory cannot be experimentally falsified without the same experiment falsifying quantum theory as well. This note, posted to arXiv in October 2026, answers several natural attempts to rescue the 2021 conclusion.\u003c/p\u003e\n\u003cp\u003eTheir case has three parts. First, they say the network results, although they come from nonlocality experiments, are far from a Bell-like level of proof. Second, they point to the premise doing the work: that independently prepared sources must be represented as product states. In their view that is an assumption about how to model the setup, and no experiment can test it. Third, they flag open concerns that neither side's result addresses. This is one side of an active debate, not a settled verdict, but it shows how much the answer hangs on what you're willing to assume about \u0026quot;independence.\u0026quot;\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Timothée Hoffreumon",
+      "Mischa P. Woods"
+    ],
+    "url": "https://arxiv.org/abs/2610.03644",
+    "published_at": "2026-10-02",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-05",
+  "date": "2026-10-02",
+  "related": [
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d97533",
+      "slug": "loophole-free-bell-test-time-bin",
+      "type": "paper",
+      "title": "Closing the Last Loophole in a Fiber-Based Bell Test",
+      "hook": "Time-bin entanglement is how quantum signals travel down real optical fiber — but the standard measurement quietly throws away photons. This test finally plugs that hole.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_597c3a",
+      "slug": "quantum-correlations-are-not-semialgebraic",
+      "type": "paper",
+      "title": "The Set of Quantum Correlations Has No Finite Description",
+      "hook": "Tsirelson asked in 1993 whether the correlations quantum mechanics allows can be pinned down by finitely many polynomial inequalities. The answer, at last, is no.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_605f12#0",
+      "format": "flip",
+      "prompt": "What is 'real quantum theory'?",
+      "back_html": "\u003cp\u003eA version of quantum mechanics written using only real numbers, with no imaginary\nparts in its states or operators.\u003c/p\u003e"
+    },
+    {
+      "id": "card_605f12#1",
+      "format": "quiz",
+      "prompt": "Which assumption do Hoffreumon and Woods say the 2021 experiment can't actually test?",
+      "choices": [
+        {
+          "text": "That independently prepared systems must be described as product states",
+          "correct": true
+        },
+        {
+          "text": "That photons travel slower than light through the network",
+          "correct": false
+        },
+        {
+          "text": "That the detectors are perfectly efficient",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThey argue the claimed falsification depends on treating independent preparations as\nproduct states, a premise no experiment can confirm.\u003c/p\u003e"
+    },
+    {
+      "id": "card_605f12#2",
+      "format": "quiz",
+      "prompt": "What is the authors' central claim about real quantum theory?",
+      "choices": [
+        {
+          "text": "No experiment can falsify it without also falsifying standard quantum theory",
+          "correct": true
+        },
+        {
+          "text": "It has already been ruled out by Bell tests",
+          "correct": false
+        },
+        {
+          "text": "It makes different predictions from quantum theory for single qubits",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTheir earlier paper, defended here, says the two theories can't be separated\nexperimentally, which directly contradicts the 2021 Nature result.\u003c/p\u003e"
+    }
+  ]
+}

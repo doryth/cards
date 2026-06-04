@@ -1,0 +1,126 @@
+{
+  "id": "card_465c8e",
+  "slug": "willow-data-hints-at-scaling-limits",
+  "type": "paper",
+  "title": "Does a Bigger Quantum Code Make Its Own Errors Worse?",
+  "hook": "Error correction promises that bigger codes mean fewer mistakes. A reanalysis of Google's public Willow data spots two hidden costs that could spoil the deal.",
+  "key_points": [
+    "The paper reanalyzes three public records of error-correction runs on Google's Willow processors.",
+    "The same check, on the same qubits, fails more often when the code around it is larger.",
+    "The rise shows no sign of leveling off up to 97 qubits, though Google expects it to saturate.",
+    "The pulses that protect idle qubits also produce heat, which could cap logical qubits per refrigerator.",
+    "If the rise continues, enlarging the code would eventually stop reducing logical errors."
+  ],
+  "content_html": "\u003cp\u003eThe dream of quantum error correction rests on a bargain: spread one logical qubit over more physical qubits, and errors fall. That works as long as the physical error rate stays put while the code grows. Amit Hagar went back to Google's public Willow data to ask whether it does.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eHagar reports two problems. First, running the same circuit on the same qubits fails more often when the surrounding code is larger. The effect appears in all three records and shows no saturation up to 97 qubits. Second, idle qubits are guarded by a stream of microwave pulses, a technique called dynamical decoupling. Those pulses use up cooling power, and the paper argues their heat alone would limit one refrigerator to far fewer logical qubits than factoring is thought to need.\u003c/p\u003e\n\u003cp\u003eTreat this as a warning, not a verdict. It is one author's reading of existing data, the causes are not pinned down, and Google expects the error rise to level off. The paper proposes a rule for finding the limit from two measured numbers, and lists experiments that could locate the causes on present and near-future hardware.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Amit Hagar"
+    ],
+    "url": "https://arxiv.org/abs/2612.46505",
+    "published_at": "2026-12-29",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-31",
+  "date": "2026-12-29",
+  "related": [
+    {
+      "id": "card_399f1f",
+      "slug": "below-threshold-logical-adder",
+      "type": "paper",
+      "title": "Encoded Arithmetic Beats Bare Qubits on a Trapped-Ion Computer",
+      "hook": "A quantum computer added numbers using error-detecting codes, and for small adders the encoded version failed far less often than the plain one. Bigger adders sat right at the edge.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-09"
+    },
+    {
+      "id": "card_90cbf9",
+      "slug": "what-counts-as-a-scalable-logical-qubit",
+      "type": "paper",
+      "title": "What Should Count as a Logical Qubit?",
+      "hook": "Every quantum company now announces 'logical qubits'. Troyer, Nayak and Martinis argue the term has become useless without four specific requirements attached.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_0a3bcb",
+      "slug": "more-gates-can-mean-fewer-errors",
+      "type": "paper",
+      "title": "When More Gates Means Fewer Errors",
+      "hook": "The textbook-optimal Toffoli gate uses six two-qubit gates. On a real chip where qubits only talk to neighbours, an eight-gate version wins — hardware layout can reverse which circuit is better.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-21"
+    },
+    {
+      "id": "card_869b2e",
+      "slug": "quantum-computers-colder-not-always-better",
+      "type": "paper",
+      "title": "For Quantum Computers, Colder Isn't Always Better",
+      "hook": "The instinct is to chase ever-lower temperatures for quantum chips. A new study of real silicon qubits finds a 'sweet spot' instead, since cooling itself has a cost.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_465c8e#0",
+      "format": "flip",
+      "prompt": "What assumption behind error-correction scaling does this paper question?",
+      "back_html": "\u003cp\u003eThat the \u003cstrong\u003ephysical error rate stays put\u003c/strong\u003e as the code grows. In the Willow records, the same check fails more often inside a larger code.\u003c/p\u003e"
+    },
+    {
+      "id": "card_465c8e#1",
+      "format": "quiz",
+      "prompt": "Why could protecting idle qubits limit the size of a quantum computer?",
+      "choices": [
+        {
+          "text": "The pulses permanently damage the qubits",
+          "correct": false
+        },
+        {
+          "text": "The protective pulses generate heat that uses up cooling power",
+          "correct": true
+        },
+        {
+          "text": "The pulses entangle the qubits with one another",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDynamical decoupling draws on the refrigerator's cooling budget, which may cap how many logical qubits fit in one.\u003c/p\u003e"
+    },
+    {
+      "id": "card_465c8e#2",
+      "format": "quiz",
+      "prompt": "What remains unsettled?",
+      "choices": [
+        {
+          "text": "Whether Willow can run error correction at all",
+          "correct": false
+        },
+        {
+          "text": "Whether larger codes use more qubits",
+          "correct": false
+        },
+        {
+          "text": "Whether the error rise levels off in larger codes",
+          "correct": true
+        }
+      ],
+      "explanation_html": "\u003cp\u003eGoogle expects saturation. The data up to 97 qubits do not show it, but that is not proof it never comes.\u003c/p\u003e"
+    }
+  ]
+}

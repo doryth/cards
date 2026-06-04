@@ -1,0 +1,127 @@
+{
+  "id": "card_044ce3",
+  "slug": "copying-too-accurately-loses-information",
+  "type": "paper",
+  "title": "When Copying Too Accurately Destroys Information",
+  "hook": "Early life needed to copy itself without too many mistakes. A new model says copying too precisely could also have wiped out the message.",
+  "key_points": [
+    "Eigen's classic error threshold: too many copying mistakes and genetic information is lost.",
+    "This model finds information can also be lost when the error rate is too low.",
+    "The culprit is product inhibition: finished copies interfere with further copying.",
+    "That leaves a window of workable error rates, which built-in proofreading can widen.",
+    "Sloppy molecular recognition may have been an advantage for the first replicators."
+  ],
+  "content_html": "\u003cp\u003eCopy a message too sloppily and it dissolves into noise. That is the famous error threshold for\nearly life. In an arXiv preprint, Yoshiya Matsubara, Nobuto Takeuchi, and Kunihiko Kaneko argue\nthere is a cliff on the other side too.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe problem is product inhibition. To copy a template accurately, molecules need to recognize\nand grip their partners well. But if the finished copy holds on tightly, it blocks the template\nfrom being used again. In the model, sequence information is lost when the error rate falls too\nlow as well as when it climbs too high.\u003c/p\u003e\n\u003cp\u003eThe authors also find a way out: when they model the chemistry of chain-building explicitly, a\nform of innate proofreading reopens the window, so longer templates can keep their information.\nTheir takeaway is that weak, error-prone recognition may have been useful to early replicators.\nThis is theory, not an experiment on real molecules.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yoshiya J. Matsubara",
+      "Nobuto Takeuchi",
+      "Kunihiko Kaneko"
+    ],
+    "url": "https://arxiv.org/abs/2612.30348",
+    "published_at": "2026-12-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "origin-of-life",
+    "evolution",
+    "dna-genetics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-28",
+  "date": "2026-12-18",
+  "related": [
+    {
+      "id": "card_be717b",
+      "slug": "how-life-began",
+      "type": "concept",
+      "title": "How Life Began",
+      "hook": "Before the first living thing, there was only chemistry. Abiogenesis is the idea — and active research — into how plain molecules on early Earth crossed the line into life.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_80bbc5",
+      "slug": "mutations",
+      "type": "concept",
+      "title": "Mutations: When DNA Changes",
+      "hook": "Every time a cell copies its DNA, tiny typos can slip in — most do nothing at all, a few cause disease, and rare ones fuel evolution.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_99197a",
+      "slug": "nucleic-acids-dna-and-rna",
+      "type": "concept",
+      "title": "Nucleic Acids: DNA and RNA",
+      "hook": "DNA and RNA are the cell's information molecules — long chains of nucleotides that store the instructions for building and running every living thing.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a44797",
+      "slug": "nanozymes-origin-of-life",
+      "type": "news",
+      "title": "Did Mineral Nanoparticles Spark Life?",
+      "hook": "A new theory casts tiny mineral nanoparticles as 'nanozymes' — natural catalysts and energy processors that could have nudged Earth's lifeless chemistry toward the first life.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-10"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_be717b",
+      "slug": "how-life-began",
+      "type": "concept",
+      "title": "How Life Began",
+      "hook": "Before the first living thing, there was only chemistry. Abiogenesis is the idea — and active research — into how plain molecules on early Earth crossed the line into life.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_044ce3#0",
+      "format": "flip",
+      "prompt": "What is Eigen's error threshold?",
+      "back_html": "\u003cp\u003eThe point where copying mistakes become so frequent that \u003cstrong\u003egenetic information can't be\nmaintained\u003c/strong\u003e from one generation to the next.\u003c/p\u003e"
+    },
+    {
+      "id": "card_044ce3#1",
+      "format": "quiz",
+      "prompt": "In this model, why can very accurate copying be harmful?",
+      "choices": [
+        {
+          "text": "Finished copies get in the way of further copying",
+          "correct": true
+        },
+        {
+          "text": "Accurate copies use up all the available energy",
+          "correct": false
+        },
+        {
+          "text": "Accurate copies can't fold into useful shapes",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThis is product inhibition. The authors link accuracy to strong molecular recognition, and\nargue weaker recognition may have helped early replicators.\u003c/p\u003e"
+    },
+    {
+      "id": "card_044ce3#2",
+      "format": "flip",
+      "prompt": "What do the authors say widens the range of workable error rates?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eInnate proofreading\u003c/strong\u003e that emerges from the chemistry of building the chain, which lets\nlonger templates keep their information.\u003c/p\u003e"
+    }
+  ]
+}

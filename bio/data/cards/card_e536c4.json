@@ -1,0 +1,128 @@
+{
+  "id": "card_e536c4",
+  "slug": "twin-studies-heritability-limits",
+  "type": "paper",
+  "title": "Why \"50% Genetic\" Can Mislead",
+  "hook": "Twin studies turn family resemblance into one number for how genetic a trait is. A new analysis argues that number only holds for the environment it was measured in.",
+  "key_points": [
+    "Falconer's formula estimates heritability by comparing how alike identical and fraternal twins are.",
+    "Heritability is a share of the variation in a population, not the share of your own trait that genes caused.",
+    "The authors argue that genes and environments interact, so simple twin correlations can't cleanly separate them.",
+    "A trait could be highly heritable within every environment, yet show low heritability across all of them combined.",
+    "This is a mathematical critique in a preprint, not a new measurement of any trait."
+  ],
+  "content_html": "\u003cp\u003eIdentical twins share nearly all their DNA, while fraternal twins share about half of the DNA that\nvaries between people. Falconer's formula uses that gap: the more alike identical twins are\ncompared with fraternal ones, the more \u0026quot;heritable\u0026quot; a trait is said to be.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn an arXiv preprint, Nassim Nicholas Taleb and Pierre Zalloua argue that this breaks down when\nenvironments vary. Genes and surroundings interact, so their effects don't simply add up, and a\nfigure from one setting doesn't carry over to another.\u003c/p\u003e\n\u003cp\u003ePicture seeds grown in rich and poor soil. Within each plot, height differences may be mostly\ngenetic. Pool the plots, and much of the variation comes from the soil. In the authors' math,\noverall heritability can be arbitrarily small even when it is high in every environment. Genes\nstill matter in that case. The percentage just describes a population in a particular setting, and\nit isn't a fixed property of the trait.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Nassim Nicholas Taleb",
+      "Pierre Zalloua"
+    ],
+    "url": "https://arxiv.org/abs/2612.44786",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "dna-genetics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_82d3b1",
+      "slug": "genes-and-traits",
+      "type": "concept",
+      "title": "How Genes Become Traits",
+      "hook": "You inherit two copies of every gene — one from each parent — and the way those copies interact helps decide everything from eye color to blood type.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_fda1b0",
+      "slug": "genome-not-a-blueprint",
+      "type": "blog",
+      "title": "The Genome Isn't a Blueprint",
+      "hook": "We love to call DNA the 'code of life,' but a Quanta essay argues the genome is a tangled, 3D physical object — and that messiness may trip up the AI now trying to read it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    },
+    {
+      "id": "card_3c048e",
+      "slug": "epigenetics",
+      "type": "concept",
+      "title": "Epigenetics: Switching Genes On and Off",
+      "hook": "Two cells can carry identical DNA yet behave completely differently — because chemical tags decide which genes are switched on, without touching the code itself.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_82d3b1",
+      "slug": "genes-and-traits",
+      "type": "concept",
+      "title": "How Genes Become Traits",
+      "hook": "You inherit two copies of every gene — one from each parent — and the way those copies interact helps decide everything from eye color to blood type.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_e536c4#0",
+      "format": "flip",
+      "prompt": "What does heritability actually measure?",
+      "back_html": "\u003cp\u003eThe share of \u003cstrong\u003evariation in a population\u003c/strong\u003e that is linked to genetic differences. It is\nnot the share of one person's trait caused by genes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e536c4#1",
+      "format": "quiz",
+      "prompt": "How can heritability be high in every environment but low overall?",
+      "choices": [
+        {
+          "text": "Differences between environments add variation that genes don't explain",
+          "correct": true
+        },
+        {
+          "text": "Genes stop working when environments are compared",
+          "correct": false
+        },
+        {
+          "text": "Identical twins share fewer genes in mixed environments",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIf average trait values differ widely between environments, that spread swells the total\nvariation and shrinks the genetic share.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e536c4#2",
+      "format": "quiz",
+      "prompt": "What comparison do classic twin studies rely on?",
+      "choices": [
+        {
+          "text": "How alike identical twins are versus fraternal twins",
+          "correct": true
+        },
+        {
+          "text": "How alike twins are versus their parents",
+          "correct": false
+        },
+        {
+          "text": "How alike twins are in childhood versus old age",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIdentical twins share more of their DNA, so extra similarity between them is read as a\ngenetic effect.\u003c/p\u003e"
+    }
+  ]
+}

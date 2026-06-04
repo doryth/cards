@@ -1,0 +1,130 @@
+{
+  "id": "card_5e97dd",
+  "slug": "graphene-magnetic-field-infrared-harvesting",
+  "type": "news",
+  "title": "A Magnet and a Few Volts Could Turn Graphene Into an Infrared Harvester",
+  "hook": "Silicon solar cells waste infrared light. Theorists propose letting a weak magnet bend graphene's charges while voltage-made 'guardrails' sort electrons from holes.",
+  "key_points": [
+    "Silicon can't convert low-energy infrared photons; graphene absorbs them but has no bandgap to separate charges.",
+    "A magnetic field perpendicular to the sheet curves the paths of electrons and holes.",
+    "Instead of hard-to-make physical edges, narrow metal electrodes create voltage barriers that sort the two carrier types.",
+    "The team's calculations call for about 0.1 tesla — permanent-magnet territory — and electrode voltages of a few volts.",
+    "It is a theoretical design so far; the HZDR team says all components exist and plans experiments."
+  ],
+  "content_html": "\u003cp\u003eConventional silicon solar cells can't use a large slice of sunlight: infrared photons carry too little energy to cross silicon's bandgap. Graphene absorbs infrared readily, but it has no bandgap at all, so the usual way of pulling electrons and holes apart doesn't apply.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheorists at Helmholtz-Zentrum Dresden-Rossendorf (Josiek, Queisser, Winnerl and Schützhold, \u003cem\u003ePhysical Review Applied\u003c/em\u003e, 2026) propose a \u0026quot;magnetophotoelectric\u0026quot; route. A magnetic field perpendicular to the sheet curves the paths of both carrier types. Earlier versions relied on graphene's physical edges as guardrails, which are hard to fabricate and scale; the new design uses narrow electrodes on an insulating layer, whose voltages form barriers that let holes through while repelling electrons, or vice versa. By their calculations, about 0.1 tesla — achievable with permanent magnets — plus a few volts and micrometer electrode spacing would suffice, and stacked sheets with mirrors could boost absorption. No device has been built yet; the team says the components exist and plans experiments.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily (Helmholtz-Zentrum Dresden-Rossendorf)",
+    "authors": [
+      "Joris Josiek",
+      "Friedemann Queisser",
+      "Stephan Winnerl",
+      "Ralf Schützhold"
+    ],
+    "url": "https://sciencedaily.com/releases/2026/12/261212075343.htm",
+    "published_at": "2026-12-16",
+    "license": "Press release (link out)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "electricity-magnetism"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-21",
+  "date": "2026-12-16",
+  "related": [
+    {
+      "id": "card_b123c0",
+      "slug": "semiconductors-and-transistors",
+      "type": "concept",
+      "title": "Semiconductors and the Transistor",
+      "hook": "The entire digital world rests on a tiny switch with no moving parts. The transistor — made from carefully tuned silicon — is the on/off building block behind every chip.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_80e637",
+      "slug": "electromagnetic-spectrum",
+      "type": "concept",
+      "title": "The Electromagnetic Spectrum",
+      "hook": "Radio, microwaves, the warmth of sunlight, the colors you see, and a hospital X-ray are all the same thing — electromagnetic waves, differing only in wavelength.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_5bcf73",
+      "slug": "graphene-wrinkles-charge-separation",
+      "type": "news",
+      "title": "Wrinkling Graphene Turns It Into an Electrical Device",
+      "hook": "Crumple a sheet of carbon one atom thick and its electrons rearrange. Sharp wrinkles in graphene produce surprisingly strong charge separation — no change of material required.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-16"
+    },
+    {
+      "id": "card_196a4a",
+      "slug": "solar-absorber-cuts-charge-loss",
+      "type": "news",
+      "title": "A Solar Material That Absorbs Strongly Yet Loses Less Charge",
+      "hook": "Solar materials that soak up light well usually also lose their charges fast. Oxford researchers found a semiconductor that cuts that charge loss by about 75%.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-12-02"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5e97dd#0",
+      "format": "quiz",
+      "prompt": "Why can't graphene use the ordinary solar-cell trick for separating charges?",
+      "choices": [
+        {
+          "text": "It has no bandgap",
+          "correct": true
+        },
+        {
+          "text": "It cannot absorb infrared light",
+          "correct": false
+        },
+        {
+          "text": "It does not conduct electricity",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eConventional cells rely on a semiconductor bandgap. Graphene absorbs infrared well but lacks\na bandgap, so another way to split electrons from holes is needed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5e97dd#1",
+      "format": "flip",
+      "prompt": "In this design, what replaces the physical graphene edges used in earlier versions?",
+      "back_html": "\u003cp\u003eNarrow \u003cstrong\u003emetal electrodes\u003c/strong\u003e on an insulating layer: their voltages create barriers — negative ones\nrepel electrons and pass holes, positive ones the reverse — steering carriers to separate contacts.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5e97dd#2",
+      "format": "quiz",
+      "prompt": "What does the magnetic field do in this scheme?",
+      "choices": [
+        {
+          "text": "Curves the paths of electrons and holes",
+          "correct": true
+        },
+        {
+          "text": "Opens a bandgap in graphene",
+          "correct": false
+        },
+        {
+          "text": "Converts infrared photons into visible light",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA perpendicular field bends moving charges; combined with the voltage barriers, that sorts them\ninto a current.\u003c/p\u003e"
+    }
+  ]
+}

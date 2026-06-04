@@ -1,0 +1,98 @@
+{
+  "id": "card_838673",
+  "slug": "adaptive-measurement-beats-guessing",
+  "type": "paper",
+  "title": "One More Look Turns a Coin Flip Into Certainty",
+  "hook": "Measuring qubits one by one, then letting early answers steer later questions, can be startlingly powerful. One extra round can turn near-random guessing into a perfect answer.",
+  "key_points": [
+    "Feed-forward means using earlier measurement results to choose how to measure what is left.",
+    "One extra round can turn near-random guessing into perfect discrimination.",
+    "The gap exists at every depth, even though the qubits are not entangled.",
+    "With one round too few, the edge over guessing shrinks exponentially as the problem grows.",
+    "On 72 superconducting qubits, a second round raised success from 56.0% to 74.52%."
+  ],
+  "content_html": "\u003cp\u003eYou get one copy of a quantum state and must read a message hidden in it, measuring qubits one at a time. You could fix all your measurements in advance. Or you could measure some, look at the results, and choose the next ones accordingly. Hamed Tebyanian and Jinzhao Sun show how much that second option can be worth.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey hide a string of bits in independent chains of qubits, where reading each chain properly takes a set number of steps. The message is a single yes-or-no property of the whole string. With enough rounds of adapting, you get it right every time. With one round fewer, your advantage over a coin flip decays exponentially with the number of chains, and even sharing clues between chains does not help.\u003c/p\u003e\n\u003cp\u003eIn their largest experiment, on 72 superconducting qubits, a second round lifted success from 56.0% to 74.52%. That beats 58.90%, the best any one-round strategy could do even with perfect equipment. Notably, no entanglement is involved: the difficulty comes purely from the order in which information has to be extracted.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Hamid Tebyanian",
+      "Jinzhao Sun"
+    ],
+    "url": "https://arxiv.org/abs/2612.44697",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_f9b12b",
+      "slug": "identifying-w-state-entanglement",
+      "type": "news",
+      "title": "A Quick Test for a Tricky Kind of Entanglement",
+      "hook": "Some entangled states are hard to even recognize. Physicists have now shown a long-sought way to identify W states — a robust form of multi-photon entanglement.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-29"
+    },
+    {
+      "id": "card_d3a5b7",
+      "slug": "two-modes-measured-together",
+      "type": "paper",
+      "title": "Two Light Beams Are Better Measured Together",
+      "hook": "Quantum theory says independent probes are best read one at a time. With ordinary linear optics, that rule breaks: reading two modes together can extract up to about 17% more information.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "card_e21b25",
+      "slug": "unconditional-shallow-circuit-advantage",
+      "type": "paper",
+      "title": "Quantum Advantage With No Assumptions Attached",
+      "hook": "Most quantum advantage claims rest on an unproven hardness assumption. This one rests on a theorem — and the quantum circuit only needs depth eight in a line.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-18"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_838673#0",
+      "format": "flip",
+      "prompt": "What is feed-forward in quantum measurement?",
+      "back_html": "\u003cp\u003eUsing the results of \u003cstrong\u003eearlier measurements\u003c/strong\u003e to decide how to measure the remaining qubits.\u003c/p\u003e"
+    },
+    {
+      "id": "card_838673#1",
+      "format": "quiz",
+      "prompt": "Why is the experiment's 74.52% success rate meaningful?",
+      "choices": [
+        {
+          "text": "It shows the qubits were entangled",
+          "correct": false
+        },
+        {
+          "text": "It is the highest success rate any strategy could reach",
+          "correct": false
+        },
+        {
+          "text": "It beats the 58.90% ceiling for any one-round strategy with ideal equipment",
+          "correct": true
+        }
+      ],
+      "explanation_html": "\u003cp\u003eExceeding the ideal one-round optimum shows the second round gave a real advantage. With perfect hardware, enough rounds reach certainty.\u003c/p\u003e"
+    }
+  ]
+}

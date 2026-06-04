@@ -1,0 +1,94 @@
+{
+  "id": "card_25aaa5",
+  "slug": "molecular-antennas-light-insulating-leds",
+  "type": "news",
+  "title": "Lighting Up an Insulator Through the Back Door",
+  "hook": "Some nanoparticles glow with superbly pure light but can't carry electricity, ruling them out for LEDs. Cambridge researchers got around it with tiny molecular antennas.",
+  "key_points": [
+    "Lanthanide-doped nanoparticles emit very stable, very narrow light, but they are electrical insulators.",
+    "A dye coating catches the electrical charges, then passes the energy on to the particle.",
+    "The handoff uses 'dark' triplet states, whose energy is often wasted in optical devices.",
+    "More than 98% of the triplet energy reaches the light-emitting ions.",
+    "The first devices run at about 5 volts but convert only a little over 0.6% of charges to emitted photons."
+  ],
+  "content_html": "\u003cp\u003eAn LED works by pushing electricity through a material until it glows. That rules out insulators, however beautifully they shine. Lanthanide-doped nanoparticles are a frustrating example: they emit exceptionally pure near-infrared light that travels well through living tissue, but current will not flow through them. A Cambridge team has now made LEDs from them anyway.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe trick, published in \u003cem\u003eNature\u003c/em\u003e, is to never send current through the particle. Researchers led by Akshay Rao coated the nanoparticles with an organic dye, 9-anthracenecarboxylic acid. The dye molecules act like antennas. They catch electrical charges and enter an excited \u0026quot;triplet\u0026quot; state, then hand that energy to the lanthanide ions inside, which emit the light.\u003c/p\u003e\n\u003cp\u003eThe emitted color range is narrower than that of competing quantum-dot devices, which appeals for medical imaging and optical communication. Those uses are still prospects. Peak external quantum efficiency is a little over 0.6%, so most of the injected charge does not yet become usable light. The larger idea is the route itself, which might bring other insulating nanomaterials into electronics.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily (University of Cambridge)",
+    "url": "https://sciencedaily.com/releases/2026/12/261222034215.htm",
+    "published_at": "2026-12-29",
+    "license": "Press release (link out)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "light-optics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-31",
+  "date": "2026-12-29",
+  "related": [
+    {
+      "id": "card_b123c0",
+      "slug": "semiconductors-and-transistors",
+      "type": "concept",
+      "title": "Semiconductors and the Transistor",
+      "hook": "The entire digital world rests on a tiny switch with no moving parts. The transistor — made from carefully tuned silicon — is the on/off building block behind every chip.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_81ea43",
+      "slug": "material-upconverts-sunlight-to-uv",
+      "type": "news",
+      "title": "A Material That Turns Sunlight Into UV Light",
+      "hook": "A new solid material soaks up ordinary visible sunlight and re-emits it as higher-energy ultraviolet — running uphill in energy, which light rarely does on its own.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-26"
+    },
+    {
+      "id": "card_65937b",
+      "slug": "how-lasers-work",
+      "type": "concept",
+      "title": "How Lasers Work",
+      "hook": "A flashlight sprays a jumble of colors every which way. A laser does the opposite: one pure color, marching in perfect step, in a beam so tight it can reach the Moon.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_25aaa5#0",
+      "format": "flip",
+      "prompt": "How do these LEDs get energy into a particle that won't conduct?",
+      "back_html": "\u003cp\u003eDye molecules on its surface catch the charges, form \u003cstrong\u003etriplet states\u003c/strong\u003e, and transfer that energy to the light-emitting ions inside.\u003c/p\u003e"
+    },
+    {
+      "id": "card_25aaa5#1",
+      "format": "quiz",
+      "prompt": "What is the main weakness of the first devices?",
+      "choices": [
+        {
+          "text": "Poor color purity compared with quantum dots",
+          "correct": false
+        },
+        {
+          "text": "Low overall efficiency, with a peak of just over 0.6%",
+          "correct": true
+        },
+        {
+          "text": "Very little triplet energy reaches the ions",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe transfer step is over 98% efficient and the light is very pure, but few injected charges end up as escaping photons.\u003c/p\u003e"
+    }
+  ]
+}

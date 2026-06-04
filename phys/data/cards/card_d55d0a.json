@@ -1,0 +1,93 @@
+{
+  "id": "card_d55d0a",
+  "slug": "ai-constructs-yang-mills-field",
+  "type": "news",
+  "title": "AI Helps Build the Yang-Mills Field — But Not the Mass Gap",
+  "hook": "Two teams working with AI models from OpenAI and Anthropic produced rigorous constructions of the Yang-Mills field. It's a real dent in a Millennium Prize problem — not the solution.",
+  "key_points": [
+    "In November 2026, two groups using internal AI models from OpenAI and Anthropic announced rigorous constructions of the Yang-Mills field.",
+    "Yang-Mills theory underlies the strong force; making it mathematically rigorous is one of the Millennium Prize problems.",
+    "Neither result touches the mass gap — the half of the problem explaining why the strong force is short-range.",
+    "Both build the field only over short distances; uniqueness over long distances is still unproven.",
+    "The proofs are enormous: one ran to about 1,400 pages, and OpenAI's Lean formalization to over a million lines.",
+    "Mathematicians call the AI-written proofs hard to read — and say the field is reinventing how it works."
+  ],
+  "content_html": "\u003cp\u003eYang-Mills theory is the mathematics behind the strong force, and turning it into a rigorous\nconstruction — plus proving a \u0026quot;mass gap\u0026quot; — is one of the Clay Millennium Prize problems. As Charlie Wood\nreports for Quanta, two groups announced in November 2026 that, working with internal AI models from\nOpenAI and Anthropic, they had rigorously constructed the Yang-Mills field. Neither claims the full prize:\nthe work establishes the foundations of quantum field theory as physicists use it, but \u0026quot;made no progress\non the mass gap.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe scale is striking. One human-led proof swelled to about 1,400 pages; OpenAI's Lean formalization\nruns to over a million lines, with a 287-page English write-up. Experts quoted by Quanta add caveats:\none step uses a \u0026quot;soft\u0026quot; method that John Imbrie called \u0026quot;a bit of a cop-out,\u0026quot; and both constructions only\ncover short distances, leaving uniqueness at long distances open. The same wave of AI-driven results\nalso produced a complete proof for the simpler sigma model. Researchers describe scrambling to keep up —\nand rethinking how they read and verify proofs nobody finds easy to follow.\u003c/p\u003e",
+  "source": {
+    "name": "Quanta Magazine",
+    "authors": [
+      "Charlie Wood"
+    ],
+    "url": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+    "published_at": "2026-12-09",
+    "license": "© Quanta Magazine"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 5,
+  "difficulty": "deep",
+  "created_at": "2026-12-10",
+  "date": "2026-12-09",
+  "related": [
+    {
+      "id": "card_5147d6",
+      "slug": "glueballs-hadrons-without-quarks",
+      "type": "paper",
+      "title": "Glueballs: Particles Made of Pure Force",
+      "hook": "The strong force's carrier sticks to itself, so QCD says you can build a particle out of nothing but glue. Fifty years on, nobody has cleanly identified one.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-15"
+    },
+    {
+      "id": "card_618471",
+      "slug": "ai-agent-certifies-kochen-specker-bound",
+      "type": "paper",
+      "title": "An AI Agent Proves Every 3D Kochen–Specker Set Needs 25+ Vectors",
+      "hook": "An AI agent sped up a decades-old quantum-foundations search 25,000-fold on a laptop — and backed its 'no' answer with Lean-verified certificates.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-11-26"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_d55d0a#0",
+      "format": "quiz",
+      "prompt": "What did the 2026 AI-assisted Yang-Mills results NOT establish?",
+      "choices": [
+        {
+          "text": "The mass gap",
+          "correct": true
+        },
+        {
+          "text": "A rigorous short-distance construction of the field",
+          "correct": false
+        },
+        {
+          "text": "A proof that the work could be machine-checked at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBoth constructions build the field at short distances, but the proofs made no progress on\nthe mass gap — the other half of the Millennium problem.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d55d0a#1",
+      "format": "flip",
+      "prompt": "Why do these results matter even though the Millennium problem isn't solved?",
+      "back_html": "\u003cp\u003eThey put the foundations of quantum field theory, as physicists actually use it, on rigorous\nmathematical footing — reviving an area of mathematical physics that had stalled.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d55d0a#2",
+      "format": "flip",
+      "prompt": "What complaint did mathematicians raise about the AI-written proofs?",
+      "back_html": "\u003cp\u003eThey are huge and hard to read — over a thousand pages, or a million-plus lines of Lean —\nwhich forces researchers to change how they check and absorb results.\u003c/p\u003e"
+    }
+  ]
+}

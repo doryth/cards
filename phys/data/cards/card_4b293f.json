@@ -1,0 +1,129 @@
+{
+  "id": "card_4b293f",
+  "slug": "fermionic-error-correction-is-never-free",
+  "type": "paper",
+  "title": "Fermionic Error Correction Is Never Free",
+  "hook": "Qubit error correction leans on stabilizer operations a laptop can simulate. A new no-go proves the fermionic version can never be that cheap — the easy operations simply cannot do it.",
+  "key_points": [
+    "Fermionic platforms — Majorana qubits, fermionic cold atoms — need error correction to scale, just like qubit platforms.",
+    "The result: any exact, or sufficiently accurate approximate, fermionic error correction requires non-Gaussian operations beyond quadratic free-fermion dynamics.",
+    "Proof route: the logical space of any non-trivial fermionic code contains no pure fermionic Gaussian state, from an incompatibility with Wick's theorem.",
+    "Codeword preparation needs a number of bounded-weight non-Gaussian gates growing at least linearly in both code distance and encoded modes.",
+    "So the overhead rises with protection strength and logical capacity at once — it is intrinsic, not an artifact of a particular scheme.",
+    "Contrast with qubits, where the efficiently classically simulable stabilizer formalism is the standard error-correction framework."
+  ],
+  "content_html": "\u003cp\u003eQubit error correction has a quiet gift at its center: the stabilizer formalism. Stabilizer circuits are efficiently simulable on a classical computer, and yet they are enough to build the codes, encode the data, and run the syndrome extraction. The magic — the genuinely quantum, hard-to-simulate part — can be pushed off to a small set of extra gates. A team including Yifan Tang, Jens Eisert and Zhenhuan Liu has now shown that fermionic platforms get no such gift.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eFermionic architectures are attractive: topologically protected Majorana qubits, fermionic cold atoms. The natural analogue of stabilizer operations there is Gaussian (quadratic, free-fermion) dynamics, which is likewise efficiently simulable. The paper proves this can never suffice. The logical space of any non-trivial fermionic error-correcting code contains no pure fermionic Gaussian state at all — the argument rests on a basic incompatibility between error correction and Wick's theorem, the factorization property that defines Gaussian states. So non-Gaussian resources are not an optimization; they are a requirement.\u003c/p\u003e\n\u003cp\u003eThe quantitative half is the part implementers will feel. Preparing codewords unitarily needs a number of bounded-weight non-Gaussian gates that grows at least linearly with the code distance \u003cem\u003eand\u003c/em\u003e with the number of encoded modes. Overhead therefore climbs on both axes at once: stronger protection costs more, and more logical capacity costs more, independently. The authors also examine fermionic Gaussian operations in entanglement distillation and find they behave differently from their bosonic counterparts. The upshot cuts two ways — it is a hardness result for building fermionic fault tolerance, and a hint that these codes sit outside the reach of classical simulation. Preprint on arXiv.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yifan Tang",
+      "Ingo Roth",
+      "Philippe Faist",
+      "Zi-Wen Liu",
+      "Jens Eisert",
+      "Zhenhuan Liu"
+    ],
+    "url": "https://arxiv.org/abs/2609.15059",
+    "published_at": "2026-09-14",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-09-17",
+  "date": "2026-09-14",
+  "related": [
+    {
+      "id": "card_4c996d",
+      "slug": "distributed-quantum-error-correction",
+      "type": "paper",
+      "title": "Error Correction Across Two Separate Machines",
+      "hook": "A useful quantum computer will be too big to fit in one box. Oxford physicists have now run error correction across two trapped-ion processors linked only by photons.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_3c8403",
+      "slug": "majorana-parity-qubit-coherent-control",
+      "type": "paper",
+      "title": "First-Ever Coherent Control of a Majorana Qubit",
+      "hook": "Majorana zero modes promise qubits that resist noise almost by design. A Delft-led team just demonstrated the first coherent control of one, a step toward fault-tolerant quantum computers.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-10"
+    },
+    {
+      "id": "card_ef1771",
+      "slug": "nonlocal-magic-exactly-measured",
+      "type": "paper",
+      "title": "How Much Quantum Magic Lives in the Correlations?",
+      "hook": "Magic is the resource that makes a quantum computer hard to simulate. A new result pins down exactly how much of it hides in the correlations between two parties rather than in each one's local basis.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-28"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_4b293f#0",
+      "format": "flip",
+      "prompt": "What is the core no-go result about fermionic quantum error correction?",
+      "back_html": "\u003cp\u003eAny exact — or sufficiently accurate approximate — fermionic error-correcting code\nrequires \u003cstrong\u003enon-Gaussian operations\u003c/strong\u003e, beyond the quadratic free-fermion regime. The\ncheap operations are provably not enough.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4b293f#1",
+      "format": "quiz",
+      "prompt": "What does the logical space of a non-trivial fermionic error-correcting code provably lack?",
+      "choices": [
+        {
+          "text": "Any pure fermionic Gaussian state",
+          "correct": true
+        },
+        {
+          "text": "Any entangled state",
+          "correct": false
+        },
+        {
+          "text": "Any state with definite fermion parity",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe proof turns on an incompatibility between fermionic error correction and Wick's\ntheorem, which is exactly what characterizes Gaussian states.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4b293f#2",
+      "format": "flip",
+      "prompt": "How does the non-Gaussian gate cost scale for preparing codewords?",
+      "back_html": "\u003cp\u003eAt least \u003cstrong\u003elinearly in both the code distance and the number of encoded modes\u003c/strong\u003e — so\nthe overhead grows as you ask for more protection and more logical capacity\nsimultaneously.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4b293f#3",
+      "format": "quiz",
+      "prompt": "Why is this a sharp contrast with the qubit setting?",
+      "choices": [
+        {
+          "text": "Qubit error correction is built on stabilizer operations, which are efficiently classically simulable",
+          "correct": true
+        },
+        {
+          "text": "Qubit codes need no entanglement at all",
+          "correct": false
+        },
+        {
+          "text": "Qubit codes have overhead independent of code distance",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe stabilizer formalism gives qubits a classically tractable backbone for error\ncorrection. Fermions get no equivalent free lunch from Gaussian operations.\u003c/p\u003e"
+    }
+  ]
+}

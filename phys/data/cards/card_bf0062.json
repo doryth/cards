@@ -1,0 +1,108 @@
+{
+  "id": "card_bf0062",
+  "slug": "primordial-deuterium-thirty-years",
+  "type": "paper",
+  "title": "957 Deuterium Measurements, Only a Handful of Clouds",
+  "hook": "Primordial deuterium is one of the Big Bang's sharpest tests. An audit of thirty years of papers finds most values are reused — yet the consensus number survives.",
+  "key_points": [
+    "The deuterium-to-hydrogen ratio from distant gas clouds tests Big Bang nucleosynthesis precisely.",
+    "The authors traced 957 published D/H values from 247 papers (1994–2026) back to the absorbers behind them.",
+    "About 80% of observational entries reuse earlier values; only ~11% are new measurements of a cloud.",
+    "The literature behaves like just ~16 equally weighted absorbers, out of 52 distinct ones.",
+    "The consensus 10⁵ D/H ≈ 2.5 is robust, even after dropping the eight most-cited systems."
+  ],
+  "content_html": "\u003cp\u003eThe amount of deuterium left over from the first minutes after the Big Bang is one of cosmology's most precise checks: measured in pristine gas clouds seen against distant quasars, it pins down the density of ordinary matter. But how many independent measurements actually support the textbook number?\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eRichard de Grijs and Giuseppe Bono built a \u0026quot;provenance-aware\u0026quot; database of 957 published primordial D/H values from 247 publications spanning 1994–2026, and traced each back, where possible, to the physical absorber behind it. Of 795 observational entries, 80.1% reuse earlier individual or compiled values; only 11.4% are new determinations of an individual system. They identify 52 distinct absorbers, but the eight most frequent account for 62% of mentions, and a concentration index says the literature is effectively equivalent to only about 16 equally represented absorbers. The good news: the consensus 10⁵ D/H ≈ 2.5 is robust to different absorber-level treatments and survives removing those eight dominant systems. The caution, according to the authors, is that the apparent precision of literature compilations can overstate the independent evidence.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Richard de Grijs",
+      "Giuseppe Bono"
+    ],
+    "url": "https://arxiv.org/abs/2611.02289",
+    "published_at": "2026-11-01",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-05",
+  "date": "2026-11-01",
+  "related": [
+    {
+      "id": "card_cbdb38",
+      "slug": "primordial-helium-anchors-the-big-bang",
+      "type": "paper",
+      "title": "Measuring Helium to Free Cosmology from Theory",
+      "hook": "Cosmologists usually assume standard Big Bang nucleosynthesis when reading the CMB. A sharp new measurement of primordial helium lets them stop assuming — and get the same precision anyway.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_d28d24",
+      "slug": "big-bang-nucleosynthesis-tests-nanograv-phase-transitions",
+      "type": "paper",
+      "title": "Primordial Deuterium Pushes Back on a NANOGrav Explanation",
+      "hook": "A violent phase transition in the early universe could explain NANOGrav's gravitational-wave hum — but deuterium made minutes after the Big Bang may rule out the simplest version.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-23"
+    },
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_bf0062#0",
+      "format": "flip",
+      "prompt": "Why can a literature with hundreds of deuterium values be less independent than it looks?",
+      "back_html": "\u003cp\u003eMost entries reuse earlier individual or compiled values, and a few absorbers dominate — so the\neffective number of independent measurements is far smaller.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bf0062#1",
+      "format": "quiz",
+      "prompt": "What happened to the consensus D/H value when the eight dominant absorbers were removed?",
+      "choices": [
+        {
+          "text": "It survived — the value stays near 10⁵ D/H ≈ 2.5",
+          "correct": true
+        },
+        {
+          "text": "It shifted enough to contradict Big Bang nucleosynthesis",
+          "correct": false
+        },
+        {
+          "text": "No value could be computed anymore",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe audit finds the central value robust, but warns that its apparent precision overstates how\nmuch independent evidence backs it.\u003c/p\u003e"
+    }
+  ]
+}

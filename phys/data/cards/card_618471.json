@@ -1,0 +1,94 @@
+{
+  "id": "card_618471",
+  "slug": "ai-agent-certifies-kochen-specker-bound",
+  "type": "paper",
+  "title": "An AI Agent Proves Every 3D Kochen–Specker Set Needs 25+ Vectors",
+  "hook": "An AI agent sped up a decades-old quantum-foundations search 25,000-fold on a laptop — and backed its 'no' answer with Lean-verified certificates.",
+  "key_points": [
+    "Kochen–Specker sets are vector sets proving quantum outcomes can't all be fixed in advance (contextuality).",
+    "The best known lower bound for the smallest such set in 3D was 24 vectors, from ~12,000-CPU-hour SAT searches.",
+    "The SkyLadder agent climbs the problem one size at a time, logging both improvements and dead ends.",
+    "The key speedup came from searching over basis structures instead of vector graphs.",
+    "It proves every 3D Kochen–Specker set has at least 25 vectors; certificate checkers are proven sound in Lean 4."
+  ],
+  "content_html": "\u003cp\u003eA Kochen–Specker (KS) set is a collection of directions that proves quantum measurement outcomes\ncannot all be pre-assigned — a core result in the foundations of quantum mechanics. How few\nvectors such a set needs in three dimensions is a long-standing open question. Zhengyu Li and\nVijay Ganesh report that an AI agent pushed the lower bound from 24 to 25 vectors.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir protocol, SkyLadder, has the agent climb the problem one size at a time, inventing\ntechniques aimed at measured bottlenecks and recording dead ends as well as wins. The previous\nbound of 24 came from two independent SAT-based searches of about 12,000 CPU-hours each. On one\n8-core laptop, the agent's pipeline reproduces every published result for orders 17 to 23 and is\nreported to be 25,000 times faster at order 23, mostly thanks to searching over basis structures\nrather than vector graphs. Because \u0026quot;nothing exists\u0026quot; claims are only as good as the search's\ncompleteness, certification relies on checkers proven sound in the Lean 4 proof assistant,\ncovering millions of structures. Paper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Zhengyu Li",
+      "Vijay Ganesh"
+    ],
+    "url": "https://arxiv.org/abs/2611.35799",
+    "published_at": "2026-11-26",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-30",
+  "date": "2026-11-26",
+  "related": [
+    {
+      "id": "card_1745b8",
+      "slug": "ai-proof-rules-out-photonic-ghz-states",
+      "type": "paper",
+      "title": "An AI-Found Proof Says Some Entangled Photon States Can't Be Built",
+      "hook": "Can pair-source photonics make high-dimensional GHZ states? For a whole family of cases, no — and the proof was discovered by an AI searching for formal proofs in Lean.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-11-19"
+    },
+    {
+      "id": "card_d4d9c4",
+      "slug": "magic-square-is-the-simplest-perfect-strategy",
+      "type": "paper",
+      "title": "The Magic Square Is Nature's Simplest Perfect Quantum Strategy",
+      "hook": "Quantum players can win the magic-square game every single time. A new proof shows no smaller two-party setup can pull off that trick.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-11-26"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_618471#0",
+      "format": "flip",
+      "prompt": "What does a Kochen–Specker set demonstrate about quantum mechanics?",
+      "back_html": "\u003cp\u003eThat measurement outcomes cannot all be assigned fixed values in advance independent of\nwhat else is measured alongside them — \u003cstrong\u003econtextuality\u003c/strong\u003e.\u003c/p\u003e"
+    },
+    {
+      "id": "card_618471#1",
+      "format": "quiz",
+      "prompt": "Why could the researchers trust the agent's 'no smaller set exists' answer?",
+      "choices": [
+        {
+          "text": "Its enumeration is checked by certificate checkers proven sound in Lean 4",
+          "correct": true
+        },
+        {
+          "text": "Two independent AI agents reached the same conclusion",
+          "correct": false
+        },
+        {
+          "text": "It reproduced the earlier bound of 24 vectors",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA negative search result is only as good as its completeness. SkyLadder requires full\ncoverage by certificate checkers whose soundness is formally proven in Lean 4.\u003c/p\u003e"
+    },
+    {
+      "id": "card_618471#2",
+      "format": "flip",
+      "prompt": "Where did most of the agent's 25,000× speedup come from?",
+      "back_html": "\u003cp\u003eOne reformulation: searching over \u003cstrong\u003ebasis structures\u003c/strong\u003e rather than vector graphs.\u003c/p\u003e"
+    }
+  ]
+}

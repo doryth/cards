@@ -1,0 +1,138 @@
+{
+  "id": "card_cdd348",
+  "slug": "quantum-resource-estimates-need-error-bars",
+  "type": "paper",
+  "title": "How Many Qubits to Break RSA? Probably Not One Number",
+  "hook": "Headline qubit counts for breaking encryption assume error rates real hardware hasn't hit. Feed in measured rates and the estimates grow — and spread out — dramatically.",
+  "key_points": [
+    "Fault-tolerant resource estimates are usually single numbers resting on assumed hardware error rates.",
+    "Measured error rates on large devices sit near 4×10⁻³, not the conventional 10⁻³.",
+    "Using them widens the 90% physical-qubit range about fortyfold and lifts the median about 4.6×.",
+    "Five independent cost models disagree by a stable factor of two — invisible if you use only one tool.",
+    "Two popular estimators can't represent 80–100% of the realistic parameter space; one overflows on AES-256."
+  ],
+  "content_html": "\u003cp\u003eAsk how many qubits it takes to break RSA-2048 and you'll usually get one number. Furqan Nasir and Sher Jeel Ahmad argue that number hides almost everything that matters. Fault-tolerant resource estimates rest on uncertain hardware error rates and on cost models that don't agree with each other — and the convention is to quietly pick optimistic values for both.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir open framework puts evidence-based ranges on surface-code hardware parameters and pushes them through five different cost models, for RSA-2048, ECC-256, AES-256 and a Hubbard-model simulation on a superconducting architecture. The first finding is about inputs: across five large-array devices, demonstrated error rates have a median around 4×10⁻³, not the 10⁻³ most estimates assume. Using measured rates widens the 90% interval for physical qubits about fortyfold and lifts its median about 4.6 times above the conventional estimate.\u003c/p\u003e\n\u003cp\u003eThe second is about models. Two widely used third-party estimators, Azure's Quantum Resource Estimator and Qualtran, agree with each other within about ten percent, yet the five independently built models disagree by a stable factor of two — a structural uncertainty no single tool shows. Worse, both estimators fall outside their representable range for 80–100% of realistic parameters, and the AES-256 gate count overflows one tool's counter outright. The takeaway: quantum-threat timelines deserve error bars, and today's tools break down exactly where real hardware operates.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Furqan Nasir",
+      "Sher Jeel Ahmad"
+    ],
+    "url": "https://arxiv.org/abs/2610.10490",
+    "published_at": "2026-10-07",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-08",
+  "date": "2026-10-07",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4c996d",
+      "slug": "distributed-quantum-error-correction",
+      "type": "paper",
+      "title": "Error Correction Across Two Separate Machines",
+      "hook": "A useful quantum computer will be too big to fit in one box. Oxford physicists have now run error correction across two trapped-ion processors linked only by photons.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_327d2c",
+      "slug": "silicon-spin-qubit-five-nines",
+      "type": "paper",
+      "title": "A Silicon Qubit Gate That Misfires Once in a Million Tries",
+      "hook": "Spin qubits in silicon just crossed 99.999% single-gate fidelity — and getting there meant discovering that some of the field's benchmark numbers were partly artefacts.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "card_80786e",
+      "slug": "neutral-atom-quantum-roadmap",
+      "type": "paper",
+      "title": "The Neutral-Atom Roadmap to a Useful Quantum Computer",
+      "hook": "Fifty-plus researchers from the atom-array world lay out what it would actually take to get practical quantum advantage — and how you'd prove you had it.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_cdd348#0",
+      "format": "flip",
+      "prompt": "What's wrong with reporting a single number for qubits needed to break RSA-2048?",
+      "back_html": "\u003cp\u003eIt hides uncertainty in hardware error rates and disagreement between cost models —\nboth of which can shift the answer by large factors.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cdd348#1",
+      "format": "quiz",
+      "prompt": "What happens to physical-qubit estimates when measured error rates replace the conventional 10⁻³?",
+      "choices": [
+        {
+          "text": "The median rises about 4.6× and the 90% range widens about fortyfold",
+          "correct": true
+        },
+        {
+          "text": "The estimate stays roughly the same but becomes more precise",
+          "correct": false
+        },
+        {
+          "text": "The estimate drops, because real hardware beats assumptions",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDemonstrated rates sit near 4×10⁻³ across five large-array devices; propagating them\nmakes estimates both larger and far more uncertain.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cdd348#2",
+      "format": "quiz",
+      "prompt": "Why can't a single resource-estimation tool reveal the factor-of-two model uncertainty?",
+      "choices": [
+        {
+          "text": "It only appears when you compare independently structured cost models",
+          "correct": true
+        },
+        {
+          "text": "The tools deliberately round their outputs to hide it",
+          "correct": false
+        },
+        {
+          "text": "It only shows up on actual quantum hardware",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eFive cost models disagree by a stable factor of two on the same inputs — a structural\nuncertainty no one tool exposes on its own.\u003c/p\u003e"
+    }
+  ]
+}

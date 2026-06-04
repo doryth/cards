@@ -1,0 +1,106 @@
+{
+  "id": "card_4b14d2",
+  "slug": "ionized-superstructure-at-cosmic-dawn",
+  "type": "paper",
+  "title": "A Giant Cleared-Out Bubble in the Early Universe",
+  "hook": "When most of the early universe was still foggy with neutral hydrogen, one vast stretch of space was almost perfectly clear — and no crowd of galaxies explains it.",
+  "key_points": [
+    "Reionization is when the first galaxies' light stripped electrons from the neutral hydrogen filling the young universe.",
+    "Using an AI foundation model on JWST data, researchers found a galaxy at z≈7.57 with strong light leaking through at z≈6.8.",
+    "The transparent region spans about 210 comoving megaparsecs, far larger than typical ionized bubbles.",
+    "Its neutral fraction is about two parts per million, while the cosmic average then was around 40%.",
+    "There's no galaxy overdensity nearby, in tension with the standard 'inside-out' picture of reionization."
+  ],
+  "content_html": "\u003cp\u003eFor a few hundred million years after the Big Bang, the universe was filled with neutral hydrogen\nthat absorbed ultraviolet light. As the first galaxies switched on, they carved out ionized bubbles\nthat grew and merged until the fog lifted. Standard models say this happened \u0026quot;inside-out\u0026quot;: the\nbiggest bubbles should surround the densest crowds of galaxies.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn an arXiv preprint, Yue, Fan and colleagues report a striking exception. A foundation model\ntrained on JWST data picked out a luminous galaxy at redshift 7.567 whose light passes cleanly\nthrough intervening gas at redshift about 6.8. The transparent stretch spans around 210 comoving\nmegaparsecs, with a neutral hydrogen fraction of roughly two parts per million at a time when the\ncosmic average was about 40%. Simulations give a random sightline about a one-in-100,000 chance of\nshowing this, and there's no galaxy overdensity to account for it. The authors say it severely\nchallenges existing reionization models. Paper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Minghao Yue",
+      "Yongda Zhu",
+      "Jiani Ding",
+      "Xiaohui Fan",
+      "Yufeng Luo"
+    ],
+    "url": "https://arxiv.org/abs/2609.36656",
+    "published_at": "2026-09-29",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-01",
+  "date": "2026-09-29",
+  "related": [
+    {
+      "id": "card_98ffd1",
+      "slug": "jwst-sharp-cosmic-daybreak",
+      "type": "paper",
+      "title": "Did the First Galaxies Switch On All at Once?",
+      "hook": "JWST finds bright galaxies out to redshift 14.5 — then nothing. A new analysis argues starlight began abruptly at z = 15, just as wave-like dark matter predicts.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-23"
+    },
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ca452e",
+      "slug": "cosmocube-listening-to-the-dark-ages",
+      "type": "news",
+      "title": "A Suitcase Satellite to Hear the Universe Before Stars",
+      "hook": "Earth is too noisy to hear the universe's dark ages. CosmoCube plans to hide behind the Moon and listen for a faint signal from before the first stars switched on.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-28"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_4b14d2#0",
+      "format": "flip",
+      "prompt": "What is cosmic reionization?",
+      "back_html": "\u003cp\u003eThe era when light from the first galaxies \u003cstrong\u003eionized\u003c/strong\u003e the neutral hydrogen filling the\nyoung universe, making it transparent.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4b14d2#1",
+      "format": "quiz",
+      "prompt": "Why does this ionized superstructure challenge standard models?",
+      "choices": [
+        {
+          "text": "It's enormous and nearly fully ionized, yet has no excess of galaxies to power it",
+          "correct": true
+        },
+        {
+          "text": "It's full of neutral hydrogen, exactly as models predict",
+          "correct": false
+        },
+        {
+          "text": "It was found in the present-day universe",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eInside-out reionization expects big ionized regions around clusters of galaxies. This\none is huge and clear with no galaxy overdensity — simulations give it a ~1-in-100,000 chance.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4b14d2#2",
+      "format": "flip",
+      "prompt": "What role did AI play in this discovery?",
+      "back_html": "\u003cp\u003eA \u003cstrong\u003efoundation model\u003c/strong\u003e trained on JWST datasets flagged the galaxy, which the authors\ncall the first case of deep learning discovering a previously unknown astrophysical phenomenon.\u003c/p\u003e"
+    }
+  ]
+}

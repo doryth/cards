@@ -1,0 +1,111 @@
+{
+  "id": "card_0ee39a",
+  "slug": "isolated-dark-galaxy-j1351",
+  "type": "paper",
+  "title": "A Dark Galaxy Found by Its Hydrogen",
+  "hook": "FAST picked up a small hydrogen cloud with no stars in it. Its motions imply about 200 times more dark matter than ordinary matter — a rare, clean lab for dark matter without starlight in the way.",
+  "key_points": [
+    "China's FAST radio telescope found J1351+0039 in a blind survey for neutral hydrogen gas.",
+    "Deep DESI Legacy Survey images show no optical counterpart, capping its stars at about 150,000 solar masses.",
+    "Its dynamical mass is about 1.3×10^8 suns, versus 4.8×10^5 suns of hydrogen.",
+    "That gives a dark-to-baryonic mass ratio of about 200 — overwhelmingly dark matter.",
+    "Its gas is held up by random motions, not rotation, matching predicted RELHICs: starless clouds left by reionization."
+  ],
+  "content_html": "\u003cp\u003eTheory predicts that the universe should be dotted with small dark matter halos that never managed to form stars, holding only a wisp of hydrogen gas — \u0026quot;Reionization-Limited HI Clouds,\u0026quot; or RELHICs. Jin-Long Xu, Alejandro Benitez-Llambay and colleagues report on arXiv what they call one of the most promising isolated candidates yet: J1351+0039.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe object turned up in a blind survey for neutral hydrogen with the 500-meter FAST radio telescope. Deep optical imaging from the DESI Legacy Survey shows nothing at that spot, limiting any stars to about 1.5×10^5 solar masses. The hydrogen amounts to about 4.8×10^5 suns, but the gas motions imply a total dynamical mass near 1.3×10^8 — a dark-to-baryonic ratio of roughly 200. Its gas shows only weak rotation and is mostly held up by internal random motions, the pressure-supported state expected for a RELHIC. Along with Cloud-9, it offers a chance to study dark matter and gas physics with no star formation muddying the picture.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jin-Long Xu",
+      "Alejandro Benitez-Llambay",
+      "Ming Zhu",
+      "Chuan-Peng Zhang",
+      "Nai-Ping Yu",
+      "Xiao-Lan Liu",
+      "Mei Ai",
+      "Ruilei Zhou",
+      "Bin Liu"
+    ],
+    "url": "https://arxiv.org/abs/2609.29852",
+    "published_at": "2026-09-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-28",
+  "date": "2026-09-24",
+  "related": [
+    {
+      "id": "card_853e23",
+      "slug": "starless-galaxy-cloud-9",
+      "type": "paper",
+      "title": "A Galaxy With No Stars At All?",
+      "hook": "Cloud-9 moves like a galaxy but shows no starlight. The deepest images yet — ten times deeper than before — still find nothing, strengthening the case for a galaxy made almost purely of dark matter.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-21"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_c39c54",
+      "slug": "dark-subhalos-fake-galaxy-rotation",
+      "type": "paper",
+      "title": "Dark Matter Clumps Can Fake a Spinning Galaxy",
+      "hook": "Simulated dwarf galaxies with no rotation built in start looking like they rotate — after an invisible dark matter clump barrels through them.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_0ee39a#0",
+      "format": "flip",
+      "prompt": "How can astronomers find a galaxy that has no stars?",
+      "back_html": "\u003cp\u003eBy its gas. FAST detected J1351+0039's neutral hydrogen in radio, and deep optical images\nthen confirmed there's no starlight at the same spot.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0ee39a#1",
+      "format": "quiz",
+      "prompt": "What does J1351+0039's dark-to-baryonic mass ratio of about 200 tell us?",
+      "choices": [
+        {
+          "text": "It is overwhelmingly dominated by dark matter",
+          "correct": true
+        },
+        {
+          "text": "It contains 200 times more stars than gas",
+          "correct": false
+        },
+        {
+          "text": "It is 200 times heavier than the Milky Way",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIts motions imply about 1.3×10^8 solar masses, while visible hydrogen is only 4.8×10^5 —\nnearly all the mass is unseen.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0ee39a#2",
+      "format": "flip",
+      "prompt": "Why does it matter that J1351+0039's gas is pressure-supported rather than rotating?",
+      "back_html": "\u003cp\u003eThat's the signature predicted for RELHICs — starless hydrogen clouds in small dark matter\nhalos — so it strengthens the case that this is one.\u003c/p\u003e"
+    }
+  ]
+}

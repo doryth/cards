@@ -1,0 +1,97 @@
+{
+  "id": "card_bdfcf0",
+  "slug": "is-there-a-maximum-force",
+  "type": "paper",
+  "title": "Is There a Maximum Force in Nature?",
+  "hook": "Relativity caps speed at c. A bold conjecture says gravity caps force too, at a scale set by c⁴/G — and new work tests how that limit shifts in extra dimensions and modified gravity.",
+  "key_points": [
+    "Gibbons and Schiller conjectured that general relativity bounds any force by a value set by c⁴/G.",
+    "That combination of constants is an astronomically large force, but finite.",
+    "The new study derives force bounds for stable, horizonless compact objects in several theories of gravity.",
+    "It uses the absence of light rings (circular photon orbits) as the criterion for stability.",
+    "The bounds change with spacetime dimension and with higher-curvature corrections to gravity."
+  ],
+  "content_html": "\u003cp\u003eSpecial relativity gives nature a speed limit. Could general relativity give it a force limit? Gary Gibbons and Christoph Schiller conjectured exactly that: the maximum force anything can exert is bounded by a value built from the speed of light and Newton's constant, c⁴/G — a gigantic number, but a finite one.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn new work, Sanhitaa Guha puts concrete bounds on the force inside stable, self-gravitating, horizonless compact objects — stars and star-like bodies, not black holes — across several theories: general relativity in any number of dimensions, braneworld gravity, pure Lovelock gravity and Einstein–Gauss–Bonnet gravity. The key tool is the link between photon rings and stability: an object with no light ring (no circular orbit for light) is treated as stable.\u003c/p\u003e\n\u003cp\u003eThe analysis tracks how the resulting bounds depend on spacetime dimension and on higher-curvature modifications to gravity, allowing radial and tangential pressures inside the object to differ. It is a theory exercise, but it sharpens a provocative idea — that a maximum force may be one more fingerprint of how gravity is built.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Sanhitaa Guha"
+    ],
+    "url": "https://arxiv.org/abs/2611.15405",
+    "published_at": "2026-11-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "gravity-orbits",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 2,
+  "difficulty": "deep",
+  "created_at": "2026-11-16",
+  "date": "2026-11-11",
+  "related": [
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_cedba6",
+      "slug": "big-g-measurement-disagreement",
+      "type": "news",
+      "title": "We Still Can't Agree on How Strong Gravity Is",
+      "hook": "Gravity is the force we've known longest and measure worst. A decade-long NIST experiment, unsealed after ten years, disagrees with the other leading result — and nobody knows why.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-20"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_bdfcf0#0",
+      "format": "flip",
+      "prompt": "What does the maximal force conjecture claim?",
+      "back_html": "\u003cp\u003eThat in general relativity there is an upper bound on force, set by the\ncombination of constants \u003cstrong\u003ec⁴/G\u003c/strong\u003e — much as relativity sets c as a speed limit.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bdfcf0#1",
+      "format": "quiz",
+      "prompt": "In this study, what signals that a horizonless compact object is stable?",
+      "choices": [
+        {
+          "text": "It has no light rings — no circular orbits for photons",
+          "correct": true
+        },
+        {
+          "text": "It has an event horizon",
+          "correct": false
+        },
+        {
+          "text": "Its pressure is the same in every direction",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe analysis links stability to photon-ring structure and adopts the absence of\nlight rings as its stability criterion; pressures are allowed to be anisotropic.\u003c/p\u003e"
+    }
+  ]
+}

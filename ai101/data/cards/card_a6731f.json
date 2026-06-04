@@ -1,0 +1,140 @@
+{
+  "id": "card_a6731f",
+  "slug": "the-agentic-web",
+  "type": "news",
+  "title": "The Agentic Web: When AI, Not People, Browses the Internet",
+  "hook": "Back in 2001, the web's inventor imagined software agents running errands online for us. It's finally happening, and it could change who the web is built for.",
+  "key_points": [
+    "AI agents now search, book, buy, and send messages online for people, creating an 'agentic web' that runs beside the human one.",
+    "Tim Berners-Lee's 2001 'Semantic Web' needed sites to add special labels for machines. Few did, so it stalled.",
+    "Today's agents read ordinary pages and screenshots and click through sites the way people do, so no labels are needed.",
+    "Two paths: agents that use the same sites people do, or separate text-and-code connectors built just for agents.",
+    "Risks: fewer human visits to sites that live on ads, and agents steering you toward their maker's products or paid placements."
+  ],
+  "content_html": "\u003cp\u003eIn a 2001 Scientific American article, Tim Berners-Lee, who invented the web, described a \u0026quot;Semantic Web\u0026quot;: software agents that would handle tasks for you, such as booking a doctor's appointment. In a November 2026 MIT Technology Review feature, Grace Huckins argues that this idea has arrived in a different form: \u0026quot;We're facing not the semantic web but the agentic web.\u0026quot; Personal agents such as Meta's Muse, OpenAI's Dots, and Anthropic's Claude Duet now search, book, shop, and sort email for their users.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe Semantic Web stalled because it needed every site owner to add machine-readable labels. Agents built on large language models skip that step: they read ordinary text and screenshots and click through sites the way a person would. Huckins describes two possible designs. In one, agents use the same sites people do. In the other, agents use separate text-and-code connectors, which in effect gives them their own web. Payment connectors are one example: they let an agent pay without seeing your card number, and you still confirm each purchase.\u003c/p\u003e\n\u003cp\u003eThe piece is cautious about what this means. Sites that depend on human visits and ad money could lose readers to agents and AI summaries. An agent might also quietly steer you toward its maker's products or toward paid placements. On the plus side, voice-driven agents could make the web easier to use for older people and people with disabilities. The experts quoted agree that it's early and nobody knows how it will play out, including whether the human web will remain the main way people go online. MIT Technology Review has the full story.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Grace Huckins"
+    ],
+    "url": "https://technologyreview.com/2026/11/02/1147846/the-agentic-web-is-here",
+    "published_at": "2026-11-02",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-search",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-11-02",
+  "date": "2026-11-02",
+  "related": [
+    {
+      "id": "card_b82a05",
+      "slug": "websites-block-ai-agents",
+      "type": "news",
+      "title": "Websites Are Starting to Shut Out AI Agents",
+      "hook": "AI agents are supposed to browse, book, and shop for you. A growing number of websites don't want them there, and that could limit what your agent can actually do.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-17"
+    },
+    {
+      "id": "card_6a1fc9",
+      "slug": "amazon-blocks-meta-muse",
+      "type": "news",
+      "title": "Amazon Blocks Meta's Shopping Agent",
+      "hook": "You told an AI to buy something for you. The store decided it wasn't allowed to. Amazon just cut off Meta's Muse agent — and surfaced the question nobody had answered yet.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-21"
+    },
+    {
+      "id": "card_6a8700",
+      "slug": "google-zero-traffic-collapse",
+      "type": "news",
+      "title": "'Google Zero' and the End of the Web's Old Deal",
+      "hook": "For decades the bargain was simple: Google indexed your website and sent you visitors. AI answers are quietly ending that trade — and the web you search is built on it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "card_d6b210",
+      "slug": "openai-dots-agents",
+      "type": "news",
+      "title": "OpenAI Launches Dots, Always-On Agents to Rival Meta's Muse",
+      "hook": "OpenAI popularized the chatbot but fell behind on agents that run in the background. At DevDay it answered with Dots: assistants that work across your apps and learn your preferences.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-29"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_a6731f#0",
+      "format": "quiz",
+      "prompt": "Why are today's AI agents taking off when the 2001 'Semantic Web' idea of web agents stalled?",
+      "choices": [
+        {
+          "text": "They read ordinary pages and click through sites, so websites don't need to add special labels",
+          "correct": true
+        },
+        {
+          "text": "Websites finally added the machine-readable labels the Semantic Web asked for",
+          "correct": false
+        },
+        {
+          "text": "Governments now require websites to support AI agents",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe Semantic Web needed site owners to add machine-readable labels, and few did.\nAI agents built on large language models skip that step: they work with the web as it already is.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a6731f#1",
+      "format": "flip",
+      "prompt": "What are the two ways the agentic web could be built?",
+      "back_html": "\u003cp\u003eAgents that browse the same sites people use, scrolling, clicking, and typing,\nor separate text-and-code connectors made just for agents, which split\nthe agent experience from the human one.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a6731f#2",
+      "format": "quiz",
+      "prompt": "Which risk does the agentic web pose for websites that earn money from ads?",
+      "choices": [
+        {
+          "text": "Fewer people visit the sites themselves, so fewer people see the ads",
+          "correct": true
+        },
+        {
+          "text": "Agents click on every ad, which drives the price of ads too high",
+          "correct": false
+        },
+        {
+          "text": "Search engines stop listing sites that allow AI agents",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWhen an agent or an AI summary handles the task, people click through to sites less often,\nand those sites earn less from ads.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "card_3b0211",
+  "slug": "nvidia-pair-home-ai",
+  "type": "news",
+  "title": "Nvidia's Free Tool Turns Your Spare Computers Into an AI Cluster",
+  "hook": "Personal AI Router pools the idle machines around your house into one pot of AI compute — so the model runs at home, on your hardware, instead of in someone's cloud.",
+  "key_points": [
+    "Nvidia announced Personal AI Router (PAIR), a free tool for local AI work, per The Verge.",
+    "Despite the name it isn't hardware — it's open-source software that syncs your home computers.",
+    "It targets local inference tools people already use, like Ollama and LM Studio.",
+    "'Inference' means running a trained model to get an answer, as opposed to training it.",
+    "Running a model locally keeps your prompts on your own machines rather than a company's servers.",
+    "The tradeoff: home hardware runs smaller, weaker models than the frontier ones online."
+  ],
+  "content_html": "\u003cp\u003eNvidia has released Personal AI Router, or PAIR: free software that links the computers around your home into a single pool of AI compute. The name is misleading in a specific way — it is not a box you plug into the wall. It's open-source software, and The Verge reports it plugs into the local-AI tools enthusiasts already run, like Ollama and LM Studio.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003e\u0026quot;Inference\u0026quot; is the jargon for the everyday act of using a model: you type, it answers. Training a model needs a data center; inference, for smaller models, can happen on a decent laptop or a gaming PC. PAIR's pitch is that most households now have several such machines sitting idle most of the day.\u003c/p\u003e\n\u003cp\u003eThe appeal isn't only cost. When a model runs on your hardware, your prompts never leave your house — no account, no terms of service, no logs on someone else's server. That's a real privacy difference from any cloud chatbot.\u003c/p\u003e\n\u003cp\u003eThe tradeoff is equally real, and worth being clear-eyed about: the models you can run at home are smaller and less capable than the frontier ones you reach through a browser. Local AI is a genuine option, not a drop-in replacement.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Antonio G. Di Benedetto"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/989435/nvidia-pair-personal-ai-router-home-local-llm-compute-tool-rtx-macbook",
+    "published_at": "2026-09-03",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "choosing-tools",
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "open-source",
+    "inference"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-07",
+  "date": "2026-09-03",
+  "related": [
+    {
+      "id": "card_b49602",
+      "slug": "free-vs-paid-ai",
+      "type": "concept",
+      "title": "Free vs Paid Tools",
+      "hook": "The free tier is enough for most people most of the time. Paid plans mostly buy you the smarter model, higher limits, and stronger privacy — useful only if you'll actually use them.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ba06cb",
+      "slug": "apple-private-cloud-ai",
+      "type": "news",
+      "title": "Can Cloud AI Be Private? Apple's Bet",
+      "hook": "Apple's pitch for its AI is privacy: small models run on your device, and bigger ones run in the cloud — even on Google's servers — in a way Apple says gives the host no access to your data.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-09"
+    },
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_3b0211#0",
+      "format": "quiz",
+      "prompt": "What does Nvidia's Personal AI Router actually do?",
+      "choices": [
+        {
+          "text": "Free open-source software that pools your home computers to run AI models locally",
+          "correct": true
+        },
+        {
+          "text": "A hardware router that speeds up your internet for chatbots",
+          "correct": false
+        },
+        {
+          "text": "A paid subscription to Nvidia's cloud AI service",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDespite 'router' in the name, PAIR is software: it syncs the machines you already\nown so local tools like Ollama and LM Studio can share their compute.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3b0211#1",
+      "format": "flip",
+      "prompt": "What is 'inference,' and why does running it at home appeal to some people?",
+      "back_html": "\u003cp\u003eInference is running a trained model to get an answer. Doing it locally keeps your\nprompts on your own machines instead of sending them to a company's servers.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3b0211#2",
+      "format": "flip",
+      "prompt": "What's the honest downside of running AI on your own computers?",
+      "back_html": "\u003cp\u003eHome hardware can only handle smaller, less capable models. The frontier systems\nneed data-center-scale machines you can't replicate in a spare room.\u003c/p\u003e"
+    }
+  ]
+}

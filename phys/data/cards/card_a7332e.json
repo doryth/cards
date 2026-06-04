@@ -1,0 +1,105 @@
+{
+  "id": "card_a7332e",
+  "slug": "galactic-center-excess-look-elsewhere",
+  "type": "paper",
+  "title": "Maybe the Galactic Center Glow Is Just Bad Timing",
+  "hook": "For nearly two decades a gamma-ray excess at the Milky Way's heart has been pinned on dark matter or hidden pulsars. A new simulation suggests a third option: we caught a passing fluctuation.",
+  "key_points": [
+    "Fermi-LAT sees extra GeV gamma rays from the galactic center; dark matter and unseen millisecond pulsars are the leading explanations.",
+    "Both readings depend on modelling the diffuse gamma-ray glow from cosmic rays, usually assumed steady and symmetric.",
+    "The authors simulate Milky Way analogs with full magnetohydrodynamics and time-dependent cosmic-ray transport.",
+    "Snapshot emission minus the time-averaged baseline leaves residuals up to several times larger than the observed excess.",
+    "Some snapshots produce residuals whose spectrum and shape resemble the real excess.",
+    "They argue the excess may be a look-elsewhere effect: a transient fluctuation seen at an unlucky moment."
+  ],
+  "content_html": "\u003cp\u003eThe Fermi telescope has seen more GeV gamma rays from the Milky Way's center than standard models predict for almost twenty years, and the debate has mostly been two-sided: annihilating dark matter, or a hidden crowd of millisecond pulsars. Both camps, though, first subtract a model of the ordinary diffuse glow made by cosmic rays hitting gas — and that model is usually treated as steady and symmetric.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIsabel Sands and Philip Hopkins (arXiv, October 2026) ran magnetohydrodynamic simulations of Milky Way look-alikes that track cosmic rays as they move and change over time. Comparing each instant to the long-run average, they find residuals that can be several times bigger than the Fermi excess, in a wide range of shapes and spectra — and in some snapshots, ones that look a lot like the real thing.\u003c/p\u003e\n\u003cp\u003eTheir conclusion is cautious: the excess \u003cem\u003emay\u003c/em\u003e be a look-elsewhere effect, a temporary fluctuation that happened to be on display when we looked. It doesn't rule out dark matter, but it argues that future Fermi analyses need templates that let the background itself vary in time.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Isabel S. Sands",
+      "Philip F. Hopkins"
+    ],
+    "url": "https://arxiv.org/abs/2610.32845",
+    "published_at": "2026-10-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-26",
+  "date": "2026-10-23",
+  "related": [
+    {
+      "id": "card_cb7f47",
+      "slug": "milky-way-gamma-ray-glow-dark-matter",
+      "type": "news",
+      "title": "The Milky Way's Mystery Glow Might Really Be Dark Matter",
+      "hook": "A gamma-ray haze at the galaxy's center has split scientists for years between 'hidden neutron stars' and 'dark matter.' Machine learning just tipped the scales.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-30"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_43551e",
+      "slug": "fermi-halo-glow-is-fermi-bubbles",
+      "type": "paper",
+      "title": "That Gamma-Ray Halo Is Real — But Probably Not Dark Matter",
+      "hook": "A recently reported gamma-ray glow around the Milky Way was pitched as a dark matter signal. A careful refit finds the glow is real, but the Fermi Bubbles can explain it.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-07"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a7332e#0",
+      "format": "flip",
+      "prompt": "Why does the diffuse cosmic-ray glow matter when interpreting the galactic center gamma-ray excess?",
+      "back_html": "\u003cp\u003eThe excess is what's left after subtracting a model of that diffuse glow. If the model\nassumes steady, symmetric cosmic rays and reality fluctuates, the leftover can be an artifact.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a7332e#1",
+      "format": "quiz",
+      "prompt": "What new explanation for the galactic center excess do Sands and Hopkins propose?",
+      "choices": [
+        {
+          "text": "A transient fluctuation in diffuse emission from stellar sources, seen at an unlucky moment",
+          "correct": true
+        },
+        {
+          "text": "Dark matter particles annihilating in a dense central halo",
+          "correct": false
+        },
+        {
+          "text": "A newly discovered population of millisecond pulsars",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTheir time-dependent simulations show diffuse emission swinging well above its average,\nsometimes mimicking the excess — a look-elsewhere effect rather than a new source.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a7332e#2",
+      "format": "flip",
+      "prompt": "What simplification in standard galactic gamma-ray models do these simulations drop?",
+      "back_html": "\u003cp\u003eThe steady-state, axisymmetric treatment of cosmic rays. The simulations instead follow\ncosmic-ray transport through time with full magnetohydrodynamics.\u003c/p\u003e"
+    }
+  ]
+}

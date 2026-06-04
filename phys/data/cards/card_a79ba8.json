@@ -1,0 +1,117 @@
+{
+  "id": "card_a79ba8",
+  "slug": "decoded-quantum-interferometry-advantage",
+  "type": "paper",
+  "title": "A Quantum Optimization Algorithm With a Proven Edge",
+  "hook": "Decoded quantum interferometry turns optimization into a decoding problem. Two new papers prove it beats every efficient classical algorithm on structured tasks, in queries and in memory.",
+  "key_points": [
+    "DQI (Jordan et al., Nature 2025) exploits a duality between optimization and error-correcting codes.",
+    "Kramer, Eisert and co-authors prove DQI beats all polynomial-time classical algorithms in an oracle setting.",
+    "On 'folded OPI' at code rate 0.3, DQI scores ~0.85 and a modified version ~0.95; classical stalls near 0.65.",
+    "Wu and Yang prove an unconditional memory advantage in a streaming setting.",
+    "Their DQI variant satisfies 93% of constraints in polylog space; 76% classically needs polynomial space."
+  ],
+  "content_html": "\u003cp\u003eDecoded quantum interferometry (DQI), introduced by Jordan and colleagues in Nature in 2025, is\na quantum algorithm for approximate optimization. It works by exploiting a duality between\noptimization and error-correcting codes. On a problem called optimal polynomial intersection\n(OPI) it reaches approximations that every known classical algorithm needs exponential time for.\nThe open question was whether that gap can be proven, rather than just observed against today's\nbest classical methods. Two papers this week say yes, in different ways.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMaximilian Kramer, Elies Gil-Fuster, Benjamin Jones, Jens Eisert and Franz Schreiber prove a\nstrict separation in an oracle setting. On \u0026quot;folded OPI\u0026quot;, where the acceptance sets are random\nand accessed only through membership queries, at code rate 0.3 DQI scores about 0.85 and a\nmodified version about 0.95. Beating the classical threshold of 0.65 by any fixed margin requires\nsuper-polynomially many classical queries. Separately, Kewen Wu and Guangxu Yang\n(\u003ca href=\"https://arxiv.org/abs/2610.01902\"\u003earXiv:2610.01902\u003c/a\u003e) prove an unconditional advantage in\nmemory. They use a generalization of OPI with a streamed input. A DQI variant reads the input\nonce with polylogarithmic space and satisfies 93% of constraints, while any classical algorithm\nthat satisfies even 76% needs polynomial space, however many passes or however much time it gets.\nBoth results rely on structured problems, which is consistent with the broader picture that\nquantum speedups need structure.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Maximilian J. Kramer",
+      "Elies Gil-Fuster",
+      "Benjamin D. M. Jones",
+      "Jens Eisert",
+      "Franz J. Schreiber"
+    ],
+    "url": "https://arxiv.org/abs/2610.02145",
+    "published_at": "2026-10-01",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-05",
+  "date": "2026-10-01",
+  "related": [
+    {
+      "id": "card_9ababf",
+      "slug": "quantum-speedups-need-structure-or-depth",
+      "type": "paper",
+      "title": "Why Quantum Speedups Need Structure",
+      "hook": "A long-standing conjecture says quantum computers can't beat classical ones on unstructured problems. It's now settled for parallel algorithms — and depth is the deciding resource.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_363e98",
+      "slug": "shallow-circuit-quantum-advantage",
+      "type": "paper",
+      "title": "Quantum Advantage From an Extremely Shallow Circuit",
+      "hook": "A proof of quantumness you can check on a laptop, run by a quantum circuit only log-log-deep — no mid-circuit measurements, no feed-forward, just run the circuit and sample.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_e21b25",
+      "slug": "unconditional-shallow-circuit-advantage",
+      "type": "paper",
+      "title": "Quantum Advantage With No Assumptions Attached",
+      "hook": "Most quantum advantage claims rest on an unproven hardness assumption. This one rests on a theorem — and the quantum circuit only needs depth eight in a line.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-18"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_a79ba8#0",
+      "format": "flip",
+      "prompt": "What is the core idea behind decoded quantum interferometry (DQI)?",
+      "back_html": "\u003cp\u003eIt uses a duality between optimization and coding theory: approximately solving the\noptimization problem is turned into decoding an error-correcting code.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a79ba8#1",
+      "format": "quiz",
+      "prompt": "What kind of advantage did the streaming-setting paper prove for DQI?",
+      "choices": [
+        {
+          "text": "Memory: DQI needs only polylog space where classical needs polynomial space",
+          "correct": true
+        },
+        {
+          "text": "Energy: DQI uses less power than a classical CPU",
+          "correct": false
+        },
+        {
+          "text": "Accuracy: DQI finds the exact optimum every time",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIn one pass over the input with polylogarithmic space, a DQI variant satisfies 93% of\nconstraints. Any classical algorithm hitting even 76% needs polynomial space.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a79ba8#2",
+      "format": "flip",
+      "prompt": "What's the catch in the query-based advantage proof?",
+      "back_html": "\u003cp\u003eIt holds in an oracle setting: the problem's acceptance sets are random and only reachable\nthrough membership queries, so it isn't yet a speedup on a concrete real-world instance.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "card_458060",
+  "slug": "alphafold-watches-proteins-fold",
+  "type": "paper",
+  "title": "Proteins Start Folding Before They're Finished",
+  "hook": "A protein begins to take shape while the cell is still building it. Researchers used AlphaFold to sketch that process step by step, right up to the moment one ties itself in a knot.",
+  "key_points": [
+    "Ribosomes build proteins one amino acid at a time, and the early part can fold before the rest exists.",
+    "This order matters: it can guide a protein to its proper shape or lead to misfolding and clumping.",
+    "Researchers asked AlphaFold 3 to predict the shape of longer and longer pieces of three small proteins.",
+    "For one of them, the predictions matched a shape change already seen in experiments.",
+    "For a knotted protein, the knot appeared at amino acid 78 of 92, a prediction that still needs lab testing."
+  ],
+  "content_html": "\u003cp\u003eTextbook diagrams often show a protein as a finished string that then folds up. In cells, folding\ncan start much sooner. As the chain emerges from the ribosome, its first section may already be\ncurling into shape.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThose in-between shapes are fleeting and hard to capture. In Protein Science, researchers tried a\nshortcut: give AlphaFold 3 longer and longer pieces of a protein and line up the predictions like\nframes of a film. They did this for three small, well-studied examples. For one, the frames\nreproduced a helix-to-strand switch that experiments had already observed.\u003c/p\u003e\n\u003cp\u003eThe most striking case was a protein whose chain is tied in a knot. The knot showed up once 78 of its\n92 amino acids were in place. AlphaFold was built to predict structures, not motion, so these frames\nare best read as hypotheses that complement lab work.\u003c/p\u003e",
+  "source": {
+    "name": "Protein Science",
+    "authors": [
+      "Ferrari E"
+    ],
+    "url": "https://doi.org/10.1002/pro.70925",
+    "published_at": "2027-01-01",
+    "license": "© the authors"
+  },
+  "topic_ids": [
+    "molecules-of-life",
+    "the-cell"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-31",
+  "date": "2027-01-01",
+  "related": [
+    {
+      "id": "card_280170",
+      "slug": "proteins-the-workhorses",
+      "type": "concept",
+      "title": "Proteins: The Cell's Workhorses",
+      "hook": "Strings of amino acids fold into intricate shapes that become almost every working machine in the cell — from enzymes to muscle.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_88ba5a",
+      "slug": "from-dna-to-protein",
+      "type": "concept",
+      "title": "From DNA to Protein: The Central Dogma",
+      "hook": "Your DNA is a recipe book locked in the nucleus — so the cell copies a single recipe to RNA, carries it out, and reads it to build a protein.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_eb0cf2",
+      "slug": "limits-of-protein-fold-diversity",
+      "type": "paper",
+      "title": "Why Nature Uses Only a Sliver of All Possible Protein Shapes",
+      "hook": "Proteins could in principle fold into a vast variety of shapes, yet nature uses only a small fraction of them. Physics, or the accidents of evolutionary history?",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-11-24"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_280170",
+      "slug": "proteins-the-workhorses",
+      "type": "concept",
+      "title": "Proteins: The Cell's Workhorses",
+      "hook": "Strings of amino acids fold into intricate shapes that become almost every working machine in the cell — from enzymes to muscle.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_458060#0",
+      "format": "flip",
+      "prompt": "What is co-translational folding?",
+      "back_html": "\u003cp\u003eA protein starting to \u003cstrong\u003efold while the ribosome is still building it\u003c/strong\u003e, before the full\nchain exists.\u003c/p\u003e"
+    },
+    {
+      "id": "card_458060#1",
+      "format": "quiz",
+      "prompt": "How did the researchers use AlphaFold to study folding over time?",
+      "choices": [
+        {
+          "text": "They predicted shapes for successively longer pieces of each protein",
+          "correct": true
+        },
+        {
+          "text": "They filmed ribosomes and had AlphaFold label the footage",
+          "correct": false
+        },
+        {
+          "text": "They asked it to predict only the finished shapes",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEach partial chain stands in for a moment during construction, so lining them up suggests\na folding path.\u003c/p\u003e"
+    },
+    {
+      "id": "card_458060#2",
+      "format": "flip",
+      "prompt": "Why does it matter that folding begins early?",
+      "back_html": "\u003cp\u003eThe partial shapes can \u003cstrong\u003esteer the protein toward its working form\u003c/strong\u003e, or create wrong\nintermediates that lead to misfolding and clumping.\u003c/p\u003e"
+    }
+  ]
+}

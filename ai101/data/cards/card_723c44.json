@@ -1,0 +1,116 @@
+{
+  "id": "card_723c44",
+  "slug": "hallucinated-nuclear-report",
+  "type": "news",
+  "title": "An AI Made Up Nuclear Cargo. The US Nearly Boarded the Ship.",
+  "hook": "A hallucinated arms report about Chinese nuclear components reportedly took a US military response to the brink — a reminder that made-up text doesn't stay text.",
+  "key_points": [
+    "A report of Chinese nuclear components aboard a ship turned out to be an AI hallucination.",
+    "US forces reportedly came close to boarding the vessel before the error was caught.",
+    "The model didn't malfunction — it produced fluent, plausible text, which is what it does.",
+    "The failure was in the pipeline: no verification step between generated text and a real decision.",
+    "Military AI adoption is accelerating regardless, which raises the stakes on that missing step."
+  ],
+  "content_html": "\u003cp\u003eAccording to a report relayed by Ars Technica, a US military response to a Chinese vessel — reportedly to the point of nearly boarding it — was set in motion by an arms report describing nuclear components that did not exist. The report was an AI hallucination.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIt's worth being precise about what went wrong, because the tempting reading is \u0026quot;the AI broke.\u0026quot; It didn't. A language model produces text that fits the pattern of the text it was trained on, and an invented cargo manifest fits that pattern beautifully. Fluency is the product; accuracy is not guaranteed by the same machinery. That's the whole reason hallucination is a permanent feature rather than a bug awaiting a patch.\u003c/p\u003e\n\u003cp\u003eWhat broke was everything around it. Somewhere between a generated document and a decision to intercept a ship, there was no step that checked the claim against an independent source. In a chat window that gap costs you an embarrassing citation; in an intelligence pipeline it costs a great deal more. Ars notes military AI use appears to be accelerating anyway — which makes the missing verification step, not the hallucination, the part of this story to keep an eye on.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Kyle Orland"
+    ],
+    "url": "https://arstechnica.com/ai/2026/09/report-us-almost-boarded-chinese-ship-over-hallucinated-ai-arms-report",
+    "published_at": "2026-09-18",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "hallucinations",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "agent"
+  ],
+  "importance": 5,
+  "difficulty": "intro",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_80583f",
+      "slug": "why-ai-makes-things-up",
+      "type": "concept",
+      "title": "When AI Makes Things Up",
+      "hook": "AI 'hallucinations' aren't glitches — they're the technology working as designed. A model that always predicts a plausible next word will sometimes produce a plausible falsehood.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_827ed2",
+      "slug": "lawyer-fined-fake-witnesses",
+      "type": "news",
+      "title": "A Lawyer Was Fined $5,000 for Witnesses AI Invented",
+      "hook": "New Mexico's Supreme Court fined a defense lawyer and held him in contempt after his murder appeal cited witnesses and police testimony that ChatGPT had made up.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_74281d",
+      "slug": "fact-checking-ai",
+      "type": "concept",
+      "title": "How to Fact-Check AI",
+      "hook": "You can't tell a true AI answer from a made-up one by reading it — both sound equally sure. So build a habit: for anything that matters, verify it somewhere that isn't the AI.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_80583f",
+      "slug": "why-ai-makes-things-up",
+      "type": "concept",
+      "title": "When AI Makes Things Up",
+      "hook": "AI 'hallucinations' aren't glitches — they're the technology working as designed. A model that always predicts a plausible next word will sometimes produce a plausible falsehood.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_723c44#0",
+      "format": "flip",
+      "prompt": "In this incident, what actually failed — the model or the process?",
+      "back_html": "\u003cp\u003eThe process. The model did what language models do: produced fluent, plausible text.\nWhat was missing was a verification step before that text drove a real decision.\u003c/p\u003e"
+    },
+    {
+      "id": "card_723c44#1",
+      "format": "quiz",
+      "prompt": "Why are hallucinations more dangerous inside an institution than in a chat window?",
+      "choices": [
+        {
+          "text": "Institutional output gets treated as an authoritative report and acted on",
+          "correct": true
+        },
+        {
+          "text": "Institutional models hallucinate far more often than consumer ones",
+          "correct": false
+        },
+        {
+          "text": "Hallucinations can't happen in consumer chatbots",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe same made-up sentence is harmless in a chat and dangerous in an intelligence\nreport, because the report carries authority and triggers action.\u003c/p\u003e"
+    },
+    {
+      "id": "card_723c44#2",
+      "format": "flip",
+      "prompt": "What's the practical guardrail this incident argues for?",
+      "back_html": "\u003cp\u003eNever let generated text reach a consequential decision without an independent check\nagainst a real source — the higher the stakes, the harder that check should be.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "card_368b99",
+  "slug": "ai-science-more-papers-narrower",
+  "type": "news",
+  "title": "AI Helps Scientists Publish More, on Fewer Topics",
+  "hook": "Scientists who use AI publish about three times as many papers, one huge study found. The catch: their research covers a slightly narrower range of questions.",
+  "key_points": [
+    "A study of 41 million papers found scientists using AI published about three times as many.",
+    "Their work also drew about five times the citations, and their careers advanced faster.",
+    "But it covered a range of topics about 5% narrower, with 22% less engagement among colleagues.",
+    "Journals are also seeing floods of near-identical, formulaic papers.",
+    "One AI-designed experiment looks promising, but no one can fully explain why it would work."
+  ],
+  "content_html": "\u003cp\u003eIs AI good for science? In MIT Technology Review on December 22, 2026, Daniel Grushkin weighs the evidence and finds a trade-off. A study of 41 million papers published from 1980 to 2025 found that scientists who used AI put out about three times as many papers, drew about five times the citations, and advanced in their careers sooner. Their research also covered a range of topics about 5% narrower.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOne plausible reason is that AI works best where there's already plenty of data, which could pull researchers toward well-trodden ground. The study shows a pattern, not proof that AI caused it.\u003c/p\u003e\n\u003cp\u003eQuantity brings other problems. One journal editor found 341 near-identical papers, and the publisher PLOS now rejects most submissions based on public health data under a stricter policy. Grushkin notes there's no foolproof way to tell whether AI wrote a paper.\u003c/p\u003e\n\u003cp\u003eThen there's understanding. An algorithm called Urania designed new layouts for gravitational-wave detectors that could let them survey 50 times more of the universe, yet no one could explain why the designs work. As for AI doing science alone, pioneer Ross King says the systems \u0026quot;are not there yet.\u0026quot;\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Daniel Grushkin"
+    ],
+    "url": "https://technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+    "published_at": "2026-12-22",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-limits",
+    "ai-hype",
+    "ai-and-jobs",
+    "ai-news"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-28",
+  "date": "2026-12-22",
+  "related": [
+    {
+      "id": "card_496fc9",
+      "slug": "when-ai-makes-discovery",
+      "type": "news",
+      "title": "When Can We Say AI Made a Scientific Discovery?",
+      "hook": "Anthropic now runs a biology lab where Claude agents come up with ideas and humans run the experiments. So who made the discovery?",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-28"
+    },
+    {
+      "id": "card_2eba80",
+      "slug": "anthropic-biology-conjecture-grants",
+      "type": "news",
+      "title": "Claude Has Thousands of Biology Ideas. Anthropic Will Pay Scientists to Test Them",
+      "hook": "Anthropic says its Claude agents have come up with tens of thousands of possible biology discoveries. None count until a real lab tests them, so it's offering up to $100 million in grants.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "card_93a0ad",
+      "slug": "ai-groupthink-problem",
+      "type": "news",
+      "title": "Why Every Chatbot Gives You the Same 'Random' Number",
+      "hook": "Ask any major chatbot for a random number between 1 and 10, and you'll almost always get 7. It's a small window into a bigger problem: AI models trained the same way tend to think alike.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-01"
+    },
+    {
+      "id": "card_993110",
+      "slug": "ai-for-science-needs-reasoning",
+      "type": "blog",
+      "title": "AI for Science Needs Reasoning, Not Just Data",
+      "hook": "AlphaFold-style wins need a data mountain most fields will never have. The argument: the next leap comes from AI that imitates a researcher's reasoning, not one that memorizes measurements.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_368b99#0",
+      "format": "flip",
+      "prompt": "How can AI help individual scientists but still hurt science overall?",
+      "back_html": "\u003cp\u003eEach scientist publishes more and gets cited more, but the field as a whole explores a narrower set of questions.\u003c/p\u003e"
+    },
+    {
+      "id": "card_368b99#1",
+      "format": "flip",
+      "prompt": "Why is an AI design that nobody understands a problem for science?",
+      "back_html": "\u003cp\u003eScience aims to explain as well as to get results. If no one knows why a design works, there's less to learn from it or build on.\u003c/p\u003e"
+    },
+    {
+      "id": "card_368b99#2",
+      "format": "quiz",
+      "prompt": "What did the study of 41 million papers find about AI-using scientists?",
+      "choices": [
+        {
+          "text": "More papers and citations, but a narrower range of topics",
+          "correct": true
+        },
+        {
+          "text": "Fewer papers, but on bolder topics",
+          "correct": false
+        },
+        {
+          "text": "No difference from other scientists",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOutput and citations rose sharply while the range of topics shrank by about 5%.\u003c/p\u003e"
+    }
+  ]
+}

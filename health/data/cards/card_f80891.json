@@ -1,0 +1,101 @@
+{
+  "id": "card_f80891",
+  "slug": "mek-t-cell-exhaustion",
+  "type": "news",
+  "title": "Why Cancer-Fighting T Cells Burn Out — and a Possible Fix",
+  "hook": "Tumor-fighting T cells run themselves into exhaustion. Blocking one signaling molecule, MEK, helped them pace themselves and last longer in animal studies.",
+  "key_points": [
+    "In long fights against tumors, T cells can become 'exhausted' — worn down and unable to keep the cancer in check.",
+    "Memorial Sloan Kettering researchers found the signaling molecule MEK pushes these cells to burn through their energy.",
+    "MEK drives T cells to keep pumping out cancer-killing proteins until they run out of fuel.",
+    "Blocking MEK in lab and animal studies let T cells multiply more, use less energy, and persist inside tumors.",
+    "The trade-off is a less intense attack in exchange for staying power; FDA-approved MEK inhibitors already exist."
+  ],
+  "content_html": "\u003cp\u003eImmunotherapy depends on T cells that can keep fighting a tumor for a long time. Often they can't. Under constant exposure to cancer they become \u0026quot;exhausted.\u0026quot; New research suggests part of the problem is that they spend their energy too fast.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAs ScienceDaily reports, scientists at Memorial Sloan Kettering Cancer Center, publishing in \u003cem\u003eImmunity\u003c/em\u003e, found that a signaling molecule called MEK acts like a throttle. In the researchers' words, it tells exhausted cells \u0026quot;whether to conserve fuel or go for broke,\u0026quot; pushing them to keep making cancer-killing proteins until they're depleted. In laboratory and animal studies, blocking MEK let the T cells multiply more while using less energy, so they survived longer and stayed active in the harsh environment around tumors.\u003c/p\u003e\n\u003cp\u003eIt isn't a free win. MEK inhibition makes the immune attack less intense in exchange for endurance, and the researchers suggest it may help only certain patients, such as those with large tumors or few immune cells, rather than people whose immune response is already strong. Because FDA-approved MEK inhibitors already exist, the idea could move to human testing relatively quickly. For now the evidence comes only from lab and animal studies.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/10/261001214127.htm",
+    "published_at": "2026-10-05",
+    "license": "© ScienceDaily (educational use)"
+  },
+  "topic_ids": [
+    "health-news"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-10-05",
+  "related": [
+    {
+      "id": "card_09f643",
+      "slug": "endless-supply-cancer-fighting-cells",
+      "type": "news",
+      "title": "An 'Endless' Supply of Cancer-Fighting Immune Cells",
+      "hook": "A stem-cell-inspired technique lets scientists mass-produce immune cell progenitors that can be engineered to hunt cancer — a step toward off-the-shelf cell therapy.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-29"
+    },
+    {
+      "id": "card_5c967d",
+      "slug": "tissue-resident-nk-cells-tumors",
+      "type": "news",
+      "title": "Teaching Killer Cells to Survive Inside a Tumor",
+      "hook": "Natural killer cells are good at destroying cancer and bad at getting into solid tumors. Researchers prepared a tissue-resident version that could do both — and it slowed several tumors in mice.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-25"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_f80891#0",
+      "format": "flip",
+      "prompt": "What is T cell 'exhaustion' in cancer?",
+      "back_html": "\u003cp\u003eAfter constant exposure to a tumor, tumor-fighting T cells get worn down and can\nno longer keep up a strong attack or control the tumor's growth.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f80891#1",
+      "format": "quiz",
+      "prompt": "According to the MSK study, how does MEK contribute to T cell exhaustion?",
+      "choices": [
+        {
+          "text": "It pushes T cells to spend their energy making cancer-killing proteins until depleted",
+          "correct": true
+        },
+        {
+          "text": "It blocks T cells from recognizing tumor cells at all",
+          "correct": false
+        },
+        {
+          "text": "It makes tumors release a toxin that kills T cells",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMEK tells exhausted cells whether to conserve fuel or \u0026quot;go for broke.\u0026quot; It drives them\nto keep producing cancer-killing proteins until they burn out.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f80891#2",
+      "format": "quiz",
+      "prompt": "What trade-off comes with blocking MEK in T cells?",
+      "choices": [
+        {
+          "text": "A less intense immune attack, but cells that survive longer",
+          "correct": true
+        },
+        {
+          "text": "A stronger attack, but cells that die faster",
+          "correct": false
+        },
+        {
+          "text": "No trade-off: the cells attack harder and last longer",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMEK inhibition helps T cells conserve energy and persist, at the cost of a less\nintense attack, so it may suit only some patients.\u003c/p\u003e"
+    }
+  ]
+}

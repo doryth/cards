@@ -1,0 +1,97 @@
+{
+  "id": "card_d38f1b",
+  "slug": "quantum-speedup-beyond-quadratic-random-inputs",
+  "type": "paper",
+  "title": "Quantum Can Beat Quadratic, Even on Random Data",
+  "hook": "On patternless inputs, quantum computers can't win by an exponential margin. But a new proof shows their edge can be bigger than quadratic, the gap known until now.",
+  "key_points": [
+    "The setting: algorithms query a completely random string of bits, with no structure to exploit.",
+    "A recent proof showed that quantum speedups here are at most polynomial on most inputs.",
+    "The best known separation was quadratic: T quantum queries versus about T² classical ones.",
+    "The new result shows classical simulation can need T^(2+δ) queries, for some fixed δ above zero.",
+    "It holds even for approximate answers and for yes/no functions."
+  ],
+  "content_html": "\u003cp\u003eHow much can a quantum computer help when the data is pure noise? The Aaronson-Ambainis conjecture, recently proved, says the advantage can't be more than polynomial on most random inputs. That leaves a sharper question: how big a polynomial? The known answer was quadratic, so T quantum queries might replace about T² classical ones.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAndrew Childs and Amin Shiraz Gilani show that quadratic isn't the ceiling. In a December 2026 arXiv paper, they prove that simulating a T-query quantum algorithm classically can take on the order of T^(2+δ) queries, where δ is a fixed number greater than zero. The abstract doesn't give its size.\u003c/p\u003e\n\u003cp\u003eThe bound is sturdy. It holds when the classical simulator only needs an approximate answer, and when the task is a yes/no function that the quantum algorithm gets right with probability close to one. It counts queries, or looks at the input, not running time on real hardware. So this is a statement about what is possible in principle, and it doesn't come with a practical application.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Andrew M. Childs",
+      "Amin Shiraz Gilani"
+    ],
+    "url": "https://arxiv.org/abs/2612.41299",
+    "published_at": "2026-12-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-28",
+  "date": "2026-12-24",
+  "related": [
+    {
+      "id": "card_ab1ab6",
+      "slug": "aaronson-ambainis-conjecture-proved",
+      "type": "paper",
+      "title": "Proof Lands: Quantum Speedups Really Do Need Structure",
+      "hook": "A famous quantum computing conjecture now has an elementary proof. On unstructured problems, a classical computer can mimic any quantum query algorithm on most inputs.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "card_9ababf",
+      "slug": "quantum-speedups-need-structure-or-depth",
+      "type": "paper",
+      "title": "Why Quantum Speedups Need Structure",
+      "hook": "A long-standing conjecture says quantum computers can't beat classical ones on unstructured problems. It's now settled for parallel algorithms — and depth is the deciding resource.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_d38f1b#0",
+      "format": "flip",
+      "prompt": "How does this fit with the proof that big quantum speedups need structure?",
+      "back_html": "\u003cp\u003eThey agree. That proof caps the speedup on random inputs at \u003cstrong\u003epolynomial\u003c/strong\u003e. This one shows the polynomial can be \u003cstrong\u003elarger than quadratic\u003c/strong\u003e.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d38f1b#1",
+      "format": "quiz",
+      "prompt": "What does \"query complexity\" count in this result?",
+      "choices": [
+        {
+          "text": "How many times an algorithm looks at the input",
+          "correct": true
+        },
+        {
+          "text": "How many qubits the hardware has",
+          "correct": false
+        },
+        {
+          "text": "How many seconds the program runs",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe comparison is between the number of input queries made by a quantum algorithm and by its classical simulator.\u003c/p\u003e"
+    }
+  ]
+}

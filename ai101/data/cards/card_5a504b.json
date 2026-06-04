@@ -1,0 +1,84 @@
+{
+  "id": "card_5a504b",
+  "slug": "alphagenome-2-cell-types",
+  "type": "news",
+  "title": "Same DNA, Different Cells: AlphaGenome 2 Predicts Where a Mutation Matters",
+  "hook": "Almost every cell in your body carries the same DNA, but a genetic change can matter in heart cells and do nothing in skin cells. DeepMind's AlphaGenome 2 tries to predict which cells feel it.",
+  "key_points": [
+    "Different cell types switch different genes on and off, so one DNA variant can affect cells very differently.",
+    "AlphaGenome 2 predicts a variant's effect on specific cell types and states, not just the genome as a whole.",
+    "It was trained on more than 100 million individual cell profiles from 68 tissues.",
+    "DeepMind says it finds nearly twice as many expression-changing variants as its previous best model.",
+    "Free for non-commercial research via an API. Its predictions still need lab confirmation."
+  ],
+  "content_html": "\u003cp\u003eNearly every cell in your body carries the same DNA, but heart, skin, and immune cells switch different genes on and off. So the same genetic variant can matter a lot in one cell type and barely register in another. Google DeepMind's new AlphaGenome 2 is built to predict those cell-specific effects, The Verge's Robert Hart reports.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe model was trained on more than 100 million individual cell profiles across 68 tissues. DeepMind says it identifies nearly twice as many expression-changing variants as its previous state-of-the-art model. It can also make predictions for new cell types and states without retraining. Genomics lead Žiga Avsec says the detail matters for medicine because drugs target \u0026quot;specific proteins and specific cell types.\u0026quot;\u003c/p\u003e\n\u003cp\u003eAlphaGenome 2 complements the original model rather than replacing it. Its predictions are more expensive to compute, which is why the genome-wide AlphaGenome Atlas released in September used the first version. AlphaGenome 2 is available for non-commercial research through the AlphaGenome API, with a private preview for commercial use. Like the Atlas, its outputs are predictions: they point scientists to the most promising experiments, but lab work still has to confirm them.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Robert Hart"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1031524/google-deepmind-alphagenome-2-genetic-ai-model",
+    "published_at": "2026-11-11",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-healthcare",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "generative"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-12",
+  "date": "2026-11-11",
+  "related": [
+    {
+      "id": "card_181c51",
+      "slug": "alphagenome-atlas",
+      "type": "news",
+      "title": "A Map of Every Single-Letter Change in Your DNA",
+      "hook": "Google DeepMind's AlphaGenome Atlas predicts the effect of every possible one-letter change to the human genome — a way to guess which mutations actually matter.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-09"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5a504b#0",
+      "format": "flip",
+      "prompt": "Why can the same genetic variant have different effects in different cells?",
+      "back_html": "\u003cp\u003eNearly every cell has the same DNA, but each cell type switches different genes on and off.\nA change in one gene may matter a lot in heart cells and barely at all in skin cells.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5a504b#1",
+      "format": "quiz",
+      "prompt": "Why does cell-level detail matter for developing treatments?",
+      "choices": [
+        {
+          "text": "Drugs target specific proteins in specific cell types",
+          "correct": true
+        },
+        {
+          "text": "It lets doctors read a patient's whole genome faster",
+          "correct": false
+        },
+        {
+          "text": "It replaces the need for lab experiments",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDeepMind's Žiga Avsec notes that drugs target specific proteins and cell types, so knowing\nwhich cells a variant affects points researchers toward where to act.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5a504b#2",
+      "format": "flip",
+      "prompt": "Why isn't AlphaGenome 2 replacing the original AlphaGenome?",
+      "back_html": "\u003cp\u003eIts detailed predictions cost much more computing power. That makes it impractical for\ngenome-wide jobs like the Atlas covering every possible single-letter DNA change.\u003c/p\u003e"
+    }
+  ]
+}

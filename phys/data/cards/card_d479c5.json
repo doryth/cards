@@ -1,0 +1,115 @@
+{
+  "id": "card_d479c5",
+  "slug": "mond-galaxy-clusters-missing-mass",
+  "type": "paper",
+  "title": "MOND's Galaxy-Cluster Problem: Could the Missing Mass Be Ordinary?",
+  "hook": "MOND nails galaxy rotation curves but still comes up short in galaxy clusters. A study of 106 clusters asks whether the leftover mass could be dark-but-ordinary matter.",
+  "key_points": [
+    "MOND reproduces galaxy rotation curves well but can't fully balance galaxy clusters without extra mass.",
+    "Using X-ray maps of hot gas in 106 clusters, the study rebuilds where MOND's missing mass must sit.",
+    "MOND cuts the needed dynamical mass by a factor of 4 to 10 compared with Newtonian gravity.",
+    "The residual missing mass tracks the gas mass, at roughly half its amount.",
+    "It peaks sharply in cool-core clusters, inside a core of about 20–30 kpc.",
+    "The proposal: it may be baryonic — stellar remnants, diffuse gas, or compact cold molecular clouds."
+  ],
+  "content_html": "\u003cp\u003eModified Newtonian Dynamics (MOND), proposed by Milgrom in 1983, explains galaxy rotation curves without dark matter — but galaxy clusters have long been its sore spot. Francoise Combes, writing on arXiv, takes a sample of 106 X-ray-mapped clusters to pin down what MOND still can't account for.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eStarting from the hot intracluster gas, which holds most of a cluster's visible mass, she derives the Newtonian total mass assuming hydrostatic equilibrium and spherical symmetry, then uses MOND's modified Poisson equation to reconstruct the leftover invisible matter. MOND shrinks the required dynamical mass by a factor of 4 to 10, but a remainder survives: it is roughly proportional to the gas mass (about half of it) and is strongly concentrated in cool-core clusters, cut off sharply beyond a 20–30 kpc core. The hypothesis is that this remainder is ordinary matter that doesn't shine — stellar remnants, gas too diffuse to form stars, or dense cold molecular clumps — rather than exotic particles.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Francoise Combes"
+    ],
+    "url": "https://arxiv.org/abs/2611.08702",
+    "published_at": "2026-11-05",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-09",
+  "date": "2026-11-05",
+  "related": [
+    {
+      "id": "card_2082d8",
+      "slug": "mond-vs-dark-matter-rotation-curves",
+      "type": "paper",
+      "title": "Dark Matter vs. MOND: Galaxy Rotation Curves Still Can't Decide",
+      "hook": "Fit 147 spiral galaxies with five dark matter models and MOND, then stretch their rotation curves out to a million light-years with lensing. The answer depends on the scale you look at.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_3dea3c",
+      "slug": "merging-clusters-probe-dark-matter",
+      "type": "paper",
+      "title": "Cluster Collisions as Dark Matter Labs",
+      "hook": "Smash two galaxy clusters together and the gas gets stuck while the dark matter sails through. How far it sails is a direct measurement of whether dark matter interacts with itself.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-17"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d479c5#0",
+      "format": "quiz",
+      "prompt": "What is MOND's main weakness on galaxy-cluster scales?",
+      "choices": [
+        {
+          "text": "Even with modified gravity, clusters still need unseen mass to stay in equilibrium",
+          "correct": true
+        },
+        {
+          "text": "It fails to reproduce flat galaxy rotation curves",
+          "correct": false
+        },
+        {
+          "text": "It predicts clusters should be far hotter than X-rays show",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMOND fits rotation curves well and reduces the cluster mass budget, but an unidentified mass\ncomponent remains required.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d479c5#1",
+      "format": "flip",
+      "prompt": "How does this study map MOND's missing mass in clusters?",
+      "back_html": "\u003cp\u003eIt derives total mass from X-ray-emitting hot gas assuming hydrostatic equilibrium, then uses MOND's\nmodified Poisson equation to reconstruct where the extra invisible matter must be.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d479c5#2",
+      "format": "flip",
+      "prompt": "What hints that the leftover mass might be ordinary (baryonic) matter?",
+      "back_html": "\u003cp\u003eThe residual missing mass is proportional to the cluster's gas mass — about half of it — and is\nconcentrated in cool cores, as one might expect for cold or non-radiating baryons.\u003c/p\u003e"
+    }
+  ]
+}

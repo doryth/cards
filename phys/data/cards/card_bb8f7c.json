@@ -1,0 +1,118 @@
+{
+  "id": "card_bb8f7c",
+  "slug": "icecube-planck-scale-neutrino-decoherence",
+  "type": "paper",
+  "title": "IceCube Uses Neutrinos as Interferometers to Probe Planck-Scale Spacetime",
+  "hook": "If spacetime fizzes at the Planck scale, neutrinos crossing Earth should lose their quantum rhythm. IceCube looked at 368,000 of them and saw no sign of it.",
+  "key_points": [
+    "Neutrino flavor oscillation is a quantum interference effect, so neutrinos act like long-baseline interferometers.",
+    "Many quantum-gravity ideas predict spacetime fluctuations that would wash out that interference (decoherence).",
+    "IceCube analyzed 368,071 atmospheric neutrinos at 0.5–100 TeV, ten times higher energy than earlier searches.",
+    "No decoherence was found; limits improve by over an order of magnitude for rates scaling as E² and E³.",
+    "Natural Planck-suppressed decoherence is excluded for energy scalings E^n with n from 0 to 3."
+  ],
+  "content_html": "\u003cp\u003eNeutrino oscillations are interference: a neutrino is a superposition of mass states whose phases drift apart as it travels, so its flavor slowly swings back and forth. That only works if the superposition stays coherent. Many quantum-gravity theories predict that spacetime itself fluctuates at the Planck scale. Those fluctuations would jostle the phases and gradually wash the oscillations out. The IceCube Collaboration turned that into a test, treating atmospheric neutrinos crossing Earth as a giant interferometer.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe analysis uses 368,071 atmospheric neutrinos at 0.5–100 TeV, an energy range ten times higher than any earlier decoherence search. That matters because decoherence in many models grows steeply with energy. IceCube found no sign of damping. It sets the strongest limits to date on this class of models, improving earlier bounds by more than an order of magnitude for rates that scale as E² and E³.\u003c/p\u003e\n\u003cp\u003eThe headline is the Planck-scale reach. If decoherence were \u0026quot;naturally\u0026quot; suppressed by the Planck energy, the collaboration says it would have been seen for any energy scaling E^n with n between 0 and 3. That makes this the first such exclusion at the Planck scale for n = 3. It doesn't rule out quantum gravity, but it squeezes a whole family of ways spacetime foam could have shown up in particle data.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "IceCube Collaboration",
+      "R. Abbasi",
+      "M. Ackermann",
+      "J. Adams",
+      "C. Argüelles"
+    ],
+    "url": "https://arxiv.org/abs/2610.14144",
+    "published_at": "2026-10-09",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-15",
+  "date": "2026-10-09",
+  "related": [
+    {
+      "id": "card_b98f68",
+      "slug": "atmospheric-neutrinos-favor-normal-ordering",
+      "type": "paper",
+      "title": "Three Neutrino Telescopes Together Lean Hard Toward 'Normal' Ordering",
+      "hook": "Pool the atmospheric-neutrino data from Super-Kamiokande, IceCube-DeepCore and KM3NeT/ORCA, and the 'inverted' neutrino mass order is disfavored at 3.3 sigma.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-10-08"
+    },
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "card_db088d",
+      "slug": "spacetime-from-entanglement",
+      "type": "news",
+      "title": "Spacetime From Entanglement — and 'Magic'",
+      "hook": "If quantum entanglement weaves space-time together, what makes it bend into gravity? Theorists now point to a stranger ingredient they call 'magic.'",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-03"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_bb8f7c#0",
+      "format": "flip",
+      "prompt": "Why are neutrinos good probes of Planck-scale spacetime fluctuations?",
+      "back_html": "\u003cp\u003eThey feel only the weak force and gravity, so they keep quantum coherence over huge\ndistances. Any Planck-scale noise would show up as damped flavor oscillations.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bb8f7c#1",
+      "format": "quiz",
+      "prompt": "What would quantum-gravity-induced decoherence do to atmospheric neutrinos?",
+      "choices": [
+        {
+          "text": "Damp the flavor oscillation pattern over long baselines",
+          "correct": true
+        },
+        {
+          "text": "Make neutrinos travel faster than light",
+          "correct": false
+        },
+        {
+          "text": "Increase how often neutrinos interact in the ice",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDecoherence scrambles the phase relation between mass states, so the oscillation\nprobability flattens out. IceCube saw no such damping.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bb8f7c#2",
+      "format": "flip",
+      "prompt": "Why did going to TeV energies help this search?",
+      "back_html": "\u003cp\u003eMany decoherence models grow with energy (as E^n). At 0.5–100 TeV, ten times above earlier\nsearches, IceCube gained the most for steep scalings like E² and E³.\u003c/p\u003e"
+    }
+  ]
+}

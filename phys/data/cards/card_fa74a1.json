@@ -1,0 +1,109 @@
+{
+  "id": "card_fa74a1",
+  "slug": "top-quark-entanglement",
+  "type": "paper",
+  "title": "Top Quarks: The Highest-Energy Entanglement Ever Seen",
+  "hook": "Treat the top quark as a qubit, and a particle collider becomes a quantum-information lab. That idea led ATLAS and CMS to observe entanglement at the highest energies yet.",
+  "key_points": [
+    "The top quark is called a 'drosophila' of relativistic qubits: a clean model system for spin.",
+    "Top-antitop pairs made at the LHC can be entangled in their spins.",
+    "The authors proposed a quantum tomography protocol to reconstruct the pair's spin state.",
+    "That protocol led to ATLAS and CMS observing entanglement at the highest energies yet.",
+    "The work helped spawn a whole field applying quantum-information tools to particle physics."
+  ],
+  "content_html": "\u003cp\u003eEntanglement is usually studied with photons, atoms or superconducting circuits at low\nenergies. Yoav Afik and Juan Ramón Muñoz de Nova's proceedings review, selected for a Frontiers\nof Science Award, explains how it reached the LHC. The protagonist is the top quark, which they\ndescribe as a \u0026quot;drosophila\u0026quot; of relativistic qubits: a clean, simple model system whose spin can be\nread out.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe authors study entanglement in the spins of top-antitop quark pairs produced in high-energy\ncollisions. Their key contribution was an experimental proposal: a quantum tomography protocol\nthat reconstructs the pair's spin state from collider data. That proposal led to entanglement\nobservations by the ATLAS and CMS collaborations, the highest-energy observations of\nentanglement ever made. The review also covers newer ideas and traces how this work grew into a\nbroader field of quantum information in high-energy physics. That field includes later tests\nwith other heavy particles, such as Z bosons.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yoav Afik",
+      "Juan Ramón Muñoz de Nova"
+    ],
+    "url": "https://arxiv.org/abs/2610.00467",
+    "published_at": "2026-09-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-09-30",
+  "related": [
+    {
+      "id": "card_90e165",
+      "slug": "z-boson-entanglement-in-higgs-decays",
+      "type": "news",
+      "title": "Spooky Action Between Two Z Bosons",
+      "hook": "Entanglement is usually demonstrated with photons or atoms that live forever by particle-physics standards. At the LHC it has now shown up between Z bosons that exist for a fraction of a yoctosecond.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-20"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_fa74a1#0",
+      "format": "quiz",
+      "prompt": "What technique let experiments reconstruct the spin state of top-antitop pairs?",
+      "choices": [
+        {
+          "text": "Quantum state tomography adapted to collider data",
+          "correct": true
+        },
+        {
+          "text": "Direct imaging of the quarks in a bubble chamber",
+          "correct": false
+        },
+        {
+          "text": "Measuring the quarks' electric charge one by one",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAfik and Muñoz de Nova proposed a quantum tomography protocol for the top-antitop pair,\nwhich ATLAS and CMS used to observe entanglement.\u003c/p\u003e"
+    },
+    {
+      "id": "card_fa74a1#1",
+      "format": "flip",
+      "prompt": "Why does top-quark entanglement matter beyond the record energy?",
+      "back_html": "\u003cp\u003eIt showed quantum-information tools can be applied in high-energy physics, starting a\nbroad new field that treats collider particles as qubits.\u003c/p\u003e"
+    }
+  ]
+}

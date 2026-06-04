@@ -1,0 +1,133 @@
+{
+  "id": "card_0a7d98",
+  "slug": "color-code-magic-gates-below-threshold",
+  "type": "paper",
+  "title": "Bigger Color Codes Now Protect the Hardest Quantum Gate",
+  "hook": "Error correction only pays off if growing the code shrinks the errors. On Quantinuum's Helios, that now holds for the 'magic' T gate too — the piece a universal quantum computer can't do without.",
+  "key_points": [
+    "Fault tolerance needs logical errors to fall as code distance grows, and that has to hold for every gate in a universal set.",
+    "Non-Clifford 'magic' T gates are the hard part: they need real-time feedback and can't be made error-free by the code alone.",
+    "Going from distance-3 to distance-5 color codes cut T-gate errors by roughly 1.6-1.8x; memory errors fell about 2x.",
+    "Distance-5 memory reached about 8 in 100,000 logical errors per correction cycle on the trapped-ion Helios machine.",
+    "Runs of up to 1,000 logical T gates kept the machine computing coherently for up to six minutes."
+  ],
+  "content_html": "\u003cp\u003eA quantum error-correcting code spreads one \u0026quot;logical\u0026quot; qubit across many physical ones. The bet is that making the code larger (raising its \u003cem\u003edistance\u003c/em\u003e) suppresses errors faster than the extra qubits add them. Plenty of experiments have shown this for storing information; the harder question is whether it holds for the full menu of gates a universal computer needs — especially the non-Clifford \u0026quot;magic\u0026quot; T gate.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA Quantinuum-led team (arXiv, December 2026) tested distance-3 and distance-5 color codes on two lattice layouts on the trapped-ion Helios computer. For memory, the distance-5 codes reached a logical error rate of roughly 8 in 100,000 per correction cycle, about half the distance-3 rate. For T gates, distance-5 infidelities were around 3.5-4 in 10,000, with suppression factors of about 1.6-1.8 over distance 3. Sequences of up to 1,000 T gates ran stably for up to six minutes and 200,000 physical two-qubit gates.\u003c/p\u003e\n\u003cp\u003eThe authors say this, combined with their earlier Clifford-gate experiments, shows larger color codes can suppress errors across a universal gate set. The suppression factors are still modest, so this is a proof of the principle at small sizes rather than a scaled machine.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Sivaprasad Omanakuttan",
+      "Anthony Alexiades Armenakas",
+      "Natalie C. Brown",
+      "David Hayes",
+      "Ruslan Shaydulin",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2612.27134",
+    "published_at": "2026-12-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper",
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-12-21",
+  "date": "2026-12-16",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_399f1f",
+      "slug": "below-threshold-logical-adder",
+      "type": "paper",
+      "title": "Encoded Arithmetic Beats Bare Qubits on a Trapped-Ion Computer",
+      "hook": "A quantum computer added numbers using error-detecting codes, and for small adders the encoded version failed far less often than the plain one. Bigger adders sat right at the edge.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-09"
+    },
+    {
+      "id": "card_90cbf9",
+      "slug": "what-counts-as-a-scalable-logical-qubit",
+      "type": "paper",
+      "title": "What Should Count as a Logical Qubit?",
+      "hook": "Every quantum company now announces 'logical qubits'. Troyer, Nayak and Martinis argue the term has become useless without four specific requirements attached.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_0a7d98#0",
+      "format": "quiz",
+      "prompt": "What does it mean to operate 'below threshold' for a quantum error-correcting code?",
+      "choices": [
+        {
+          "text": "Making the code bigger (higher distance) lowers the logical error rate",
+          "correct": true
+        },
+        {
+          "text": "The physical qubits have zero errors, so no correction is needed",
+          "correct": false
+        },
+        {
+          "text": "The code uses fewer qubits than the computation it protects",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBelow threshold, adding distance suppresses logical errors. Here distance-5 color codes beat\ndistance-3 for both memory and T gates.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0a7d98#1",
+      "format": "flip",
+      "prompt": "Why are 'magic' T gates singled out as the hard test for error correction?",
+      "back_html": "\u003cp\u003eThey are the non-Clifford gates a \u003cstrong\u003euniversal\u003c/strong\u003e computer needs, and they require real-time\nfeedback — so showing errors shrink with code size for them is the missing piece beyond memory and Clifford gates.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0a7d98#2",
+      "format": "quiz",
+      "prompt": "Roughly how much did T-gate errors drop going from distance-3 to distance-5 color codes?",
+      "choices": [
+        {
+          "text": "About 1.6-1.8x",
+          "correct": true
+        },
+        {
+          "text": "About 100x",
+          "correct": false
+        },
+        {
+          "text": "They did not drop; only memory improved",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe measured suppression factors were about 1.8 (4.8.8 lattice) and 1.6 (6.6.6 lattice) — modest\nbut greater than 1, which is what \u0026quot;below threshold\u0026quot; requires.\u003c/p\u003e"
+    }
+  ]
+}

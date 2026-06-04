@@ -1,0 +1,98 @@
+{
+  "id": "card_0895c6",
+  "slug": "claude-desktop-umber-finch",
+  "type": "news",
+  "title": "Claude's Desktop App Quietly Inspected Some Users' Computers",
+  "hook": "A developer found a hidden module in the Claude app collecting details about his PC. Anthropic calls it a fraud test, admits it went too far, and has removed it.",
+  "key_points": [
+    "An undisclosed module called \"Umber Finch\" ran 153 system queries and built a report with 136 data fields.",
+    "It gathered details on hardware, security software, and user activity.",
+    "Anthropic says it was a fraud-prevention test on fewer than 10% of Free, Pro, Max, and Ultra accounts.",
+    "The company says it did not read chats, documents, or anything users typed.",
+    "Anthropic has ended the test, removed the code, and says it is deleting the data."
+  ],
+  "content_html": "\u003cp\u003eAnthropic has removed a hidden module from its Claude Desktop app after a developer known as WildVariable discovered it was gathering information about his PC. Critics called it \u0026quot;spyware,\u0026quot; The Verge's Jess Weatherbed reported on December 29, 2026.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe module, named \u0026quot;Umber Finch,\u0026quot; made 153 queries to the computer's system and produced a report with 136 data fields, covering things like hardware, security software, and user activity. Anthropic says it was a fraud-prevention test that ran from December 15 to 27, prompted by a spike in fake accounts being created and resold.\u003c/p\u003e\n\u003cp\u003eThe company says the test didn't read chats, documents, or typing. It also conceded that the code \u0026quot;was broader than the test required, and could have allowed for access to data that we did not collect,\u0026quot; and promised to be more transparent about similar tests.\u003c/p\u003e\n\u003cp\u003eAn app installed on your computer can often see more than a website can. If you use Claude Desktop, updating to the latest version removes any leftover inactive code.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jess Weatherbed"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "published_at": "2026-12-29",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-12-31",
+  "date": "2026-12-29",
+  "related": [
+    {
+      "id": "card_138cc7",
+      "slug": "claude-tracker-controversy",
+      "type": "news",
+      "title": "A Secret Claude Tracker Undercuts Anthropic's Own Pitch",
+      "hook": "Anthropic has built its brand on being the safety-first, anti-surveillance AI lab. So it stung when a report accused the company of quietly tracking Claude users — including in China.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-06"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_8d6659",
+      "slug": "ai-agent-privacy-promises",
+      "type": "news",
+      "title": "Every AI Agent Promises Privacy. Can They Keep It?",
+      "hook": "Meta pitched Muse as the safe agent. Now OpenAI pitches Dots as safer than Muse. Agents need far more of your data than chatbots, so the promise matters, and so does the track record.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_0895c6#0",
+      "format": "flip",
+      "prompt": "Why did a fraud-prevention test cause a privacy backlash?",
+      "back_html": "\u003cp\u003eUsers weren't clearly told about it. Anthropic also admitted the code was broader than the test needed and could have allowed access to data it didn't collect.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0895c6#1",
+      "format": "quiz",
+      "prompt": "What did the hidden module collect?",
+      "choices": [
+        {
+          "text": "Details about the computer, its security software, and user activity",
+          "correct": true
+        },
+        {
+          "text": "The full text of users' chats with Claude",
+          "correct": false
+        },
+        {
+          "text": "Copies of documents stored on the computer",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAnthropic says the test did not read chats, documents, or anything users typed. The developer's findings centered on information about the device and its use.\u003c/p\u003e"
+    }
+  ]
+}

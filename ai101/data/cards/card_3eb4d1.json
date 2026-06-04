@@ -1,0 +1,104 @@
+{
+  "id": "card_3eb4d1",
+  "slug": "muse-shared-chats-exposed",
+  "type": "news",
+  "title": "Shared Meta Muse Chats Were Findable by Anyone Who Looked",
+  "hook": "A 'share this conversation' link felt private. Researchers found more than 6,800 of them in public records, some holding loan applications and company revenue.",
+  "key_points": [
+    "Security firm Claroc found 6,800+ shared Meta Muse conversation links through public DNS records.",
+    "Each link's address included the chat's title, so the address alone often revealed what was inside.",
+    "Exposed chats included a company's revenue review, a loan application, and a full-year staff calendar.",
+    "Meta paused Muse's sharing feature to review how the links could be discovered, then switched it back on.",
+    "Shared chats from ChatGPT, Claude, and Grok have previously turned up in Google Search too."
+  ],
+  "content_html": "\u003cp\u003eMeta paused a Muse feature that lets you share a conversation with its AI assistant after researchers found those shared links out in the open, The Verge reported, following Ars Technica's coverage. Security firm Claroc said it found more than 6,800 Muse share links through public DNS records, the internet's address directory. Because Muse built each link from the conversation's title plus a random ID, the address alone often gave away what was inside, and could be used to rebuild the full link.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eClaroc said it was able to view hundreds of conversations, including a marketing company's revenue review, a small business owner's loan application, a workplace's full-year staff calendar, and notes for a job candidate's call with an AI lab. Ars Technica's Dan Goodin reported that a single query was enough to list thousands of them by title. Meta told The Verge it paused sharing \u0026quot;while we review this report and consider changes to how these links can be discovered.\u0026quot; Shortly after, The Verge's Jay Peters reported that Meta had turned Muse sharing back on. It isn't the first time: shared chats from ChatGPT, Claude, and Grok have ended up in Google Search. The practical rule is that a share link is a public page with an obscure address. Before you share an AI conversation, assume a stranger could read it, and leave out anything you wouldn't post.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/tech/1014627/meta-muse-ai-sharing-ai-chats",
+    "published_at": "2026-10-20",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-10-22",
+  "date": "2026-10-20",
+  "related": [
+    {
+      "id": "card_1e173c",
+      "slug": "meta-muse-assistant",
+      "type": "news",
+      "title": "Meta Bets on an Agent Called Muse to Catch Up",
+      "hook": "Meta says its new personal assistant can put AI 'in the hands of virtually anyone' — the latest move in a multi-billion-dollar attempt to close a gap it's losing.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-08"
+    },
+    {
+      "id": "card_835b3a",
+      "slug": "muse-leaked-home-address",
+      "type": "news",
+      "title": "Meta's Muse Agent Gave a YouTuber's Home Address to a Stranger",
+      "hook": "A YouTuber let Meta's Muse agent handle his Facebook Marketplace account. He says it handed his home address to someone he'd never met.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-29"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_3eb4d1#0",
+      "format": "quiz",
+      "prompt": "How did researchers find thousands of shared Muse conversations?",
+      "choices": [
+        {
+          "text": "Through public DNS records, since each link's address was built from the chat title and an ID",
+          "correct": true
+        },
+        {
+          "text": "By hacking into Meta's servers",
+          "correct": false
+        },
+        {
+          "text": "By guessing users' passwords",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNothing was broken into. The links were built in a way that let public\nweb records rebuild them, and the title often hinted at the contents.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3eb4d1#1",
+      "format": "flip",
+      "prompt": "What's the safe assumption about an AI chat 'share link'?",
+      "back_html": "\u003cp\u003eTreat it as public. Anyone who gets the link can open it, and links have\nended up findable before, with Muse, ChatGPT, Claude, and Grok.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3eb4d1#2",
+      "format": "flip",
+      "prompt": "What did Meta do after the report?",
+      "back_html": "\u003cp\u003eIt paused the Muse sharing feature to review how the links could be\ndiscovered, then re-enabled sharing a short time later.\u003c/p\u003e"
+    }
+  ]
+}

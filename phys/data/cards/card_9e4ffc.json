@@ -1,0 +1,98 @@
+{
+  "id": "card_9e4ffc",
+  "slug": "ibm-links-two-quantum-chips-by-cable",
+  "type": "paper",
+  "title": "IBM Wires Two 120-Qubit Chips Together With Meter-Scale Cables",
+  "hook": "Modular quantum computers need links between chips. IBM ran four 80 cm superconducting cables between two 120-qubit processors and entangled qubits across them.",
+  "key_points": [
+    "Four 'L-couplers' join two 120-qubit IBM Nighthawk processors, each through 80 cm of superconducting aluminium coax.",
+    "Cables plug in perpendicular to the chip surface for denser connections, bonded with indium after the modules are mounted.",
+    "Quantum state transfer across the links averaged 99.00% fidelity, with the best link at 99.29%.",
+    "Gates between qubits on different chips (distant CZ) averaged 94.75% fidelity, best 96.42% — the weaker step for now.",
+    "The team generated entangled Bell pairs across the two processors, including on two adjacent links at once."
+  ],
+  "content_html": "\u003cp\u003eThere is only so much quantum computer you can fit on one chip, so the field is betting on modules: many processors linked together. The links are the hard part. An IBM team (Neereja Sundaresan and colleagues, arXiv, October 2026) now reports four working \u0026quot;L-couplers\u0026quot; between two 120-qubit Nighthawk processors, each spanning 80 cm of superconducting cable.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eEach link joins a qubit on one chip to a qubit on the other through two frequency-tunable \u0026quot;L-qubits\u0026quot;, two RF-SQUID couplers, and an aluminium coax cable. The cables install perpendicular to the chip surface so more of them can fit, and are bonded to the chip with indium at room temperature after both modules are already mounted.\u003c/p\u003e\n\u003cp\u003eMoving a quantum state across a link worked with a mean fidelity of 99.00% (best 99.29%). Entangling gates between qubits on different chips were weaker, averaging 94.75% (best 96.42%), but good enough to create entangled states spanning both processors — including two Bell pairs made simultaneously on adjacent links. The authors frame it as a practical path to scalable interconnects; as the scale-up vs scale-out debate shows, how good those links get will decide how well modular machines can run error-corrected logic.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Neereja M. Sundaresan",
+      "Nicholas Cotaj",
+      "Yadav Prasad Kandel",
+      "Oliver Dial",
+      "Jason Orcutt",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2610.29986",
+    "published_at": "2026-10-21",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper",
+    "architecture"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-22",
+  "date": "2026-10-21",
+  "related": [
+    {
+      "id": "card_80bcaa",
+      "slug": "scale-up-or-scale-out-quantum",
+      "type": "paper",
+      "title": "Quantum Computers Face the Scale-Up vs Scale-Out Choice",
+      "hook": "Datacentres learned to scale out by networking many machines. For quantum processors that choice costs dearly — a stress test finds distributed designs pay up to an exponential space-time penalty.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "card_4c996d",
+      "slug": "distributed-quantum-error-correction",
+      "type": "paper",
+      "title": "Error Correction Across Two Separate Machines",
+      "hook": "A useful quantum computer will be too big to fit in one box. Oxford physicists have now run error correction across two trapped-ion processors linked only by photons.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-11"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_9e4ffc#0",
+      "format": "flip",
+      "prompt": "Why do modular quantum computers need long-distance couplers?",
+      "back_html": "\u003cp\u003eA single processor can only grow so big, so modules must be \u003cstrong\u003estitched together\u003c/strong\u003e by links\nthat keep quantum operations coherent over meter-scale distances.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9e4ffc#1",
+      "format": "quiz",
+      "prompt": "In IBM's demonstration, which cross-chip operation had lower fidelity?",
+      "choices": [
+        {
+          "text": "Distant CZ gates between qubits on different chips (~95% mean)",
+          "correct": true
+        },
+        {
+          "text": "Relay-based state transfer across the cable (~99% mean)",
+          "correct": false
+        },
+        {
+          "text": "Both performed identically at about 99%",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eState transfer averaged 99.00%, while distant CZ gates averaged 94.75% — entangling gates\nacross modules remain the harder step.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9e4ffc#2",
+      "format": "flip",
+      "prompt": "What physically carries the quantum link between IBM's two processors?",
+      "back_html": "\u003cp\u003e80 cm of \u003cstrong\u003esuperconducting aluminium coax\u003c/strong\u003e, connected via tunable \u0026quot;L-qubits\u0026quot; and RF-SQUID\ncouplers, plugged in perpendicular to the chip surface.\u003c/p\u003e"
+    }
+  ]
+}

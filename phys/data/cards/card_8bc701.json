@@ -1,0 +1,103 @@
+{
+  "id": "card_8bc701",
+  "slug": "one-experiment-forces-quantum-theory",
+  "type": "paper",
+  "title": "Could One Experiment Prove Nature Must Be Quantum?",
+  "hook": "Quantum theory's math looks arbitrary. A new proof says that, given a few assumptions, any theory matching one network experiment must contain quantum mechanics.",
+  "key_points": [
+    "The question: do measured statistics force quantum mechanics, or could a different theory give the same data?",
+    "The proof uses one network experiment with seven laboratories and eight independent sources.",
+    "It assumes information causality: a receiver can't gain more information than the bits sent.",
+    "Any such theory matching the quantum predictions exactly must contain systems that behave just like qubits.",
+    "The devices are treated as black boxes; nothing is assumed about how they work inside."
+  ],
+  "content_html": "\u003cp\u003eQuantum mechanics is written in abstract math, but experiments only ever give us statistics. Could some other theory produce the same numbers? Alexander Streltsov argues in a December 2026 arXiv paper that, under stated assumptions, the correlations from a single experiment are enough to show that a theory contains quantum mechanics.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe experiment is a network of seven laboratories linked by eight independent sources. Two assumptions carry much of the weight. First, the theory is finite-dimensional and allows any deterministic operation it can approximate as closely as you like. Second, it obeys information causality: a receiver can't learn more than the number of bits they were sent.\u003c/p\u003e\n\u003cp\u003eIf such a theory reproduces the quantum predictions for this network exactly, it must contain systems that act precisely like quantum bits, alone or in any number. Their states, measurements and transformations are the quantum ones. From there, the theory reproduces every correlation quantum mechanics predicts for finite-dimensional systems.\u003c/p\u003e\n\u003cp\u003eBell tests rule out one class of alternatives, the local hidden-variable theories. This goes the other way, pinning down what must be there. It is a theorem and not a performed experiment, and exact agreement is an ideal that real data can only approach.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Alexander Streltsov"
+    ],
+    "url": "https://arxiv.org/abs/2612.41279",
+    "published_at": "2026-12-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-12-28",
+  "date": "2026-12-24",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d97533",
+      "slug": "loophole-free-bell-test-time-bin",
+      "type": "paper",
+      "title": "Closing the Last Loophole in a Fiber-Based Bell Test",
+      "hook": "Time-bin entanglement is how quantum signals travel down real optical fiber — but the standard measurement quietly throws away photons. This test finally plugs that hole.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_8bc701#0",
+      "format": "flip",
+      "prompt": "What does \"device-independent\" mean here?",
+      "back_html": "\u003cp\u003eThe conclusion rests only on the \u003cstrong\u003eobserved correlations\u003c/strong\u003e. Nothing is assumed about what happens inside the devices.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8bc701#1",
+      "format": "quiz",
+      "prompt": "What does information causality say?",
+      "choices": [
+        {
+          "text": "A receiver can't gain more information than the number of bits sent",
+          "correct": true
+        },
+        {
+          "text": "Every effect must have a visible cause",
+          "correct": false
+        },
+        {
+          "text": "Information can travel faster than light if encrypted",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSummed over everything the receiver might ask about, the information gained can't exceed the bits communicated.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8bc701#2",
+      "format": "flip",
+      "prompt": "Why isn't this result something a lab can simply confirm?",
+      "back_html": "\u003cp\u003eIt needs the quantum predictions to be matched \u003cstrong\u003eexactly\u003c/strong\u003e, while real measurements always carry some error.\u003c/p\u003e"
+    }
+  ]
+}

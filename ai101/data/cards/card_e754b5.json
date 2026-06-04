@@ -1,0 +1,97 @@
+{
+  "id": "card_e754b5",
+  "slug": "anthropic-s1-natural-gas",
+  "type": "news",
+  "title": "Anthropic's IPO Filing Admits AI Runs Increasingly on Natural Gas",
+  "hook": "In its own IPO paperwork, Anthropic concedes that the data centers powering AI increasingly rely on natural gas, and that the fight for electricity is 'intense.'",
+  "key_points": [
+    "Anthropic's S-1 says competition for electricity and well-powered data center sites is 'intense.'",
+    "It acknowledges data centers are becoming increasingly reliant on natural gas.",
+    "The Verge's Justine Calma says the filing makes generative AI's methane dependency 'glaringly obvious.'",
+    "Natural gas is mostly methane; burning it and leaks from its supply chain both warm the planet.",
+    "It's a rare case of an AI company stating the energy tradeoff plainly, in a legal document."
+  ],
+  "content_html": "\u003cp\u003eAnthropic's IPO filing, submitted to the SEC on Monday, contains a candid line about where AI's electricity comes from. As The Verge's Justine Calma reports, the company writes that \u0026quot;competition for access to electrical supply and data center locations with adequate power availability is intense,\u0026quot; and acknowledges that data centers are becoming increasingly reliant on natural gas.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eCalma argues the filing makes generative AI's methane dependency \u0026quot;glaringly obvious.\u0026quot; Natural gas is mostly methane, a fossil fuel; burning it releases carbon dioxide, and leaks along the way release methane directly. AI companies often talk up clean-energy deals in press releases. A securities filing is different: it's a legal document where downplaying a material risk can get a company in trouble, so it tends to be blunter. The takeaway for everyone else is simple. Every chatbot answer runs on a physical power plant somewhere, and right now a lot of new capacity is being built with gas.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Justine Calma"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1018994/anthropic-ipo-ai-data-center-energy-climate-risk",
+    "published_at": "2026-10-26",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-energy",
+    "ai-news"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-29",
+  "date": "2026-10-26",
+  "related": [
+    {
+      "id": "card_3680ae",
+      "slug": "anthropic-s1-risk-factors",
+      "type": "news",
+      "title": "Anthropic's IPO Filing Is Out — With About 100 Pages of Risks",
+      "hook": "Anthropic's newly filed prospectus spends roughly a third of its pages on what could go wrong, from AI that blackmails people to AI that ends humanity.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-10-27"
+    },
+    {
+      "id": "card_069f5a",
+      "slug": "fossil-fuel-comeback-data-centers",
+      "type": "news",
+      "title": "Data Centers Are Helping Drive a US Fossil Fuel Comeback",
+      "hook": "The US is planning more fossil fuel power than it has in a decade, partly to feed data centers, even though new solar and wind are still cheaper.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-19"
+    },
+    {
+      "id": "card_d2b6b4",
+      "slug": "amazon-data-center-gas-plant",
+      "type": "news",
+      "title": "One Data Center, One of America's Dirtiest Power Plants",
+      "hook": "To feed a West Texas data center, Amazon is backing a new gas plant that could become one of the single largest greenhouse gas emitters in the United States.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-08"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_e754b5#0",
+      "format": "flip",
+      "prompt": "What did Anthropic's IPO filing admit about AI's power supply?",
+      "back_html": "\u003cp\u003eThat competition for electricity and well-powered data center sites is \u0026quot;intense,\u0026quot; and that\ndata centers are increasingly relying on natural gas.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e754b5#1",
+      "format": "quiz",
+      "prompt": "Why does a reliance on natural gas matter for AI's climate footprint?",
+      "choices": [
+        {
+          "text": "Natural gas is mostly methane, a fossil fuel that warms the planet",
+          "correct": true
+        },
+        {
+          "text": "Natural gas is used to cool data centers, which wastes water",
+          "correct": false
+        },
+        {
+          "text": "Natural gas is renewable but too expensive to scale",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNatural gas is a fossil fuel made mostly of methane, so leaning on it for data centers ties\nAI's growth to greenhouse emissions.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "card_93cc94",
+  "slug": "warped-born-rule-maxwells-demon",
+  "type": "paper",
+  "title": "Tweak the Born Rule and Observers Become Maxwell's Demons",
+  "hook": "Change one exponent in quantum mechanics' probability rule and simply watching a gas makes it clump up or smooth out on its own. That is one reason the Born rule looks so special.",
+  "key_points": [
+    "The Born rule says an outcome's probability is the squared size of its part of the wavefunction.",
+    "This paper raises that squared size to a power b and asks what repeated measurements of a quantum gas then do.",
+    "For b \u003e 1, observation biases the gas into nearly frozen clumps, seemingly extracting entropy like Maxwell's demon.",
+    "For b \u003c 1, the bias reverses and smooths out long-wavelength fluctuations, giving an unusually uniform gas.",
+    "The 'replica trick' used in many calculations effectively uses such a warped rule, so it can mislead."
+  ],
+  "content_html": "\u003cp\u003eQuantum mechanics turns a wavefunction into probabilities with the Born rule: an outcome's probability is the squared size of its share of the state. Olumakinde Ogunnaike asks what happens to a many-particle system if that exponent is warped, so probabilities scale with the squared size raised to a power b, and the answer is a demon.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn a one-dimensional quantum gas with conserved particle number, repeatedly observing particles locally biases which measurement histories occur. For b \u0026gt; 1 the gas tends to collect into nearly frozen configurations, so the act of watching appears to extract entropy from a closed system, much like Maxwell's demon. For b \u0026lt; 1 the bias flips, scrubbing out long-wavelength fluctuations to produce a \u0026quot;hyperuniform\u0026quot; gas. The author derives both phases analytically for one measurement scheme and backs them up with matrix-product-state simulations of measurement circuits. The practical warning: the replica trick, a common calculational tool, effectively uses this warped rule, so finite-replica results can differ qualitatively from the physical replica limit.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Olumakinde Ogunnaike"
+    ],
+    "url": "https://arxiv.org/abs/2610.13936",
+    "published_at": "2026-10-09",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "heat-thermo"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-12",
+  "date": "2026-10-09",
+  "related": [
+    {
+      "id": "card_50048a",
+      "slug": "pilot-wave-theory",
+      "type": "paper",
+      "title": "The Quantum Theory Where Particles Have Positions",
+      "hook": "Pilot-wave theory takes the radical step of saying particles always have definite positions, guided by the wave function. It reproduces all of quantum mechanics — at a price.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_74d0f8",
+      "slug": "what-really-powers-a-quantum-demon",
+      "type": "paper",
+      "title": "The Quantum Demon Was Cheating in a Different Way Than We Thought",
+      "hook": "The story went: perfectly tell apart overlapping quantum states and you could break the second law. A new analysis says that operation makes things worse — the real culprit is its reverse.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_93cc94#0",
+      "format": "flip",
+      "prompt": "What is the 'warped' Born rule in this paper?",
+      "back_html": "\u003cp\u003eInstead of probabilities proportional to the \u003cstrong\u003esquared\u003c/strong\u003e size of each outcome's projection,\nthey are proportional to that squared size raised to a power b. Ordinary quantum mechanics is b = 1.\u003c/p\u003e"
+    },
+    {
+      "id": "card_93cc94#1",
+      "format": "quiz",
+      "prompt": "With b \u003e 1, what do repeated local observations do to a 1D quantum gas?",
+      "choices": [
+        {
+          "text": "Drive it into nearly frozen, clumped configurations",
+          "correct": true
+        },
+        {
+          "text": "Heat it uniformly until it fully thermalizes",
+          "correct": false
+        },
+        {
+          "text": "Leave it statistically unchanged, just like b = 1",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe warped rule biases measurement histories, so observation alone pushes the gas into frozen\nclumps, as if a Maxwell's demon were lowering its entropy.\u003c/p\u003e"
+    },
+    {
+      "id": "card_93cc94#2",
+      "format": "flip",
+      "prompt": "Why does this matter for physicists who never question the Born rule?",
+      "back_html": "\u003cp\u003eThe common \u003cstrong\u003ereplica trick\u003c/strong\u003e effectively uses a warped rule, so finite-replica calculations\ncan differ qualitatively from the true replica-limit (Born rule) answer.\u003c/p\u003e"
+    }
+  ]
+}

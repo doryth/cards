@@ -1,0 +1,112 @@
+{
+  "id": "card_470551",
+  "slug": "white-dwarf-lensing-mass-confirmed",
+  "type": "paper",
+  "title": "An Orbit Confirms a Star's Mass Weighed by Bent Light",
+  "hook": "A white dwarf was once weighed by how much it bent a background star's light. Now its orbit around a companion gives the same answer, with no relativity involved.",
+  "key_points": [
+    "Stein 2051 B is a nearby white dwarf in a wide orbit with a red dwarf, Stein 2051 A.",
+    "Its mass was previously measured by astrometric microlensing, the shift its gravity caused in a background star's position.",
+    "The new mass comes from orbital motion: 376 radial velocities plus Hipparcos and Gaia astrometry of the companion.",
+    "Result: about 0.61 solar masses, consistent with the microlensing value of about 0.68.",
+    "The fit also gives the first full orbit: a period of roughly 2,600 years."
+  ],
+  "content_html": "\u003cp\u003eThe white dwarf Stein 2051 B is one of the few stars outside the Sun weighed by gravitational light bending: as it passed in front of a background star, its gravity shifted that star's apparent position by a tiny amount. Mark Giovinazzi and colleagues now report, in a paper on arXiv, an independent mass from good old orbital dynamics, and the two agree.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eStein 2051 B orbits a red dwarf, Stein 2051 A. The team combined 376 precise radial-velocity measurements of the red dwarf, 365 of them new from the HPF and NEID spectrographs, with absolute positions from Hipparcos and Gaia and relative positions from Gaia. Together these give the red dwarf's 3D acceleration, and with it the white dwarf's mass: about 0.61 solar masses, consistent with the microlensing value of about 0.68. That independently confirms a mass obtained from relativistic deflection of starlight. The analysis also produces the binary's first fully constrained orbit, with a period of about 2,600 years, and, using cooling models, an age estimate for the white dwarf.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Mark R. Giovinazzi",
+      "Cullen H. Blake",
+      "Paul Robertson",
+      "Guðmundur Stefánsson",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2611.41878",
+    "published_at": "2026-11-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-04",
+  "date": "2026-11-30",
+  "related": [
+    {
+      "id": "card_9735f4",
+      "slug": "general-relativity",
+      "type": "concept",
+      "title": "General Relativity: Gravity Is Geometry",
+      "hook": "Einstein's biggest idea: gravity isn't a force pulling objects, it's the bending of spacetime by mass and energy. Matter curves space; curved space steers matter.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e49be0",
+      "slug": "how-orbits-work",
+      "type": "concept",
+      "title": "How Orbits Work: Falling and Missing the Ground",
+      "hook": "A satellite in orbit is falling the whole time — it just moves sideways so fast that the Earth keeps curving away beneath it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_51048a",
+      "slug": "magnetized-white-dwarfs-beat-chandrasekhar",
+      "type": "news",
+      "title": "Magnetic Fields Could Let White Dwarfs Outgrow the Chandrasekhar Limit",
+      "hook": "A white dwarf over about 1.4 Suns is supposed to blow up. Simulations suggest strong internal magnetic fields can hold up 2.4 solar masses — possibly explaining extra-bright supernovae.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-05"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_9735f4",
+      "slug": "general-relativity",
+      "type": "concept",
+      "title": "General Relativity: Gravity Is Geometry",
+      "hook": "Einstein's biggest idea: gravity isn't a force pulling objects, it's the bending of spacetime by mass and energy. Matter curves space; curved space steers matter.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_470551#0",
+      "format": "flip",
+      "prompt": "How can a star's mass be measured by bending light?",
+      "back_html": "\u003cp\u003eIts gravity deflects light from a background star, shifting that star's apparent position.\nThe size of the shift, predicted by general relativity, depends on the lens's mass.\u003c/p\u003e"
+    },
+    {
+      "id": "card_470551#1",
+      "format": "quiz",
+      "prompt": "Why is the new orbital mass of Stein 2051 B a meaningful check?",
+      "choices": [
+        {
+          "text": "It uses ordinary orbital dynamics, independent of the relativistic light-bending method",
+          "correct": true
+        },
+        {
+          "text": "It repeats the same microlensing measurement with a better telescope",
+          "correct": false
+        },
+        {
+          "text": "It derives the mass from the white dwarf's brightness and temperature",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe orbit-based mass is model-independent and needs no light bending. Agreement between the\ntwo methods confirms the microlensing measurement.\u003c/p\u003e"
+    }
+  ]
+}

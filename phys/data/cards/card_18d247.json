@@ -1,0 +1,112 @@
+{
+  "id": "card_18d247",
+  "slug": "supersolid-of-light-without-cryogenics",
+  "type": "news",
+  "title": "A Supersolid Made of Light, No Deep Freeze Required",
+  "hook": "A supersolid is ordered like a crystal yet flows without friction. Physicists have now made one out of half-light, half-matter particles in a chip that needs no cryogenic cooling.",
+  "key_points": [
+    "A supersolid has a crystal's regularly repeating density and a superfluid's frictionless flow, both at once.",
+    "This one is built from exciton polaritons: hybrids of light and matter trapped in a tiny mirrored microcavity.",
+    "The cavity holds an engineered liquid crystal and an organic semiconductor, and it works up to about 60 °C.",
+    "Light fringes landed in a different spot on each laser pulse, a sign of spontaneous symmetry breaking.",
+    "A voltage can retune the cavity, making it the first electrically tunable platform for polariton supersolids.",
+    "One catch: each sample degraded within a few hours, so every repeat measurement needed a new sample."
+  ],
+  "content_html": "\u003cp\u003eA supersolid is a state of matter with a split personality: its density repeats in a regular\npattern like a crystal's, yet it flows without friction like a superfluid. The first supersolids,\nmade in 2017, needed ultracold atomic gases. An international team led from the University of\nWarsaw, publishing in \u003cem\u003eScience Advances\u003c/em\u003e, now reports one made of exciton polaritons in a device\nthat runs well above room temperature.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eExciton polaritons form when light and matter couple strongly inside a microcavity, a tiny\nchamber between two mirrors. They live only for picoseconds, but there are enough of them to\nform a Bose-Einstein condensate that behaves as a superfluid. The team filled the cavity with an\nengineered liquid crystal and coated it with an organic semiconductor called MeLPPP.\u003c/p\u003e\n\u003cp\u003eThree signs point to a supersolid. Evenly spaced bright fringes appeared in the emitted light,\nwhich means the density repeats like a crystal's. The fringes moved to a different position on\neach laser pulse, so the system was choosing among equivalent arrangements on its own rather than\nfollowing a pattern imposed by the setup. The light's polarization also varied in a repeating\npattern, called a persistent spin helix.\u003c/p\u003e\n\u003cp\u003eThe press release says \u0026quot;room temperature,\u0026quot; but the cavities work up to about 60 °C. A voltage can\nretune the cavity, which the authors say makes it the first electrically tunable platform for\npolariton supersolids. There is a practical catch: the semiconductor reacts with the liquid\ncrystal, so each sample lasts only a few hours. The authors see possible uses in ultrafast\nphotonics, neuromorphic computing and polarization-sensitive optical sensors. These are\nlong-range goals, not demonstrations.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/11/261105224536.htm",
+    "published_at": "2026-11-09",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-09",
+  "date": "2026-11-09",
+  "related": [
+    {
+      "id": "card_d18019",
+      "slug": "bose-einstein-condensate",
+      "type": "news",
+      "title": "The Fifth State of Matter, Made in Space",
+      "hook": "Chill a gas to a hair above absolute zero and its atoms stop acting like a crowd and merge into one quantum entity. In orbit, weightlessness lets that strange state last even longer.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-23"
+    },
+    {
+      "id": "card_85a233",
+      "slug": "photon-polariton-quantum-interference",
+      "type": "paper",
+      "title": "A Quantum Handshake Between Light and a Metal Ripple",
+      "hook": "Turn a single photon into a wave of jiggling electrons on a metal surface and it stays quantum-mechanically identical to the photon it came from — proof the conversion loses nothing.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "card_ac020e",
+      "slug": "atomic-superleak-filters-superfluid",
+      "type": "paper",
+      "title": "An Atomic 'Superleak' That Lets Only the Superfluid Through",
+      "hook": "A superfluid is part frictionless fluid, part ordinary fluid. Physicists built a filter for ultracold atoms that passes the frictionless part 500 times faster than the normal part.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-22"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_d18019",
+      "slug": "bose-einstein-condensate",
+      "type": "news",
+      "title": "The Fifth State of Matter, Made in Space",
+      "hook": "Chill a gas to a hair above absolute zero and its atoms stop acting like a crowd and merge into one quantum entity. In orbit, weightlessness lets that strange state last even longer.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-23"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_18d247#0",
+      "format": "flip",
+      "prompt": "What two properties does a supersolid combine?",
+      "back_html": "\u003cp\u003eThe \u003cstrong\u003eordered, repeating density of a crystal\u003c/strong\u003e and the \u003cstrong\u003efrictionless flow of a\nsuperfluid\u003c/strong\u003e, both in the same state of matter.\u003c/p\u003e"
+    },
+    {
+      "id": "card_18d247#1",
+      "format": "quiz",
+      "prompt": "Why does it matter that the fringe pattern moved to a new position on each laser pulse?",
+      "choices": [
+        {
+          "text": "It shows spontaneous symmetry breaking: the system picks one of several equivalent arrangements",
+          "correct": true
+        },
+        {
+          "text": "It shows the laser was misaligned, so the pattern came from the setup rather than the physics",
+          "correct": false
+        },
+        {
+          "text": "It shows the condensate melted back into an ordinary gas between pulses",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA pattern imposed by the apparatus would sit in the same place every time. A pattern that\nsettles somewhere new on each pulse was chosen by the system itself, which is the signature\nof spontaneous symmetry breaking.\u003c/p\u003e"
+    },
+    {
+      "id": "card_18d247#2",
+      "format": "flip",
+      "prompt": "What makes this supersolid easier to work with than the earlier atomic ones?",
+      "back_html": "\u003cp\u003eIt needs no extreme cryogenic cooling. The liquid-crystal microcavity works up to about\n60 °C, and a voltage can retune it, whereas atomic supersolids need ultracold gases.\u003c/p\u003e"
+    }
+  ]
+}

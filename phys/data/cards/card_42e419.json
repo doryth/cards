@@ -1,0 +1,107 @@
+{
+  "id": "card_42e419",
+  "slug": "type-ia-supernova-at-redshift-3",
+  "type": "paper",
+  "title": "A Normal Exploding Star, Two Billion Years After the Big Bang",
+  "hook": "Cosmic distances lean on one assumption: that exploding white dwarfs worked the same when the universe was young. Webb just checked, at redshift 3.",
+  "key_points": [
+    "SN 2026afyl is an unlensed Type Ia supernova at redshift 3.057, discovered with the James Webb Space Telescope.",
+    "Its spectrum shows the silicon and calcium absorption of an ordinary Type Ia supernova.",
+    "Its light-curve width and color fall within the ranges normally used for cosmology.",
+    "The locally calibrated distance matches flat Lambda-CDM to -0.01 ± 0.18 magnitudes.",
+    "That suggests the standard-candle relation already held in a young, metal-poor environment."
+  ],
+  "content_html": "\u003cp\u003eType Ia supernovae are not identical, but they can be standardized: how bright one gets is tied to how slowly it fades and what color it is. That rule was calibrated on nearby explosions. Whether it holds for the younger, more metal-poor stars of the early universe has been an open worry, because a drift would distort the distances we infer.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMing-Yang Zhuang and colleagues report a direct test. The James Webb Space Telescope caught SN 2026afyl at redshift 3.057, about two billion years after the Big Bang. It sits 2.1 kiloparsecs from the center of a compact, metal-poor host galaxy, far enough out for a spectrum with little contamination from its host.\u003c/p\u003e\n\u003cp\u003eThe spectrum looks like a normal Type Ia, and the fitted width and color are ordinary too. Applying the local calibration gives a distance that differs from the standard cosmological model by just -0.01 ± 0.18 magnitudes. One supernova cannot settle the question, and the error bar leaves room for modest drift. But it is an encouraging sign that the yardstick works that far back.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Ming-Yang Zhuang",
+      "Lei Hu",
+      "Yue Shen",
+      "Zhiwei Pan",
+      "Justin D. R. Pierel",
+      "Lifan Wang",
+      "Michael Engesser",
+      "Matthew Siebert",
+      "Zachary Stone",
+      "Feige Wang",
+      "Qiaoya Wu"
+    ],
+    "url": "https://arxiv.org/abs/2612.45302",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_402dc8",
+      "slug": "cosmic-acceleration-confirmed",
+      "type": "news",
+      "title": "Dark Energy Survives a Major Challenge",
+      "hook": "A bold claim said the universe's accelerating expansion was an illusion. Astronomers checked the math, found the mistakes — and cosmic acceleration came out as strong as ever.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-13"
+    },
+    {
+      "id": "card_59db1a",
+      "slug": "supernovae-hint-dark-energy-changes",
+      "type": "news",
+      "title": "Nearly 3,000 Supernovae Hint That Dark Energy Changes Over Time",
+      "hook": "A study of 2,884 exploding stars adds fresh evidence that dark energy may not be constant — chipping at a cornerstone of the standard cosmological model.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-22"
+    },
+    {
+      "id": "card_760b0f",
+      "slug": "the-expanding-universe",
+      "type": "concept",
+      "title": "The Expanding Universe",
+      "hook": "Distant galaxies are rushing away from us, and the farther one is, the faster it flees — not because they're moving through space, but because space itself is stretching.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_42e419#0",
+      "format": "flip",
+      "prompt": "Why might Type Ia supernovae in the early universe mislead us about distance?",
+      "back_html": "\u003cp\u003eThe brightness rule was calibrated \u003cstrong\u003enearby\u003c/strong\u003e. Younger, more metal-poor stars might explode differently, which would shift the inferred distances.\u003c/p\u003e"
+    },
+    {
+      "id": "card_42e419#1",
+      "format": "quiz",
+      "prompt": "What did SN 2026afyl suggest about the standard-candle relation?",
+      "choices": [
+        {
+          "text": "It already held about two billion years after the Big Bang",
+          "correct": true
+        },
+        {
+          "text": "It fails in metal-poor galaxies",
+          "correct": false
+        },
+        {
+          "text": "It only works for gravitationally lensed supernovae",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe local calibration gave a distance that agreed with the standard cosmological model within the uncertainty.\u003c/p\u003e"
+    }
+  ]
+}

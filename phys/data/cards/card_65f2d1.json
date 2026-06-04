@@ -1,0 +1,107 @@
+{
+  "id": "card_65f2d1",
+  "slug": "gravity-message-through-a-wall",
+  "type": "news",
+  "title": "Sending a Message Through a Brick Wall — With Gravity",
+  "hook": "Walls block Wi-Fi and radio, but nothing blocks gravity. Physicists spelled out the word 'Gravity' by moving an elevator's 1.8-tonne counterweight and reading the pull next door.",
+  "key_points": [
+    "Gravity can't be screened by ordinary material, unlike electromagnetic signals.",
+    "An elevator moved a 1.8-tonne counterweight between two positions, each encoding a 0 or a 1.",
+    "A gravimeter on the other side of a brick wall sensed the tiny change in pull and decoded the bits.",
+    "Speed: about 1 bit per minute — roughly an hour to send one word.",
+    "Speed depends on the mass, how fast it moves, and detector sensitivity; the team calls it far from practical."
+  ],
+  "content_html": "\u003cp\u003eEvery mass tugs on every other mass, and no wall can stop that tug. Physicists at the University\nof Queensland turned that fact into a communication link: they sent the word \u0026quot;Gravity\u0026quot; through a\nbrick wall using nothing but the building's elevator and a sensitive gravimeter, as reported in\n\u003cem\u003eScience Advances\u003c/em\u003e.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe elevator shuttled its 1.8-tonne counterweight between two positions, each standing for a 0 or\na 1. In a bathroom on the other side of a wall, a gravimeter picked up the tiny change in\ngravitational pull and the team decoded the bits. At about one bit per minute, a single word took\nroughly an hour. The researchers say the rate depends on how much mass moves, how fast, and how\nsensitive the detector is; modeling suggests quantum sensors might stretch the range to about 500 m\nand 15 bits per minute, but only under ambitious, undemonstrated assumptions. They call the system\nfar from practical — the point is that gravity offers a channel nothing ordinary can block. The work\ngrew out of a project on contactless weighing. Details at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily (University of Queensland)",
+    "authors": [
+      "Andrew J. Groszek",
+      "Charles W. Woffinden",
+      "Michael D. Harvey",
+      "Andrew G. White",
+      "Matthew J. Davis"
+    ],
+    "url": "https://sciencedaily.com/releases/2026/11/261123005343.htm",
+    "published_at": "2026-11-24",
+    "license": "ScienceDaily (summary; link out)"
+  },
+  "topic_ids": [
+    "gravity-orbits"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-26",
+  "date": "2026-11-24",
+  "related": [
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_6eb871",
+      "slug": "milligram-gravity-quantum-sensor",
+      "type": "paper",
+      "title": "Measuring Gravity Between Milligram Masses at Millikelvin",
+      "hook": "To ever see gravity act between quantum objects, you first have to sense it between tiny masses in a quantum-ready setup. This experiment does that with milligram masses near absolute zero.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-11-05"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_65f2d1#0",
+      "format": "quiz",
+      "prompt": "Why could the gravity signal pass through the brick wall?",
+      "choices": [
+        {
+          "text": "Gravity can't be screened by ordinary material",
+          "correct": true
+        },
+        {
+          "text": "The wall was thin enough for radio waves to leak through",
+          "correct": false
+        },
+        {
+          "text": "The counterweight emitted gravitational waves that bypass matter",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEvery mass pulls on every other mass, and no ordinary material blocks that pull — unlike\nelectromagnetic signals, which walls absorb or reflect.\u003c/p\u003e"
+    },
+    {
+      "id": "card_65f2d1#1",
+      "format": "flip",
+      "prompt": "How were bits encoded in the gravity message?",
+      "back_html": "\u003cp\u003eBy moving a 1.8-tonne elevator counterweight between \u003cstrong\u003etwo positions\u003c/strong\u003e — one for 0, one\nfor 1 — which shifted the gravitational pull measured by a gravimeter next door.\u003c/p\u003e"
+    },
+    {
+      "id": "card_65f2d1#2",
+      "format": "flip",
+      "prompt": "What limits how fast a gravity link can send data?",
+      "back_html": "\u003cp\u003eHow much mass moves, how fast it moves, and how sensitive the detector is. The demo managed\nabout 1 bit per minute.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "card_7a6323",
+  "slug": "gpt-astra-surveillance-clips",
+  "type": "news",
+  "title": "Viral Clips Show GPT-6.3 Astra Guessing PINs and Reading Lips",
+  "hook": "Days after launch, people posted clips of OpenAI's new model guessing PINs, reading lips and piecing together shredded documents. The demos are viral; how well it really works is less clear.",
+  "key_points": [
+    "Viral clips show GPT-6.3 Astra guessing PINs, reading lips and reconstructing shredded documents.",
+    "Some even show it working out handwriting from the movement of a pen.",
+    "The Verge is careful: the model 'appears' to have these abilities, 'or so' the clips suggest.",
+    "Models that understand video can pull private details out of ordinary footage.",
+    "Be careful what your camera, or anyone else's, can see."
+  ],
+  "content_html": "\u003cp\u003eWithin days of OpenAI releasing its latest flagship model, GPT-6.3 Astra, people started posting clips of it doing things that sound like spy movie tricks: guessing PINs, reading lips, reconstructing shredded documents, even working out handwriting from the movement of a pen. The Verge's Robert Hart covered the trend on December 17, 2026.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eHart is careful with the framing. The model \u0026quot;appears\u0026quot; to have an uncanny ability to uncover private information, \u0026quot;or so an explosion of viral clips would have you believe.\u0026quot; Viral demos tend to show the successes and leave out the failures, so these clips aren't proof of how reliably it works.\u003c/p\u003e\n\u003cp\u003eThe broader point holds anyway. Once a model can really understand video, everyday footage carries more information than it seems to: a hand typing a PIN, lips moving across a room, a pen on paper. It's worth thinking about what's in the frame before you record or share a video.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Robert Hart"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "published_at": "2026-12-17",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "multimodal"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-21",
+  "date": "2026-12-17",
+  "related": [
+    {
+      "id": "card_e57730",
+      "slug": "gpt-6-3-astra-native-video",
+      "type": "news",
+      "title": "OpenAI's New Model Watches and Listens Instead of Reading Transcripts",
+      "hook": "Older chatbots 'watched' video by turning it into still photos and a transcript. OpenAI says GPT-6.3 Astra takes in sound and motion directly, and catches what that used to lose.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "card_065ff3",
+      "slug": "gpt-6-astra-launch",
+      "type": "news",
+      "title": "OpenAI Says Its New Model Has 'Entered the AGI Era'",
+      "hook": "GPT-6 Astra ships with a claim no model has made before: OpenAI says it crosses the company's own 'critical cybersecurity capability threshold.'",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-03"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7a6323#0",
+      "format": "flip",
+      "prompt": "Why do the GPT-6.3 Astra clips worry privacy experts?",
+      "back_html": "\u003cp\u003eThey suggest a model watching ordinary video could extract private details like PINs,\nspoken words read from lips, or the text of shredded documents.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7a6323#1",
+      "format": "quiz",
+      "prompt": "How much should you trust the viral Astra clips?",
+      "choices": [
+        {
+          "text": "With caution: they're viral demos, not a careful test of how well it works",
+          "correct": true
+        },
+        {
+          "text": "Fully, since OpenAI has confirmed every clip",
+          "correct": false
+        },
+        {
+          "text": "Not at all, since the model can't process video",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe Verge says the model only \u0026quot;appears\u0026quot; to have these abilities, based on clips. Demos\ncan be cherry-picked, but the risk they point to is real.\u003c/p\u003e"
+    }
+  ]
+}

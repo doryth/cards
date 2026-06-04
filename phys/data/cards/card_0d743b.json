@@ -1,0 +1,121 @@
+{
+  "id": "card_0d743b",
+  "slug": "how-bright-can-a-galaxy-be",
+  "type": "paper",
+  "title": "How Bright Can the Brightest Early Galaxy Be?",
+  "hook": "Instead of asking whether a JWST galaxy is impossibly massive, ask how bright the brightest one in a patch of sky should be. Some record-distance candidates fail that test badly.",
+  "key_points": [
+    "Extreme value statistics predicts the flux of the single brightest galaxy expected in a given survey area, redshift range and filter.",
+    "This works in the observed plane, avoiding error-prone inferences of a galaxy's stellar or halo mass.",
+    "The assumed star formation history dominates the uncertainty, up to about 1 dex by redshift 18.",
+    "Spectroscopically confirmed galaxies near z ≈ 14 sit close to the median prediction: bright, but expected.",
+    "Photometric candidates at z ≳ 16 sit at +4σ, so the authors argue their redshifts are most likely wrong."
+  ],
+  "content_html": "\u003cp\u003eJWST keeps turning up early galaxies that look surprisingly bright, and the usual way to\njudge them is to infer a redshift and a stellar mass, then ask whether that mass is\nallowed. Christopher Lovell and colleagues argue that route stacks up systematic\nuncertainty. Their alternative is to predict the observed flux of the \u003cem\u003ebrightest\u003c/em\u003e galaxy\na given survey should find, using the halo mass function, a model of galaxy emission and\nextreme value statistics.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe results are reassuring for most of the record holders. Bright z ≳ 9 candidates in\nthe COSMOS-Web survey cluster around the median prediction, and the two spectroscopically\nconfirmed galaxies near z ≈ 14 are where you would expect them. The outliers are\nphotometric candidates at z ≳ 16: they sit around +4σ (roughly a one-in-100,000 chance),\nand the brightest would require turning every baryon in its halo into stars.\u003c/p\u003e\n\u003cp\u003eBecause the forward prediction pins down the flux much more tightly than photometry\npins down redshift, the authors say these offsets are most naturally explained by\nwrong redshifts rather than exotic galaxies. The biggest caveat in their own model is\nthe assumed star formation history. See the arXiv paper for details.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Christopher C. Lovell",
+      "Theodore Martin",
+      "Sandro Tacchella",
+      "Christian K. Jespersen",
+      "Ian Harrison"
+    ],
+    "url": "https://arxiv.org/abs/2610.23016",
+    "published_at": "2026-10-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-19",
+  "date": "2026-10-16",
+  "related": [
+    {
+      "id": "card_96372e",
+      "slug": "azahar-project-early-bright-galaxies",
+      "type": "paper",
+      "title": "The Azahar Project: Non-Thermal Physics Drives Star Formation Burstiness and the Evolution of the UV Luminosity Density at Cosmic Dawn",
+      "hook": "JWST keeps finding early galaxies too bright and fast-growing for standard simulations — a new suite finally reproduces them, and the fix is radiation pressure and cosmic rays, not supernovae.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "card_98ffd1",
+      "slug": "jwst-sharp-cosmic-daybreak",
+      "type": "paper",
+      "title": "Did the First Galaxies Switch On All at Once?",
+      "hook": "JWST finds bright galaxies out to redshift 14.5 — then nothing. A new analysis argues starlight began abruptly at z = 15, just as wave-like dark matter predicts.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-23"
+    },
+    {
+      "id": "card_07b52b",
+      "slug": "jwst-hidden-faint-stars-early-galaxies",
+      "type": "news",
+      "title": "Early Galaxies May Be Hiding Most of Their Mass in Faint Stars",
+      "hook": "JWST finds far more small, dim stars in massive early galaxies than expected — enough to make some of them three to four times heavier than we thought, and even harder to explain.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-22"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_0d743b#0",
+      "format": "flip",
+      "prompt": "What does extreme value statistics add to the 'too-bright early galaxy' debate?",
+      "back_html": "\u003cp\u003eIt predicts the distribution of the \u003cem\u003ebrightest\u003c/em\u003e galaxy flux expected in a survey's\narea, redshift slice and band. A candidate can then be judged directly against\nthat ceiling, without first inferring its mass.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0d743b#1",
+      "format": "quiz",
+      "prompt": "Photometric candidates at z ≳ 16 lie about 4σ above the predicted brightest flux. What do the authors conclude is most likely?",
+      "choices": [
+        {
+          "text": "Their redshifts are wrong, since the flux prediction is tighter than photometric redshifts",
+          "correct": true
+        },
+        {
+          "text": "Standard cosmology must be overturned to allow such bright galaxies",
+          "correct": false
+        },
+        {
+          "text": "The galaxies are being magnified by gravitational lensing",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe prediction bounds flux far more tightly than photometry bounds redshift, so the\nmost natural fix for a huge outlier is a mistaken redshift, not new physics.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0d743b#2",
+      "format": "quiz",
+      "prompt": "Which modeling choice dominates the uncertainty in the predicted brightest flux?",
+      "choices": [
+        {
+          "text": "The assumed star formation history",
+          "correct": true
+        },
+        {
+          "text": "The initial mass function of stars",
+          "correct": false
+        },
+        {
+          "text": "The galaxies' metallicity",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe parametric star formation history spreads predictions by up to about 1 dex at\nz ~ 18; IMF, metallicity and population-synthesis model each contribute far less.\u003c/p\u003e"
+    }
+  ]
+}

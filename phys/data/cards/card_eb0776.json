@@ -1,0 +1,111 @@
+{
+  "id": "card_eb0776",
+  "slug": "continuous-variable-entanglement-city-fibre",
+  "type": "paper",
+  "title": "Squeezed-Light Entanglement Crosses a Real City Fibre",
+  "hook": "Wave-like 'continuous-variable' entanglement is easy to make but hard to ship. A Danish team sent it 23 km through deployed fibre, with software, not hardware, doing the locking.",
+  "key_points": [
+    "Continuous-variable (CV) entanglement lives in the quadratures of a light field, not in single photons.",
+    "Its strengths: it can be generated deterministically and detected with room-temperature coherent receivers.",
+    "The two halves of a two-mode squeezed state travelled through 23 km and 450 m of deployed metropolitan fibre.",
+    "Each node used its own free-running laser; pilot tones let software recover timing, phase and polarisation.",
+    "A Simon-Duan value of about 1.92, below the separability bound of 2, certified the entanglement."
+  ],
+  "content_html": "\u003cp\u003eMost quantum-network demos shuttle single photons. Continuous-variable (CV) entanglement takes a\ndifferent route: it correlates the wave-like properties (quadratures) of light beams, can be\nproduced on demand, and is read out with ordinary room-temperature coherent receivers like those\nin telecom. The catch has been distribution: remote receivers normally need their optical phase,\npolarisation and timing actively stabilised.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eResearchers at the Technical University of Denmark report what they believe is the first\ndistribution of CV entanglement over deployed metropolitan fibre with independent receivers.\nThe two modes of a two-mode squeezed vacuum state went to separate nodes over 23 km (about 7 dB\nloss) and 450 m of installed fibre. Each node ran its own free-running laser; pilot tones sent\nalongside the quantum signal let software reconstruct timing, phase and polarisation after the\nfact. The entanglement survived, with a Simon-Duan value of about 1.92, below the separability\nbound of 2. The margin is small, but swapping optical stabilisation for digital reconstruction\nis the authors' pitch for a practical path to scalable CV quantum networks.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Huy Q. Nguyen",
+      "Benjamin L. Larsen",
+      "Luiz C. C. P. Filho",
+      "Yijian Meng",
+      "Mikael Ø. Lassen",
+      "Jonas S. Neergaard-Nielsen",
+      "Tobias Gehring",
+      "Ulrik L. Andersen",
+      "Adnan A. E. Hajomer"
+    ],
+    "url": "https://arxiv.org/abs/2611.24411",
+    "published_at": "2026-11-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "light-optics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-18",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_bc3515",
+      "slug": "entanglement-swapping-shares-a-live-fibre",
+      "type": "paper",
+      "title": "Entanglement Swapping Down a Fibre Already Carrying 10 Gbps",
+      "hook": "The quantum internet won't get its own cables. This five-node relay swapped entanglement over 40km of fibre while ordinary 10 Gbps data ran through the very same strands.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_f331c8",
+      "slug": "ion-quantum-repeater-city-fiber",
+      "type": "paper",
+      "title": "A Quantum Repeater Node Goes Across a City",
+      "hook": "Quantum networks can't amplify signals, so they need repeaters that relay entanglement. A trapped-ion node just did it over 17 km of ordinary fiber running under a city.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-20"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_eb0776#0",
+      "format": "quiz",
+      "prompt": "What made distributing continuous-variable entanglement over deployed fibre hard before this work?",
+      "choices": [
+        {
+          "text": "Remote receivers had to stabilise optical phase, polarisation and timing",
+          "correct": true
+        },
+        {
+          "text": "CV entanglement can only be generated probabilistically",
+          "correct": false
+        },
+        {
+          "text": "CV states require detectors cooled near absolute zero",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eCV entanglement is generated deterministically and read with room-temperature coherent\nreceivers; the obstacle was keeping phase, polarisation and timing aligned at remote nodes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_eb0776#1",
+      "format": "flip",
+      "prompt": "How did the team avoid physically locking the lasers at each remote node?",
+      "back_html": "\u003cp\u003eCo-propagating pilot tones let them recover timing, phase and polarisation digitally, and\ncorrelations between the two modes fixed the quadrature alignment.\u003c/p\u003e"
+    },
+    {
+      "id": "card_eb0776#2",
+      "format": "flip",
+      "prompt": "How was entanglement certified in the experiment?",
+      "back_html": "\u003cp\u003eWith a Simon-Duan criterion: the measured value, about 1.92, fell below the bound of 2 that\nany separable (unentangled) state must satisfy.\u003c/p\u003e"
+    }
+  ]
+}

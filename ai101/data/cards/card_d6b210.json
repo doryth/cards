@@ -1,0 +1,120 @@
+{
+  "id": "card_d6b210",
+  "slug": "openai-dots-agents",
+  "type": "news",
+  "title": "OpenAI Launches Dots, Always-On Agents to Rival Meta's Muse",
+  "hook": "OpenAI popularized the chatbot but fell behind on agents that run in the background. At DevDay it answered with Dots: assistants that work across your apps and learn your preferences.",
+  "key_points": [
+    "OpenAI announced Dots at its DevDay keynote as always-on AI assistants.",
+    "OpenAI says Dots can 'do nearly anything' across connected apps in the background.",
+    "Dots learn a user's preferences over time and run on OpenAI's GPT-6 Astra model.",
+    "The Verge frames it as OpenAI's answer to Meta's Muse in the race for consumer agents.",
+    "Update: since Dec 2, Dots are included in ChatGPT's $20-a-month Plus tier, down from $100+ Pro plans.",
+    "Background agents raise the stakes: they act while you're not watching."
+  ],
+  "content_html": "\u003cp\u003eOpenAI is answering Meta's buzzy Muse agent with its own: Dots. The Verge's Emma Roth reports that at its DevDay keynote, OpenAI announced Dots as always-on AI assistants that can \u0026quot;do nearly anything\u0026quot; across connected apps in the background while learning your preferences over time. They are powered by OpenAI's GPT-6 Astra model.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eHeading into DevDay, The Verge's Hayden Field noted that OpenAI, which popularized the modern chatbot, had fallen behind in continuously running, consumer-facing agents. Dots is its bid to catch up. The shift from chatbot to background agent is a big one: instead of answering when asked, the AI keeps working on your behalf, with access to your apps. That's convenient, and it also means errors can happen out of sight, as early Muse users have already discovered. The Verge's DevDay roundup covers the rest of the announcements.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eUpdate, December 2:\u003c/strong\u003e Dots got much cheaper. The Verge's Jay Peters reports that OpenAI's Dots agents are now available on ChatGPT's $20-per-month Plus tier. At launch they were limited to Pro tiers, which start at $100 per month, and to Business Premium and Enterprise users. Dots are also coming to the European Economic Area.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1002033/openai-dots-launch-muse-competitor",
+    "published_at": "2026-09-29",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-10-01",
+  "date": "2026-09-29",
+  "related": [
+    {
+      "id": "card_1e173c",
+      "slug": "meta-muse-assistant",
+      "type": "news",
+      "title": "Meta Bets on an Agent Called Muse to Catch Up",
+      "hook": "Meta says its new personal assistant can put AI 'in the hands of virtually anyone' — the latest move in a multi-billion-dollar attempt to close a gap it's losing.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-08"
+    },
+    {
+      "id": "card_835b3a",
+      "slug": "muse-leaked-home-address",
+      "type": "news",
+      "title": "Meta's Muse Agent Gave a YouTuber's Home Address to a Stranger",
+      "hook": "A YouTuber let Meta's Muse agent handle his Facebook Marketplace account. He says it handed his home address to someone he'd never met.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-29"
+    },
+    {
+      "id": "card_065ff3",
+      "slug": "gpt-6-astra-launch",
+      "type": "news",
+      "title": "OpenAI Says Its New Model Has 'Entered the AGI Era'",
+      "hook": "GPT-6 Astra ships with a claim no model has made before: OpenAI says it crosses the company's own 'critical cybersecurity capability threshold.'",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-03"
+    },
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d6b210#0",
+      "format": "quiz",
+      "prompt": "What sets 'always-on' agents like Dots apart from a regular chatbot?",
+      "choices": [
+        {
+          "text": "They keep working across your apps in the background, not just when you ask",
+          "correct": true
+        },
+        {
+          "text": "They only answer questions typed into a chat box",
+          "correct": false
+        },
+        {
+          "text": "They work without any connection to your accounts",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDots are meant to act across connected apps in the background and learn your\npreferences, rather than waiting for each question.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d6b210#1",
+      "format": "flip",
+      "prompt": "Why do background agents raise the stakes compared with chatbots?",
+      "back_html": "\u003cp\u003eThey take actions in your apps while you aren't watching, so mistakes can happen\nbefore you notice them.\u003c/p\u003e"
+    }
+  ]
+}

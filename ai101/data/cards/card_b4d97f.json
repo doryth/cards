@@ -1,0 +1,99 @@
+{
+  "id": "card_b4d97f",
+  "slug": "chatgpt-sketch-to-image",
+  "type": "news",
+  "title": "Draw a Bad Doodle, Get a Finished Image",
+  "hook": "OpenAI's new Sketch feature lets you scribble inside ChatGPT instead of describing what you want — because pointing is often easier than explaining.",
+  "key_points": [
+    "OpenAI announced ChatGPT Images 2.5, including a feature called Sketch.",
+    "Sketch lets you draw a rough doodle directly inside ChatGPT.",
+    "You then tell ChatGPT in words how to turn that drawing into an image.",
+    "It addresses a real weakness of text prompts: describing layout and position precisely.",
+    "Drawing is a second channel of instruction, not a replacement for the prompt."
+  ],
+  "content_html": "\u003cp\u003eOpenAI announced ChatGPT Images 2.5, and with it a feature called Sketch: you draw something — badly is fine — right inside ChatGPT, then tell it in words how you want that doodle turned into an image.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThis is a small feature that fixes a genuinely annoying problem. Text prompts are good at style and subject and hopeless at arrangement. Trying to specify \u0026quot;the cat on the left windowsill, the lamp behind it, the mug in the lower right\u0026quot; in prose is exhausting, and the model usually gets it half wrong anyway. Ten seconds of stick-figure scribbling conveys the same thing without ambiguity.\u003c/p\u003e\n\u003cp\u003eThe wider pattern is that AI tools are gaining more channels of instruction than typing. Pointing, drawing, gesturing at a thing on screen — these have always been how people communicate visual intent to each other, and building them in is generally more useful than another round of prompt-engineering advice. Sketch doesn't replace the prompt; it gives you somewhere to put the part of your idea that words handle poorly.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jay Peters"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/991727/openai-chatgpt-images-2-5-sketch",
+    "published_at": "2026-09-08",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-images",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "generative",
+    "multimodal"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-10",
+  "date": "2026-09-08",
+  "related": [
+    {
+      "id": "card_aa1028",
+      "slug": "ai-images-and-art",
+      "type": "concept",
+      "title": "AI Images, Art \u0026 Video",
+      "hook": "Type a sentence, get a picture. Image generators learned the link between words and visuals from billions of captioned images — which is also why artists are raising hard questions.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_48f28e",
+      "slug": "ai-photo-editing",
+      "type": "concept",
+      "title": "AI Photo Editing",
+      "hook": "Your phone already uses AI to retouch every photo — and now a sentence can remove a stranger, swap a sky, or 'unblur' a face. Powerful for fixing pictures, slippery for trusting them.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a0b7eb",
+      "slug": "talking-to-ai",
+      "type": "concept",
+      "title": "Talking to AI",
+      "hook": "The difference between a useless answer and a great one is usually the question. Give the AI context, an example, and a clear job — and treat it as a conversation, not a vending machine.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b4d97f#0",
+      "format": "flip",
+      "prompt": "What does ChatGPT's Sketch feature let you do?",
+      "back_html": "\u003cp\u003eDraw a rough doodle inside ChatGPT and then describe in words how you want\nit turned into a finished image — combining a drawing with a prompt.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b4d97f#1",
+      "format": "quiz",
+      "prompt": "What weakness of text-only image prompts does sketching address?",
+      "choices": [
+        {
+          "text": "Describing layout and where things sit relative to each other",
+          "correct": true
+        },
+        {
+          "text": "Choosing the file format of the output",
+          "correct": false
+        },
+        {
+          "text": "Making the image generate faster",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWords are clumsy for spatial arrangement. A crude drawing communicates\nposition and composition instantly, which prose struggles to pin down.\u003c/p\u003e"
+    }
+  ]
+}

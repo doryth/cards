@@ -1,0 +1,108 @@
+{
+  "id": "card_21d0d5",
+  "slug": "welded-trees-algorithmic-wave-particle-duality",
+  "type": "paper",
+  "title": "A Quantum Walk Can Find the Exit but Not the Path",
+  "hook": "A quantum walk can cross a maze exponentially faster than any classical search, but only by interfering along all routes at once. New proof: asking for one route kills the speedup.",
+  "key_points": [
+    "Welded trees: two binary trees glued at their leaves, randomly labeled. The task is to get from one root to the other.",
+    "A quantum walk gets there exponentially faster than any classical algorithm, thanks to interference between many paths.",
+    "Recording the route destroys that interference, just as watching the slit erases a double-slit pattern.",
+    "The proof: any quantum algorithm needs about 2^(n/3) queries to output an actual path, still exponential.",
+    "The bound is tight: a known collision-finding quantum algorithm matches it."
+  ],
+  "content_html": "\u003cp\u003eThe welded-trees problem is a textbook example of quantum speedup. Take two binary trees, glue them together at their leaves with a random \u0026quot;weld\u0026quot;, scramble all the labels, and ask an algorithm to get from one root to the other. A quantum walk does this exponentially faster than any classical algorithm can. The catch is that its speed comes from interference among a huge number of paths at once, and recording which path it took destroys that interference. That left an open question: could some cleverer quantum algorithm find an actual route efficiently?\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eJoseph Carolan, Andrew Childs and colleagues show on arXiv that the answer is no. For trees of height n, any quantum algorithm needs about 2^(n/3) queries to output a root-to-root path, which is still exponential. The bound is tight: a known quantum algorithm that finds collisions between paths grown from each root to the weld achieves it. The authors frame the result as an \u0026quot;algorithmic wave-particle duality,\u0026quot; the double-slit experiment in computational form: waves get you to the exit, but asking which way you went costs you the speedup. The proof uses a technique called the compressed permutation oracle to track what information about the graph an algorithm keeps and what it forgets.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Joseph Carolan",
+      "Andrew M. Childs",
+      "Matthew Coudron",
+      "Amin Shiraz Gilani",
+      "David Miloschewsky",
+      "Supartha Podder"
+    ],
+    "url": "https://arxiv.org/abs/2611.05912",
+    "published_at": "2026-11-04",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-05",
+  "date": "2026-11-04",
+  "related": [
+    {
+      "id": "card_9ababf",
+      "slug": "quantum-speedups-need-structure-or-depth",
+      "type": "paper",
+      "title": "Why Quantum Speedups Need Structure",
+      "hook": "A long-standing conjecture says quantum computers can't beat classical ones on unstructured problems. It's now settled for parallel algorithms — and depth is the deciding resource.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_fbcad2",
+      "slug": "classical-probability-double-slit",
+      "type": "paper",
+      "title": "Can Classical Probability Alone Explain the Double-Slit Pattern?",
+      "hook": "The double-slit interference pattern is physics' go-to symbol of quantum weirdness. A theoretical study shows classical probability alone can reproduce it, given the right ingredients.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-13"
+    },
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_21d0d5#0",
+      "format": "flip",
+      "prompt": "Why does a quantum walk cross the welded-trees graph so fast, and why can't it report its route?",
+      "back_html": "\u003cp\u003eIts speed comes from constructive interference among many paths at once. Recording a single\nroute destroys that interference, like watching which slit a particle goes through.\u003c/p\u003e"
+    },
+    {
+      "id": "card_21d0d5#1",
+      "format": "quiz",
+      "prompt": "What did Carolan, Childs and colleagues prove about finding a root-to-root path in welded trees?",
+      "choices": [
+        {
+          "text": "Any quantum algorithm needs exponentially many queries, about 2^(n/3)",
+          "correct": true
+        },
+        {
+          "text": "A quantum walk finds the path in polynomial time",
+          "correct": false
+        },
+        {
+          "text": "Classical algorithms find the path as fast as quantum ones reach the exit",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eReaching the exit is fast for a quantum walk, but outputting an actual path costs about\n2^(n/3) queries. A known collision-finding algorithm matches that bound, so it's tight.\u003c/p\u003e"
+    },
+    {
+      "id": "card_21d0d5#2",
+      "format": "flip",
+      "prompt": "What is 'algorithmic wave-particle duality'?",
+      "back_html": "\u003cp\u003eThe computational version of the double slit: interference (\u0026quot;wave\u0026quot;) lets an algorithm reach\nthe answer efficiently, but pinning down one route (\u0026quot;particle\u0026quot;) costs exponentially more.\u003c/p\u003e"
+    }
+  ]
+}

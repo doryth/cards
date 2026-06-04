@@ -1,0 +1,115 @@
+{
+  "id": "card_5be140",
+  "slug": "delayed-choice-with-two-quantum-beam-splitters",
+  "type": "paper",
+  "title": "Wheeler's Delayed Choice, With Both Beam Splitters Made Quantum",
+  "hook": "Whether a photon acts like a wave or a particle depends on how you set up the interferometer. Make the setup itself quantum and the photon ends up in a superposition of wave and particle.",
+  "key_points": [
+    "In a Mach-Zehnder interferometer, the second beam splitter decides wave-like or particle-like results.",
+    "In Wheeler's delayed-choice test, that choice is made after the photon has already entered.",
+    "Quantum versions put the second beam splitter in a superposition of present and absent.",
+    "This experiment controls both beam splitters quantumly, using entangled photons and path encoding.",
+    "With both in superposition, single photons show a wave-particle superposition state."
+  ],
+  "content_html": "\u003cp\u003eWheeler's delayed-choice experiment uses a Mach-Zehnder interferometer. A photon is split onto\ntwo paths. If a second beam splitter recombines them, you see interference, which is wave-like\nbehavior. If it's removed, each detector tells you which path the photon took, which is\nparticle-like behavior. Wheeler's twist was to decide about the second beam splitter only after\nthe photon was already inside. Quantum versions go further and put that beam splitter in a\nsuperposition of being there and not being there.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eXiaowan Yang, Chuan-Feng Li, Guang-Can Guo and colleagues now control both beam splitters this way. Using entangled photons, they\npath-encode the presence or absence of each beam splitter, so each can be switched quantumly. The\nexperiment maps how single photons behave under the different combinations of the two beam\nsplitters. The authors also discuss the case where both are in a superposition of present and\nabsent. Then the photon is not wave or particle, but a quantum superposition of the two\nbehaviors. The result is another reminder that \u0026quot;wave or particle\u0026quot; isn't a property the photon\ncarries. It's an answer to the question the apparatus asks.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Xiaowan Yang",
+      "Xinglei Yu",
+      "Liangsheng Li",
+      "Xinzhi Zhao",
+      "Tianle Zheng",
+      "Chengjie Zhang",
+      "Chuan-Feng Li",
+      "Guang-Can Guo"
+    ],
+    "url": "https://arxiv.org/abs/2610.01832",
+    "published_at": "2026-10-01",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "light-optics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-10-01",
+  "related": [
+    {
+      "id": "card_3d6a44",
+      "slug": "is-light-a-wave-or-particle",
+      "type": "concept",
+      "title": "Is Light a Wave or a Particle?",
+      "hook": "Light behaves like a wave in some experiments and like a stream of particles in others — and the surprising answer is that it's both.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_3d6a44",
+      "slug": "is-light-a-wave-or-particle",
+      "type": "concept",
+      "title": "Is Light a Wave or a Particle?",
+      "hook": "Light behaves like a wave in some experiments and like a stream of particles in others — and the surprising answer is that it's both.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_5be140#0",
+      "format": "quiz",
+      "prompt": "In a Mach-Zehnder setup, what determines whether a photon shows wave or particle behavior?",
+      "choices": [
+        {
+          "text": "Whether the second beam splitter is present or absent",
+          "correct": true
+        },
+        {
+          "text": "The photon's color",
+          "correct": false
+        },
+        {
+          "text": "How bright the light source is",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWith the second beam splitter in, the paths recombine and interfere (wave-like). Without\nit, each detector reveals which path was taken (particle-like).\u003c/p\u003e"
+    },
+    {
+      "id": "card_5be140#1",
+      "format": "flip",
+      "prompt": "What happens if the beam splitters are in a superposition of present and absent?",
+      "back_html": "\u003cp\u003eThe photon ends up in a superposition of wave-like and particle-like behavior, not one or\nthe other.\u003c/p\u003e"
+    }
+  ]
+}

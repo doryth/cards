@@ -1,0 +1,130 @@
+{
+  "id": "card_f75bf9",
+  "slug": "eccentric-mergers-detectability",
+  "type": "paper",
+  "title": "Do Gravitational-Wave Searches Miss Stretched Orbits?",
+  "hook": "LIGO's main searches look for black holes on circular orbits. A full end-to-end test shows heavy eccentric mergers are found just as well — but lighter ones can lose half their detection range.",
+  "key_points": [
+    "Eccentric mergers hint that a binary formed dynamically, but most searches use circular-orbit templates.",
+    "Researchers injected simulated eccentric signals, up to e = 0.99, into the GstLAL search pipeline.",
+    "For heavy binaries (chirp mass above ~30 solar masses), sensitive distance barely changes with eccentricity.",
+    "For low-mass binaries, sensitive distance drops by up to ~50% around eccentricity 0.75.",
+    "Simple waveform-match estimates overpredict the loss; real pipelines recover more than expected."
+  ],
+  "content_html": "\u003cp\u003eWhen two black holes or neutron stars spiral together, the shape of their orbit carries a clue to their origin: a stretched, eccentric orbit suggests the pair was thrown together in a crowded environment rather than born as partners. But the matched-filter searches behind most LIGO–Virgo–KAGRA detections compare the data against circular-orbit templates. Elwin Li, Otto Hannuksela and colleagues report on arXiv the first systematic test of how much this costs the GstLAL search, injecting simulated eccentric signals with eccentricities up to 0.99.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe answer depends on mass. For heavy binaries, with chirp mass above roughly 30 solar masses, the sensitive distance is nearly independent of eccentricity — more eccentric does not necessarily mean less detectable. For light binaries, the reach drops by up to about 50% near eccentricity 0.75. The absolute loss is modest because light systems are only seen nearby anyway, but the relative drop exceeds the sensitivity gain between the second and third observing runs. The authors also find that the usual shortcut — computing how well a circular template matches an eccentric waveform — overpredicts the loss, because the real pipeline's template bank and signal-consistency test recover much of it. Their takeaway: only full end-to-end injection campaigns can say which eccentric binaries we're missing.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Elwin K. Y. Li",
+      "Juno C. L. Chan",
+      "Alvin K. Y. Li",
+      "Otto A. Hannuksela"
+    ],
+    "url": "https://arxiv.org/abs/2610.41229",
+    "published_at": "2026-10-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-02",
+  "date": "2026-10-30",
+  "related": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_c4737b",
+      "slug": "gw190521-was-eccentric",
+      "type": "paper",
+      "title": "GW190521's Black Holes Were Probably on a Stretched Orbit",
+      "hook": "The heaviest early black hole merger has puzzled astronomers for years. A reanalysis says the pair crashed on a highly eccentric orbit — and the apparent wobble was an illusion.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-10-06"
+    },
+    {
+      "id": "card_faa895",
+      "slug": "gw231123-eccentric-hierarchical-merger",
+      "type": "paper",
+      "title": "The Heaviest Black Hole Merger May Have Been on an Oval Orbit",
+      "hook": "GW231123's black holes looked impossibly heavy and fast-spinning. Let the orbit be slightly oval and the story becomes coherent: a black hole that was itself born in an earlier merger.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-08"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f75bf9#0",
+      "format": "flip",
+      "prompt": "Why does it matter whether searches can detect eccentric binary mergers?",
+      "back_html": "\u003cp\u003eEccentric orbits trace dynamical formation (e.g. capture in crowded environments). If searches\nmiss them, the observed population is incomplete and biased toward quiet circular binaries.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f75bf9#1",
+      "format": "quiz",
+      "prompt": "How does eccentricity affect search reach for heavy binaries (chirp mass ≳ 30 solar masses)?",
+      "choices": [
+        {
+          "text": "Barely at all — sensitive distance is nearly independent of eccentricity",
+          "correct": true
+        },
+        {
+          "text": "Reach drops by about half at high eccentricity",
+          "correct": false
+        },
+        {
+          "text": "Eccentric heavy binaries become undetectable",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe study finds high-mass sensitive distance holds steady; the big losses (up to ~50%) appear\nfor low-mass binaries near e ≈ 0.75.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f75bf9#2",
+      "format": "quiz",
+      "prompt": "Why did simple waveform-match calculations overestimate the sensitivity loss?",
+      "choices": [
+        {
+          "text": "The real pipeline's template-bank maximization and consistency test recover much of the signal",
+          "correct": true
+        },
+        {
+          "text": "Eccentric signals are louder than circular ones",
+          "correct": false
+        },
+        {
+          "text": "The detectors were more sensitive than assumed",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMatches at fixed source parameters ignore that the search can pick other templates; that is why\nthe authors call for end-to-end injection campaigns.\u003c/p\u003e"
+    }
+  ]
+}

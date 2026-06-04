@@ -1,0 +1,104 @@
+{
+  "id": "card_9a193c",
+  "slug": "can-black-holes-split",
+  "type": "news",
+  "title": "Could a Fast-Spinning Black Hole Split in Two?",
+  "hook": "Thermodynamics usually forbids a black hole from breaking apart. A new analysis finds a narrow loophole for black holes spinning near their maximum rate.",
+  "key_points": [
+    "Black holes normally can't split: the pieces would have less total entropy, which thermodynamics forbids.",
+    "Very fast rotation may open a narrow gap in that rule.",
+    "But the fragments must also fly apart rather than fall back together, which mostly closes the gap again.",
+    "In some extra-dimension theories, splitting can even be favored, especially into very unequal pieces.",
+    "No split has been seen; gamma-ray telescopes like Fermi-LAT might spot tiny fragments indirectly."
+  ],
+  "content_html": "\u003cp\u003eA black hole's entropy grows with its size, so two smaller black holes hold less entropy than one big one. That's why black holes don't split: it would run thermodynamics backward. In a paper in \u003cem\u003ePhysical Review D\u003c/em\u003e, Francesco Sannino (University of Naples Federico II and the University of Southern Denmark), Giacomo Cacciapaglia, Manuel Del Piano and Vania Vellucci ask whether rotation changes the bookkeeping.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir answer: very fast spin may open a narrow gap in the entropy restriction. But a second obstacle remains — the two fragments have to move apart rather than fall straight back together — and once that is included, \u0026quot;the window largely closes again, except possibly for black holes rotating close to their maximum possible rate,\u0026quot; Sannino says. In some theories with extra spatial dimensions, splitting can become thermodynamically favored, especially when one fragment is much smaller than the other, though being allowed doesn't mean it happens. The team can't yet give a probability, expects small primordial black holes to be more prone than astrophysical ones, and suggests an indirect test: gamma-ray telescopes such as Fermi-LAT could look for signals from tiny fragments formed during mergers.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/11/261101010525.htm",
+    "published_at": "2026-11-02",
+    "license": "ScienceDaily (press summary)"
+  },
+  "topic_ids": [
+    "astrophysics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-05",
+  "date": "2026-11-02",
+  "related": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ee5ecb",
+      "slug": "black-hole-area-law-population-test",
+      "type": "paper",
+      "title": "Testing Hawking's Area Law on 241 Mergers",
+      "hook": "Black-hole horizons can never shrink — a theorem checked so far on a handful of loud events. Sorting a whole catalogue into first- and second-generation black holes turns it into a population test.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-17"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_9a193c#0",
+      "format": "flip",
+      "prompt": "Why can't an ordinary black hole split into two smaller ones?",
+      "back_html": "\u003cp\u003eThe two fragments would have less total entropy than the original, and thermodynamics forbids a\nprocess that lowers total entropy.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9a193c#1",
+      "format": "quiz",
+      "prompt": "Even if fast spin made splitting thermodynamically allowed, what second obstacle remains?",
+      "choices": [
+        {
+          "text": "The fragments must move apart instead of falling back together",
+          "correct": true
+        },
+        {
+          "text": "The black hole would emit too much light",
+          "correct": false
+        },
+        {
+          "text": "Spin is not conserved in the split",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIncluding that dynamical requirement largely closes the window, except possibly for black holes\nrotating close to their maximum rate.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "card_2d3931",
+  "slug": "nyt-sues-spacex-grok",
+  "type": "news",
+  "title": "The New York Times Sues SpaceX Over Grok Copying Its News",
+  "hook": "The Times says Grok was trained on its journalism and rebuilds its breaking stories in real time. It wants every Grok model trained on its articles destroyed.",
+  "key_points": [
+    "The New York Times sued Elon Musk's SpaceX for copyright infringement in San Francisco federal court.",
+    "It claims SpaceX used Times articles without permission to both train and run its Grok chatbot.",
+    "The suit says Grok, promoted as a news source, regurgitates or closely reconstructs Times stories.",
+    "Per Ars Technica, the Times wants all Grok models trained on its articles destroyed.",
+    "It's a new front in the fight over whether AI can use news without paying for it."
+  ],
+  "content_html": "\u003cp\u003eThe New York Times is suing Elon Musk's SpaceX, claiming the company unlawfully used its news articles to train and run the Grok chatbot, The Verge's Robert Hart reports. The suit, filed in San Francisco federal court, says SpaceX promotes Grok as a source of news while the chatbot regurgitates or closely reconstructs Times stories.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eArs Technica's Ashley Belanger reports the lawsuit alleges Grok was designed to grab breaking news and reconstruct stories in real time, and that the Times wants all Grok models trained on its articles destroyed.\u003c/p\u003e\n\u003cp\u003eThese are the Times' allegations; a court hasn't ruled. The case adds to the paper's long-running fight with OpenAI and its suit against Brave. The shared question: when an AI answers with the news, who pays the people who reported it?\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Robert Hart"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "published_at": "2026-12-08",
+    "license": "© The Verge (linked, not reproduced); see also Ars Technica coverage"
+  },
+  "topic_ids": [
+    "ai-ownership",
+    "ai-and-news",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "generative"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-10",
+  "date": "2026-12-08",
+  "related": [
+    {
+      "id": "card_9882eb",
+      "slug": "openai-nyt-copyright-logs",
+      "type": "news",
+      "title": "OpenAI's Copyright Fight Takes a Turn Over Missing Logs",
+      "hook": "In its copyright fight with news organizations, OpenAI reportedly claimed it couldn't search its training data — while allegedly hiding and deleting billions of ChatGPT logs. That gap could cost it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "card_e4d169",
+      "slug": "nyt-sues-brave-ai-scraping",
+      "type": "news",
+      "title": "The New York Times Sues Brave Over AI Scraping and Paywalls",
+      "hook": "The fight over AI training data now includes a web browser. Publishers say Brave scraped their articles for AI and helped users skip paywalls.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-02"
+    },
+    {
+      "id": "card_efe310",
+      "slug": "who-owns-ai-output",
+      "type": "concept",
+      "title": "Who Owns AI's Output?",
+      "hook": "You typed the prompt, the AI made the image — so who owns it? The law is genuinely unsettled, and the answer depends on where you are and how much was really you.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_2d3931#0",
+      "format": "flip",
+      "prompt": "The Times objects to Grok using its articles in two ways. What are they?",
+      "back_html": "\u003cp\u003eTo \u003cstrong\u003etrain\u003c/strong\u003e the model, and to \u003cstrong\u003erun\u003c/strong\u003e it: pulling in Times stories as they break and\nreconstructing them for users.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2d3931#1",
+      "format": "quiz",
+      "prompt": "What remedy does the Times reportedly seek against Grok?",
+      "choices": [
+        {
+          "text": "Destroying all Grok models trained on its articles",
+          "correct": true
+        },
+        {
+          "text": "A label on Grok answers that mention the Times",
+          "correct": false
+        },
+        {
+          "text": "A share of SpaceX's company ownership",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eArs Technica reports the Times wants every Grok model trained on its articles destroyed, a far\nbigger demand than a fine.\u003c/p\u003e"
+    }
+  ]
+}

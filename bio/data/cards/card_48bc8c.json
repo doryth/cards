@@ -1,0 +1,126 @@
+{
+  "id": "card_48bc8c",
+  "slug": "why-senses-mature-in-order",
+  "type": "paper",
+  "title": "Why the Brain's Senses May Mature in a Set Order",
+  "hook": "Across many species, the brain's sensory areas mature in the same sequence. Simulated networks hint at why: learn in the wrong order and signals interfere.",
+  "key_points": [
+    "Touch, hearing, and vision areas each pass through a critical period of heightened plasticity.",
+    "The order in which they mature is conserved across a wide range of species.",
+    "In artificial neural networks, connections between sensory areas can cause destructive interference.",
+    "The interference eases if the area with the less salient input learns first.",
+    "Networks whose learning schedules were evolved to perform well arrived at a similar order."
+  ],
+  "content_html": "\u003cp\u003eYoung brains don't tune all their senses at once. Touch, hearing, and vision areas each get a\ncritical period of heightened plasticity, and the order is strikingly similar across species.\nJonathan Kubik, Devon Jarvis, and Jie Mei used artificial neural networks to ask why.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eSensory areas are connected, so while one is learning, signals from another can leak in and\ndisrupt it. In the simulations this destructive interference was reduced when the area with the\nless salient input learned first. When the team let learning schedules evolve to maximize\nperformance, successful networks ended up with a similar order.\u003c/p\u003e\n\u003cp\u003eThe authors suggest the biological sequence may protect each area's representation of its own\nsense. It is a neat hypothesis from an arXiv preprint, and one that would need testing in real\ndeveloping brains.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jonathan Kubik",
+      "Devon Jarvis",
+      "Jie Mei"
+    ],
+    "url": "https://arxiv.org/abs/2612.36985",
+    "published_at": "2026-12-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "nervous-system",
+    "reproduction"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-28",
+  "date": "2026-12-18",
+  "related": [
+    {
+      "id": "card_bb8f8a",
+      "slug": "the-senses",
+      "type": "concept",
+      "title": "The Senses",
+      "hook": "Light, sound, chemicals, and pressure can't enter your brain directly — your senses translate all of them into the one language your neurons understand: electrical signals.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_c65348",
+      "slug": "memory-and-learning",
+      "type": "concept",
+      "title": "Memory and Learning",
+      "hook": "Every memory you hold is a pattern of connections between neurons — and learning is, quite literally, your brain rewiring itself to make those connections stronger.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_f21e0c",
+      "slug": "the-brain",
+      "type": "concept",
+      "title": "The Brain",
+      "hook": "Three pounds of folded tissue runs the whole show — thinking, balance, breathing, memory — divided into regions that each handle a different part of the job.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_0de52e",
+      "slug": "from-embryo-to-baby",
+      "type": "concept",
+      "title": "From Embryo to Baby",
+      "hook": "A single fertilized cell becomes trillions of specialized ones in nine months — dividing, folding, and organizing itself into a heartbeat, a brain, and a body ready to be born.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_945f3f",
+      "slug": "neurons-and-signals",
+      "type": "concept",
+      "title": "Neurons and Signals",
+      "hook": "Your every thought, twitch, and feeling rides on tiny electrical pulses fired by neurons — and leaps the gaps between them as bursts of chemicals.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_48bc8c#0",
+      "format": "flip",
+      "prompt": "What is a critical period in brain development?",
+      "back_html": "\u003cp\u003eA window of \u003cstrong\u003eheightened plasticity\u003c/strong\u003e, when a brain area is especially strongly shaped by\nexperience.\u003c/p\u003e"
+    },
+    {
+      "id": "card_48bc8c#1",
+      "format": "quiz",
+      "prompt": "In the simulations, which area should learn first to limit interference?",
+      "choices": [
+        {
+          "text": "The one with the less salient input",
+          "correct": true
+        },
+        {
+          "text": "The one with the strongest input",
+          "correct": false
+        },
+        {
+          "text": "All of them at exactly the same time",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIf the weaker signal gets a head start, its area can form its own representation before a\nstronger one interferes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_48bc8c#2",
+      "format": "flip",
+      "prompt": "Why is this evidence suggestive, not proof, about real brains?",
+      "back_html": "\u003cp\u003eIt comes from \u003cstrong\u003eartificial neural networks\u003c/strong\u003e. They show that ordering can help, not that\nevolution chose it for that reason.\u003c/p\u003e"
+    }
+  ]
+}

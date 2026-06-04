@@ -1,0 +1,116 @@
+{
+  "id": "card_5b6743",
+  "slug": "why-does-nature-rhyme",
+  "type": "blog",
+  "title": "Why Do Such Different Physics Problems Share the Same Equations?",
+  "hook": "Gravity and electric attraction both fall off as one over distance squared. Boiling water and a losing-its-magnetism magnet share the same exponent. Coincidence, deep truth, or us?",
+  "key_points": [
+    "Newton's gravity and Coulomb's law share an inverse-square form; a pendulum and an RLC circuit obey matching equations.",
+    "Superconductivity's 1950 equation and the Higgs mechanism are nearly the same, at scales over a trillionfold apart.",
+    "Universality: near critical points, exponents depend only on dimension and symmetry, so water and a magnet share one (~0.326).",
+    "Geometry explains some rhymes: inverse-square follows from three spatial dimensions; in four it would be inverse-cube.",
+    "Other answers point at us: models strip details, and physicists reuse a small toolkit of simple equations."
+  ],
+  "content_html": "\u003cp\u003ePhysics keeps repeating itself. Newton's law of gravity and Coulomb's law for electric charges have the same inverse-square shape. A swinging pendulum and the current in a resistor-inductor-capacitor circuit obey matching equations. The 1950 equation for superconductivity is, as Natalie Wolchover puts it in Quanta (December 2026), more or less the Higgs mechanism — at energy scales more than a trillion times apart.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eHer essay collects the answers on offer. Some rhymes have a clean explanation: \u003cem\u003euniversality\u003c/em\u003e says that near a critical point only dimension and symmetry matter, which is why water at its liquid-gas critical point and a uniaxial magnet share an exponent of about 0.326. Philosopher David Wallace notes the inverse-square law follows from three spatial dimensions. Others are less tidy: James Weatherall suggests coincidence and the small stock of simple differential equations physicists reach for; Patricia Palacios points out that models discard details, so resemblance is unsurprising; Stephan Hartmann says the world is structured and we pick structures that fit. The essay doesn't settle it — the tension between nature and our descriptions of it remains open.\u003c/p\u003e",
+  "source": {
+    "name": "Quanta Magazine",
+    "authors": [
+      "Natalie Wolchover"
+    ],
+    "url": "https://quantamagazine.org/why-does-nature-rhyme-20261218",
+    "published_at": "2026-12-18",
+    "license": "Quanta Magazine (link out)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "foundational"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-12-21",
+  "date": "2026-12-18",
+  "related": [
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_275a24",
+      "slug": "electric-and-magnetic-fields",
+      "type": "concept",
+      "title": "Electric and Magnetic Fields",
+      "hook": "How does a magnet pull a paperclip it isn't touching? Through a field — an invisible region of influence that tells other charges and magnets how to feel a force.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_0b3a75",
+      "slug": "dimensional-analysis-as-gauge-theory",
+      "type": "paper",
+      "title": "Changing units is a symmetry — and that makes it a gauge theory",
+      "hook": "Switching from metres to feet is a symmetry you can choose freely at every point. Take that seriously, argues one physicist, and dimensional analysis becomes gauge theory.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5b6743#0",
+      "format": "quiz",
+      "prompt": "Why do water at its critical point and a magnet losing its magnetism share the same critical exponent?",
+      "choices": [
+        {
+          "text": "Universality: near critical points, behavior depends only on dimension and symmetry",
+          "correct": true
+        },
+        {
+          "text": "Both are made of the same kind of atoms",
+          "correct": false
+        },
+        {
+          "text": "Pure coincidence with no known explanation",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePhysicists worked out in the 1960s-70s that critical exponents ignore microscopic details,\nso very different systems with the same dimension and symmetry match.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5b6743#1",
+      "format": "flip",
+      "prompt": "Why do gravity and electric force both follow an inverse-square law?",
+      "back_html": "\u003cp\u003eOne explanation in the essay: it follows from space having \u003cstrong\u003ethree dimensions\u003c/strong\u003e — a force spreading\nout over a sphere's surface. In four spatial dimensions it would be inverse-cube.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5b6743#2",
+      "format": "quiz",
+      "prompt": "Which explanation for nature's 'rhymes' puts the cause in physicists rather than in nature?",
+      "choices": [
+        {
+          "text": "Models strip away details and reuse a small toolkit of simple equations",
+          "correct": true
+        },
+        {
+          "text": "Universality near critical points",
+          "correct": false
+        },
+        {
+          "text": "The three-dimensionality of space",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe \u0026quot;hammers and nails\u0026quot; view: simplifying assumptions and a limited set of differential equations\nmake different problems look alike on paper.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "card_9d3991",
+  "slug": "ai-cleared-me-caldwell",
+  "type": "news",
+  "title": "A Politician Says AI Cleared Him. That's Not How Evidence Works",
+  "hook": "New Jersey's former lieutenant governor resigned after an investigation found he'd harassed a staffer. His defense: he ran the report through AI dozens of times, and it didn't agree.",
+  "key_points": [
+    "Dale Caldwell resigned September 25 after an investigation found harassment and ethics violations.",
+    "In a NJ PBS interview, he said he ran the investigative report through AI platforms about 59 times.",
+    "He says none of the AI tools concluded sexual harassment had occurred.",
+    "A chatbot reading a report isn't an investigation: it heard no witnesses and weighed no credibility.",
+    "Asking again and again, or phrasing it your way, can shape what an AI says back."
+  ],
+  "content_html": "\u003cp\u003eNew Jersey's lieutenant governor Dale Caldwell was forced to resign on September 25 after an investigation found he had sexually harassed a staffer and repeatedly violated ethics rules. The Verge's Terrence O'Brien reports that Caldwell, making the media rounds to clear his name, took an odd tack: in an interview with NJ PBS, he said he ran the investigative report through AI platforms about 59 times, asking what their findings would be, and none concluded sexual harassment.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIt's a vivid example of treating AI as an authority. A chatbot reading a report didn't interview anyone, didn't see the evidence investigators gathered, and didn't judge who was credible. Its answer also depends heavily on how you ask, and asking dozens of times doesn't add any new facts.\u003c/p\u003e\n\u003cp\u003eThe takeaway applies far beyond politics: \u0026quot;the AI agreed with me\u0026quot; tells you about the AI and the question, not about what happened.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Terrence O'Brien"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1004549/well-if-ai-said-it-it-must-be-true",
+    "published_at": "2026-10-04",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-and-truth",
+    "over-reliance",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-05",
+  "date": "2026-10-04",
+  "related": [
+    {
+      "id": "card_5e58f4",
+      "slug": "what-happens-to-truth",
+      "type": "concept",
+      "title": "What Happens to Truth?",
+      "hook": "When anything can be faked and the internet floods with synthetic everything, the danger isn't just believing lies — it's the 'liar's dividend,' where real evidence gets dismissed as fake too.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_eb9c92",
+      "slug": "over-relying-on-ai",
+      "type": "concept",
+      "title": "Over-Relying on AI",
+      "hook": "The subtle risk isn't that AI fails — it's that it usually works, so you stop checking. Trusting a confident machine over your own judgment is its own kind of mistake.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_44b043",
+      "slug": "customers-trust-chatbot-over-staff",
+      "type": "news",
+      "title": "When Customers Trust ChatGPT Over the Expert in Front of Them",
+      "hook": "Servers, rangers, and shop staff say customers now arrive with chatbot answers and won't budge — even when the AI made it up, and even when it's about a food allergy.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "card_74281d",
+      "slug": "fact-checking-ai",
+      "type": "concept",
+      "title": "How to Fact-Check AI",
+      "hook": "You can't tell a true AI answer from a made-up one by reading it — both sound equally sure. So build a habit: for anything that matters, verify it somewhere that isn't the AI.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_9d3991#0",
+      "format": "flip",
+      "prompt": "Why doesn't a chatbot's opinion on an investigation report count as evidence?",
+      "back_html": "\u003cp\u003eIt only sees the text it's given. It didn't interview witnesses or judge credibility,\nand its answer can be steered by how the question is asked.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9d3991#1",
+      "format": "quiz",
+      "prompt": "Caldwell says he ran the report through AI about 59 times. What's the problem with that as proof?",
+      "choices": [
+        {
+          "text": "Repeated asking measures what the AI says, not what actually happened",
+          "correct": true
+        },
+        {
+          "text": "59 is too few; a few hundred runs would make it reliable",
+          "correct": false
+        },
+        {
+          "text": "AI tools are legally barred from reading investigative reports",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRunning the same document through chatbots many times doesn't add any new facts. It\ntreats an AI's reply as an authority it isn't.\u003c/p\u003e"
+    }
+  ]
+}

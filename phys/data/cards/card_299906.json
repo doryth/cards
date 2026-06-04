@@ -1,0 +1,105 @@
+{
+  "id": "card_299906",
+  "slug": "lawson-criterion-fusion-scorecard",
+  "type": "blog",
+  "title": "The Lawson Criterion: How Fusion Keeps Score",
+  "hook": "Every fusion machine is judged by the same 1955 yardstick: does the plasma give back more heat than you put in? Here is what 'gain', 'burning' and 'ignition' actually mean.",
+  "key_points": [
+    "John Lawson's 1955 report set the framework still used to judge fusion plasmas: heat produced versus heat lost.",
+    "Scientific gain, Q_sci, is fusion power out divided by heating power put into the plasma.",
+    "In D-T fusion the helium nucleus keeps 20% of the energy to reheat the plasma; the neutron carries off 80%.",
+    "A plasma is 'burning' when helium self-heating beats external heating — at Q_sci = 5 in the ideal case.",
+    "The ideal ignition threshold sits around 4.3 keV, roughly 50 million degrees C.",
+    "Hitting the physics targets is necessary but not sufficient: a power plant also needs economics and public acceptance."
+  ],
+  "content_html": "\u003cp\u003eHow do you tell whether a fusion experiment is getting anywhere? In a Fusion Energy Base explainer,\nSam Wurzel walks through the yardstick the field has used since John Lawson's 1955 report: compare the\nheat the plasma makes with the heat it loses. The headline number is scientific gain, Q_sci — fusion\npower out over heating power in. Because only the helium nucleus (20% of each D-T reaction's energy)\nstays behind to reheat the plasma, a plasma only becomes \u0026quot;burning\u0026quot; — mostly heating itself — at\nQ_sci = 5 in the ideal case, and ignition requires temperatures around 4.3 keV, about 50 million degrees C.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWurzel uses a fireplace analogy: a damp, drafty stack of wood burns with a \u0026quot;scientific gain\u0026quot; of only 0.1\n— it needs constant help to keep going. The article charts decades of experiments against these\nthresholds and notes that the National Ignition Facility met the National Academies' definition of\nignition in December 2022. Two caveats run through it: the first thought experiment is highly\nidealized (perfect confinement, no impurities), and most fusion experiments never used D-T fuel at\nall. And even full physics success is necessary but not sufficient — a working power plant also has\nto make economic sense and win public acceptance.\u003c/p\u003e",
+  "source": {
+    "name": "Fusion Energy Base",
+    "authors": [
+      "Sam Wurzel"
+    ],
+    "url": "https://fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+    "published_at": "2026-12-08",
+    "license": "© Fusion Energy Base"
+  },
+  "topic_ids": [
+    "atomic-nuclear",
+    "heat-thermo"
+  ],
+  "tags": [
+    "foundational"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-10",
+  "date": "2026-12-08",
+  "related": [
+    {
+      "id": "card_4f7c17",
+      "slug": "fusion-heat-first-then-densify",
+      "type": "news",
+      "title": "A Shortcut to Fusion: Heat the Plasma First, Then Pack It",
+      "hook": "Fusion reactors usually build density and temperature together. Princeton calculations suggest flipping the order — heat first, then densify — could reach ignition with far less energy.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-10"
+    },
+    {
+      "id": "card_343964",
+      "slug": "ai-controls-fusion-plasma",
+      "type": "news",
+      "title": "An AI Referee for Fusion Plasma",
+      "hook": "A fusion plasma can tear itself off course faster than a human can blink. An AI in the control loop saw one instability coming 200 milliseconds early.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-06"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_d1ba32",
+      "slug": "nuclear-fusion",
+      "type": "concept",
+      "title": "Nuclear Fusion",
+      "hook": "The same reaction that powers every star — squeezing light nuclei together — could one day give Earth nearly limitless clean energy, if we can hold a sun in a box.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_299906#0",
+      "format": "flip",
+      "prompt": "What does the scientific gain Q_sci of a fusion plasma measure?",
+      "back_html": "\u003cp\u003eThe fusion power the plasma produces divided by the heating power you put into it.\nQ_sci \u0026gt; 1 means the plasma gives back more heat than it was fed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_299906#1",
+      "format": "quiz",
+      "prompt": "In deuterium-tritium fusion, which product stays in the plasma and keeps it hot?",
+      "choices": [
+        {
+          "text": "The helium nucleus, carrying about 20% of the energy",
+          "correct": true
+        },
+        {
+          "text": "The neutron, carrying about 80% of the energy",
+          "correct": false
+        },
+        {
+          "text": "Gamma rays emitted by the fusing nuclei",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe charged helium nucleus is held by the magnetic field and reheats the plasma. The\nuncharged neutron escapes, so its 80% share can't help sustain the burn.\u003c/p\u003e"
+    },
+    {
+      "id": "card_299906#2",
+      "format": "flip",
+      "prompt": "What makes a fusion plasma 'burning'?",
+      "back_html": "\u003cp\u003eSelf-heating from the helium produced by fusion exceeds the external heating — in the\nidealized picture, at a scientific gain of Q_sci = 5.\u003c/p\u003e"
+    }
+  ]
+}

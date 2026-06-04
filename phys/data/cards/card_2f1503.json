@@ -1,0 +1,133 @@
+{
+  "id": "card_2f1503",
+  "slug": "hubble-expansion-and-milky-way-andromeda-merger",
+  "type": "paper",
+  "title": "Does Cosmic Expansion Delay the Milky Way–Andromeda Merger?",
+  "hook": "Simulations of our galaxy's future collision with Andromeda usually ignore the expanding universe. Adding it back barely matters — unless Andromeda is moving sideways fast enough.",
+  "key_points": [
+    "Idealized galaxy-merger simulations usually ignore Hubble expansion; locally, gravity dominates.",
+    "But expansion still persists even inside our gravitationally bound Local Group.",
+    "If Andromeda's sideways velocity is low, expansion has a negligible effect on the merger.",
+    "Above ~66.5 km/s sideways, ΛCDM runs show a noticeable merger delay and can even change the outcome.",
+    "Adding M33 and the Large Magellanic Cloud shrinks the differences in merger time."
+  ],
+  "content_html": "\u003cp\u003eThe Milky Way and Andromeda are expected to collide someday, and most simulations of that crash treat the two galaxies as if the universe weren't expanding — a reasonable shortcut, since gravity dominates on the scale of our Local Group. In an arXiv preprint, Yufan Zhou and colleagues test what happens when you put the expansion back in.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey ran idealized N-body simulations under pure Newtonian gravity and two expanding-universe models (ΛCDM and an evolving dark-energy variant, w0waCDM), varying the galaxies' masses and motions within observational limits. If Andromeda's sideways velocity is low — especially when the galaxies merge within a Hubble time — expansion hardly matters. At higher sideways speeds (above about 66.5 km/s), the ΛCDM runs show a noticeable delay and can even change the system's final fate, though the authors caution that their isolated-pair setup breaks down there. The delay is smaller in the evolving dark-energy runs, and including M33 and the Large Magellanic Cloud shrinks the differences further.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yufan Zhou",
+      "Tianchi Zhang",
+      "Shihong Liao",
+      "Zhiyuan Li",
+      "Lan Wang",
+      "David Benisty"
+    ],
+    "url": "https://arxiv.org/abs/2610.38490",
+    "published_at": "2026-10-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "gravity-orbits",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-02",
+  "date": "2026-10-28",
+  "related": [
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e49be0",
+      "slug": "how-orbits-work",
+      "type": "concept",
+      "title": "How Orbits Work: Falling and Missing the Ground",
+      "hook": "A satellite in orbit is falling the whole time — it just moves sideways so fast that the Earth keeps curving away beneath it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_2f1503#0",
+      "format": "flip",
+      "prompt": "Why do most galaxy-merger simulations ignore the expansion of the universe?",
+      "back_html": "\u003cp\u003eAt these small scales gravity dominates, the local expansion is distorted by\nnearby matter, and its effect is weak — though it never fully disappears.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2f1503#1",
+      "format": "quiz",
+      "prompt": "When does Hubble expansion noticeably delay the simulated Milky Way–Andromeda merger?",
+      "choices": [
+        {
+          "text": "When Andromeda's sideways (tangential) velocity is high, above ~66.5 km/s",
+          "correct": true
+        },
+        {
+          "text": "Whenever the two galaxies merge within a Hubble time",
+          "correct": false
+        },
+        {
+          "text": "Only when M33 and the Large Magellanic Cloud are included",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAt low tangential velocities the effect is negligible; at high ones ΛCDM runs\nshow a noticeable delay. Adding M33 and the LMC actually reduces the differences.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2f1503#2",
+      "format": "quiz",
+      "prompt": "What happens to the merger-time differences when M33 and the Large Magellanic Cloud are added?",
+      "choices": [
+        {
+          "text": "The differences get smaller",
+          "correct": true
+        },
+        {
+          "text": "The differences grow dramatically",
+          "correct": false
+        },
+        {
+          "text": "The galaxies stop merging at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIncluding these companions reduces the difference between simulations with\nand without expansion.\u003c/p\u003e"
+    }
+  ]
+}

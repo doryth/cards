@@ -1,0 +1,114 @@
+{
+  "id": "card_244fa5",
+  "slug": "earth-filters-neutrinos-icecube-cross-section",
+  "type": "paper",
+  "title": "Using the Whole Earth to Weigh How Often Neutrinos Hit",
+  "hook": "The more likely a neutrino is to interact, the less likely it is to make it through the planet. IceCube turned that shadow into a cross-section measurement spanning four decades in energy.",
+  "key_points": [
+    "High-energy neutrinos crossing the Earth get absorbed in proportion to their interaction cross section.",
+    "Counting how many arrive from below versus above lets IceCube infer how often they scatter off nucleons.",
+    "Ten years of data cover energies from 750 GeV up to 10 PeV, far beyond what accelerator beams reach.",
+    "The result links accelerator measurements to the neutrino-telescope regime using atmospheric and astrophysical neutrinos.",
+    "Combining track-like and shower-like events gives sub-10% precision up to 200 TeV and leading constraints to 10 PeV."
+  ],
+  "content_html": "\u003cp\u003eNeutrinos are famous for slipping through matter, but at very high energies even the Earth starts to block some of them. The IceCube Collaboration used that effect in a preprint posted December 2026: the more likely a neutrino is to interact, the fewer survive a trip through the planet, so the pattern of arrival directions encodes the neutrino-nucleon cross section.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eUsing ten years of data from the Antarctic detector, the team measured the averaged neutrino and antineutrino deep-inelastic cross section from 750 GeV to 10 PeV, bridging accelerator measurements and the astrophysical regime. Combining independent track-like and shower-like event samples, they report sub-10% precision up to 200 TeV and the strongest constraints so far up to 10 PeV. See the paper for the energy-binned results.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "IceCube Collaboration (R. Abbasi et al.)"
+    ],
+    "url": "https://arxiv.org/abs/2612.18558",
+    "published_at": "2026-12-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper",
+    "benchmark"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-17",
+  "date": "2026-12-11",
+  "related": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "card_8f88da",
+      "slug": "icecube-unstable-sterile-neutrino",
+      "type": "paper",
+      "title": "Closing the Escape Hatch for Sterile Neutrinos",
+      "hook": "The simple sterile neutrino is in trouble, so theorists made it decay to dodge the constraints. Ten years of IceCube data just excluded most of that escape route too.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_1a1c54",
+      "slug": "earth-as-a-dark-matter-detector",
+      "type": "news",
+      "title": "Using the Whole Planet as a Dark Matter Detector",
+      "hook": "The lightest dark matter candidates are too feeble for a tank in a mine. So researchers turned Earth's magnetic field and atmosphere into one giant instrument.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-05"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_244fa5#0",
+      "format": "flip",
+      "prompt": "How can the Earth itself be used to measure how strongly neutrinos interact?",
+      "back_html": "\u003cp\u003eNeutrinos crossing the planet are absorbed in proportion to their cross section. Comparing how many arrive\nthrough the Earth with how many arrive from above reveals how often they scatter.\u003c/p\u003e"
+    },
+    {
+      "id": "card_244fa5#1",
+      "format": "quiz",
+      "prompt": "Why is this measurement valuable compared with accelerator experiments?",
+      "choices": [
+        {
+          "text": "It reaches neutrino energies up to 10 PeV, far beyond accelerator beams",
+          "correct": true
+        },
+        {
+          "text": "It measures neutrinos at much lower energies than accelerators can produce",
+          "correct": false
+        },
+        {
+          "text": "It detects neutrinos without needing any detector, using only the Earth",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe sample spans 750 GeV to 10 PeV, connecting the accelerator regime to the energies seen by neutrino telescopes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_244fa5#2",
+      "format": "flip",
+      "prompt": "What did combining two kinds of IceCube events buy the analysis?",
+      "back_html": "\u003cp\u003eTrack-like and shower-like selections are statistically independent, so together they gave sub-10% precision\nup to 200 TeV and the leading constraints up to 10 PeV.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "card_4c996d",
+  "slug": "distributed-quantum-error-correction",
+  "type": "paper",
+  "title": "Error Correction Across Two Separate Machines",
+  "hook": "A useful quantum computer will be too big to fit in one box. Oxford physicists have now run error correction across two trapped-ion processors linked only by photons.",
+  "key_points": [
+    "Modular architectures link small processors with photonic interconnects, sidestepping the limits of scaling one trap.",
+    "Error correction needs stabiliser measurements that span the whole logical qubit — including across a network link.",
+    "The team entangled network qubits in two separate ion traps, then used that entanglement to measure syndromes on remote data qubits.",
+    "A distributed [[2,1,1]] repetition code detected phase-flip errors on a logical qubit split across the two modules in real time.",
+    "Adding real-time feedforward let them actively correct arbitrary single-qubit Pauli errors on a distributed Bell state.",
+    "Reported as the first experimental demonstration of quantum error detection and correction across a network."
+  ],
+  "content_html": "\u003cp\u003eEvery roadmap to a genuinely useful quantum computer runs into the same wall: you cannot keep adding qubits to a single trap or a single chip forever. The favoured escape is modularity — many small processors wired together with photonic links. But a logical qubit spread across two modules is only useful if you can error-correct it, and that means measuring error syndromes on qubits sitting in different machines.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAinley, Main, Lucas and colleagues report doing exactly that. They first generate entanglement between dedicated network qubits in two separate trapped-ion processors, then spend that entanglement to perform syndrome measurements on data qubits held remotely. With it they run a distributed [[2,1,1]] repetition code, detecting phase-flip errors on a logical qubit encoded across both modules in real time and suppressing the logical error rate. Combining those mid-circuit measurements with real-time feedforward, they go further and actively correct arbitrary single-qubit Pauli errors on a distributed Bell state.\u003c/p\u003e\n\u003cp\u003eThe codes here are small — a two-qubit repetition code is a teaching example, not a fault-tolerant machine. The point is the primitive: the authors present this as the first experimental demonstration of quantum error detection and correction across a network, which is the missing foundation under every modular architecture proposal, including the high-rate qLDPC codes that make modularity worth the trouble.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "E. M. Ainley",
+      "A. Agrawal",
+      "D. Main",
+      "P. Drmota",
+      "D. P. Nadlinger",
+      "G. Araneda",
+      "D. M. Lucas",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2609.13065",
+    "published_at": "2026-09-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper",
+    "architecture"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-09-14",
+  "date": "2026-09-11",
+  "related": [
+    {
+      "id": "card_80bcaa",
+      "slug": "scale-up-or-scale-out-quantum",
+      "type": "paper",
+      "title": "Quantum Computers Face the Scale-Up vs Scale-Out Choice",
+      "hook": "Datacentres learned to scale out by networking many machines. For quantum processors that choice costs dearly — a stress test finds distributed designs pay up to an exponential space-time penalty.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_083e80",
+      "slug": "the-race-to-build-a-qubit",
+      "type": "news",
+      "title": "Nobody Knows Which Qubit Wins",
+      "hook": "Superconducting circuits, trapped ions, neutral atoms, spins in silicon — no one yet knows which will power real quantum computers, and the uncertainty is producing spectacular machinery.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_5d200f",
+      "slug": "quantum-computers-have-six-degrees-of-separation",
+      "type": "paper",
+      "title": "A Quantum Computer's States Form a Small World",
+      "hook": "Map the states of a quantum register as a social network and you get the same structure as human society — most states about nine handshakes apart, with a sudden tipping point into chaos.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-14"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_4c996d#0",
+      "format": "quiz",
+      "prompt": "Why do photonic interconnects help two different scaling problems at once?",
+      "choices": [
+        {
+          "text": "They spread qubits over several processors and supply the non-local links that efficient codes need",
+          "correct": true
+        },
+        {
+          "text": "They cool the ion traps while carrying the quantum information",
+          "correct": false
+        },
+        {
+          "text": "They remove the need for stabiliser measurements entirely",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eModularity solves the hardware-size problem; the long-range connectivity a photon link\nprovides is exactly what resource-efficient codes like qLDPC demand.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4c996d#1",
+      "format": "flip",
+      "prompt": "What capability had never been shown experimentally before this work?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eStabiliser (syndrome) measurements between remote processors\u003c/strong\u003e — the step that makes\nerror correction possible across a modular quantum computer, rather than inside one box.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4c996d#2",
+      "format": "quiz",
+      "prompt": "What extra ingredient turned error *detection* into error *correction* here?",
+      "choices": [
+        {
+          "text": "Real-time feedforward acting on mid-circuit syndrome results",
+          "correct": true
+        },
+        {
+          "text": "A larger code with more data qubits",
+          "correct": false
+        },
+        {
+          "text": "Postselecting on runs where no error was detected",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDetection only flags a problem. Combining mid-circuit syndrome measurements with\nreal-time feedforward let them actually apply the correcting operation.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "card_823144",
+  "slug": "atlas-observes-s-channel-single-top",
+  "type": "paper",
+  "title": "ATLAS Finally Catches the Rarest Way to Make a Lone Top Quark",
+  "hook": "Top quarks usually come in pairs. One rare route makes a single top with a bottom quark — and after years of hiding at the LHC, ATLAS has now observed it at 5.1 sigma.",
+  "key_points": [
+    "Single top quarks are made through the electroweak force, so they probe how the top couples to the W boson.",
+    "The s-channel route is so suppressed that it had evaded direct observation by any single LHC experiment.",
+    "ATLAS sifted 140 fb⁻¹ of 13 TeV collisions for one lepton, missing momentum and exactly two b-quark jets.",
+    "A graph neural network separated the signal from top-pair, W+jets and t-channel backgrounds.",
+    "Significance: 5.1σ observed; the measured rate of about 11 pb matches the Standard Model."
+  ],
+  "content_html": "\u003cp\u003eMost top quarks at the Large Hadron Collider are made in top–antitop pairs by the strong force. A smaller share appear alone, produced through the electroweak interaction — and of the ways that can happen, the \u0026quot;s-channel\u0026quot; route, which yields a top together with a bottom quark, is the rarest. Its tiny cross-section had kept it from being directly observed by any single LHC experiment. The ATLAS Collaboration now reports that first observation, at 5.1 standard deviations.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe analysis uses 140 fb⁻¹ of 13 TeV proton–proton collisions, selecting events with exactly one electron or muon, missing transverse momentum (the escaping neutrino) and exactly two jets from b quarks. A graph neural network distinguishes the signal from top-pair, W+jets and t-channel single-top backgrounds, and a likelihood fit to its output gives 5.1σ observed (5.2σ expected). The measured cross-section, 10.8 ± 1.5 (stat.) ± 1.6 (syst.) pb, agrees with the Standard Model. ATLAS frames such measurements as essential for fully characterizing the top quark's electroweak interactions and probing for new physics.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "ATLAS Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2610.11465",
+    "published_at": "2026-10-08",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-12",
+  "date": "2026-10-08",
+  "related": [
+    {
+      "id": "card_fa74a1",
+      "slug": "top-quark-entanglement",
+      "type": "paper",
+      "title": "Top Quarks: The Highest-Energy Entanglement Ever Seen",
+      "hook": "Treat the top quark as a qubit, and a particle collider becomes a quantum-information lab. That idea led ATLAS and CMS to observe entanglement at the highest energies yet.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b2d4b1",
+      "slug": "ai-learns-standard-model-from-lhc-data",
+      "type": "paper",
+      "title": "Learning Standard Model structure from LHC data with Riemannian flow matching",
+      "hook": "Told nothing about particle physics except one energy rule, an AI trained on a billion real LHC collisions spontaneously rediscovered known particle masses and a constant of the weak force.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-17"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_823144#0",
+      "format": "flip",
+      "prompt": "Why do physicists care about producing single top quarks, not just top pairs?",
+      "back_html": "\u003cp\u003eSingle tops are made via the \u003cstrong\u003eelectroweak\u003c/strong\u003e interaction, so measuring them characterizes how\nthe top quark couples to the W boson — and is a place to look for new physics.\u003c/p\u003e"
+    },
+    {
+      "id": "card_823144#1",
+      "format": "quiz",
+      "prompt": "What role did the graph neural network play in the ATLAS analysis?",
+      "choices": [
+        {
+          "text": "It separated the rare s-channel signal from much larger look-alike backgrounds",
+          "correct": true
+        },
+        {
+          "text": "It replaced the detector's tracking system",
+          "correct": false
+        },
+        {
+          "text": "It predicted the Standard Model cross-section from first principles",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTop-pair, W+jets and t-channel single-top events mimic the signal; the network's output was\nfit to extract the s-channel signal at 5.1σ.\u003c/p\u003e"
+    },
+    {
+      "id": "card_823144#2",
+      "format": "flip",
+      "prompt": "Did the s-channel measurement reveal new physics?",
+      "back_html": "\u003cp\u003eNo — the measured cross-section of about \u003cstrong\u003e10.8 pb\u003c/strong\u003e is consistent with the Standard Model\nprediction. The milestone is the first single-experiment observation.\u003c/p\u003e"
+    }
+  ]
+}

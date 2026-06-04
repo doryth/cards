@@ -1,0 +1,109 @@
+{
+  "id": "card_4c6b7d",
+  "slug": "single-molecule-photon-firehose",
+  "type": "paper",
+  "title": "100 Million Photons From One Molecule",
+  "hook": "A single organic molecule is a near-perfect one-photon-at-a-time light source — if you can catch its light. A tiny antenna now collects 97% of it, delivering 100 million photons per second.",
+  "key_points": [
+    "Single-photon sources emit light one photon at a time — a key ingredient for quantum communication and photonic computing.",
+    "Cold organic molecules make excellent sources, but most of their light used to escape collection.",
+    "A planar metal-dielectric antenna steers one dibenzoterrylene molecule's emission toward the lens: 97% collection efficiency.",
+    "The device delivers 100 million photons per second into the first lens.",
+    "Photons stay 91.2% indistinguishable with 97.7% single-photon purity, even under strong driving."
+  ],
+  "content_html": "\u003cp\u003eQuantum communication and photonic quantum computers need light sources that emit exactly one photon at a time, with each photon identical to the last. Organic dye molecules cooled to cryogenic temperatures are excellent at this — they are photostable and their color can be chosen by molecular design — but capturing their light efficiently has been a stubborn problem. Siwei Luo, Stephan Goetzinger and colleagues report on arXiv a fix that turns a single molecule into a photon firehose.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir device is a planar metallo-dielectric antenna that funnels the emission of a single dibenzoterrylene molecule toward the collection optics. It reaches 97% collection efficiency and delivers 100 million photons per second into the first lens. Crucially, brightness doesn't come at the expense of quality: the photons remain 91.2% indistinguishable on the Fourier-limited transition, and single-photon purity stays at 97.7% under both strong continuous and pulsed excitation. The authors argue this puts organic molecules among the high-performance platforms for single-photon generation.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Siwei Luo",
+      "Tim Hebenstreit",
+      "Alexey Shkarin",
+      "Jan Renger",
+      "Tobias Utikal",
+      "Stephan Goetzinger"
+    ],
+    "url": "https://arxiv.org/abs/2609.29736",
+    "published_at": "2026-09-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper",
+    "efficiency"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-28",
+  "date": "2026-09-24",
+  "related": [
+    {
+      "id": "card_3d6a44",
+      "slug": "is-light-a-wave-or-particle",
+      "type": "concept",
+      "title": "Is Light a Wave or a Particle?",
+      "hook": "Light behaves like a wave in some experiments and like a stream of particles in others — and the surprising answer is that it's both.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a53c6c",
+      "slug": "optical-quantum-computing-review",
+      "type": "paper",
+      "title": "Computing With Light: The State of Optical Quantum Computing",
+      "hook": "Photons don't need a dilution refrigerator and barely talk to their environment. That makes them wonderful qubits — and awkward ones, because they barely talk to each other either.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_65937b",
+      "slug": "how-lasers-work",
+      "type": "concept",
+      "title": "How Lasers Work",
+      "hook": "A flashlight sprays a jumble of colors every which way. A laser does the opposite: one pure color, marching in perfect step, in a beam so tight it can reach the Moon.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_4c6b7d#0",
+      "format": "flip",
+      "prompt": "What problem did the antenna solve for organic single-photon sources?",
+      "back_html": "\u003cp\u003eCollection. The molecules emit well, but light escaped in all directions; the antenna steers\nit toward the lens, reaching 97% collection efficiency.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4c6b7d#1",
+      "format": "quiz",
+      "prompt": "Why does photon indistinguishability (91.2% here) matter?",
+      "choices": [
+        {
+          "text": "Quantum photonic protocols need photons that are identical so they can interfere",
+          "correct": true
+        },
+        {
+          "text": "It measures how many photons reach the lens per second",
+          "correct": false
+        },
+        {
+          "text": "It shows the molecule never bleaches under light",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBrightness (100 million photons/s) and collection (97%) are separate metrics.\nIndistinguishability measures how identical successive photons are — essential for quantum interference.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4c6b7d#2",
+      "format": "flip",
+      "prompt": "What does 97.7% single-photon purity tell you?",
+      "back_html": "\u003cp\u003eThat the source almost always emits exactly one photon at a time rather than two or more —\nthe defining property of a single-photon source.\u003c/p\u003e"
+    }
+  ]
+}

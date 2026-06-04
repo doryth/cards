@@ -1,0 +1,100 @@
+{
+  "id": "card_dceaf7",
+  "slug": "diamond-maser-near-quantum-limit",
+  "type": "news",
+  "title": "A Diamond Maser That Amplifies Almost Without Noise",
+  "hook": "The maser came six years before the laser. A diamond version now boosts faint microwaves over 1,000-fold with little added noise, which could help read out quantum computers.",
+  "key_points": [
+    "A diamond maser amplifies weak microwave signals more than 1,000-fold at millikelvin temperatures.",
+    "It adds 2.55 quanta of noise; the quantum limit for this kind of amplifier is 0.5.",
+    "Pumped electron spins at nitrogen impurities amplify the signal by stimulated emission.",
+    "It tolerates much stronger signals than Josephson parametric amplifiers, and it works in magnetic fields.",
+    "Uses in qubit readout, spectroscopy and dark-matter searches are still prospective."
+  ],
+  "content_html": "\u003cp\u003eReading a quantum computer means hearing very faint microwave signals, and every amplifier adds some noise of its own. A team led by Yuimaru Kubo at the Okinawa Institute of Science and Technology has built one from an old idea: the maser, the laser's microwave predecessor, first shown in 1954.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe active ingredient is diamond containing nitrogen impurities called P1 centers. A weak microwave pump puts most of their electron spins into a higher-energy state. An incoming signal then triggers stimulated emission, so it comes out stronger at the same frequency.\u003c/p\u003e\n\u003cp\u003ePublished in \u003cem\u003eNature Communications\u003c/em\u003e, the device gives more than 1,000-fold gain while adding 2.55 quanta of noise, against a quantum limit of 0.5 for this type of amplifier. Today's standard, the Josephson parametric amplifier, struggles with stronger signals and with magnetic fields. The maser handles both better, which matters for spin qubits. The release doesn't report an actual qubit readout, so the quantum-computing payoff remains a goal.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily (OIST)",
+    "authors": [
+      "Yuimaru Kubo",
+      "Morihiro Ohta",
+      "Hiroki Takahashi",
+      "et al."
+    ],
+    "url": "https://sciencedaily.com/releases/2026/12/261215010444.htm",
+    "published_at": "2026-12-19",
+    "license": "Press release (link out)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-28",
+  "date": "2026-12-19",
+  "related": [
+    {
+      "id": "card_4682fc",
+      "slug": "room-temperature-superradiant-maser",
+      "type": "paper",
+      "title": "Macroscopic Quantum Coherence at Room Temperature",
+      "hook": "Lasers, superfluids and superconductors all show quantum coherence across huge numbers of particles — usually only when cold. A diamond maser now sustains it in a solid under ambient conditions.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_f4c367",
+      "slug": "on-chip-radio-frequency-maser",
+      "type": "paper",
+      "title": "A Maser Shrunk Onto a Chip",
+      "hook": "Masers are lasers for microwaves: exquisitely quiet, ideal for hearing faint signals, and stuck inside bulky metal resonators. This one runs at room temperature on a chip.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_dceaf7#0",
+      "format": "flip",
+      "prompt": "How does the diamond maser amplify a microwave signal?",
+      "back_html": "\u003cp\u003eA pump lifts most impurity electron spins into a higher-energy state. The incoming signal then triggers \u003cstrong\u003estimulated emission\u003c/strong\u003e, adding matching microwaves.\u003c/p\u003e"
+    },
+    {
+      "id": "card_dceaf7#1",
+      "format": "quiz",
+      "prompt": "What advantage does it have over Josephson parametric amplifiers?",
+      "choices": [
+        {
+          "text": "It handles stronger signals and works in magnetic fields",
+          "correct": true
+        },
+        {
+          "text": "It adds zero noise of any kind",
+          "correct": false
+        },
+        {
+          "text": "It changes the signal to a more convenient frequency",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIt copes with substantially stronger inputs and tolerates magnetic fields, useful for spin qubits. It still adds some noise: 2.55 quanta.\u003c/p\u003e"
+    }
+  ]
+}

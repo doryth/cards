@@ -1,0 +1,110 @@
+{
+  "id": "card_0135a5",
+  "slug": "openai-math-manuscript-batch",
+  "type": "news",
+  "title": "OpenAI Releases 722 AI-Written Math Papers at Once",
+  "hook": "OpenAI just published 722 manuscripts of math results from an unreleased model. Mathematicians are impressed, uneasy, and asking about research ethics.",
+  "key_points": [
+    "OpenAI released 722 manuscripts with solutions to long-standing math problems, per The Verge.",
+    "They cover 372 'result families' of related papers, and an unreleased frontier model produced them.",
+    "Over the past year, OpenAI, Anthropic, and others have claimed breakthroughs, including on a Millennium Prize problem.",
+    "The run has impressed parts of the math community and unsettled others.",
+    "Open questions include research ethics: who checks, credits, and publishes machine-made results.",
+    "Only about 42% of the manuscripts came with Lean formalizations that a computer can check, per OpenAI."
+  ],
+  "content_html": "\u003cp\u003eOn October 6, 2026, The Verge's Robert Hart reported that OpenAI released a batch of 722 manuscripts with solutions to long-standing mathematics problems. The papers cover 372 \u0026quot;result families\u0026quot; that group related work, and all of them came from an unreleased frontier model. The release extends a run of claimed breakthroughs that has both impressed and unsettled parts of the mathematical community.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA day earlier, Hart wrote a roundup of the drama. Over the past year, OpenAI, Anthropic, and other labs have announced results on numerous long-standing problems, including a claimed resolution of one of the famous Millennium Prize problems. Some of it goes well past what researchers expected current systems could do. In classic Silicon Valley style, he writes, the labs are moving fast and breaking things.\u003c/p\u003e\n\u003cp\u003eThe tension isn't only \u0026quot;is the math right?\u0026quot; Checking a proof takes expert time, and hundreds of manuscripts at once strains the people who would do the checking. There are also questions of credit and ethics when the model behind the work isn't public. Treat each claim as a claim until mathematicians have verified it. That's how the field has always worked, AI or not.\u003c/p\u003e\n\u003cp\u003eIn a follow-up, Hart spoke with more than three dozen mathematicians, who used words like \u0026quot;staggering\u0026quot; and \u0026quot;pure insanity.\u0026quot; Many said simply understanding the release could take years. OpenAI said only 300 of 719 manuscripts had been formalized in Lean, a proof checker, and researchers stressed that even a formal proof must be checked against what the paper actually claims. Some, like Imperial College's Kevin Buzzard, worried about having to sift possibly-wrong \u0026quot;slop\u0026quot; to find the results that matter.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Robert Hart"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1005004/openai-math-release-github",
+    "published_at": "2026-10-06",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-hype",
+    "agi",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "reasoning"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-10-08",
+  "date": "2026-10-06",
+  "related": [
+    {
+      "id": "card_bd44f6",
+      "slug": "openai-millennium-prize",
+      "type": "news",
+      "title": "OpenAI Claims a Millennium Prize Problem — and Mathematicians Wince",
+      "hook": "OpenAI says it solved one of math's legendary Millennium Prize problems. Normally that's a celebration; instead many mathematicians are watching with unease.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-12"
+    },
+    {
+      "id": "card_639acb",
+      "slug": "openai-math-advisory-panel",
+      "type": "news",
+      "title": "After a Math Fiasco, OpenAI Asks Mathematicians for Help",
+      "hook": "OpenAI turned a string of impressive math results into a reputational crisis. Now it's set up an independent panel of mathematicians to advise AI companies on how to do better.",
+      "importance": 2,
+      "difficulty": "intro",
+      "date": "2026-09-23"
+    },
+    {
+      "id": "card_56f875",
+      "slug": "mathematicians-want-training-data-proof",
+      "type": "news",
+      "title": "Mathematicians Want Proof OpenAI Didn't Use Their Work",
+      "hook": "A second mathematician has accused OpenAI of being dishonest about where the data behind its maths results came from. The demand isn't for credit — it's for proof.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-10"
+    },
+    {
+      "id": "card_b9ca51",
+      "slug": "ai-reshaping-mathematics",
+      "type": "news",
+      "title": "Even Mathematicians Are Rethinking the Job",
+      "hook": "A Fields Medalist tells The Verge he's spent the past year 'soul searching' about his field's future — a snapshot of how AI unsettles even the most deliberate professions.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-11"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_0135a5#0",
+      "format": "flip",
+      "prompt": "Why are some mathematicians uneasy about AI's math breakthroughs, even when results look real?",
+      "back_html": "\u003cp\u003eBeyond correctness, there are research-ethics questions: who checks the work,\nwho gets credit, and how a field absorbs results arriving in huge batches.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0135a5#1",
+      "format": "quiz",
+      "prompt": "What made OpenAI's October math release unusual?",
+      "choices": [
+        {
+          "text": "Hundreds of manuscripts released at once, from a model the public can't use",
+          "correct": true
+        },
+        {
+          "text": "It was the first time AI had ever been used in mathematics",
+          "correct": false
+        },
+        {
+          "text": "Every result was verified by a Fields Medalist before release",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe batch held 722 manuscripts in 372 result families, all produced by an\nunreleased frontier model.\u003c/p\u003e"
+    }
+  ]
+}

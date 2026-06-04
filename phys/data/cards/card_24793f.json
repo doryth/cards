@@ -1,0 +1,105 @@
+{
+  "id": "card_24793f",
+  "slug": "ligo-o4-sub-solar-mass-search",
+  "type": "paper",
+  "title": "LIGO Hunts for Black Holes Lighter Than the Sun and Finds None",
+  "hook": "Stars can't make black holes lighter than the Sun, so spotting one would point to something primordial. A new LIGO search came up empty, tightening how much dark matter such objects could be.",
+  "key_points": [
+    "Standard stellar evolution can't form sub-solar-mass black holes or neutron stars, so finding one would be new physics.",
+    "This is the first sub-solar-mass binary search using both halves (O4a and O4b) of LIGO's fourth observing run.",
+    "It covered primary masses of 0.1 to 2 solar masses and secondaries of 0.1 to 1 solar mass.",
+    "No significant candidates turned up; the merger-rate limit is 2.2x tighter than previous O1-O4a searches.",
+    "Primordial black holes of 0.8 solar masses can make up under 0.6% of local dark matter, under the model assumptions."
+  ],
+  "content_html": "\u003cp\u003eBlack holes born from dying stars weigh at least a few times the Sun. So if LIGO ever heard two objects lighter than the Sun merging, it would mean a new kind of object, most famously black holes formed in the early universe, which some have proposed as dark matter. Keisi Kacanja, Kanchan Soni and Alexander H. Nitz searched data from both parts of LIGO's fourth observing run for exactly that.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe search covered binaries with a primary of 0.1 to 2 solar masses and a secondary of 0.1 to 1 solar mass, and it modeled strong tidal effects for very light neutron stars. No statistically significant candidates appeared. At a chirp mass of half a solar mass, the 90% upper limit on the merger rate is about 520 per cubic gigaparsec per year, 2.2 times lower than earlier searches.\u003c/p\u003e\n\u003cp\u003eUnder the authors' model assumptions, that caps primordial black holes of 0.8 solar masses at less than 0.6% of local dark matter, roughly 1.5 times tighter than before and 2 to 7 times stronger than the OGLE microlensing survey for masses of 0.6 solar masses and up. It doesn't rule primordial black holes out entirely, but it pushes them out of this mass range as a major dark-matter component.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Keisi Kacanja",
+      "Kanchan Soni",
+      "Alexander H. Nitz"
+    ],
+    "url": "https://arxiv.org/abs/2610.19329",
+    "published_at": "2026-10-14",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-15",
+  "date": "2026-10-14",
+  "related": [
+    {
+      "id": "card_3c0997",
+      "slug": "ligo-signal-primordial-black-holes-dark-matter",
+      "type": "news",
+      "title": "Could This Odd LIGO Signal Be the Missing Dark Matter?",
+      "hook": "An unusual gravitational-wave signal has revived a long-shot idea: that primordial black holes born moments after the Big Bang could be the universe's missing dark matter.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-02"
+    },
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_24793f#0",
+      "format": "flip",
+      "prompt": "Why would a sub-solar-mass black hole be such a big discovery?",
+      "back_html": "\u003cp\u003eStandard stellar evolution can't produce black holes lighter than the Sun, so one would\nsignal a new class of object, such as a primordial black hole.\u003c/p\u003e"
+    },
+    {
+      "id": "card_24793f#1",
+      "format": "quiz",
+      "prompt": "How does a null result in this search tell us about dark matter?",
+      "choices": [
+        {
+          "text": "Few mergers means few such objects, capping the fraction of dark matter they can make up",
+          "correct": true
+        },
+        {
+          "text": "It proves dark matter doesn't interact through gravity",
+          "correct": false
+        },
+        {
+          "text": "It shows dark matter must be made of neutron stars instead",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIf primordial black holes were abundant, some would pair up and merge. Seeing none bounds\ntheir merger rate, and so their share of local dark matter, under the model assumptions.\u003c/p\u003e"
+    },
+    {
+      "id": "card_24793f#2",
+      "format": "flip",
+      "prompt": "How did this search improve on earlier ones?",
+      "back_html": "\u003cp\u003eAdding O4b data tightened the merger-rate limit by about 2.2x over O1-O4a searches and\nimproved the primordial-black-hole dark-matter bound by roughly 1.5x.\u003c/p\u003e"
+    }
+  ]
+}

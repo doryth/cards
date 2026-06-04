@@ -1,0 +1,87 @@
+{
+  "id": "card_94675f",
+  "slug": "algorithmic-price-fixing",
+  "type": "news",
+  "title": "Can Software Fix Prices? The RealPage Case",
+  "hook": "Competitors agreeing on prices is illegal. The RealPage litigation asks what happens when rivals don't talk to each other but all hand their data to the same pricing algorithm.",
+  "key_points": [
+    "Antitrust law bans competitors from agreeing to fix prices, but traditionally needed evidence of an agreement between them.",
+    "RealPage's rent software recommended prices to many landlords using pooled, nonpublic data from competing buildings.",
+    "Critics argue a shared algorithm can act as the meeting room: rivals coordinate without ever talking.",
+    "A 2022 ProPublica investigation helped spark federal and state antitrust suits and tenant class actions.",
+    "ProPublica reports $360 million in settlements over the alleged scheme that could benefit millions of renters."
+  ],
+  "content_html": "\u003cp\u003ePrice-fixing is one of the clearest offenses in U.S. antitrust law: competitors may not agree on what to charge. The catch is that a case traditionally needs evidence of an agreement. RealPage's rent-pricing software, formerly called YieldStar, raised a new version of the problem. Many competing landlords fed it their nonpublic rent and occupancy data, and it recommended prices back to each of them. Critics argued the algorithm acted as a hub: rivals never had to talk, because the software did the coordinating.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eProPublica's Heather Vogell first reported on the software in 2022. Federal and state antitrust suits followed, along with class actions by tenants. Her latest report says settlements over the alleged price-fixing scheme now total $360 million and could benefit millions of renters. RealPage and landlords have denied wrongdoing, arguing the software only gives recommendations that clients are free to ignore. The case is an early test of whether old antitrust rules, written for smoke-filled rooms, can reach coordination done by shared code. It's also an example of \u003ca href=\"journalism-and-federal-policy-change\"\u003ereporting pushing policy\u003c/a\u003e. (This card describes U.S. antitrust law.)\u003c/p\u003e",
+  "source": {
+    "name": "ProPublica",
+    "authors": [
+      "Heather Vogell"
+    ],
+    "url": "https://propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement",
+    "published_at": "2026-12-17",
+    "license": "© ProPublica (educational reference)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "public-policy-economy"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-21",
+  "date": "2026-12-17",
+  "related": [
+    {
+      "id": "card_7fbbeb",
+      "slug": "journalism-and-federal-policy-change",
+      "type": "news",
+      "title": "From Local Investigation to Federal Policy, in Two Months",
+      "hook": "A local newsroom's investigation found California let dozens of teachers accused of sexual misconduct keep working. The federal government cited it directly when it acted.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_89ecd5",
+      "slug": "regulatory-capture",
+      "type": "news",
+      "title": "Regulatory Capture",
+      "hook": "Who protects a city's drinking water when the industry that put it at risk is also the one the regulator was built to serve? That's the problem political scientists call regulatory capture.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-30"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_94675f#0",
+      "format": "flip",
+      "prompt": "Why is algorithmic pricing a hard case for traditional antitrust law?",
+      "back_html": "\u003cp\u003ePrice-fixing cases usually need evidence of an agreement between\ncompetitors. With a shared algorithm, rivals can line up prices without ever talking.\u003c/p\u003e"
+    },
+    {
+      "id": "card_94675f#1",
+      "format": "quiz",
+      "prompt": "What is the core allegation against RealPage's rent-pricing software?",
+      "choices": [
+        {
+          "text": "It pooled competing landlords' private data to recommend coordinated rents",
+          "correct": true
+        },
+        {
+          "text": "It secretly charged tenants hidden fees at signing",
+          "correct": false
+        },
+        {
+          "text": "It refused to rent to tenants with low credit scores",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe theory is that a shared algorithm fed nonpublic data from rivals acts\nas a hub that coordinates prices across competitors.\u003c/p\u003e"
+    }
+  ]
+}

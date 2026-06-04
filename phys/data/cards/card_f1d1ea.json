@@ -1,0 +1,119 @@
+{
+  "id": "card_f1d1ea",
+  "slug": "squeezed-light-quiets-ligo",
+  "type": "paper",
+  "title": "How LIGO Engineers the Quantum Vacuum",
+  "hook": "LIGO is so sensitive that empty space limits it: vacuum fluctuations leak in and jostle the readout. Squeezing that vacuum, tuned by frequency, pushes the noise where it hurts least.",
+  "key_points": [
+    "LIGO's quantum noise comes from vacuum fluctuations entering the interferometer's readout port.",
+    "Phase-like fluctuations cause measurement imprecision (shot noise); amplitude-like ones push mirrors (back-action).",
+    "Injecting squeezed vacuum trades noise between these two quadratures.",
+    "A filter cavity makes the squeezing frequency-dependent, cutting each noise where it dominates.",
+    "The review frames LIGO as both an observatory and a kilometre-scale quantum measurement lab."
+  ],
+  "content_html": "\u003cp\u003eAdvanced LIGO measures mirror motions so small that the quantum vacuum itself becomes a noise source. In a new review on arXiv, Begüm Kabagöz walks through where that noise comes from and how LIGO reshapes it with squeezed light.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eVacuum fluctuations enter the interferometer through its readout port. Their phase-like part blurs the measurement (imprecision), while their amplitude-like part kicks the mirrors via radiation pressure (back-action). Squeezed vacuum reduces fluctuations in one quadrature at the cost of the other; the review follows it from generation, through a filter cavity, into the interferometer and out to readout. Frequency-independent squeezing helps in one band but hurts in another, so the filter cavity makes the squeezing frequency-dependent, and correlations between optical quadratures translate into correlations between imprecision and back-action. The author's conclusion: LIGO is not only a gravitational-wave observatory but a kilometre-scale testbed for quantum measurement.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Begüm Kabagöz"
+    ],
+    "url": "https://arxiv.org/abs/2611.07074",
+    "published_at": "2026-11-04",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper",
+    "tutorial"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-09",
+  "date": "2026-11-04",
+  "related": [
+    {
+      "id": "card_b7f136",
+      "slug": "quantum-back-action-on-a-40-kilogram-mirror",
+      "type": "paper",
+      "title": "Dodging Heisenberg on a 40-Kilogram Mirror",
+      "hook": "Watching something precisely enough kicks it — that's quantum back-action, and in LIGO it kicks 40 kilograms of glass. The team just cancelled almost half of that kick.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_001a65",
+      "slug": "ligo-a-sharp-upgrade",
+      "type": "paper",
+      "title": "LIGO's Next Upgrade Is Mostly About Heavier Mirrors",
+      "hook": "The proposed A-sharp detector wrings more out of room-temperature LIGO — heavier test masses, better suspensions, more laser power — enough to catch neutron star mergers before they collide.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-12"
+    },
+    {
+      "id": "card_904b90",
+      "slug": "imaging-vacuum-fluctuations",
+      "type": "paper",
+      "title": "Taking a Picture of Empty Space Twitching",
+      "hook": "Quantum fields jitter even in their lowest-energy state. Physicists have now photographed that jitter directly, in a cold-atom system engineered to imitate a relativistic field.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-20"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f1d1ea#0",
+      "format": "flip",
+      "prompt": "What are LIGO's two kinds of quantum noise?",
+      "back_html": "\u003cp\u003eMeasurement imprecision from phase-like vacuum fluctuations, and radiation-pressure back-action\nfrom amplitude-like fluctuations that push the mirrors.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f1d1ea#1",
+      "format": "quiz",
+      "prompt": "Why does LIGO need frequency-dependent squeezing rather than a fixed squeeze?",
+      "choices": [
+        {
+          "text": "Imprecision and back-action dominate at different frequencies, so the best squeeze angle changes",
+          "correct": true
+        },
+        {
+          "text": "Fixed squeezing only works with classical light, not vacuum",
+          "correct": false
+        },
+        {
+          "text": "Gravitational waves change frequency, which destroys fixed squeezing",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSqueezing one quadrature inflates the other. A filter cavity rotates the squeeze with frequency so\neach band suppresses whichever noise is dominant there.\u003c/p\u003e"
+    }
+  ]
+}

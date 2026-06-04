@@ -1,0 +1,115 @@
+{
+  "id": "card_0845e7",
+  "slug": "frb-host-tilt-predicts-dispersion",
+  "type": "paper",
+  "title": "A Galaxy's Tilt Shapes Its Fast Radio Bursts",
+  "hook": "Fast radio bursts from edge-on galaxies pick up more scattering material on their way out. That suggests they are born in galactic disks, and it makes FRBs better cosmic rulers.",
+  "key_points": [
+    "An FRB's dispersion measure (DM) counts the free electrons the burst crossed on its way to us.",
+    "Part of the DM comes from the host galaxy itself, and that part is hard to estimate.",
+    "Using 34 ASKAP/CRAFT hosts imaged with the VLT, the team found host DM rises with galaxy inclination.",
+    "They found no bias against detecting FRBs from edge-on galaxies.",
+    "The link fits a mainly disk-based origin, in line with young-star and magnetar models.",
+    "Correcting for tilt cut the scatter around the Macquart relation by 40%."
+  ],
+  "content_html": "\u003cp\u003eFast radio bursts are millisecond radio flashes from distant galaxies, and the leading ideas say they come from magnetars in star-forming galactic disks. Lachlan Marnoch and colleagues on the CRAFT survey tested this by looking at how the host galaxies are tilted relative to us. They fit the shapes of 34 hosts detected by ASKAP and imaged with the Very Large Telescope.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eEach burst's dispersion measure (DM) records the free electrons it crossed, and part of that comes from the host galaxy. If bursts start in the disk, a galaxy seen edge-on should add more DM, or hide some bursts altogether. The team found no shortage of detections from edge-on hosts. Instead, host DM rises with inclination, which fits a mainly disk-based origin for CRAFT's bursts. The relationship is also useful: correcting for it reduces the scatter around the Macquart relation, which links DM to distance and lets FRBs weigh the universe's diffuse gas, by 40%, using only deep optical images.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Lachlan Marnoch",
+      "Stuart D. Ryder",
+      "Sunil Simha",
+      "Alexa C. Gordon",
+      "R. M. Shannon",
+      "Nicolas Tejos",
+      "Marcin Glowacki",
+      "Ziteng Wang",
+      "Elizabeth K. Mahony",
+      "J. Xavier Prochaska",
+      "Wen-fai Fong",
+      "Richard M. McDermid"
+    ],
+    "url": "https://arxiv.org/abs/2610.13062",
+    "published_at": "2026-10-09",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-12",
+  "date": "2026-10-09",
+  "related": [
+    {
+      "id": "card_9d6f94",
+      "slug": "fast-radio-bursts-track-star-formation",
+      "type": "paper",
+      "title": "Fast Radio Bursts Follow Star Formation Almost Instantly",
+      "hook": "Mysterious millisecond flashes from across the universe closely track where new stars are being born — with almost no time lag, ruling out one of the leading theories of what causes them.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-10"
+    },
+    {
+      "id": "card_254db9",
+      "slug": "missing-baryons-in-the-cosmic-web",
+      "type": "paper",
+      "title": "The Universe's Missing Ordinary Matter, Finally Located",
+      "hook": "Add up every star, galaxy, and gas cloud we can see and roughly half the ordinary matter is unaccounted for. Radio bursts and the CMB's warm shadow together say where it hides.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-10"
+    },
+    {
+      "id": "card_cc23e3",
+      "slug": "fast-radio-burst-repetition-population",
+      "type": "paper",
+      "title": "One Population to Explain Repeating and One-Off Radio Bursts",
+      "hook": "Most fast radio bursts flash once; a few repeat. Fitting data from six telescopes with a single population that allows repetition gives the sharpest repetition-rate limits yet.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_0845e7#0",
+      "format": "flip",
+      "prompt": "What does a fast radio burst's dispersion measure tell us?",
+      "back_html": "\u003cp\u003eHow many \u003cstrong\u003efree electrons\u003c/strong\u003e the burst passed through on its way to us, including some\ninside its own host galaxy.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0845e7#1",
+      "format": "quiz",
+      "prompt": "Why would host-galaxy inclination affect an FRB's host dispersion measure?",
+      "choices": [
+        {
+          "text": "If bursts start in the disk, an edge-on view sends them through more of the disk's gas",
+          "correct": true
+        },
+        {
+          "text": "Tilted galaxies are farther away, so the signal travels longer",
+          "correct": false
+        },
+        {
+          "text": "Inclination changes how bright the magnetar is",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA burst born in a disk crosses more ionized gas when we see that disk edge-on, which is why the\ncorrelation points to a disk origin.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0845e7#2",
+      "format": "flip",
+      "prompt": "What practical payoff does the inclination relationship give?",
+      "back_html": "\u003cp\u003eHost DM can be estimated from \u003cstrong\u003edeep optical imaging alone\u003c/strong\u003e, cutting the scatter of FRBs around\nthe Macquart relation by 40%.\u003c/p\u003e"
+    }
+  ]
+}

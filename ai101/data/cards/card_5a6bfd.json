@@ -1,0 +1,111 @@
+{
+  "id": "card_5a6bfd",
+  "slug": "instagram-unlabeled-ai-recommendations",
+  "type": "news",
+  "title": "Instagram Will Stop Recommending Unlabeled Realistic AI Content",
+  "hook": "Meta now requires labels on photorealistic AI images, and unlabeled realistic AI content won't be pushed into your recommendations. Follow an account and you may still see it.",
+  "key_points": [
+    "Meta is expanding AI-labeling requirements on Instagram and Facebook to cover photorealistic images.",
+    "'Unlabeled realistic AI content' becomes ineligible to appear in recommendations.",
+    "The goal, per Meta: help users avoid AI fakes in their feeds that haven't been clearly labeled.",
+    "The penalty is reach, not removal: the rule as reported targets what gets recommended.",
+    "Labels depend on people and detection working, so an unlabeled image still isn't proof it's real."
+  ],
+  "content_html": "\u003cp\u003eMeta is tightening how AI-made images show up on Instagram and Facebook, The Verge's Jess Weatherbed reports. It's expanding its AI-labeling requirements to include photorealistic images, and making \u0026quot;unlabeled realistic AI content\u0026quot; ineligible to appear in recommendations. Meta frames it as helping people avoid AI fakes in their feeds that haven't been clearly labeled.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe lever here is reach. Recommendations are how most posts find people who don't already follow the account, so cutting unlabeled fakes out of them takes away much of the incentive to post them. It's not the same as removal, though.\u003c/p\u003e\n\u003cp\u003eFor you, the habit stays the same: a label is a helpful signal, but its absence isn't a guarantee. Labeling depends on creators disclosing and on detection catching the rest, and earlier label rollouts have both missed fakes and mislabeled real photos.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jess Weatherbed"
+    ],
+    "url": "https://theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+    "published_at": "2026-12-02",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "spotting-ai",
+    "deepfakes",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "generative",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-04",
+  "date": "2026-12-02",
+  "related": [
+    {
+      "id": "card_cfc6cc",
+      "slug": "instagram-ai-labels-misfire",
+      "type": "news",
+      "title": "Instagram Is Labeling Real Photos as AI",
+      "hook": "Users say the 'AI Content' tag is landing on pictures they shot themselves — proof that an AI label is a guess, and guesses go wrong in both directions.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-04"
+    },
+    {
+      "id": "card_68958b",
+      "slug": "meta-content-seal-watermark",
+      "type": "news",
+      "title": "Meta Built Its Own AI Watermark Instead of Using the Shared One",
+      "hook": "Meta's new 'Content Seal' stamps an invisible mark on its AI images so they can be traced. The catch: Google already had a tool for that — and one shared standard works better than many.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-22"
+    },
+    {
+      "id": "card_798d26",
+      "slug": "spotting-ai-content",
+      "type": "concept",
+      "title": "Spotting AI-Made Content",
+      "hook": "There are real tells for AI text and images — but they're fading fast, and 'AI detector' tools are unreliable. The durable skill is judging the source, not squinting at the pixels.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_798d26",
+      "slug": "spotting-ai-content",
+      "type": "concept",
+      "title": "Spotting AI-Made Content",
+      "hook": "There are real tells for AI text and images — but they're fading fast, and 'AI detector' tools are unreliable. The durable skill is judging the source, not squinting at the pixels.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_5a6bfd#0",
+      "format": "quiz",
+      "prompt": "What happens to unlabeled realistic AI content under Meta's new rule?",
+      "choices": [
+        {
+          "text": "It becomes ineligible to appear in recommendations",
+          "correct": true
+        },
+        {
+          "text": "It is automatically deleted from Instagram",
+          "correct": false
+        },
+        {
+          "text": "Its creator is immediately banned",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe rule limits reach: unlabeled realistic AI content won't be recommended. Meta is also expanding\nlabeling requirements to photorealistic images.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5a6bfd#1",
+      "format": "flip",
+      "prompt": "Why shouldn't you treat a missing AI label as proof an image is real?",
+      "back_html": "\u003cp\u003eLabels rely on creators disclosing and on detection catching what they don't. The rule penalizes\nunlabeled fakes; it can't guarantee every one is caught.\u003c/p\u003e"
+    }
+  ]
+}

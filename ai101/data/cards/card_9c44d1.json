@@ -1,0 +1,118 @@
+{
+  "id": "card_9c44d1",
+  "slug": "data-center-backlash-is-about-power",
+  "type": "news",
+  "title": "The Data Center Backlash May Really Be About Electricity",
+  "hook": "Tech leaders call the fight over AI data centers a culture war. A reporter in Virginia's 'Data Center Alley' argues it comes down to something simpler: where the power comes from.",
+  "key_points": [
+    "MIT Technology Review argues the data center backlash is mostly about electricity, and good PR can't fix that.",
+    "Grid-connected centers strain shared power systems; Virginia now makes them pay fully for new transmission lines.",
+    "Many AI data centers make their own power onsite with gas turbines and diesel generators, which pollute the air nearby.",
+    "Scale: an ideal AI site draws about 6,000 megawatts, roughly as much as the city of Chicago.",
+    "If power is the limit, builders may move to places with fewer residents to object, or to other countries."
+  ],
+  "content_html": "\u003cp\u003eAfter the 2026 midterms, the AI industry described the backlash against data centers as public unease about affordability and corporate power. Reporting from Ashburn, Virginia, the world's largest data center hub, MIT Technology Review's James O'Donnell argues it mostly comes down to electricity. Local activist Elena Schlossberg puts it plainly: the fight \u0026quot;was always about power.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThere are two ways to power a data center, and each draws its own opposition. Most in Virginia plug into the grid. After protests, the state now requires them to pay fully for new transmission lines instead of spreading the cost across other customers. Many AI data centers elsewhere generate their own power \u0026quot;behind the meter\u0026quot; with natural-gas turbines and diesel backup generators, which pollute nearby air. The EPA says xAI broke air-quality laws with the turbines at its Memphis site. Utilities have traditionally given communities a say in projects that size. Private companies now build at that scale without that process.\u003c/p\u003e\n\u003cp\u003eThe sizes are huge. The smallest sites useful for AI training are about 300 megawatts, and an ideal one is about 6,000, roughly what Chicago is estimated to draw. One developer told O'Donnell the industry is held back more by a shortage of electricity than by protests. If so, builders may head to sparsely populated areas or overseas.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "James O'Donnell"
+    ],
+    "url": "https://technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity",
+    "published_at": "2026-11-09",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-energy",
+    "ai-news"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-12",
+  "date": "2026-11-09",
+  "related": [
+    {
+      "id": "card_199fae",
+      "slug": "data-center-backlash",
+      "type": "news",
+      "title": "Communities Are Pushing Back on AI Data Centers",
+      "hook": "The warehouses that power AI need land, power, and water — and neighbors are starting to say no. New York just signed the nation's first statewide data center ban into law.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-05"
+    },
+    {
+      "id": "card_5e44e8",
+      "slug": "data-centers-lost-midterms",
+      "type": "news",
+      "title": "Data Centers Were a Big Loser in the 2026 Midterms",
+      "hook": "The backlash against AI data centers showed up at the ballot box. Voters picked candidates and measures that make building them harder.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-04"
+    },
+    {
+      "id": "card_987941",
+      "slug": "ai-electricity-bill-pledge",
+      "type": "news",
+      "title": "Utilities Pledge to Keep AI From Raising Your Power Bill",
+      "hook": "Worried the AI boom will show up on your electric bill? Nearly 200 utilities and data center firms signed a pledge to shield regular customers from the cost. A promise, not yet a guarantee.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-22"
+    },
+    {
+      "id": "card_d2b6b4",
+      "slug": "amazon-data-center-gas-plant",
+      "type": "news",
+      "title": "One Data Center, One of America's Dirtiest Power Plants",
+      "hook": "To feed a West Texas data center, Amazon is backing a new gas plant that could become one of the single largest greenhouse gas emitters in the United States.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-08"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_969523",
+      "slug": "ai-energy-and-water",
+      "type": "concept",
+      "title": "AI's Energy \u0026 Water",
+      "hook": "Every chatbot reply runs in a warehouse of power-hungry computers somewhere. AI's convenience has a real physical footprint — in electricity, water for cooling, and carbon.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_9c44d1#0",
+      "format": "flip",
+      "prompt": "What are the two ways an AI data center can get its power, and what worries each one raises?",
+      "back_html": "\u003cp\u003eIt can plug into the grid, which strains shared power and raises questions about who pays.\nOr it can make power onsite with gas turbines and diesel generators, which pollute nearby air.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9c44d1#1",
+      "format": "quiz",
+      "prompt": "What did Virginia do in response to data center protests?",
+      "choices": [
+        {
+          "text": "Required data centers to pay fully for new transmission lines",
+          "correct": true
+        },
+        {
+          "text": "Banned all new data centers statewide",
+          "correct": false
+        },
+        {
+          "text": "Required data centers to run only on solar power",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNew rules make data centers cover the full cost of new transmission lines, so other\nratepayers don't share the bill.\u003c/p\u003e"
+    }
+  ]
+}

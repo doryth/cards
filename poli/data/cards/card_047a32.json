@@ -1,0 +1,100 @@
+{
+  "id": "card_047a32",
+  "slug": "when-a-disclosure-form-skips-the-timing",
+  "type": "news",
+  "title": "When a Disclosure Form Skips the Timing",
+  "hook": "A president's disclosure form shows how much he earned, not when it arrived or who paid. Reporters used public crypto records to try to fill in the rest.",
+  "key_points": [
+    "U.S. financial disclosures report amounts and sources, but may not show the timing or the original payer.",
+    "ProPublica linked $366 million in crypto payouts from World Liberty Financial to wallets it ties to President Trump and his sons.",
+    "Wallet owners aren't named on the ledger. Reporters inferred them by matching amounts and dates to official disclosures.",
+    "Timing matters because it lets the public compare payments with official decisions, though timing alone proves no favor.",
+    "Trump denies any conflict, and the company says buying its tokens brings no influence over government."
+  ],
+  "content_html": "\u003cp\u003eDisclosure laws rest on a simple idea: if the public can see an official's financial interests, it can judge conflicts for itself. But a form that lists totals leaves gaps. President Trump's filing showed what he made from World Liberty Financial, the crypto firm he started with his sons. It did not explain exactly who the money came from or when it reached him.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eProPublica tried to fill the gap with the public ledger that records crypto transactions. Its analysis traced $366 million to wallets it links to Trump and his sons, including more than $256 million to the president. In one case, $80 million from a fund based in the United Arab Emirates was paid out to wallets linked to the founders within three days. The ledger doesn't name owners, and ProPublica says it can't be certain without internal records. It matched payouts to official disclosures, in one instance to the dollar.\u003c/p\u003e\n\u003cp\u003eThe company would not discuss the specific wallets. Its lawyers say token purchases don't buy access or influence, and that the timing of a payment someone is contractually owed \u0026quot;does not make the payment suspect.\u0026quot; Trump has said he isn't involved in the business and there is nothing wrong with it. Democrats in Congress plan to investigate. Whatever they find, the episode shows what disclosure can miss when it records sums but not sequence. (U.S. example.)\u003c/p\u003e",
+  "source": {
+    "name": "ProPublica",
+    "authors": [
+      "Robert Faturechi",
+      "Brandon Roberts",
+      "Ben Foldy",
+      "Lucas Waldron"
+    ],
+    "url": "https://propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+    "published_at": "2026-12-22",
+    "license": "© ProPublica (educational reference)"
+  },
+  "topic_ids": [
+    "accountability-and-corruption",
+    "technology-and-politics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-28",
+  "date": "2026-12-22",
+  "related": [
+    {
+      "id": "card_0514bc",
+      "slug": "candidate-financial-disclosure",
+      "type": "news",
+      "title": "The Form Every Federal Candidate Has to File",
+      "hook": "Running for Congress means handing over a map of your finances. The requirement is old, the penalties are modest, and the real enforcement is public scrutiny.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-04"
+    },
+    {
+      "id": "card_6182c1",
+      "slug": "the-emoluments-clauses",
+      "type": "news",
+      "title": "The Emoluments Clauses: Who May Pay a President?",
+      "hook": "The framers feared foreign money buying influence, so the Constitution bars officials from taking gifts or payments from foreign states without Congress's consent. Enforcing that is another matter.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-11-10"
+    },
+    {
+      "id": "card_78db12",
+      "slug": "where-a-promise-stops-being-bribery",
+      "type": "blog",
+      "title": "Where a Campaign Promise Stops Being a Bribe",
+      "hook": "Offering a voter money for their vote is a federal crime. Promising the whole electorate money if your side wins is a campaign platform. The line is narrower than it looks.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-11"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_047a32#0",
+      "format": "flip",
+      "prompt": "What can a payment's timing reveal that a yearly total can't?",
+      "back_html": "\u003cp\u003eWhether money arrived close to an official statement or decision. That can raise questions, though it doesn't prove one caused the other.\u003c/p\u003e"
+    },
+    {
+      "id": "card_047a32#1",
+      "format": "quiz",
+      "prompt": "How did ProPublica link anonymous crypto wallets to the Trumps?",
+      "choices": [
+        {
+          "text": "The wallets were labeled with their owners' names",
+          "correct": false
+        },
+        {
+          "text": "The company confirmed who owned them",
+          "correct": false
+        },
+        {
+          "text": "Payment amounts and dates matched public disclosures",
+          "correct": true
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe ledger is public but owners aren't named. The match is strong inference; without internal records, ownership can't be known for certain.\u003c/p\u003e"
+    }
+  ]
+}

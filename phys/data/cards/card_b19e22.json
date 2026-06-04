@@ -1,0 +1,114 @@
+{
+  "id": "card_b19e22",
+  "slug": "npt-bound-entanglement-exists",
+  "type": "paper",
+  "title": "Entanglement You Can Never Distill — Even When the Standard Test Flags It",
+  "hook": "Some entangled states can never be distilled into clean Bell pairs. A new paper claims this 'bound' entanglement exists even in states the standard test flags as entangled.",
+  "key_points": [
+    "Distillation turns many noisy entangled copies into fewer near-perfect Bell pairs using only local operations and classical messages.",
+    "'Bound' entangled states are entangled yet yield zero distillable entanglement, no matter how many copies you have.",
+    "A negative partial transpose (NPT) is the textbook signature of entanglement; NPT states were suspected but not proven distillable.",
+    "The paper exhibits a specific Werner state on two 8-dimensional systems that is NPT yet bound entangled.",
+    "Even separable operations can't push its Bell-state fidelity above (1+√2)/4 ≈ 0.604.",
+    "Consequence claimed: distillable entanglement is neither additive nor convex."
+  ],
+  "content_html": "\u003cp\u003eEntanglement is a resource, and to use it you usually want clean Bell pairs. Distillation does\nthat: start with many noisy entangled copies, use only local operations and classical messages,\nand boil them down to fewer, purer pairs. Some entangled states, though, are \u0026quot;bound\u0026quot; — no\ndistillation protocol extracts anything from them. In a single-author arXiv paper, Islam Faisal\nclaims to settle a long-standing open question: bound entanglement exists even among states with\na negative partial transpose, the standard test that flags a state as entangled.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe example is concrete: a Werner state on two 8-dimensional systems. The paper shows it is NPT\nyet no LOCC protocol can distill entanglement from any number of copies, and even the larger class\nof separable operations can't produce a two-qubit output whose fidelity with a Bell state exceeds\n(1+√2)/4, about 0.604. The author draws a striking corollary — distillable entanglement is neither\nadditive nor convex. This is a fresh preprint making a strong claim on a famous problem, so expect\nscrutiny from the community. Paper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Islam Faisal"
+    ],
+    "url": "https://arxiv.org/abs/2611.34921",
+    "published_at": "2026-11-25",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-11-26",
+  "date": "2026-11-25",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_f9b12b",
+      "slug": "identifying-w-state-entanglement",
+      "type": "news",
+      "title": "A Quick Test for a Tricky Kind of Entanglement",
+      "hook": "Some entangled states are hard to even recognize. Physicists have now shown a long-sought way to identify W states — a robust form of multi-photon entanglement.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-29"
+    },
+    {
+      "id": "card_f331c8",
+      "slug": "ion-quantum-repeater-city-fiber",
+      "type": "paper",
+      "title": "A Quantum Repeater Node Goes Across a City",
+      "hook": "Quantum networks can't amplify signals, so they need repeaters that relay entanglement. A trapped-ion node just did it over 17 km of ordinary fiber running under a city.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-20"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_b19e22#0",
+      "format": "flip",
+      "prompt": "What makes an entangled state 'bound' rather than distillable?",
+      "back_html": "\u003cp\u003eNo protocol using local operations and classical communication can extract any\nnear-perfect Bell pairs from it — even given arbitrarily many copies.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b19e22#1",
+      "format": "quiz",
+      "prompt": "Why is an NPT bound entangled state surprising?",
+      "choices": [
+        {
+          "text": "A negative partial transpose was the signature expected to mean the entanglement could be distilled",
+          "correct": true
+        },
+        {
+          "text": "NPT states were thought to be unentangled",
+          "correct": false
+        },
+        {
+          "text": "Bound entanglement was thought to be impossible in any state",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBound entanglement was already known in states with a positive partial transpose. The open\nquestion was whether NPT states could be bound too; this paper exhibits one.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b19e22#2",
+      "format": "flip",
+      "prompt": "What does the paper say follows about distillable entanglement as a quantity?",
+      "back_html": "\u003cp\u003eIt is \u003cstrong\u003eneither additive nor convex\u003c/strong\u003e — combining states or mixing them can change it in\nways a well-behaved resource measure would not.\u003c/p\u003e"
+    }
+  ]
+}

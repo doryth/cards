@@ -1,0 +1,100 @@
+{
+  "id": "card_c91477",
+  "slug": "dark-matter-detectors-as-gravitational-wave-telescopes",
+  "type": "paper",
+  "title": "Dark Matter Detectors Can Double as X-Ray Gravitational-Wave Telescopes",
+  "hook": "A gravitational wave passing through an atom's electric field can turn into light. That makes liquid-xenon dark matter experiments the best lab probes of gravitational waves at X-ray frequencies.",
+  "key_points": [
+    "Gravitational waves can convert into electromagnetic radiation inside the strong electric fields of atoms.",
+    "That lets dark matter direct-detection experiments act as gravitational-wave telescopes.",
+    "Liquid-xenon data give world-leading lab limits on gravitational waves near 10¹⁹ Hz.",
+    "Previously only CAST had constrained gravitational waves above 10¹⁷ Hz in the lab.",
+    "In crystal detectors, conversion is coherent at the Bragg condition, which might allow directional searches."
+  ],
+  "content_html": "\u003cp\u003eGravitational-wave detectors like LIGO listen at audio frequencies, and almost nothing constrains much higher frequencies. Pablo Figueroa, Camilo García-Cely and Giacomo Landini point out that a gravitational wave passing through the microscopic electric fields inside atoms can convert into electromagnetic radiation. That means experiments built to catch dark matter particles could also work as gravitational-wave telescopes.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe authors computed the conversion rate in atomic targets and used existing liquid-xenon data to set what they call world-leading laboratory constraints on gravitational waves at X-ray frequencies (around 10¹⁹ Hz). That significantly extends the CAST experiment, previously the only lab constraint above 10¹⁷ Hz. In crystals, conversion becomes coherent when the Bragg condition is met, so detectors like SuperCDMS and RES-NOVA might even do directional searches. The authors note that detecting real astrophysical or cosmological signals at these frequencies remains a challenge.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Pablo Figueroa",
+      "Camilo García-Cely",
+      "Giacomo Landini"
+    ],
+    "url": "https://arxiv.org/abs/2612.15478",
+    "published_at": "2026-12-09",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-14",
+  "date": "2026-12-09",
+  "related": [
+    {
+      "id": "card_ad2266",
+      "slug": "ghz-gravitational-wave-detector",
+      "type": "paper",
+      "title": "A Sapphire Cube Built to Hear the Big Bang's Echo",
+      "hook": "Cosmic reheating right after the Big Bang should have produced gravitational waves at frequencies no detector has ever reached — a new proposal aims a sapphire cube of sensors right at that band.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-15"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_c91477#0",
+      "format": "flip",
+      "prompt": "How can a dark matter detector sense a gravitational wave?",
+      "back_html": "\u003cp\u003eA gravitational wave passing through the strong electric fields inside atoms can convert into\nelectromagnetic radiation, which the detector can register.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c91477#1",
+      "format": "quiz",
+      "prompt": "Why do LIGO-style interferometers miss the signals this proposal targets?",
+      "choices": [
+        {
+          "text": "The waves are at X-ray frequencies (about 10¹⁹ Hz), far above interferometers' band",
+          "correct": true
+        },
+        {
+          "text": "The waves are too slow, at frequencies far below one hertz",
+          "correct": false
+        },
+        {
+          "text": "Interferometers can't operate underground",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThese are extremely high-frequency waves. The paper calls them beyond the reach of conventional\ninterferometers; before this, only CAST had set lab limits above 10¹⁷ Hz.\u003c/p\u003e"
+    }
+  ]
+}

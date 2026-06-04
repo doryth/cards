@@ -1,0 +1,102 @@
+{
+  "id": "card_5cc0b8",
+  "slug": "optical-qubit-gates-four-nines",
+  "type": "paper",
+  "title": "Atoms That Tick Like Clocks Now Compute Like Qubits",
+  "hook": "Qubits driven by laser light have lagged behind their radio-frequency cousins. A 100-atom strontium array just hit 99.996% gate fidelity, and a commercial laser came close.",
+  "key_points": [
+    "The team ran single-qubit gates on more than 100 strontium atoms with fidelity 0.9999606(14).",
+    "These qubits use two atomic states separated by an optical frequency.",
+    "Control of optical qubits had trailed that of qubits driven at radio frequencies.",
+    "Commercial laser technology reached 0.9999509(18), so a record-class laser is not essential.",
+    "The authors see it as a step toward more complex state preparation with optical qubits."
+  ],
+  "content_html": "\u003cp\u003eA qubit needs two states and a way to steer between them. Many atomic qubits use states so close together in energy that radio-frequency signals do the job. Optical qubits use states much further apart, bridged by laser light. They are an important resource in quantum science, but light oscillates so fast that precise control is harder.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAlec Cao and colleagues narrowed that gap. On a register of more than 100 strontium atoms, they performed single-qubit gates with a fidelity of 0.9999606, meaning roughly four errors in every 100,000 operations. They also traced where the remaining errors come from and found reasonable agreement with their models.\u003c/p\u003e\n\u003cp\u003eThe practical surprise is about equipment. One might expect this to demand one of the world's most stable lasers. Instead, widely available commercial laser technology got to 0.9999509. These are single-qubit gates only; useful computation also needs high-quality gates between pairs of atoms, which this result does not address.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Alec Cao",
+      "Theodor Lukin Yelin",
+      "Alison Weiss",
+      "William J. Eckner",
+      "Nelson Darkwah Oppong",
+      "Adam M. Kaufman"
+    ],
+    "url": "https://arxiv.org/abs/2612.46369",
+    "published_at": "2026-12-29",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-31",
+  "date": "2026-12-29",
+  "related": [
+    {
+      "id": "card_293b43",
+      "slug": "kiloqubit-neutral-atom-register",
+      "type": "paper",
+      "title": "A Defect-Free Array of 1024 Atoms, Held by Light",
+      "hook": "Atoms are trapped one per laser spot, then shuffled by moving tweezers until every site in a 32x32 grid is filled — pushing neutral-atom qubits past the kiloqubit mark.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-12"
+    },
+    {
+      "id": "card_327d2c",
+      "slug": "silicon-spin-qubit-five-nines",
+      "type": "paper",
+      "title": "A Silicon Qubit Gate That Misfires Once in a Million Tries",
+      "hook": "Spin qubits in silicon just crossed 99.999% single-gate fidelity — and getting there meant discovering that some of the field's benchmark numbers were partly artefacts.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "card_80786e",
+      "slug": "neutral-atom-quantum-roadmap",
+      "type": "paper",
+      "title": "The Neutral-Atom Roadmap to a Useful Quantum Computer",
+      "hook": "Fifty-plus researchers from the atom-array world lay out what it would actually take to get practical quantum advantage — and how you'd prove you had it.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5cc0b8#0",
+      "format": "flip",
+      "prompt": "What distinguishes an optical qubit from a radio-frequency one?",
+      "back_html": "\u003cp\u003eIts two states are separated by an \u003cstrong\u003eoptical frequency\u003c/strong\u003e, so laser light rather than radio signals drives it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5cc0b8#1",
+      "format": "quiz",
+      "prompt": "What did the commercial-laser test show?",
+      "choices": [
+        {
+          "text": "Near-record fidelity does not require state-of-the-art frequency stability",
+          "correct": true
+        },
+        {
+          "text": "Commercial lasers outperformed the best laboratory laser",
+          "correct": false
+        },
+        {
+          "text": "Optical qubits no longer need lasers",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe commercial setup reached 0.9999509, just below the 0.9999606 headline result.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "card_8f8253",
+  "slug": "spin-ice-monopoles-on-a-quantum-computer",
+  "type": "paper",
+  "title": "Watching Magnetic Monopoles Move Inside Simulated Spin Ice",
+  "hook": "Isolated magnetic monopoles have never been found in nature — but they appear as quasiparticles in 'spin ice' magnets. A 98-qubit quantum computer just made some and watched them roam.",
+  "key_points": [
+    "Electromagnetism allows magnetic monopoles, and one would explain why electric charge comes in fixed units — yet none has been found.",
+    "In frustrated magnets called spin ice, monopoles emerge as quasiparticles, but only indirect evidence exists in real materials.",
+    "Quantinuum's 98-qubit Helios simulated 3D spin ice on a pyrochlore lattice and injected monopoles on purpose.",
+    "Tuning the Hamiltonian and starting temperature probed when monopoles stay bound (confined) versus roam free (deconfined).",
+    "Flux fluctuations through a plane, tied to charge by a Gauss's-law analogue, flagged the unbound monopoles."
+  ],
+  "content_html": "\u003cp\u003eMaxwell's equations would happily accommodate a magnetic monopole — a lone north or south pole — and finding one would explain why electric charge comes in fixed units. None has turned up. But in certain frustrated magnets called \u003cem\u003espin ice\u003c/em\u003e, the spins arrange themselves so that defects behave exactly like isolated magnetic charges: emergent monopoles. Real spin-ice materials give strong but indirect evidence for them.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eBoesl, Foss-Feig and colleagues (arXiv, December 2026) used Quantinuum's 98-qubit Helios trapped-ion computer to simulate spin ice on a three-dimensional pyrochlore lattice, deliberately preparing monopoles and following their motion. By tuning the model and its initial temperature they probed the energetic and entropic forces that decide whether monopoles stay confined in pairs or break free. Borrowing the logic of a Stanford monopole-detection experiment, they measured magnetic flux through a plane after a quench; because the emergent theory obeys its own Gauss's law, flux fluctuations reveal unbound charges.\u003c/p\u003e\n\u003cp\u003eThe authors pitch it as a demonstration that quantum computers can study the dynamics of emergent gauge theories in 3D, which classical simulation finds hard.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Julian Boesl",
+      "Rafael Flores-Calderón",
+      "Eli Chertkov",
+      "Michael Knap",
+      "Frank Pollmann",
+      "Michael Foss-Feig",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2612.27222",
+    "published_at": "2026-12-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "electricity-magnetism"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-21",
+  "date": "2026-12-16",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_275a24",
+      "slug": "electric-and-magnetic-fields",
+      "type": "concept",
+      "title": "Electric and Magnetic Fields",
+      "hook": "How does a magnet pull a paperclip it isn't touching? Through a field — an invisible region of influence that tells other charges and magnets how to feel a force.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b71934",
+      "slug": "gut-monopoles-cap-reheating",
+      "type": "paper",
+      "title": "Magnetic Monopoles Put a Speed Limit on the Early Universe",
+      "hook": "Grand unified theories predict magnetic monopoles. We see none. That absence turns into a hard ceiling on how hot the universe was allowed to get after inflation.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_8f8253#0",
+      "format": "flip",
+      "prompt": "Why would finding even one magnetic monopole matter?",
+      "back_html": "\u003cp\u003eElectromagnetism permits monopoles, and a single one would \u003cstrong\u003eexplain why electric charge\nis quantized\u003c/strong\u003e — yet searches for isolated monopoles have come up empty.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8f8253#1",
+      "format": "quiz",
+      "prompt": "Where do magnetic monopoles show up without being fundamental particles?",
+      "choices": [
+        {
+          "text": "As emergent quasiparticles in frustrated magnets called spin ice",
+          "correct": true
+        },
+        {
+          "text": "As the north poles of ordinary bar magnets snapped in half",
+          "correct": false
+        },
+        {
+          "text": "As free particles produced routinely in particle colliders",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIn spin ice, collective spin arrangements behave like isolated magnetic charges. Snapping a bar\nmagnet just gives two smaller dipoles.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8f8253#2",
+      "format": "quiz",
+      "prompt": "How did the simulation detect that monopoles had become unbound?",
+      "choices": [
+        {
+          "text": "By measuring fluctuations of magnetic flux through a plane, linked to charge by Gauss's law",
+          "correct": true
+        },
+        {
+          "text": "By imaging each monopole directly with an electron microscope",
+          "correct": false
+        },
+        {
+          "text": "By counting photons emitted when monopoles annihilate",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe emergent gauge structure ties flux fluctuations to charge-density fluctuations, so flux\nmeasurements herald free monopoles — adapting a Stanford monopole-detection experiment.\u003c/p\u003e"
+    }
+  ]
+}

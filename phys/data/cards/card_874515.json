@@ -1,0 +1,127 @@
+{
+  "id": "card_874515",
+  "slug": "decoherence-quantum-classical-boundary",
+  "type": "blog",
+  "title": "Where Does the Quantum World End?",
+  "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+  "key_points": [
+    "Quantum theory has no built-in size limit — the equations allow superpositions of anything, including big objects.",
+    "Decoherence says the environment (air molecules, photons, vibrations) constantly 'measures' a system by getting entangled with it.",
+    "Once that information leaks out, the interference between branches becomes unobservable in practice, and the object behaves classically.",
+    "Nothing collapses in the maths — the superposition is still there, just spread into correlations you can no longer access.",
+    "Bigger objects decohere faster, which is why the boundary looks sharp even though the theory draws none.",
+    "This makes 'macroscopic quantum' experiments a race: isolate the system faster than the environment can record it."
+  ],
+  "content_html": "\u003cp\u003eQuantum mechanics never tells you where it stops applying. The equations happily describe a superposition of a cat, a chair, or a planet — and yet nobody has ever tripped over one. On a Quanta Magazine podcast episode hosted by Steven Strogatz and Janna Levin, physicist Jonathan Halliwell makes the case that decoherence is the missing piece: not a new law, but a consequence of the ones we have.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe idea is that no object is ever really alone. Air molecules bounce off it, photons scatter from it, its own internal vibrations jostle it. Each of those interactions entangles the object with something else, and each entanglement is effectively a measurement — the environment now holds a record of which branch of the superposition the object is in. Interference between branches only shows up when no such record exists anywhere, so once the information has leaked, the object behaves, for every practical purpose, classically.\u003c/p\u003e\n\u003cp\u003eWhat makes this satisfying is that it is quantitative rather than philosophical. Decoherence rates scale steeply with size and coupling, so a dust grain in air loses coherence in an unimaginably short time while a well-isolated atom holds it for seconds. The apparent sharpness of the quantum-classical boundary is a matter of timescales, not of a law switching off. It also reframes the whole macroscopic-quantum experimental program: labs levitating nanoparticles or cooling kilogram mirrors are not looking for a loophole in the theory, they are simply trying to outrun the environment. Halliwell is careful that decoherence does not by itself settle the measurement problem — it explains why we see definite-looking outcomes, not why we see one particular one.\u003c/p\u003e",
+  "source": {
+    "name": "Quanta Magazine",
+    "authors": [
+      "Steven Strogatz and Janna Levin"
+    ],
+    "url": "https://quantamagazine.org/where-does-the-quantum-world-end-and-ours-begin-20260917",
+    "published_at": "2026-09-17",
+    "license": "Quanta Magazine (link only)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "foundational"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-09-21",
+  "date": "2026-09-17",
+  "related": [
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a4b53c",
+      "slug": "schrodinger-cat-from-quantum-parts",
+      "type": "news",
+      "title": "A Schrödinger's Cat Built From Quantum Parts",
+      "hook": "Cat states usually superpose two near-classical blobs of motion. Oxford built one from purely quantum ingredients — and could sculpt the superposition into almost any shape.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-15"
+    },
+    {
+      "id": "card_fe53ef",
+      "slug": "quantum-zeno-amplifies-macroscopic-weirdness",
+      "type": "paper",
+      "title": "Watching a Heavy Object Harder to Make It More Quantum",
+      "hook": "Decoherence erases quantum behaviour in anything massive. A proposal turns the quantum Zeno effect around: repeated measurements pile up their own disturbance until the weirdness is visible.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-14"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_874515#0",
+      "format": "quiz",
+      "prompt": "According to decoherence, why don't we see everyday objects in superposition?",
+      "choices": [
+        {
+          "text": "The environment entangles with them and carries the interference information away",
+          "correct": true
+        },
+        {
+          "text": "Quantum mechanics stops applying above a certain mass",
+          "correct": false
+        },
+        {
+          "text": "Large objects are always in their lowest energy state",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThere is no size cutoff in the theory. The environment continuously records which branch\nthe system is in, and that leaked information destroys observable interference.\u003c/p\u003e"
+    },
+    {
+      "id": "card_874515#1",
+      "format": "flip",
+      "prompt": "Does decoherence make the superposition actually go away?",
+      "back_html": "\u003cp\u003eNo. In the maths the branches survive — they just become entangled with the environment,\nso the interference between them is no longer accessible to any local measurement.\u003c/p\u003e"
+    },
+    {
+      "id": "card_874515#2",
+      "format": "quiz",
+      "prompt": "What does decoherence imply for building macroscopic quantum experiments?",
+      "choices": [
+        {
+          "text": "You must isolate the system faster than the environment can record its state",
+          "correct": true
+        },
+        {
+          "text": "You must cool the system until quantum mechanics switches on",
+          "correct": false
+        },
+        {
+          "text": "You must use objects lighter than a single atom",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDecoherence rate grows with size and coupling to the surroundings, so macroscopic quantum\nstates are a race against the environment, not a violation of any size limit.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "card_70727a",
+  "slug": "claude-office-suite-slop",
+  "type": "blog",
+  "title": "When AI Helps Write the Doc, Whose Ideas Are They?",
+  "hook": "A reviewer spent a week making documents with Claude's new office tools. Afterward, it was hard to tell the human's ideas from the AI's.",
+  "key_points": [
+    "Claude now has docs, sheets, and slides built in, so a chat can become a document or a deck.",
+    "The Verge's Allison Johnson couldn't always tell their own points from Claude's afterward.",
+    "Polished AI slides can look convincing while saying very little.",
+    "Skipping the \"what am I trying to say?\" step is the real cost, Johnson argues.",
+    "Before sharing AI-assisted work, check that the main points are ones you'd stand behind."
+  ],
+  "content_html": "\u003cp\u003eClaude now comes with its own versions of docs, sheets, and slides, so you can turn a chat into a document and a document into a presentation. The Verge's Allison Johnson tried them for a week and found the idea logical but a little worrying. The review ran on December 29, 2026.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eJohnson had Claude prepare a document for a planning meeting, then went back and forth adding and cutting ideas. The result was fine as a starting point. But on rereading it, Johnson couldn't pin down which parts were original, which came from Claude, and which Claude had inferred from the prompts.\u003c/p\u003e\n\u003cp\u003eSlides were worse. One accidental click produced a serious-looking deck of meaningless statistics about Christmas shopping. Chatbots are good at faking confidence, Johnson writes, and a tool that makes slides instantly removes the moment when you ask yourself what you're really trying to say.\u003c/p\u003e\n\u003cp\u003eJohnson is glad to see tedious formatting go. A sensible way to split the work is to decide your main points first, let AI help with the layout, and reread the result before asking coworkers for their time.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Allison Johnson"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "published_at": "2026-12-29",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-at-work",
+    "over-reliance",
+    "ai-for-writing"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-31",
+  "date": "2026-12-29",
+  "related": [
+    {
+      "id": "card_a0dcb3",
+      "slug": "ai-at-work",
+      "type": "concept",
+      "title": "AI at Work",
+      "hook": "The biggest everyday payoff from AI is at work: drafting the email, summarizing the meeting, untangling the spreadsheet formula. The trick is using it without leaking secrets or trust.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_eb9c92",
+      "slug": "over-relying-on-ai",
+      "type": "concept",
+      "title": "Over-Relying on AI",
+      "hook": "The subtle risk isn't that AI fails — it's that it usually works, so you stop checking. Trusting a confident machine over your own judgment is its own kind of mistake.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_36295f",
+      "slug": "gemini-edits-files-in-chat",
+      "type": "news",
+      "title": "Gemini Can Now Create and Edit Docs, Sheets, and PDFs Right in the Chat",
+      "hook": "Instead of copying an AI's answer into a document, you can now have Gemini generate, preview, and edit the file itself, from PDFs to slide decks, available to all users.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-29"
+    },
+    {
+      "id": "card_b498b0",
+      "slug": "amazon-quick-office-apps",
+      "type": "news",
+      "title": "Amazon Launches AI Office Apps Built for People and Agents",
+      "hook": "Amazon now has its own Docs, Sheets, and Slides rivals, built from the start for humans and AI agents to work on the same files together.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-30"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_70727a#0",
+      "format": "flip",
+      "prompt": "Why can a polished AI-made slide deck be a problem at work?",
+      "back_html": "\u003cp\u003eIt can look serious and confident without saying much. The maker may have skipped working out the point, and coworkers spend their time on it anyway.\u003c/p\u003e"
+    },
+    {
+      "id": "card_70727a#1",
+      "format": "quiz",
+      "prompt": "What surprised the reviewer on rereading the AI-assisted document?",
+      "choices": [
+        {
+          "text": "Their own ideas and Claude's were hard to tell apart",
+          "correct": true
+        },
+        {
+          "text": "Claude had left out all the sources",
+          "correct": false
+        },
+        {
+          "text": "It couldn't be edited without using AI",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAfter several rounds of back-and-forth, the contributions blurred together. That matters because documents often record who proposed what.\u003c/p\u003e"
+    }
+  ]
+}

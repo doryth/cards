@@ -1,0 +1,101 @@
+{
+  "id": "card_a5facd",
+  "slug": "lung-cancer-cachexia-mrna",
+  "type": "news",
+  "title": "One mRNA Therapy Targets Lung Tumors and Muscle Wasting",
+  "hook": "Cachexia, the relentless muscle wasting that kills many cancer patients, is rarely treated. An mRNA nanoparticle shrank lung tumors and protected muscle in mice.",
+  "key_points": [
+    "Cachexia is severe weight and muscle loss that continues despite eating, and it can kill up to 30% of affected cancer patients.",
+    "Oregon State researchers packed follistatin mRNA into lipid nanoparticles delivered by IV.",
+    "The particles pick up a blood protein that steers them to receptors overexpressed on lung tumors.",
+    "Follistatin made at the tumor slowed tumor growth while supporting muscle tissue.",
+    "In mice: about 2.5x more tumor reduction than standard nanoparticles, plus preserved weight and muscle. No human tests yet."
+  ],
+  "content_html": "\u003cp\u003eMany people with advanced lung cancer don't just fight the tumor. They also waste away. Cachexia is relentless loss of muscle and weight that continues even when someone is eating, and it can kill as many as 30% of the cancer patients it affects. A new approach in mice tackles the tumor and the wasting at once.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAs ScienceDaily reports, Oregon State University researchers, publishing in the \u003cem\u003eJournal of Controlled Release\u003c/em\u003e, built lipid nanoparticles carrying mRNA for follistatin, a protein that suppresses tumor growth while supporting muscle. Given by IV, the particles bind a blood protein (vitronectin) that guides them to integrin receptors overexpressed on lung tumors. There, the mRNA tells cells to produce follistatin.\u003c/p\u003e\n\u003cp\u003eIn mice, the treatment cut tumor burden about 2.5-fold more than conventional nanoparticles. It also eased cachexia: the animals ate better and kept their body weight, muscle, and fat, with no adverse effects reported. This is still preclinical. The researchers say more safety and effectiveness studies are needed before human trials can be considered.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/10/261001214129.htm",
+    "published_at": "2026-10-05",
+    "license": "© ScienceDaily (educational use)"
+  },
+  "topic_ids": [
+    "health-news"
+  ],
+  "tags": [],
+  "importance": 2,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-10-05",
+  "related": [
+    {
+      "id": "card_81f0b9",
+      "slug": "sugar-coated-nanotherapy-brain-cancer",
+      "type": "news",
+      "title": "A Sugar-Coated Therapy Boosted Brain Cancer Survival by 50% in Mice",
+      "hook": "An experimental nanoparticle therapy snuck past glioblastoma's toughest defense — the blood-brain barrier — and boosted median survival by 50% in mice, without harming other organs.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "card_e94193",
+      "slug": "mrna-melanoma-vaccine",
+      "type": "news",
+      "title": "An mRNA Vaccine Aimed at Keeping Melanoma From Coming Back",
+      "hook": "Merck and Moderna say a late-stage trial of their mRNA melanoma vaccine succeeded — a shot meant not to prevent cancer, but to stop it from returning after surgery.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-20"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a5facd#0",
+      "format": "flip",
+      "prompt": "How is cancer cachexia different from ordinary weight loss?",
+      "back_html": "\u003cp\u003eIt's severe loss of weight and muscle that keeps going even when the person eats\nenough, and it can kill up to 30% of the cancer patients it affects.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a5facd#1",
+      "format": "quiz",
+      "prompt": "How do the nanoparticles in this study find lung tumors?",
+      "choices": [
+        {
+          "text": "They bind a blood protein that targets receptors overexpressed on tumors",
+          "correct": true
+        },
+        {
+          "text": "They're inhaled directly into the lungs",
+          "correct": false
+        },
+        {
+          "text": "They're injected straight into each tumor",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eGiven by IV, the particles bind vitronectin in the blood, which steers them to\nintegrin receptors that are abundant on lung tumor surfaces.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a5facd#2",
+      "format": "quiz",
+      "prompt": "Why is follistatin mRNA a fit for both problems?",
+      "choices": [
+        {
+          "text": "Follistatin suppresses tumor growth while supporting muscle tissue",
+          "correct": true
+        },
+        {
+          "text": "Follistatin boosts appetite but has no effect on tumors",
+          "correct": false
+        },
+        {
+          "text": "Follistatin trains immune cells to attack the tumor",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe mRNA has tumor cells make follistatin, which in mice reduced tumor burden and\npreserved muscle, fat, and body weight.\u003c/p\u003e"
+    }
+  ]
+}

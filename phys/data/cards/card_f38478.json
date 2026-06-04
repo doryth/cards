@@ -1,0 +1,112 @@
+{
+  "id": "card_f38478",
+  "slug": "rydberg-receiver-bandwidth-limit",
+  "type": "paper",
+  "title": "How Fast Can an Atom-Based Radio Receive Data?",
+  "hook": "Giant 'Rydberg' atoms can act as radio antennas. A new model shows that their nonlinear response, not their raw bandwidth, sets how much data they can carry.",
+  "key_points": [
+    "Rydberg-atom receivers detect radio waves through changes in how laser light passes through a vapor of highly excited atoms.",
+    "Widening bandwidth lets in more noise, so you need more signal power, but nonlinear distortion caps that power.",
+    "The atoms' response is nonlinear and creates intermodulation products that distort the signal.",
+    "The model captures this with one number: the width of the atoms' transparency line. It matches experiments.",
+    "For the system studied, it predicts a top data rate of about 5 Mbps, well below the receiver's raw bandwidth."
+  ],
+  "content_html": "\u003cp\u003eAtoms pumped into very high-energy \u0026quot;Rydberg\u0026quot; states are extremely sensitive to electric fields, which lets a small glass cell of atomic vapor work as a radio receiver read out with lasers. In a paper on arXiv, Rajavardhan Talashila and colleagues work out how much data such a receiver can actually carry.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe trade-off is a familiar one in communications. A wider bandwidth collects more noise, so you need a stronger signal, but nonlinear distortion limits how strong the signal can usefully be. In Rydberg receivers the nonlinearity comes from the atoms themselves: the spectral features used for readout, electromagnetically induced transparency and Autler-Townes splitting, turn the incoming signal into a distorted version with extra intermodulation products. The team describes this response with a single spectroscopic parameter, the width of a Gaussian fit to the transparency line. Their model predicts the distortion products, gives conditions for cancelling some of them that agree with experiment, and reproduces the measured signal error. For the system studied it predicts a maximum QPSK data rate of about 5 Mbps, far below what the receiver's raw bandwidth would suggest.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Rajavardhan Talashila",
+      "Stone B. Oliver",
+      "Noah Schlossberger",
+      "Christopher L. Holloway",
+      "Nikunjkumar Prajapati"
+    ],
+    "url": "https://arxiv.org/abs/2611.41889",
+    "published_at": "2026-11-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "electricity-magnetism",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 2,
+  "difficulty": "core",
+  "created_at": "2026-12-04",
+  "date": "2026-11-30",
+  "related": [
+    {
+      "id": "card_80e637",
+      "slug": "electromagnetic-spectrum",
+      "type": "concept",
+      "title": "The Electromagnetic Spectrum",
+      "hook": "Radio, microwaves, the warmth of sunlight, the colors you see, and a hospital X-ray are all the same thing — electromagnetic waves, differing only in wavelength.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_275a24",
+      "slug": "electric-and-magnetic-fields",
+      "type": "concept",
+      "title": "Electric and Magnetic Fields",
+      "hook": "How does a magnet pull a paperclip it isn't touching? Through a field — an invisible region of influence that tells other charges and magnets how to feel a force.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1bccc4",
+      "slug": "laser-plasma-antenna",
+      "type": "news",
+      "title": "A 'Lightsaber' Antenna Made of Laser-Made Plasma",
+      "hook": "Antennas are usually fixed pieces of metal. Scientists used a laser to spin up a beam of plasma that transmits radio waves — an antenna that can change its size and direction on demand.",
+      "importance": 2,
+      "difficulty": "intro",
+      "date": "2026-10-09"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_80e637",
+      "slug": "electromagnetic-spectrum",
+      "type": "concept",
+      "title": "The Electromagnetic Spectrum",
+      "hook": "Radio, microwaves, the warmth of sunlight, the colors you see, and a hospital X-ray are all the same thing — electromagnetic waves, differing only in wavelength.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f38478#0",
+      "format": "flip",
+      "prompt": "Why can't you just widen a receiver's bandwidth and boost signal power to send more data?",
+      "back_html": "\u003cp\u003eMore bandwidth lets in more noise. Raising signal power to compensate drives nonlinear\ndistortion, which caps how much power you can usefully use.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f38478#1",
+      "format": "quiz",
+      "prompt": "What limits the data rate of the Rydberg-atom receiver studied here?",
+      "choices": [
+        {
+          "text": "Intermodulation distortion from the atoms' nonlinear response, plus photodetection noise",
+          "correct": true
+        },
+        {
+          "text": "The speed at which the atoms can move through the vapor cell",
+          "correct": false
+        },
+        {
+          "text": "The receiver's raw frequency bandwidth alone",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe model predicts about 5 Mbps, well below what the raw bandwidth would allow, because\nnonlinear distortion and noise together cap the signal-to-noise-plus-distortion ratio.\u003c/p\u003e"
+    }
+  ]
+}

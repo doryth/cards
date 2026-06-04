@@ -1,0 +1,86 @@
+{
+  "id": "card_479edd",
+  "slug": "frustration-freeness-decidable-but-unprovable",
+  "type": "paper",
+  "title": "A Quantum Property That's Decidable Yet Unprovable",
+  "hook": "Can a quantum model's ground state satisfy every local interaction at once, at every size? There's always a finite check — but for some models, math itself can't prove the answer.",
+  "key_points": [
+    "Frustration-free: one ground state minimizes every local term at once, as in the AKLT and toric code models.",
+    "Shiraishi proves a finite, model-independent size cutoff decides it for any fixed local dimension.",
+    "Yet some frustration-free Hamiltonian's frustration-freeness cannot be proved in standard math (ZFC).",
+    "The paradox dissolves because the cutoff, though finite, is uncomputable as a function of local dimension.",
+    "It's a rare sharp split between decidability and provability inside physics."
+  ],
+  "content_html": "\u003cp\u003eMany celebrated quantum many-body models, such as the AKLT chain and Kitaev's toric code, are \u0026quot;frustration-free\u0026quot;: a single ground state minimizes every local interaction term at once. A natural question is whether a given Hamiltonian stays frustration-free at every system size. Naoto Shiraishi gives two answers that sound like they contradict each other.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn the arXiv paper, Shiraishi first proves the question is decidable: for any fixed local Hilbert-space dimension there's a finite, Hamiltonian-independent system size, and frustration-freeness at that size guarantees it at all sizes. Second, he shows there exists a frustration-free Hamiltonian whose frustration-freeness cannot be proved within ZFC, the standard axioms of mathematics. The two coexist because the cutoff, although finite for each dimension, is uncomputable as a function of dimension — so knowing an algorithm exists doesn't let you run it. The author frames this as an unexpected distinction between decidability and provability arising in quantum many-body physics.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Naoto Shiraishi"
+    ],
+    "url": "https://arxiv.org/abs/2611.07337",
+    "published_at": "2026-11-05",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-09",
+  "date": "2026-11-05",
+  "related": [
+    {
+      "id": "card_597c3a",
+      "slug": "quantum-correlations-are-not-semialgebraic",
+      "type": "paper",
+      "title": "The Set of Quantum Correlations Has No Finite Description",
+      "hook": "Tsirelson asked in 1993 whether the correlations quantum mechanics allows can be pinned down by finitely many polynomial inequalities. The answer, at last, is no.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_893db4",
+      "slug": "renyi-area-law-conjecture-false",
+      "type": "paper",
+      "title": "Gapped Quantum Systems Can Hide Volume-Law Entanglement",
+      "hook": "Physicists expected entanglement in gapped ground states to scale with a region's boundary, by every measure. A new proof shows one family of measures can break that in 2D and up.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_479edd#0",
+      "format": "flip",
+      "prompt": "What does it mean for a Hamiltonian to be frustration-free?",
+      "back_html": "\u003cp\u003eIts ground states simultaneously minimize every local interaction term, even where terms overlap\non shared degrees of freedom.\u003c/p\u003e"
+    },
+    {
+      "id": "card_479edd#1",
+      "format": "quiz",
+      "prompt": "How can frustration-freeness be decidable yet sometimes unprovable?",
+      "choices": [
+        {
+          "text": "A finite size cutoff exists, but it is uncomputable as a function of local dimension",
+          "correct": true
+        },
+        {
+          "text": "Checking requires infinitely large systems, so no algorithm can finish",
+          "correct": false
+        },
+        {
+          "text": "Decidability holds only in one dimension, unprovability only in higher dimensions",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eFor each local dimension a finite cutoff settles the question, so an algorithm exists — but nobody\ncan compute which cutoff, leaving room for ZFC-unprovable instances.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "card_7e4cf3",
+  "slug": "south-pole-telescope-lensing-map",
+  "type": "news",
+  "title": "Mapping Invisible Matter With the Big Bang's Afterglow",
+  "hook": "The oldest light in the universe has been bent by everything it passed on the way here. The South Pole Telescope used that to make its most sensitive map yet of where matter sits.",
+  "key_points": [
+    "Gravity slightly deflects the cosmic microwave background, so its distortions trace all matter, dark matter included.",
+    "The new map covers about 1,500 square degrees, using 2019 and 2020 data from the SPT-3G camera.",
+    "It agrees with results from Planck and the Atacama Cosmology Telescope.",
+    "Combined with Dark Energy Survey data, it gives the team's strongest constraints yet on how structure grew.",
+    "Next targets: the neutrino mass and cleaner searches for primordial gravitational waves."
+  ],
+  "content_html": "\u003cp\u003eThe cosmic microwave background, light released soon after the Big Bang, has crossed nearly the whole universe to reach us. Along the way, the gravity of galaxies and dark matter has nudged its path. Measure those tiny distortions and you can work out where the matter is, including the part that never shines.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat is what an international team led by Yuuki Omori of the University of Chicago did with the South Pole Telescope's SPT-3G camera. The map covers about 1,500 square degrees from the 2019 and 2020 seasons. Wei Quan led the image processing and built realistic simulations to check for noise and foreground contamination.\u003c/p\u003e\n\u003cp\u003eThe result matches Planck and the Atacama Cosmology Telescope. Joined with the Dark Energy Survey, it tightens limits on how cosmic structure grew. Neutrinos are the next prize: their mass leaves an imprint on that growth. The same map can also strip lensing effects out of BICEP data in the search for primordial gravitational waves. The paper was released on arXiv, and a six-year dataset is being analyzed.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily (Argonne)",
+    "authors": [
+      "Yuuki Omori",
+      "Wei Quan",
+      "Amy Bender",
+      "et al."
+    ],
+    "url": "https://sciencedaily.com/releases/2026/12/261215010432.htm",
+    "published_at": "2026-12-19",
+    "license": "Press release (link out)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "light-optics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-28",
+  "date": "2026-12-19",
+  "related": [
+    {
+      "id": "card_a317d7",
+      "slug": "superbit-balloon-weak-lensing-maps",
+      "type": "paper",
+      "title": "Mapping Dark Mass From a Balloon in the Stratosphere",
+      "hook": "A telescope hanging from a giant balloon has made the first weak-lensing mass maps from above most of the atmosphere — no rocket required.",
+      "importance": 2,
+      "difficulty": "core",
+      "date": "2026-10-05"
+    },
+    {
+      "id": "card_06b9c7",
+      "slug": "the-big-bang",
+      "type": "concept",
+      "title": "The Big Bang",
+      "hook": "About 13.8 billion years ago the universe began hot and dense and has been expanding ever since — but it wasn't an explosion into empty space. Space itself stretched.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7e4cf3#0",
+      "format": "flip",
+      "prompt": "How can ancient light reveal dark matter that emits nothing?",
+      "back_html": "\u003cp\u003eMatter's \u003cstrong\u003egravity bends\u003c/strong\u003e the cosmic microwave background as it crosses the universe. The distortions show where mass lies, whether or not it shines.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7e4cf3#1",
+      "format": "quiz",
+      "prompt": "Why does a lensing map help the hunt for primordial gravitational waves?",
+      "choices": [
+        {
+          "text": "It lets researchers remove lensing distortions from other CMB data",
+          "correct": true
+        },
+        {
+          "text": "It detects the waves shaking the telescope",
+          "correct": false
+        },
+        {
+          "text": "It shows which galaxies emitted the waves",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLensing distortions get in the way of the primordial signal. The SPT map can be used to \u0026quot;delens\u0026quot; observations from the BICEP experiments.\u003c/p\u003e"
+    }
+  ]
+}

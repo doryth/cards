@@ -1,0 +1,115 @@
+{
+  "id": "card_51048a",
+  "slug": "magnetized-white-dwarfs-beat-chandrasekhar",
+  "type": "news",
+  "title": "Magnetic Fields Could Let White Dwarfs Outgrow the Chandrasekhar Limit",
+  "hook": "A white dwarf over about 1.4 Suns is supposed to blow up. Simulations suggest strong internal magnetic fields can hold up 2.4 solar masses — possibly explaining extra-bright supernovae.",
+  "key_points": [
+    "Non-magnetic white dwarfs top out near 1.4 solar masses, the Chandrasekhar limit.",
+    "IISc researchers added magnetic fields and cooling to the STARS stellar evolution code.",
+    "As an accreting white dwarf contracts, its field strengthens and magnetic pressure supports extra mass.",
+    "One magnetized model reached about 2.4 solar masses; the non-magnetic twin stalled near 1.4.",
+    "Heavier progenitors might explain overluminous Type Ia supernovae — and nudge distance measurements."
+  ],
+  "content_html": "\u003cp\u003eFor decades the Chandrasekhar limit — about 1.4 solar masses — has marked how heavy a white dwarf can get before it collapses or detonates as a Type Ia supernova. A team at the Indian Institute of Science led by Banibrata Mukhopadhyay, with first author Zenia Zuraiq, reports in \u003cem\u003eThe Astrophysical Journal Letters\u003c/em\u003e that strong magnetic fields could move that ceiling a long way up.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe researchers modified the STARS stellar evolution code to include magnetic fields and white dwarf cooling, then followed a star from the main sequence through to a white dwarf accreting matter from a companion. As mass piles on, the star contracts and its field intensifies; the resulting magnetic pressure supports extra mass. In one run the magnetized white dwarf reached about 2.4 solar masses, while an otherwise identical non-magnetic model stopped near 1.4. The authors suggest such super-Chandrasekhar stars could explain unusually bright Type Ia supernovae — which matters because those explosions are used to measure cosmic distances. It's a simulated pathway, not an observed star, as ScienceDaily's coverage notes.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "authors": [
+      "Zenia Zuraiq",
+      "Banibrata Mukhopadhyay",
+      "et al."
+    ],
+    "url": "https://sciencedaily.com/releases/2026/11/261102202835.htm",
+    "published_at": "2026-11-05",
+    "license": "ScienceDaily (link only)"
+  },
+  "topic_ids": [
+    "astrophysics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-09",
+  "date": "2026-11-05",
+  "related": [
+    {
+      "id": "card_7a0d36",
+      "slug": "type-ia-supernova-early-flash",
+      "type": "paper",
+      "title": "Some exploding white dwarfs flash early — and nobody knows why",
+      "hook": "The first hours of a Type Ia supernova come from its outermost layers. A big survey found 17 that shine too bright too soon, and still can't say what causes it.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "card_ed7086",
+      "slug": "first-green-star-white-dwarf",
+      "type": "news",
+      "title": "The First Green Star Is a Dead One",
+      "hook": "Stars are supposed to be colored by temperature alone. In the densest white dwarf atmospheres, chemistry takes over — producing pink, yellow, cyan, and the first star known to look green.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-19"
+    },
+    {
+      "id": "card_2b860b",
+      "slug": "lensed-superluminous-supernova-sn2025wny",
+      "type": "paper",
+      "title": "One Supernova, Five Images, and a New Way to Measure the Universe",
+      "hook": "A gravitational lens split a colossal exploding star into five copies. Timing the gaps between them gives a fresh, ladder-free measurement of how fast the cosmos expands.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-28"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_8869c9",
+      "slug": "supernovae-and-neutron-stars",
+      "type": "concept",
+      "title": "Supernovae \u0026 Neutron Stars",
+      "hook": "When a giant star dies, its core collapses and its outer layers blast away in a supernova that can briefly outshine an entire galaxy — leaving behind something extraordinary.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_51048a#0",
+      "format": "flip",
+      "prompt": "In these simulations, what lets a white dwarf exceed the Chandrasekhar limit?",
+      "back_html": "\u003cp\u003eMagnetic pressure: as the accreting star contracts its magnetic field strengthens, supporting\nadditional mass against collapse.\u003c/p\u003e"
+    },
+    {
+      "id": "card_51048a#1",
+      "format": "quiz",
+      "prompt": "Why would super-Chandrasekhar white dwarfs matter for cosmology?",
+      "choices": [
+        {
+          "text": "Type Ia supernovae measure distances, so heavier, brighter progenitors could bias them",
+          "correct": true
+        },
+        {
+          "text": "They would replace neutron stars as gravitational-wave sources",
+          "correct": false
+        },
+        {
+          "text": "They would prove dark energy is caused by magnetic fields",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eType Ia supernovae are standard candles. If some come from heavier magnetized white dwarfs, their\nbrightness differs — a possible source of distance error.\u003c/p\u003e"
+    },
+    {
+      "id": "card_51048a#2",
+      "format": "flip",
+      "prompt": "Is the 2.4-solar-mass white dwarf an observation?",
+      "back_html": "\u003cp\u003eNo — it is a simulation result showing a possible pathway under certain conditions, not a directly\nobserved star.\u003c/p\u003e"
+    }
+  ]
+}

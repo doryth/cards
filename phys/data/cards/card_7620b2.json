@@ -1,0 +1,110 @@
+{
+  "id": "card_7620b2",
+  "slug": "3d-thermal-invisibility-cloak",
+  "type": "news",
+  "title": "A 3D Cloak That Hides Objects From Infrared Cameras",
+  "hook": "Instead of blocking heat, this cloak steers it around an object, so thermal cameras see nothing there, from almost any angle.",
+  "key_points": [
+    "Thermal cameras see objects because they disturb the heat flowing around them.",
+    "The cloak doesn't block heat; it guides heat flow around the hidden object and back on course.",
+    "Downstream, the heat pattern looks undisturbed, so the object vanishes from infrared view.",
+    "It is a 3D device that works from virtually any direction and on complex shapes.",
+    "It also shields the object from extreme heat and cold. Uses include electronics cooling, thermal protection and stealth."
+  ],
+  "content_html": "\u003cp\u003eThermal cameras see objects because they disturb heat. Anything warmer, colder or more conductive than its surroundings bends heat flow and shows up as a hot or cold patch. Researchers have built a 3D cloak that removes that signature by guiding heat around an object instead of blocking it, ScienceDaily reports.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eHeat entering the cloak gets routed around the hidden region and rejoins its original path, so from outside the temperature pattern looks as if nothing were there. Because it is fully 3D, it hides complex objects from virtually any direction and also protects them from extreme heat and cold.\u003c/p\u003e\n\u003cp\u003eThe team built and tested the device. They see uses well beyond stealth, in electronics cooling and thermal protection, wherever controlling the direction of heat matters as much as the amount.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/10/261025073051.htm",
+    "published_at": "2026-10-26"
+  },
+  "topic_ids": [
+    "heat-thermo",
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-26",
+  "date": "2026-10-26",
+  "related": [
+    {
+      "id": "card_3531cc",
+      "slug": "guiding-heat-like-light",
+      "type": "news",
+      "title": "Steering Heat in Beams, at Room Temperature",
+      "hook": "Heat normally spreads out in every direction. In the right crystal it travels in focused rays instead — and now it does so without extreme cooling.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-07"
+    },
+    {
+      "id": "card_52d8f2",
+      "slug": "heat-transfer",
+      "type": "concept",
+      "title": "Three Ways Heat Moves",
+      "hook": "Heat travels three ways: conduction through contact, convection by circulating fluid, and radiation across empty space. Most warming you feel mixes all three.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_53b5e1",
+      "slug": "programmable-heat-material",
+      "type": "news",
+      "title": "A Material That Remembers How It Radiates Heat",
+      "hook": "Most materials just leak heat the same way forever. This one can be switched between heat-radiating modes with a magnetic field — and it keeps its setting even after the field is gone.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-07"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_52d8f2",
+      "slug": "heat-transfer",
+      "type": "concept",
+      "title": "Three Ways Heat Moves",
+      "hook": "Heat travels three ways: conduction through contact, convection by circulating fluid, and radiation across empty space. Most warming you feel mixes all three.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_7620b2#0",
+      "format": "quiz",
+      "prompt": "How does the thermal cloak hide an object from infrared cameras?",
+      "choices": [
+        {
+          "text": "It guides heat flow around the object so the pattern looks undisturbed",
+          "correct": true
+        },
+        {
+          "text": "It blocks all heat from reaching or leaving the object",
+          "correct": false
+        },
+        {
+          "text": "It cools the object to the exact temperature of its surroundings",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBlocking heat would leave a telltale cold or hot spot. Rerouting heat around the object\nleaves the surrounding heat pattern looking undisturbed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7620b2#1",
+      "format": "flip",
+      "prompt": "What makes this cloak a step beyond simpler designs?",
+      "back_html": "\u003cp\u003eIt is fully 3D: it hides complex objects from virtually any viewing direction, and it was\nbuilt and tested.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7620b2#2",
+      "format": "flip",
+      "prompt": "Besides stealth, what is a practical use of thermal cloaking?",
+      "back_html": "\u003cp\u003eThermal management: cooling electronics and protecting objects from extreme heat or cold\nby controlling where heat goes.\u003c/p\u003e"
+    }
+  ]
+}

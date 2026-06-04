@@ -1,0 +1,120 @@
+{
+  "id": "card_1745b8",
+  "slug": "ai-proof-rules-out-photonic-ghz-states",
+  "type": "paper",
+  "title": "An AI-Found Proof Says Some Entangled Photon States Can't Be Built",
+  "hook": "Can pair-source photonics make high-dimensional GHZ states? For a whole family of cases, no — and the proof was discovered by an AI searching for formal proofs in Lean.",
+  "key_points": [
+    "GHZ states are maximally entangled states of many particles; photonic setups build them from probabilistic pair sources.",
+    "These setups map onto edge-coloured, complex-weighted graphs; making a GHZ state means building a 'monochromatic' graph.",
+    "The theorem: no such graph exists for any even photon number N of 4 or more when the dimension D is at least N.",
+    "The proof was found by AI-assisted formal proof search in Lean using AlphaProof Nexus.",
+    "The authors then give a physical interpretation of the machine-discovered argument."
+  ],
+  "content_html": "\u003cp\u003eGHZ states — many particles sharing one all-or-nothing entangled state — are workhorses of quantum information, and photonic labs build them from sources that emit photon pairs probabilistically. Mario Krenn and colleagues prove that, for a large family of cases, high-dimensional versions simply cannot be built this way. The striking part is how they found the proof.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eSuch experiments can be described as edge-coloured, complex-weighted graphs: when every detector clicks exactly once, the output amplitudes become sums over perfect matchings, and producing an N-photon, D-dimensional GHZ state is equivalent to constructing a \u0026quot;monochromatic\u0026quot; quantum graph. The team proves no such graph exists for any even N of 4 or more when D is at least N. The proof was discovered through AI-assisted formal proof search in the Lean proof assistant using AlphaProof Nexus: it builds a cleverly weighted sum of amplitudes that must vanish for any graph but not for the GHZ target, a contradiction. The authors close by giving the machine-found argument a physical interpretation — an example of AI contributing not just numbers but a verified proof to physics.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Mario Krenn",
+      "Moritz Firsching",
+      "George Tsoukalas",
+      "Rishikesh Gajjala",
+      "Xuemei Gu",
+      "Swarat Chaudhuri"
+    ],
+    "url": "https://arxiv.org/abs/2611.26300",
+    "published_at": "2026-11-19",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "reasoning"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-11-23",
+  "date": "2026-11-19",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_629c25",
+      "slug": "simple-recipe-for-entangled-states",
+      "type": "news",
+      "title": "A Simpler Recipe for Entangled Atoms",
+      "hook": "Highly entangled quantum states usually demand elaborate hardware. A team found you can coax atoms into them by gently nudging their energy levels instead.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-06"
+    },
+    {
+      "id": "card_ae8cc8",
+      "slug": "ai-scientist-finds-better-qubit-pulses",
+      "type": "paper",
+      "title": "An AI Lab Partner Nearly Doubles Spin Coherence",
+      "hook": "A multi-agent AI that reasons, calibrates and runs experiments found pulse sequences that nearly double how long diamond spins stay coherent — beating the best human design.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-16"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_1745b8#0",
+      "format": "flip",
+      "prompt": "What does the no-go theorem rule out?",
+      "back_html": "\u003cp\u003eBuilding N-photon, D-dimensional GHZ states with probabilistic pair sources (as\nmonochromatic quantum graphs) for any even N of 4 or more when D is at least N.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1745b8#1",
+      "format": "quiz",
+      "prompt": "How was the proof discovered?",
+      "choices": [
+        {
+          "text": "AI-assisted formal proof search in Lean using AlphaProof Nexus",
+          "correct": true
+        },
+        {
+          "text": "Brute-force numerical simulation of every possible optical setup",
+          "correct": false
+        },
+        {
+          "text": "A laboratory experiment that failed to produce the state",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe proof came from machine-driven formal proof search; the authors afterwards interpreted\nit physically.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1745b8#2",
+      "format": "flip",
+      "prompt": "Why translate photonic experiments into graphs?",
+      "back_html": "\u003cp\u003eConditioning on one photon per detector turns output amplitudes into sums over perfect\nmatchings of a weighted graph, so asking 'can this state be made?' becomes a precise graph\nquestion that can be proved or disproved.\u003c/p\u003e"
+    }
+  ]
+}

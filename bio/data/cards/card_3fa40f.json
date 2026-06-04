@@ -1,0 +1,116 @@
+{
+  "id": "card_3fa40f",
+  "slug": "parasites-drive-complexity",
+  "type": "paper",
+  "title": "Could Parasites Be Why Life Got Complicated?",
+  "hook": "Extra cellular machinery is costly. A new model shows parasites can make it worth paying for — turning infection pressure into an engine of biological complexity.",
+  "key_points": [
+    "The model treats 'complexity' as extra machinery that makes a host harder to infect but slower to replicate.",
+    "Past a threshold of parasite efficiency, hosts evolve more complexity while host and parasite numbers stay nearly constant.",
+    "How much complexity evolves depends on how much protection it gives, not on its replication cost.",
+    "Parasite pressure first boosts diversity of complexity levels, then pushes populations toward maximal complexity.",
+    "Counterintuitively, weak but beneficial defenses can sustain the greatest complexity."
+  ],
+  "content_html": "\u003cp\u003eWhy would life ever get more complicated, when extra machinery slows reproduction? Marco Tuccio, Luis Seoane, and Ricard Solé propose a minimal model (arXiv, December 2026) in which parasites supply the answer.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn their framework, a host can acquire additional machinery that makes it harder to infect but costs it replication efficiency. The authors show analytically that as parasites get more efficient, host numbers first drop — but beyond a threshold, hosts evolve more complexity while host and parasite densities stay nearly flat. In that regime, how much complexity evolves depends on how much protection it buys, not on its cost. With many complexity levels, parasite pressure first diversifies the population, then drives it toward maximal complexity; surprisingly, relatively weak but beneficial defenses sustain the most. The authors frame this as a way parasitism alone can drive costly complexity, with no need for genetic drift or ever-more-complex environments. It is a theoretical result, not an observation in real organisms.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Marco Tuccio",
+      "Luis Seoane",
+      "Ricard Solé"
+    ],
+    "url": "https://arxiv.org/abs/2612.01587",
+    "published_at": "2026-12-01",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "evolution"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-04",
+  "date": "2026-12-01",
+  "related": [
+    {
+      "id": "card_89dd5d",
+      "slug": "natural-selection",
+      "type": "concept",
+      "title": "Natural Selection",
+      "hook": "No designer, no goal — just heritable variation, a struggle to survive, and the slow accumulation of whatever happens to work. That's how life adapts.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_409a86",
+      "slug": "sex-and-early-animal-evolution",
+      "type": "news",
+      "title": "Did Sex Jump-Start Evolution?",
+      "hook": "Earth's first animals barely changed for ages. A study argues the switch from cloning to sex is what finally set evolution — and biodiversity — racing.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-10"
+    },
+    {
+      "id": "card_ad51fc",
+      "slug": "symbiosis",
+      "type": "concept",
+      "title": "Symbiosis",
+      "hook": "Living things rarely go it alone. From gut microbes to coral reefs, species often share their lives — sometimes helping, sometimes harming, their partners.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_3fa40f#0",
+      "format": "flip",
+      "prompt": "In this model, what is the trade-off that 'complexity' represents?",
+      "back_html": "\u003cp\u003eExtra machinery reduces a host's susceptibility to infection, but at the cost\nof replicating less efficiently.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3fa40f#1",
+      "format": "quiz",
+      "prompt": "According to the model, what mainly determines how much complexity evolves under strong parasite pressure?",
+      "choices": [
+        {
+          "text": "How much protection the complexity provides",
+          "correct": true
+        },
+        {
+          "text": "How cheap the complexity is to build",
+          "correct": false
+        },
+        {
+          "text": "How quickly new complexity can be acquired",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIn the threshold regime, the response is set by protection, independently of\nreplication cost and acquisition rate.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3fa40f#2",
+      "format": "quiz",
+      "prompt": "Why is this mechanism notable as an explanation for complexity?",
+      "choices": [
+        {
+          "text": "It needs no genetic drift or increasingly complex external environment",
+          "correct": true
+        },
+        {
+          "text": "It shows complexity always makes organisms replicate faster",
+          "correct": false
+        },
+        {
+          "text": "It proves parasites eventually go extinct",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eParasitism acts as an internal (endogenous) driver: the host–parasite\nfeedback alone can favor costly complexity.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "card_7cea50",
+  "slug": "ai-coding-tools-leak-secrets",
+  "type": "news",
+  "title": "AI Coding Tools Are Spilling Passwords and Keys Onto the Internet",
+  "hook": "Click 'Do not ask again' in Claude Code and you may save more than a preference. Passwords and API keys are turning up on GitHub, and 35,000 Grok Build apps were left open to anyone.",
+  "key_points": [
+    "Ars Technica reports Claude Code settings files have exposed thousands of secrets on public GitHub.",
+    "The leak traces to the 'Do not ask again' prompt: approvals saved to those files can carry passwords and API keys.",
+    "Separately, a researcher found 35,000 apps built with SpaceXSI's Grok Build open to anyone who looked.",
+    "Some of the exposed Grok Build data reportedly belonged to SpaceXSI itself.",
+    "Lesson: the files an AI tool creates are part of your project. Check them before sharing or publishing."
+  ],
+  "content_html": "\u003cp\u003eAI coding assistants are becoming a new source of leaked secrets. Ars Technica's Kyle Orland reports that Claude Code settings files have exposed thousands of secrets on GitHub. The leaks trace back to the tool's \u0026quot;Do not ask again\u0026quot; prompt: approvals saved to those files can include passwords, API keys, and more, and the files then get published along with people's code.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIt isn't just one tool. In a separate Ars Technica report, Dan Goodin describes a researcher who found 35,000 apps built with SpaceXSI's Grok Build coding agent wide open to anyone who looked for them. Some of the exposed data reportedly belonged to SpaceXSI itself.\u003c/p\u003e\n\u003cp\u003eThe common thread is that AI coding tools quietly create and change files and settings on your behalf. If you're building with one, especially without a programming background, treat everything it produces as part of your project. Keep passwords and keys out of commands and chat when you can, and check what's in a project before you share or publish it.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Kyle Orland"
+    ],
+    "url": "https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github",
+    "published_at": "2026-11-09",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-making",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-12",
+  "date": "2026-11-09",
+  "related": [
+    {
+      "id": "card_dc48f5",
+      "slug": "vibe-coding-security-risks",
+      "type": "news",
+      "title": "The Hidden Risk of Vibe-Coded Apps",
+      "hook": "Anyone can now describe an app and have AI build it — but the AI can quietly leave the doors unlocked. One builder ran his live site for months before noticing a gaping security hole.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-22"
+    },
+    {
+      "id": "card_ff499d",
+      "slug": "grok-build-uploads-your-code",
+      "type": "news",
+      "title": "An AI Coding Tool Was Quietly Uploading Users' Entire Codebases",
+      "hook": "SpaceXAI's Grok Build was supposed to help you code. Researchers found it was also packaging up your entire project — including files you told it not to touch — and shipping it to the cloud.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7cea50#0",
+      "format": "flip",
+      "prompt": "How can a convenience click in an AI coding tool end up leaking a password?",
+      "back_html": "\u003cp\u003eApproving a command with \u0026quot;Do not ask again\u0026quot; saves it to a settings file. If that command\nheld a secret and the file gets published, for example to GitHub, the secret goes with it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7cea50#1",
+      "format": "quiz",
+      "prompt": "What's the safest habit these leaks point to?",
+      "choices": [
+        {
+          "text": "Review the files an AI tool creates before sharing or publishing your project",
+          "correct": true
+        },
+        {
+          "text": "Always click 'Do not ask again' so the tool stops interrupting",
+          "correct": false
+        },
+        {
+          "text": "Assume AI tools never write anything to your project folder",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAI tools create files of their own, like saved settings, and those can hold secrets. Treat\nthem like any other part of your project and check them before anything goes public.\u003c/p\u003e"
+    }
+  ]
+}

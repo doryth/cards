@@ -1,0 +1,124 @@
+{
+  "id": "card_620bfc",
+  "slug": "axions-from-atmospheric-kaons",
+  "type": "paper",
+  "title": "The Atmosphere as an Axion Factory",
+  "hook": "Cosmic rays smash into the upper atmosphere and make kaons by the ton. If axions exist, some of those kaons should be quietly manufacturing them overhead.",
+  "key_points": [
+    "Cosmic-ray collisions in the atmosphere produce copious secondary mesons, including kaons.",
+    "The rare decay of a positive kaon to a pion plus an axion would seed an axion flux from above.",
+    "A long-lived axion could reach deep detectors like Super-Kamiokande and IceCube before decaying.",
+    "The signature is the axion decaying to two photons inside the detector volume.",
+    "Existing Super-K and IceCube data already constrain the axion decay constant up to masses near 350 MeV.",
+    "The bounds are complementary to accelerator and astrophysical limits, not a replacement for them."
+  ],
+  "content_html": "\u003cp\u003eParticle physicists usually build a beam. This proposal points out that the sky already runs one for free. Cosmic rays slamming into the upper atmosphere produce enormous numbers of secondary mesons, and among them are positive kaons — which, if axions exist, can decay into a pion plus an axion.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTousif Raza works out what that would look like. An axion produced overhead has to be long-lived enough to travel down to a large detector before it falls apart. If it makes the trip, it can decay inside the detector into two photons, and that diphoton signature is something Super-Kamiokande and IceCube are already recording. Applying their existing data, the paper derives constraints on the axion decay constant for axion masses up to roughly 350 MeV.\u003c/p\u003e\n\u003cp\u003eThe appeal here is complementarity. Accelerator searches, stellar-cooling arguments, and dedicated haloscopes each cover different slices of axion parameter space, and each carries its own assumptions. An atmospheric kaon search brings a different production mechanism and a different systematics budget to the same question — which is how a field narrows down a hypothetical particle without a single decisive experiment.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Tousif Raza"
+    ],
+    "url": "https://arxiv.org/abs/2609.21991",
+    "published_at": "2026-09-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_6f4da8",
+      "slug": "status-of-the-strong-cp-problem",
+      "type": "paper",
+      "title": "Where the Strong CP Problem Stands",
+      "hook": "The strong force is allowed to violate CP symmetry and simply doesn't. A pedagogical review takes stock of the leading fix — the axion — and of the alternatives now getting a second look.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_28f014",
+      "slug": "res-nova-archaeological-lead-axions",
+      "type": "paper",
+      "title": "Hunting Solar Axions With Ancient Lead",
+      "hook": "A detector built from archaeological lead was designed to catch supernova neutrinos. It turns out the same crystals are a competitive net for axions streaming out of the Sun.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_f86885",
+      "slug": "how-far-cosmic-rays-travel",
+      "type": "paper",
+      "title": "The universe's most energetic particles come from nearby",
+      "hook": "Match the sky map of ultra-high-energy cosmic rays against catalogues of galaxies and the signal snaps into focus at one distance: everything within about 60 megaparsecs.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_6f4da8",
+      "slug": "status-of-the-strong-cp-problem",
+      "type": "paper",
+      "title": "Where the Strong CP Problem Stands",
+      "hook": "The strong force is allowed to violate CP symmetry and simply doesn't. A pedagogical review takes stock of the leading fix — the axion — and of the alternatives now getting a second look.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_620bfc#0",
+      "format": "flip",
+      "prompt": "What turns Earth's atmosphere into a particle-physics source in this proposal?",
+      "back_html": "\u003cp\u003eCosmic rays hitting the upper atmosphere produce huge numbers of secondary mesons. Rare\nkaon decays in that shower could emit axions — a free, always-on beam.\u003c/p\u003e"
+    },
+    {
+      "id": "card_620bfc#1",
+      "format": "quiz",
+      "prompt": "Why must the axion be long-lived for this search to work?",
+      "choices": [
+        {
+          "text": "It has to survive the trip from the atmosphere down to a deep underground or in-ice detector",
+          "correct": true
+        },
+        {
+          "text": "Short-lived axions would be too heavy to be produced by kaons",
+          "correct": false
+        },
+        {
+          "text": "Detectors can only record particles older than one second",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eProduction happens kilometres overhead; detection happens in Super-K or IceCube. An axion\nthat decayed en route would never be seen.\u003c/p\u003e"
+    },
+    {
+      "id": "card_620bfc#2",
+      "format": "flip",
+      "prompt": "What signal do Super-K and IceCube look for from an arriving axion?",
+      "back_html": "\u003cp\u003eIts decay into \u003cstrong\u003etwo photons\u003c/strong\u003e inside the detector — a diphoton event with no accompanying\nparticles from an ordinary interaction.\u003c/p\u003e"
+    }
+  ]
+}

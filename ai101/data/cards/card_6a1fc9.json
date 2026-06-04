@@ -1,0 +1,115 @@
+{
+  "id": "card_6a1fc9",
+  "slug": "amazon-blocks-meta-muse",
+  "type": "news",
+  "title": "Amazon Blocks Meta's Shopping Agent",
+  "hook": "You told an AI to buy something for you. The store decided it wasn't allowed to. Amazon just cut off Meta's Muse agent — and surfaced the question nobody had answered yet.",
+  "key_points": [
+    "Amazon began showing Muse users a popup blocking the agent from shopping on their behalf.",
+    "Amazon's line: access by an 'unauthorized AI agent' violates the Conditions of Use customers agreed to.",
+    "Per GeekWire, Meta didn't notify Amazon before pointing Muse at its site.",
+    "The dispute is about permission, not capability — the agent could shop; it wasn't welcome.",
+    "Whether an agent may act for you on a site is still an open, contested question."
+  ],
+  "content_html": "\u003cp\u003eAmazon has started blocking Meta's Muse assistant from shopping on its site for users, GeekWire reports. Starting Sunday, Muse users hit a popup saying that \u0026quot;continued access by an unauthorized AI agent violates Amazon's Conditions of Use, to which our customers have agreed.\u0026quot; According to GeekWire, Meta hadn't told Amazon it was pointing Muse at the site.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThis is the first genuinely interesting fight of the agent era, and it isn't about technology. Muse could shop Amazon perfectly well. The question is whether it's \u003cem\u003eallowed\u003c/em\u003e to — and Amazon's answer, at least for an agent built by a rival that didn't ask, is no. Its terms bind customers, and Amazon is reading them to cover the software those customers delegate to.\u003c/p\u003e\n\u003cp\u003eFor anyone thinking about handing errands to an AI, the practical takeaway is that your agent's reach isn't decided by the company that built it. Every site it touches gets a vote, and the ones with the most to lose — stores that make money from you browsing, comparing, and seeing ads — have the least reason to let a third party's AI skip all of that. Expect more blocks, more negotiated deals, and a period where what your assistant can actually do changes without warning.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jess Weatherbed"
+    ],
+    "url": "https://theverge.com/tech/998078/amazon-blocks-meta-muse-ai-agent-shopping",
+    "published_at": "2026-09-21",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-shopping",
+    "ai-agents",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-21",
+  "date": "2026-09-21",
+  "related": [
+    {
+      "id": "card_1e173c",
+      "slug": "meta-muse-assistant",
+      "type": "news",
+      "title": "Meta Bets on an Agent Called Muse to Catch Up",
+      "hook": "Meta says its new personal assistant can put AI 'in the hands of virtually anyone' — the latest move in a multi-billion-dollar attempt to close a gap it's losing.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-08"
+    },
+    {
+      "id": "card_912659",
+      "slug": "ai-and-shopping",
+      "type": "concept",
+      "title": "AI \u0026 Shopping",
+      "hook": "AI can be a genuinely useful shopping assistant — comparing options, summarizing specs, finding deals. It's also quietly flooding stores with fake reviews and AI-invented products.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_726bc0",
+      "slug": "muse-hands-on",
+      "type": "news",
+      "title": "Trying Meta's Muse: It Works, and That's the Unsettling Part",
+      "hook": "A Verge reporter put Meta's new AI agent to work on shopping and email. Her verdict — it does the busywork, and watching it do so is uncomfortable.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_6a1fc9#0",
+      "format": "flip",
+      "prompt": "Why did Amazon block Meta's Muse agent from shopping for users?",
+      "back_html": "\u003cp\u003eAmazon told Muse users that access by an \u0026quot;unauthorized AI agent\u0026quot; violates\nits Conditions of Use — the terms those customers had already agreed to.\nGeekWire reports Meta never notified Amazon first.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6a1fc9#1",
+      "format": "quiz",
+      "prompt": "What does this dispute mostly turn on?",
+      "choices": [
+        {
+          "text": "Permission — whether a site allows an agent to act for you at all",
+          "correct": true
+        },
+        {
+          "text": "Capability — Muse could not technically complete a purchase",
+          "correct": false
+        },
+        {
+          "text": "Price — Meta refused to pay Amazon's agent access fee",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe agent was working. Amazon's objection was that it hadn't authorized\nan outside AI to use its site on a customer's behalf.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6a1fc9#2",
+      "format": "flip",
+      "prompt": "Practical lesson for anyone using a shopping agent?",
+      "back_html": "\u003cp\u003eAn agent's usefulness depends on sites cooperating. Access can be revoked\novernight by the store, not the AI company — so don't assume a task your\nagent did last week still works today.\u003c/p\u003e"
+    }
+  ]
+}

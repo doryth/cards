@@ -1,0 +1,136 @@
+{
+  "id": "card_3f16ba",
+  "slug": "language-neuroprosthesis-decodes-meaning",
+  "type": "paper",
+  "title": "A Brain Implant That Reads Meaning, Not Just Speech",
+  "hook": "Most speech implants decode the attempt to move your mouth. This prototype also picks up what a sentence means, which could one day help people whose language itself is damaged.",
+  "key_points": [
+    "Speech brain implants usually decode the signals for moving the lips, tongue, and larynx.",
+    "That may not help many people with aphasia, where language itself is impaired, often after a stroke.",
+    "A prototype used 256 microelectrodes to capture speech-movement and higher-level language signals together.",
+    "The participant judged that the generated text conveyed his intended meaning in 87% of sentence trials.",
+    "He has ALS with intact language, so it still has to be tested in people with aphasia."
+  ],
+  "content_html": "\u003cp\u003eBrain implants that restore speech mostly listen in on motor commands: the signals that would move\nyour lips and tongue. That suits someone who knows what to say but can't say it. It may not suit\nsomeone with aphasia, whose language itself is damaged.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn an arXiv preprint, researchers describe a prototype aimed at that gap. Their participant has\nspeech difficulty from ALS but intact language. From 256 microelectrodes in the left precentral\ngyrus, a region known for controlling movement, they extracted features that grouped sentences and\nwords by meaning. The system could pick the right sentence out of 122,000 candidates 88% of the time.\u003c/p\u003e\n\u003cp\u003eA second step turned those features into text. The participant said the output conveyed what he\nmeant in 87% of sentence trials. That is a judgment about gist and not a word-for-word score. It is\nalso one person, so this is a foundation for treating language disorders rather than a treatment.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Zachery M. Fogg",
+      "Nicholas S. Card",
+      "Jeremy D. Yeaton",
+      "Carrina Iacobacci",
+      "Tiffany Brailow",
+      "Beatrice Lowman",
+      "Leigh R. Hochberg",
+      "David M. Brandman",
+      "Sergey D. Stavisky"
+    ],
+    "url": "https://arxiv.org/abs/2612.46087",
+    "published_at": "2026-12-29",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "nervous-system",
+    "biotechnology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-31",
+  "date": "2026-12-29",
+  "related": [
+    {
+      "id": "card_f21e0c",
+      "slug": "the-brain",
+      "type": "concept",
+      "title": "The Brain",
+      "hook": "Three pounds of folded tissue runs the whole show — thinking, balance, breathing, memory — divided into regions that each handle a different part of the job.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_945f3f",
+      "slug": "neurons-and-signals",
+      "type": "concept",
+      "title": "Neurons and Signals",
+      "hook": "Your every thought, twitch, and feeling rides on tiny electrical pulses fired by neurons — and leaps the gaps between them as bursts of chemicals.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ad4870",
+      "slug": "surgery-helps-prosthetic-limb-feel-natural",
+      "type": "news",
+      "title": "A Surgery That Could Make a Prosthetic Leg Feel Like Yours",
+      "hook": "A prosthetic leg can work well and still feel like a tool. A small study suggests revising the amputation itself could help it feel like part of the body.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-12-23"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_945f3f",
+      "slug": "neurons-and-signals",
+      "type": "concept",
+      "title": "Neurons and Signals",
+      "hook": "Your every thought, twitch, and feeling rides on tiny electrical pulses fired by neurons — and leaps the gaps between them as bursts of chemicals.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_3f16ba#0",
+      "format": "flip",
+      "prompt": "Why might a standard speech implant fail someone with aphasia?",
+      "back_html": "\u003cp\u003eIt decodes signals for \u003cstrong\u003emoving the mouth\u003c/strong\u003e. In aphasia the problem can be with language\nitself, so those signals may not carry the intended message.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3f16ba#1",
+      "format": "quiz",
+      "prompt": "What is new about this prototype?",
+      "choices": [
+        {
+          "text": "It decodes linguistic meaning along with speech movements",
+          "correct": true
+        },
+        {
+          "text": "It works without any electrodes in the brain",
+          "correct": false
+        },
+        {
+          "text": "It restores movement to the mouth and tongue",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe recorded activity carried higher-level language information, and the system grouped\nsentences and words by meaning.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3f16ba#2",
+      "format": "quiz",
+      "prompt": "What is the main gap before this could help people with aphasia?",
+      "choices": [
+        {
+          "text": "It was tested in one person whose language was intact",
+          "correct": true
+        },
+        {
+          "text": "It could only recognize single letters",
+          "correct": false
+        },
+        {
+          "text": "It worked only when he spoke clearly aloud",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe participant had trouble speaking because of ALS, but his language was unaffected.\nDamaged language may be harder to decode.\u003c/p\u003e"
+    }
+  ]
+}

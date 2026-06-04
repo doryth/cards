@@ -1,0 +1,129 @@
+{
+  "id": "card_69d536",
+  "slug": "suno-v6-licensed-model",
+  "type": "news",
+  "title": "Suno Retrains From Scratch, This Time With Permission",
+  "hook": "After being sued over its training data, the AI music company built v6 on a new dataset made with record-industry support — an admission of what the old one contained.",
+  "key_points": [
+    "Suno released v6, its first AI music model made with support from the record industry.",
+    "Suno says v6 was 'trained from the ground up' on a new set of data.",
+    "That data explicitly does not include the same data used for previous models.",
+    "The new dataset includes licensed content.",
+    "Retraining from scratch is expensive — cheaper fixes don't work, since a model can't unlearn."
+  ],
+  "content_html": "\u003cp\u003eSuno has released v6, which The Verge describes as its first AI music model made with support from the record industry. Suno's Jack Brody told The Verge that v6 was \u0026quot;trained from the ground up, with a new set of data that does not include the same data that our previous models were trained on,\u0026quot; and that the new corpus includes licensed content.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eRead that quote closely, because it's doing a lot of work. Suno spent the past couple of years defending how its earlier models were trained, and this is a company choosing to walk away from that dataset entirely rather than patch it — a fairly loud statement about what it thought the legal exposure was.\u003c/p\u003e\n\u003cp\u003eThe technical reason matters for understanding every AI copyright fight. You cannot remove a song from a trained model. Training folds data into the model's weights, and there's no delete key that reaches back in; the only genuine remedy is to train again on a clean corpus, which costs enormous amounts of money and compute. That's why \u0026quot;just take our work out\u0026quot; has never been an option companies could accept cheaply, and why an industry-backed retrain is a real concession rather than a press release.\u003c/p\u003e\n\u003cp\u003eWhether licensed music makes for a better product is a separate question. What v6 establishes is that the licensed path is buildable.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Terrence O'Brien"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/991977/suno-releases-its-first-ai-music-model-made-with-record-industry-help",
+    "published_at": "2026-09-09",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-ownership",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "generative",
+    "dataset"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-10",
+  "date": "2026-09-09",
+  "related": [
+    {
+      "id": "card_18c21b",
+      "slug": "suno-scraped-streaming-platforms",
+      "type": "news",
+      "title": "A Hack Exposed What an AI Music Generator Trained On",
+      "hook": "Suno never said what music trained its AI. A hacking incident did the talking instead, reportedly exposing millions of songs and lyrics scraped from YouTube, Genius, and Deezer.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-15"
+    },
+    {
+      "id": "card_4e62bd",
+      "slug": "sony-warner-sue-anthropic",
+      "type": "news",
+      "title": "Two Music Giants Sue an AI Lab Over Tens of Thousands of Songs",
+      "hook": "Sony Music and Warner Chappell are suing Anthropic over copyrighted works — and the damages math shows why these training-data cases are existential, not incidental.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-29"
+    },
+    {
+      "id": "card_6a2743",
+      "slug": "tidal-ai-music-royalties",
+      "type": "news",
+      "title": "Tidal Won't Pay Royalties on Fully AI-Made Songs",
+      "hook": "Tidal isn't banning AI music — but starting July 15, any track it identifies as 100% AI-generated stops earning royalties and gets tagged so listeners know what they're hearing.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-29"
+    },
+    {
+      "id": "card_efe310",
+      "slug": "who-owns-ai-output",
+      "type": "concept",
+      "title": "Who Owns AI's Output?",
+      "hook": "You typed the prompt, the AI made the image — so who owns it? The law is genuinely unsettled, and the answer depends on where you are and how much was really you.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_69d536#0",
+      "format": "flip",
+      "prompt": "What is different about Suno's v6 model?",
+      "back_html": "\u003cp\u003eIt was trained from the ground up on a new dataset built with record\nindustry support and licensed content — deliberately excluding the data\nbehind Suno's earlier models.\u003c/p\u003e"
+    },
+    {
+      "id": "card_69d536#1",
+      "format": "quiz",
+      "prompt": "Why did Suno have to retrain from scratch instead of just removing the disputed music?",
+      "choices": [
+        {
+          "text": "A trained model can't unlearn its data — the influence is baked in",
+          "correct": true
+        },
+        {
+          "text": "Regulators require a new model every year",
+          "correct": false
+        },
+        {
+          "text": "The old model files were accidentally deleted",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTraining absorbs data into the model's weights. Once it's in, there's no\ndelete key — which is why starting over is the expensive but real fix.\u003c/p\u003e"
+    },
+    {
+      "id": "card_69d536#2",
+      "format": "quiz",
+      "prompt": "What does building v6 on licensed data implicitly say about the earlier models?",
+      "choices": [
+        {
+          "text": "That their training data was the problem worth walking away from",
+          "correct": true
+        },
+        {
+          "text": "That the earlier models were technically inferior",
+          "correct": false
+        },
+        {
+          "text": "That licensing has no effect on output quality",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSuno's own framing — a new dataset that does not include the previous\ndata — concedes the old corpus was the liability.\u003c/p\u003e"
+    }
+  ]
+}

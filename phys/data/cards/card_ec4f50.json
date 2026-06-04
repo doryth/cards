@@ -1,0 +1,127 @@
+{
+  "id": "card_ec4f50",
+  "slug": "many-body-quantum-batteries",
+  "type": "paper",
+  "title": "Charging a Quantum Battery Into a Scar",
+  "hook": "In a generic many-body system almost every state is thermally useless — you cannot pull work out locally. The rare exceptions are called scars, and this protocol steers the system into one.",
+  "key_points": [
+    "A quantum battery is only useful if work can be extracted with local operations.",
+    "The eigenstate thermalization hypothesis makes almost all energy eigenstates locally useless.",
+    "The exceptions are quantum many-body scars — the thin non-thermal minority.",
+    "The proposed protocol drives any initial state to exactly one target scar.",
+    "It combines engineered dissipation with continuous indirect measurement, which work better together than apart.",
+    "The charged state is a steady state, so it stores work indefinitely rather than decaying."
+  ],
+  "content_html": "\u003cp\u003eA quantum battery is a many-body system you charge up and later drain. The catch that makes it hard is the word \u0026quot;later drain\u0026quot;: extraction has to be done with operations you can actually perform, meaning local ones. And the eigenstate thermalization hypothesis says that a typical energy eigenstate of a generic interacting system looks locally like a thermal state. The energy is real, but it hides in global correlations, and no local unitary can reach it.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe exceptions are quantum many-body scars — the thin minority of eigenstates that refuse to thermalize. Schmolke, Hovhannisyan and Aguilar propose a low-complexity protocol that steers an arbitrary initial state toward exactly one scar, which then serves as the charged state of the battery. From there, a macroscopic amount of work can be extracted with purely local unitaries.\u003c/p\u003e\n\u003cp\u003eThe mechanism is a pairing of engineered dissipation with continuous indirect measurement. The authors emphasise that the combination matters: the interplay between the two gives better stability and faster charging than either process used alone. They also stress a practical point — the scheme operates at the hardware level and does not require simulating or suppressing the interactions between subsystems, which is usually where proposals like this become impractical. The result is macroscopic charge held in a steady state of a generic nonintegrable system, in principle indefinitely, with work drawn off locally as needed.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Finn Schmolke",
+      "Karen Hovhannisyan",
+      "Milton Aguilar"
+    ],
+    "url": "https://arxiv.org/abs/2609.20966",
+    "published_at": "2026-09-17",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "heat-thermo"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-21",
+  "date": "2026-09-17",
+  "related": [
+    {
+      "id": "card_112401",
+      "slug": "rydberg-array-finds-a-slow-relaxation-regime",
+      "type": "paper",
+      "title": "A 256-Atom Quantum Simulator Finds Physics the Classical Methods Miss",
+      "hook": "A Rydberg atom array mapped how a 2D quantum magnet settles down — and found an unexpected slowdown exactly where the best classical simulations lose their grip.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-07"
+    },
+    {
+      "id": "card_4de1cb",
+      "slug": "random-circuits-as-chaos-models",
+      "type": "resource",
+      "title": "Lecture Notes: Random Circuits as Models of Quantum Chaos",
+      "hook": "Why do isolated quantum systems come to thermal equilibrium at all? These free summer-school notes build the answer out of random quantum circuits — the Ising model of many-body chaos.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-21"
+    },
+    {
+      "id": "card_1213e3",
+      "slug": "quantum-mpemba-effect",
+      "type": "paper",
+      "title": "The Quantum Mpemba Effect: Starting Further Away, Arriving Sooner",
+      "hook": "Hot water sometimes freezes faster than cold. A quantum version shows up in spin chains: states that begin further from equilibrium can relax to it first.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_ec4f50#0",
+      "format": "quiz",
+      "prompt": "Why does the eigenstate thermalization hypothesis make most many-body states bad batteries?",
+      "choices": [
+        {
+          "text": "Thermalizing eigenstates look locally like equilibrium, so no local operation can extract work from them",
+          "correct": true
+        },
+        {
+          "text": "They contain no energy above the ground state",
+          "correct": false
+        },
+        {
+          "text": "They decay to the ground state within nanoseconds",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eETH says a typical eigenstate's local reduced state is thermal. Energy is there, but it is\nhidden in global correlations that local unitaries cannot touch.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ec4f50#1",
+      "format": "flip",
+      "prompt": "What is a quantum many-body scar, in battery terms?",
+      "back_html": "\u003cp\u003eA rare energy eigenstate that violates ETH and stays non-thermal — so a macroscopic amount\nof work \u003cem\u003ecan\u003c/em\u003e still be pulled out of it using only local unitaries.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ec4f50#2",
+      "format": "flip",
+      "prompt": "Why pair engineered dissipation with continuous indirect measurement?",
+      "back_html": "\u003cp\u003eTheir interplay is nontrivial: together they steer the state toward a single scar with more\nstability and faster charging than either process achieves on its own.\u003c/p\u003e"
+    }
+  ]
+}

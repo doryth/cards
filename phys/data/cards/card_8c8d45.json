@@ -1,0 +1,110 @@
+{
+  "id": "card_8c8d45",
+  "slug": "bird-compass-too-little-light",
+  "type": "paper",
+  "title": "The Bird Compass Has a Light Problem",
+  "hook": "Songbirds find magnetic north within minutes, even on moonless nights. A new calculation says their suspected quantum compass may not catch enough light to do that.",
+  "key_points": [
+    "The leading theory: light hitting the eye protein cryptochrome 4a creates spin pairs sensitive to Earth's field.",
+    "Under a moonless sky, only about 1 in 60,000 short-wavelength photons reaching the retina would make such a pair.",
+    "The pairs' signal changes with field direction by less than a quarter of a percent.",
+    "Detecting the field in minutes would take several times more of the protein than has been measured.",
+    "The theory could survive if the pairs are more sensitive in living birds than in the lab."
+  ],
+  "content_html": "\u003cp\u003eNight-migrating songbirds can sense Earth's magnetic field within minutes of takeoff. The favorite explanation is quantum: light strikes a protein in the eye, cryptochrome 4a, and creates a pair of linked electron spins whose chemistry depends on the field's direction. But that needs light, and a moonless night has very little.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOwaiss Talbi and colleagues ran the budget in a December 2026 arXiv paper. Earlier estimates assumed the receptor catches every photon reaching the retina. The team instead used the measured absorbance of the purified protein and the amount found in a magnetically sensitive bird. About one in sixty thousand short-wavelength photons ends up making a useful pair.\u003c/p\u003e\n\u003cp\u003eEach pair is also a weak compass needle: its signal shifts by less than a quarter of a percent as the field direction changes. Even pooling every event in the eye, with only unavoidable counting noise, birds would need several times more cryptochrome 4a than measured so far just to detect the field within minutes, and more still to read its direction precisely.\u003c/p\u003e\n\u003cp\u003eThat doesn't kill the idea. It says the standard version, built on a flavin-tryptophan pair, is hard to square with bird behavior unless it works better in a living eye than in a test tube.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Owaiss Talbi",
+      "Rishabh",
+      "Hadi Zadeh-Haghighi",
+      "Christoph Simon"
+    ],
+    "url": "https://arxiv.org/abs/2612.41083",
+    "published_at": "2026-12-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "electricity-magnetism",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-28",
+  "date": "2026-12-24",
+  "related": [
+    {
+      "id": "card_be6c1c",
+      "slug": "bird-compass-needs-memory",
+      "type": "paper",
+      "title": "The Bird Compass Needs a Memory",
+      "hook": "The leading theory of how birds sense magnetic north relies on fragile quantum spins. A new simulation finds that the environment's memory is a crucial part of how it works.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "card_275a24",
+      "slug": "electric-and-magnetic-fields",
+      "type": "concept",
+      "title": "Electric and Magnetic Fields",
+      "hook": "How does a magnet pull a paperclip it isn't touching? Through a field — an invisible region of influence that tells other charges and magnets how to feel a force.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_8c8d45#0",
+      "format": "flip",
+      "prompt": "Why is a moonless night a hard test for the bird compass theory?",
+      "back_html": "\u003cp\u003eEach compass signal \u003cstrong\u003eneeds an absorbed photon\u003c/strong\u003e. With few photons and little absorption, there are too few events to beat random noise in minutes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8c8d45#1",
+      "format": "quiz",
+      "prompt": "What assumption in earlier estimates did this study drop?",
+      "choices": [
+        {
+          "text": "That the receptor absorbs every photon reaching the retina",
+          "correct": true
+        },
+        {
+          "text": "That birds can sense magnetic fields",
+          "correct": false
+        },
+        {
+          "text": "That Earth's field is weak",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOnly photons absorbed by cryptochrome 4a can form a radical pair, and that is about one in sixty thousand under a moonless sky.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8c8d45#2",
+      "format": "quiz",
+      "prompt": "What could rescue the theory?",
+      "choices": [
+        {
+          "text": "Spin pairs being more direction-sensitive in living birds than in lab data",
+          "correct": true
+        },
+        {
+          "text": "Earth's field being stronger at night",
+          "correct": false
+        },
+        {
+          "text": "Birds navigating only by moonlight",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe numbers come from purified protein. Greater sensitivity in vivo could close the gap.\u003c/p\u003e"
+    }
+  ]
+}

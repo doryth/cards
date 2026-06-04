@@ -1,0 +1,105 @@
+{
+  "id": "card_d42f22",
+  "slug": "google-home-agent-access",
+  "type": "news",
+  "title": "Google Is Letting Outside AI Agents Run Your Smart Home",
+  "hook": "Google Home is opening its doors: third-party AI agents can now see your devices and your home's data, and act on them — no longer just Google's own assistant.",
+  "key_points": [
+    "Google Home MCP lets third-party AI agents control and monitor connected devices.",
+    "The Verge names Claude and Open Claw among the tools that can connect.",
+    "Agents can also analyze your home's data, not only flip switches.",
+    "It runs on the Model Context Protocol, a standard way to plug agents into services.",
+    "Granting an agent home access means granting it a stream of intimate data about you."
+  ],
+  "content_html": "\u003cp\u003eSmart homes have mostly been walled gardens: your Google devices took orders from Google's assistant. That's changing. Google Home MCP, reported by The Verge's Jennifer Pattison Tuohy, is a new integration that lets third-party AI agents — Claude and Open Claw among them — control and monitor your connected devices and analyze your home's data, using the Model Context Protocol, a standardized way for AI tools to plug into outside services.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe technical part is less interesting than the shift underneath it. An agent with home access isn't answering questions about your house; it's \u003cem\u003eoperating\u003c/em\u003e it, and the information it needs to do that job well — when the lights go on, when the door opens, when the house is empty — is a fairly complete record of how you live. That can be genuinely useful, the kind of thing that notices you left the garage open or that a room is being heated for nobody. It is also a permission worth granting on purpose, to a company you'd trust with the same information for any other reason, rather than clicking through because the connection happens to be available.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jennifer Pattison Tuohy"
+    ],
+    "url": "https://theverge.com/tech/996310/google-home-mcp-integration-agentic-ai-smart-home-price-release-date",
+    "published_at": "2026-09-16",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-everyday",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-17",
+  "date": "2026-09-16",
+  "related": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ae003a",
+      "slug": "claude-1password-integration",
+      "type": "news",
+      "title": "Claude Can Now Log Into Sites for You — Without Seeing Your Password",
+      "hook": "1Password's new integration lets Claude use your saved logins to book travel or manage accounts on its own — but the password itself is designed to never reach the AI at all.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_d42f22#0",
+      "format": "flip",
+      "prompt": "What does the Model Context Protocol do, in plain terms?",
+      "back_html": "\u003cp\u003eIt's a standard plug shape. Instead of every AI tool needing a custom\nhookup to every service, both sides speak one protocol and connect.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d42f22#1",
+      "format": "quiz",
+      "prompt": "What's the main thing to weigh before connecting an outside AI agent to your smart home?",
+      "choices": [
+        {
+          "text": "It gets both the ability to act and a detailed view of your daily life",
+          "correct": true
+        },
+        {
+          "text": "It will slow down your Wi-Fi",
+          "correct": false
+        },
+        {
+          "text": "It replaces your existing smart home app",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eHome sensors reveal when you wake, leave, and sleep. Access means data\nand control together — worth granting deliberately, not by default.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d42f22#2",
+      "format": "flip",
+      "prompt": "Why is a standard like MCP a bigger deal than one more integration?",
+      "back_html": "\u003cp\u003eIntegrations are one-offs; a standard makes every compliant agent work\nwith every compliant service, so capabilities spread all at once.\u003c/p\u003e"
+    }
+  ]
+}

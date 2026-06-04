@@ -1,0 +1,101 @@
+{
+  "id": "card_5ba0b7",
+  "slug": "synthid-reads-c2pa-credentials",
+  "type": "news",
+  "title": "Google's AI Checker Now Reads a Photo's 'Nutrition Label'",
+  "hook": "Google's SynthID Detector now also reads C2PA content credentials, the tamper-evident label some cameras and apps attach to show how a file was made and edited.",
+  "key_points": [
+    "SynthID Detector can now spot C2PA content credentials as well as Google's own invisible watermark.",
+    "SynthID watermarks are only supported by a few companies, including OpenAI, Nvidia, Kakao and Apple.",
+    "C2PA is backed more widely: Adobe Photoshop and cameras from Canon, Nikon and Sony.",
+    "Credentials can show who made a file, which tools created and edited it, and a timeline of changes.",
+    "Google Cloud's Verify AI checks both image pixels and C2PA data, including digital signatures.",
+    "Both only work when the label is present. A missing label doesn't prove an image is real."
+  ],
+  "content_html": "\u003cp\u003eGoogle's SynthID Detector can now spot C2PA content credentials, not just Google's own SynthID watermark, The Verge's Stevie Bonifield reports. That matters because SynthID is supported by only a few companies (including OpenAI, Nvidia, Kakao and Apple), while C2PA is backed by a much wider set of tools, from Adobe Photoshop to cameras from Canon, Nikon and Sony.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThink of C2PA credentials as a nutrition label for a file: who produced it, which apps created and edited it, what assets went in, and a timeline of changes, protected by cryptographic signatures. Google Cloud's Verify AI API, now generally available for images, checks both the pixels for signs of generative AI and any C2PA data. Video platform HeyGen is also adopting SynthID.\u003c/p\u003e\n\u003cp\u003eThe useful habit: a label is evidence when it's there. When it isn't, you've learned very little, because labels can be absent or stripped. Use detectors alongside the usual checks: who posted it, and does anyone credible confirm it?\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Stevie Bonifield"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "published_at": "2026-12-11",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "spotting-ai",
+    "deepfakes",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "generative"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-14",
+  "date": "2026-12-11",
+  "related": [
+    {
+      "id": "card_341228",
+      "slug": "synthid-detector-global",
+      "type": "news",
+      "title": "Google's AI Detector Now Checks More Than Google's Own AI",
+      "hook": "Google's improved SynthID checker is now available worldwide, and it can flag AI content from OpenAI and others, not just Google's own tools.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-07"
+    },
+    {
+      "id": "card_5ecf54",
+      "slug": "apple-photo-provenance",
+      "type": "news",
+      "title": "Proving Your Photo Came Out of a Real Camera",
+      "hook": "Apple has confirmed Reference Image, a camera mode that signs every pixel it captures — flipping deepfake defense from 'detect the fake' to 'prove the real'.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "card_0e1241",
+      "slug": "deepfakes",
+      "type": "concept",
+      "title": "Deepfakes \u0026 Misinformation",
+      "hook": "Seeing is no longer believing. AI can now fake a photo, a voice, or a video convincingly enough to fool a quick glance — so the new skill is knowing when to doubt.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5ba0b7#0",
+      "format": "flip",
+      "prompt": "What's the difference between a SynthID watermark and C2PA content credentials?",
+      "back_html": "\u003cp\u003eSynthID is Google's invisible watermark, used by a few AI companies. C2PA credentials are a\nwider standard (Photoshop, many cameras) recording who made a file and how it was edited.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5ba0b7#1",
+      "format": "quiz",
+      "prompt": "A detector finds no watermark or content credentials on an image. What can you conclude?",
+      "choices": [
+        {
+          "text": "Nothing certain: the label may be missing or stripped",
+          "correct": true
+        },
+        {
+          "text": "The image is definitely a real photo",
+          "correct": false
+        },
+        {
+          "text": "The image is definitely AI-generated",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThese tools only read labels that are present. Plenty of content carries none, so absence\ntells you little either way.\u003c/p\u003e"
+    }
+  ]
+}

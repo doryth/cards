@@ -1,0 +1,128 @@
+{
+  "id": "card_f60603",
+  "slug": "juno-tao-reactor-spectrum-detector",
+  "type": "paper",
+  "title": "JUNO's Little Sibling Sits 43 Meters From a Reactor",
+  "hook": "To read neutrino oscillations far away, you first need the reactor's exact fingerprint up close. JUNO's TAO detector just started taking that fingerprint, with record sharpness.",
+  "key_points": [
+    "TAO is a 2.8-ton liquid-scintillator sphere just 43.2 m from a reactor core, built to measure the unoscillated antineutrino spectrum.",
+    "It runs at -50 °C and is read out by 4,024 silicon photomultiplier tiles instead of conventional phototubes.",
+    "Energy resolution is about 2.8% at the detector center, among the best reported for any reactor-antineutrino detector.",
+    "With the reactor on, it sees about 2,900 candidate events per day versus about 419 with the reactor off.",
+    "That sharp reference spectrum helps JUNO's far detector separate real oscillation wiggles from quirks of the reactor itself."
+  ],
+  "content_html": "\u003cp\u003eReactor neutrino experiments infer oscillations by comparing what arrives at a distant\ndetector with what the reactor emitted. The catch is that nobody knows the emitted\nspectrum perfectly. The JUNO Collaboration built the Taishan Antineutrino Observatory\n(TAO) to measure it directly, 43.2 m from a reactor core, and its first commissioning\npaper reports that the detector is working, and working well.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTAO is a 1.8 m sphere of liquid scintillator cooled to -50 °C and watched by 4,024\nsilicon photomultiplier tiles. The collaboration reports a light yield of roughly 4,000\nphotoelectrons per MeV and an energy resolution of about 2.8% at the center, which they\ndescribe as among the best reported for reactor-antineutrino detectors. Physics data\ntaking began on 10 February 2026.\u003c/p\u003e\n\u003cp\u003eThe first month already shows a clear signal. About 2,900 inverse-beta-decay candidates\nper day appear with the reactor running, compared with about 419 per day with it off.\nA sharp reference spectrum is what JUNO's main, far-away detector needs to pick out\nsubtle oscillation patterns. See the JUNO paper on arXiv for the detector details.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "JUNO Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2610.23331",
+    "published_at": "2026-10-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper",
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-19",
+  "date": "2026-10-16",
+  "related": [
+    {
+      "id": "card_28ad49",
+      "slug": "juno-neutrino-first-results",
+      "type": "news",
+      "title": "JUNO's First Look at Shape-Shifting Neutrinos",
+      "hook": "A giant detector buried under China caught neutrinos changing identity mid-flight — and in just 59 days made one of the sharpest measurements yet of the ghost particle's habits.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-12"
+    },
+    {
+      "id": "card_706bda",
+      "slug": "juno-hints-normal-neutrino-mass-ordering",
+      "type": "paper",
+      "title": "JUNO Leans Toward the 'Normal' Neutrino Mass Order",
+      "hook": "Which neutrino is heaviest is one of particle physics' big unknowns. JUNO's sharpest measurements yet now tilt the odds toward the 'normal' ordering.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-29"
+    },
+    {
+      "id": "card_f7f609",
+      "slug": "reactor-antineutrino-afterglow",
+      "type": "news",
+      "title": "A Nuclear Reactor Still Glows After You Switch It Off",
+      "hook": "Shut a reactor down and the fission stops — but the fuel keeps emitting antineutrinos for months. Physicists have now caught that ghostly afterglow for the first time.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_de1e09",
+      "slug": "super-k-sees-reactor-antineutrinos",
+      "type": "paper",
+      "title": "Super-Kamiokande Finally Hears the Reactors",
+      "hook": "A pinch of gadolinium in 50,000 tonnes of water let Super-Kamiokande catch antineutrinos from distant nuclear reactors for the first time, at about 6 sigma.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-02"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_f60603#0",
+      "format": "flip",
+      "prompt": "Why does JUNO need a small detector right next to a reactor, in addition to its big far detector?",
+      "back_html": "\u003cp\u003eUp close the antineutrinos have barely had time to oscillate, so TAO measures the\nreactor's own spectrum precisely. That reference lets the far detector tell genuine\noscillation patterns apart from fine structure in the reactor's emission.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f60603#1",
+      "format": "quiz",
+      "prompt": "How does TAO confirm it is really seeing reactor antineutrinos?",
+      "choices": [
+        {
+          "text": "Its candidate event rate is several times higher with the reactor on than off",
+          "correct": true
+        },
+        {
+          "text": "It sees the same event rate whether the reactor is on or off",
+          "correct": false
+        },
+        {
+          "text": "It detects the antineutrinos' tracks bending in a magnetic field",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eComparing reactor-on and reactor-off running isolates the reactor's contribution:\nabout 2,900 inverse-beta-decay candidates per day with the reactor on versus about\n419 with it off.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f60603#2",
+      "format": "quiz",
+      "prompt": "What is TAO's standout performance figure?",
+      "choices": [
+        {
+          "text": "Energy resolution of a few percent, among the best for reactor-antineutrino detectors",
+          "correct": true
+        },
+        {
+          "text": "The largest target mass of any neutrino detector",
+          "correct": false
+        },
+        {
+          "text": "Detecting neutrinos from a reactor hundreds of kilometers away",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTAO is deliberately small (2.8 tons) and close (43 m). Its selling point is sharp\nenergy measurement — about 2.8% at the center — not size or distance.\u003c/p\u003e"
+    }
+  ]
+}

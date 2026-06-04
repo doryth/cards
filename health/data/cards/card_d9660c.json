@@ -1,0 +1,112 @@
+{
+  "id": "card_d9660c",
+  "slug": "ai-spots-pancreatic-cancer-early",
+  "type": "news",
+  "title": "AI Spots Pancreatic Cancer Years Before Diagnosis",
+  "hook": "Pancreatic cancer is deadly largely because it's found too late. A new AI system flagged hidden warning signs on scans more than a year before doctors made the diagnosis.",
+  "key_points": [
+    "An AI system called REDMOD looks for subtle cancer-related changes in routine scans that the eye misses.",
+    "It flagged hidden signs an average of 475 days before patients were actually diagnosed.",
+    "Researchers report it was nearly twice as sensitive as experienced radiologists reading the same scans.",
+    "Earlier detection matters most here: pancreatic cancer is usually caught late, when treatment options shrink.",
+    "It's a research result so far — not yet a screening test your doctor can order."
+  ],
+  "content_html": "\u003cp\u003ePancreatic cancer is one of the deadliest cancers mostly because it hides: by the time it shows up clearly on a scan, it has often spread. A new AI system called REDMOD, reported by ScienceDaily, picked up hidden warning signs in scans an average of 475 days before patients were diagnosed — and researchers say it was nearly twice as sensitive as experienced radiologists.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe idea is that cancer starts changing the pancreas before it becomes visible on conventional scans. REDMOD is built to recognize those subtle, cancer-related changes that human readers can't reliably see. Catching the disease at that earliest stage is exactly what could shift the odds, since early pancreatic cancer is far more treatable than the late-stage disease most patients present with.\u003c/p\u003e\n\u003cp\u003eKeep it in perspective: this is a research finding, not a test you can request. Sensitivity is only half the story — a screening tool also has to avoid flagging too many healthy people, and it needs to prove itself in new patient groups before it reaches clinics. Still, it's a meaningful step toward the thing pancreatic cancer care most lacks: a way to find it in time.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/10/261024222031.htm",
+    "published_at": "2026-10-26",
+    "license": "© ScienceDaily (educational use)"
+  },
+  "topic_ids": [
+    "health-news",
+    "preventive-care"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-26",
+  "date": "2026-10-26",
+  "related": [
+    {
+      "id": "card_3248ca",
+      "slug": "cracking-pancreatic-cancer",
+      "type": "news",
+      "title": "A Drug for 'Undruggable' Pancreatic Cancer",
+      "hook": "A new drug, daraxonrasib, hits a KRAS mutation long thought 'undruggable' and nearly doubled survival in a trial of advanced pancreatic cancer — a hard-to-treat disease.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_5b80f6",
+      "slug": "fda-approves-pancreatic-cancer-drug",
+      "type": "news",
+      "title": "FDA Approves a Landmark Pancreatic Cancer Drug",
+      "hook": "U.S. regulators have cleared a first-of-its-kind drug for pancreatic cancer that blocks the protein fueling the vast majority of these tumors — a rare win in the deadliest common cancer.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "card_119a55",
+      "slug": "multi-cancer-blood-test",
+      "type": "news",
+      "title": "One Blood Test for Many Cancers?",
+      "hook": "A single blood draw that screens for many cancers at once could win FDA approval within months — a potential shift in how cancer gets caught early.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-22"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_d9660c#0",
+      "format": "flip",
+      "prompt": "Why would catching pancreatic cancer earlier make such a big difference?",
+      "back_html": "\u003cp\u003eIt's usually found \u003cstrong\u003elate\u003c/strong\u003e, when treatment options have narrowed. Spotting it at its\nearliest stages could dramatically improve the chances of successful treatment.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d9660c#1",
+      "format": "quiz",
+      "prompt": "What did the REDMOD AI system actually detect?",
+      "choices": [
+        {
+          "text": "Subtle cancer-related changes on scans that weren't yet visible to the eye",
+          "correct": true
+        },
+        {
+          "text": "Cancer DNA circulating in a blood sample",
+          "correct": false
+        },
+        {
+          "text": "Inherited gene variants that raise pancreatic cancer risk",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eREDMOD reads imaging scans and picks up \u0026quot;invisible\u0026quot; early changes — on average\n475 days before diagnosis — rather than testing blood or genes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d9660c#2",
+      "format": "quiz",
+      "prompt": "What's the right takeaway about REDMOD for a patient today?",
+      "choices": [
+        {
+          "text": "It's a promising research result, not yet a routine screening test",
+          "correct": true
+        },
+        {
+          "text": "Everyone should ask for an AI pancreas scan at their next checkup",
+          "correct": false
+        },
+        {
+          "text": "It replaces radiologists in reading abdominal scans",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe study shows strong sensitivity versus radiologists, but it still needs validation\nbefore it changes what doctors offer in practice.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "card_c4791a",
+  "slug": "smartwatch-calorie-counts",
+  "type": "news",
+  "title": "Your Smartwatch Overcounts the Calories You Burn",
+  "hook": "Fitness wearables typically miss on calories burned by 15–25% — usually overestimating, and most for people with higher body fat. Heart rate, though, was fairly accurate.",
+  "key_points": [
+    "Wearables' calorie estimates had a typical error of about 15–25%.",
+    "They tended to overestimate calories burned — at 35–40% body fat, 100 shown could be 50–60 real.",
+    "Error grew with body fat percentage; the estimation formulas may be poorly calibrated for it.",
+    "Heart rate readings were fairly accurate for most people, within a beat or two.",
+    "Every brand tested had significant calorie error; treat the number conservatively."
+  ],
+  "content_html": "\u003cp\u003eMillions of people glance at their wrist to see how many calories a workout burned. A study led by Jason Kostrna, an exercise scientist at Florida International University, suggests that number deserves skepticism. He discussed it with NPR's Leila Fadel.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe researchers found a typical calorie error of about 15–25%, and the watches mostly erred high. The error grew with body fat: someone at 35% or 40% body fat might see 100 calories on the watch after burning only 50 or 60. Kostrna's explanation is that watches estimate calories from a chain of inputs — your age, sex, height, and weight, plus heart rate and wrist motion — and the equations may not be well calibrated for people with higher body fat.\u003c/p\u003e\n\u003cp\u003eHeart rate, by contrast, was fairly accurate for most people, within a beat or two. Every brand tested (Apple, Samsung, Garmin, Fitbit) showed significant calorie error, with Apple doing best. The practical advice: treat calorie readouts conservatively — especially if you're using them to decide how much to eat.\u003c/p\u003e",
+  "source": {
+    "name": "NPR",
+    "authors": [
+      "Leila Fadel"
+    ],
+    "url": "https://npr.org/2026/09/22/nx-s1-5976782/your-smartwatch-isnt-accurately-counting-how-many-calories-you-burn-study-says",
+    "published_at": "2026-09-22",
+    "license": "© NPR (educational use)"
+  },
+  "topic_ids": [
+    "movement",
+    "healthy-weight",
+    "health-news"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-24",
+  "date": "2026-09-22",
+  "related": [
+    {
+      "id": "card_69f847",
+      "slug": "ai-calorie-apps-underestimate",
+      "type": "news",
+      "title": "AI Calorie Apps Missed 250–345 Calories per Meal",
+      "hook": "Snap a photo, get a number — and NIH researchers found that number runs 250 to 345 calories light per meal, with about 30 grams of fat simply unaccounted for.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-26"
+    },
+    {
+      "id": "card_27852a",
+      "slug": "how-much-exercise-you-need",
+      "type": "concept",
+      "title": "How Much Exercise You Actually Need",
+      "hook": "The headline number is smaller than most people fear: about 150 minutes of moderate activity a week — roughly 20-some minutes a day — moves the needle on your health.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_47a36e",
+      "slug": "sustainable-weight-loss",
+      "type": "concept",
+      "title": "Weight Loss That Lasts",
+      "hook": "Crash diets win the first month and lose the year. Slow, steady loss built on habits you can actually keep is what stays off.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-05"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_c4791a#0",
+      "format": "flip",
+      "prompt": "How accurate are smartwatch estimates of calories burned?",
+      "back_html": "\u003cp\u003eNot very — a typical error of \u003cstrong\u003eabout 15–25%\u003c/strong\u003e, usually in the direction of\n\u003cstrong\u003eoverestimating\u003c/strong\u003e calories burned.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c4791a#1",
+      "format": "quiz",
+      "prompt": "Who got the least accurate calorie estimates from wearables?",
+      "choices": [
+        {
+          "text": "People with higher body fat percentages",
+          "correct": true
+        },
+        {
+          "text": "People with the lowest resting heart rates",
+          "correct": false
+        },
+        {
+          "text": "People who wore the watch on their dominant wrist",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eError grew with body fat. At 35–40% body fat, a watch showing 100 calories might reflect\nonly 50–60 actually burned.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c4791a#2",
+      "format": "quiz",
+      "prompt": "Which wearable metric held up well in the study?",
+      "choices": [
+        {
+          "text": "Heart rate, within a beat or two for most people",
+          "correct": true
+        },
+        {
+          "text": "Calories burned, within 1%",
+          "correct": false
+        },
+        {
+          "text": "Neither — both were wildly off",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eHeart rate was fairly accurate. Calories are harder: the watch combines heart rate, motion,\nand your profile in an equation that can compound errors.\u003c/p\u003e"
+    }
+  ]
+}

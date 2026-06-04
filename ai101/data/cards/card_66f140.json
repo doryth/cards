@@ -1,0 +1,116 @@
+{
+  "id": "card_66f140",
+  "slug": "openai-text-watermark-eu",
+  "type": "news",
+  "title": "ChatGPT Text Now Carries a Hidden Watermark — in Europe",
+  "hook": "OpenAI is hiding an invisible signature in ChatGPT and Codex text, on by default — but only for EU users, and reporters note it's easy to get around.",
+  "key_points": [
+    "OpenAI is rolling out an invisible, machine-readable watermark in ChatGPT and Codex text output.",
+    "It's on by default, but only for users in the European Union at first.",
+    "OpenAI calls the method textGrain and says it matched or beat rivals like Google DeepMind's SynthID for text.",
+    "Anthropic announced similar text watermarking for Claude in August, based on SynthID.",
+    "Ars Technica notes that, like other text watermarks, it isn't especially reliable and is easy to circumvent."
+  ],
+  "content_html": "\u003cp\u003eThe Verge reported on October 5, 2026 that OpenAI is adding an invisible, machine-readable watermark to text from ChatGPT and its coding tool Codex. It's on by default, but only for users in the European Union at first. OpenAI calls the method textGrain and says it \u0026quot;matched or exceeded\u0026quot; other approaches, including Google DeepMind's SynthID for text.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOpenAI isn't first. Anthropic announced text watermarking for Claude in August, built on SynthID. Both moves track European rules that push AI companies to make machine-made content identifiable. The watermark isn't visible: it's a statistical pattern in which words get picked, and only detection software can read it.\u003c/p\u003e\n\u003cp\u003eArs Technica's Samuel Axon puts it bluntly: like other solutions, it is not especially reliable and is easy to circumvent. Text is easy to reword, and rewording can wash the signal out. A detected watermark is decent evidence that text came from ChatGPT. A missing one tells you very little.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Stevie Bonifield"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1004880/openai-chatgpt-text-watermarks-eu-ai-act",
+    "published_at": "2026-10-05",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "spotting-ai",
+    "ai-regulation",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "generative"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-10-08",
+  "date": "2026-10-05",
+  "related": [
+    {
+      "id": "card_669b34",
+      "slug": "claude-watermarks-ai-text",
+      "type": "news",
+      "title": "Claude Will Start Signing Its Own Homework",
+      "hook": "Anthropic says Claude's text and files will carry invisible machine-readable marks — a nudge from EU transparency rules, and the first time watermarking reaches plain text.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "card_52688d",
+      "slug": "gemini-watermark-toggle",
+      "type": "news",
+      "title": "Google Will Let You Switch Off Gemini's Watermark",
+      "hook": "The little sparkle in the corner was the easiest way to tell a Google AI image from a real one. Now you can turn it off — so stop relying on visible marks.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_798d26",
+      "slug": "spotting-ai-content",
+      "type": "concept",
+      "title": "Spotting AI-Made Content",
+      "hook": "There are real tells for AI text and images — but they're fading fast, and 'AI detector' tools are unreliable. The durable skill is judging the source, not squinting at the pixels.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_341228",
+      "slug": "synthid-detector-global",
+      "type": "news",
+      "title": "Google's AI Detector Now Checks More Than Google's Own AI",
+      "hook": "Google's improved SynthID checker is now available worldwide, and it can flag AI content from OpenAI and others, not just Google's own tools.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-07"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_66f140#0",
+      "format": "flip",
+      "prompt": "Why might a ChatGPT answer carry a watermark you can't see?",
+      "back_html": "\u003cp\u003eOpenAI hides a machine-readable signal in the text itself. People can't spot it;\nonly software checking for it can — and so far only for EU users.\u003c/p\u003e"
+    },
+    {
+      "id": "card_66f140#1",
+      "format": "quiz",
+      "prompt": "What's the main weakness reporters flag in AI text watermarks like OpenAI's?",
+      "choices": [
+        {
+          "text": "They aren't very reliable and are easy to get around",
+          "correct": true
+        },
+        {
+          "text": "They make the text visibly harder to read",
+          "correct": false
+        },
+        {
+          "text": "They only work on images, not words",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eArs Technica notes that, like other approaches, the watermark isn't especially\nreliable and can be circumvented — so a missing mark proves little.\u003c/p\u003e"
+    },
+    {
+      "id": "card_66f140#2",
+      "format": "flip",
+      "prompt": "Why is OpenAI starting with the European Union?",
+      "back_html": "\u003cp\u003eThe rollout is tied to EU rules on AI transparency (the AI Act). Anthropic's\nClaude watermarking was nudged by the same rules.\u003c/p\u003e"
+    }
+  ]
+}

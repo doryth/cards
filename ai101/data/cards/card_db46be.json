@@ -1,0 +1,108 @@
+{
+  "id": "card_db46be",
+  "slug": "gemini-4-code-theft",
+  "type": "news",
+  "title": "Hackers Stole Code From Two of Google's Newest AI Models",
+  "hook": "Over Christmas, someone used Google employee credentials to copy code from two Gemini 4 models. The big unanswered question is exactly what they got.",
+  "key_points": [
+    "Google says an intruder copied code for Gemini 4 Hydrogen and Carbon on December 24 and 25.",
+    "The attacker exploited a vulnerability using employee credentials to enter a cloud testing environment.",
+    "Google reports no sign that customer, user, or training data was accessed.",
+    "It hasn't been confirmed whether the models' weights, their most valuable part, were taken.",
+    "The FBI is reportedly investigating, according to the Financial Times."
+  ],
+  "content_html": "\u003cp\u003eThe FBI is reportedly investigating a break-in at Google that let hackers copy code from two new AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The Verge's Jess Weatherbed covered the story on December 30, 2026, citing the Financial Times and Google's own disclosure.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eGoogle says the intruder got into a standalone cloud testing environment on December 24 and 25, exploiting a vulnerability with employee credentials. It says it has blocked the access and found no signs of tampering, insider involvement, or exposure of customer, user, or training data.\u003c/p\u003e\n\u003cp\u003eWhat \u0026quot;copies of code\u0026quot; means is still unclear. People online have speculated that the thieves got the models' weights, the numbers that determine how an AI turns a question into an answer. That would be far more serious, but it's unconfirmed, and Google didn't answer The Verge's question about what was taken.\u003c/p\u003e\n\u003cp\u003eGoogle also says it has seen a number of attempts to copy AI models from itself and other companies. An advanced model is now something worth stealing.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jess Weatherbed"
+    ],
+    "url": "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "published_at": "2026-12-30",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "who-controls-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-12-31",
+  "date": "2026-12-30",
+  "related": [
+    {
+      "id": "card_f86670",
+      "slug": "gemini-4-carbon",
+      "type": "news",
+      "title": "Google's Gemini 4 Carbon Tops a Leaderboard Most People Can't Try",
+      "hook": "Google's new frontier model claims the top spot on a major AI ranking and a 'significant leap' in cybersecurity. Like Argon before it, ordinary users can't use it yet.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-28"
+    },
+    {
+      "id": "card_963b6a",
+      "slug": "gemini-4-hydrogen",
+      "type": "news",
+      "title": "Gemini 4 Hydrogen: Google's New Everyday Model Lands Everywhere at Once",
+      "hook": "Unlike its gated Gemini 4 siblings, Hydrogen went straight into Search and the Gemini app. Google says it's better at messy, multi-part questions.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-12"
+    },
+    {
+      "id": "card_c3d111",
+      "slug": "open-vs-closed-ai-models",
+      "type": "blog",
+      "title": "Open vs. Closed AI Models: Why the Debate Is So Heated",
+      "hook": "Anyone can download an open AI model, and that's both the point and the problem. It spreads AI power beyond a few companies, and it puts that power in bad actors' hands too.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-10-13"
+    },
+    {
+      "id": "card_4328fa",
+      "slug": "nadella-assume-models-compromised",
+      "type": "news",
+      "title": "Microsoft's CEO: Assume Every AI Model Is Compromised",
+      "hook": "Satya Nadella wants AI built like a dangerous machine: contained from the start, watched, and fitted with an emergency brake that a person can pull mid-task.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_db46be#0",
+      "format": "flip",
+      "prompt": "What are a model's \"weights,\" and why would stealing them matter?",
+      "back_html": "\u003cp\u003eThey're the numbers that determine how a model produces its answers. In an attacker's hands, they'd be highly valuable and a major security risk.\u003c/p\u003e"
+    },
+    {
+      "id": "card_db46be#1",
+      "format": "quiz",
+      "prompt": "What did Google say about people's personal data in this breach?",
+      "choices": [
+        {
+          "text": "It saw no signs of access to customer or user data",
+          "correct": true
+        },
+        {
+          "text": "Gemini chat histories were copied",
+          "correct": false
+        },
+        {
+          "text": "It can't yet rule anything in or out",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eGoogle says the intruder copied model code from a standalone testing environment, with no signs of access to customer, user, or training data.\u003c/p\u003e"
+    }
+  ]
+}

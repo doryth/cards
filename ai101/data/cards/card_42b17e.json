@@ -1,0 +1,107 @@
+{
+  "id": "card_42b17e",
+  "slug": "nj-data-center-gas-generator-fine",
+  "type": "news",
+  "title": "A Data Center Ran 62 Unpermitted Gas Generators. Drones Caught It.",
+  "hook": "New Jersey fined a planned mega data center $1.1 million after thermal drone footage showed dozens of unpermitted gas generators running on site. Neighbors fear fines won't stop the pollution.",
+  "key_points": [
+    "New Jersey fined DataOne $1.1 million for secretly running gas generators, breaking state air-pollution law.",
+    "Thermal drone footage from The Guardian and Floodlight News showed 45 of its 62 generators running.",
+    "None had permits; each ran at roughly 50 times the capacity that triggers the state's permit requirement.",
+    "Such generators emit pollutants that can worsen asthma, trigger heart attacks, and cause early deaths.",
+    "The AI power crunch is pushing some data centers to make their own electricity, not wait for the grid."
+  ],
+  "content_html": "\u003cp\u003eNew Jersey has ordered DataOne, the operator of one of the East Coast's largest planned data centers, to pay a $1.1 million fine for secretly installing and running gas generators in violation of the state's Air Pollution Control Act, Ars Technica's Ashley Belanger reports. The case broke open after an August investigation by The Guardian and Floodlight News used thermal drone footage to show 45 of the site's 62 generators running.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eNone of the generators had the permits New Jersey requires for units above 37 kilowatts, and they ran at about 1,982 kilowatts each, more than 50 times that threshold. State environmental officials note that these generators emit carbon dioxide, nitrogen oxides, carbon monoxide, and other combustion pollutants that can worsen asthma, trigger heart attacks, and cause early deaths.\u003c/p\u003e\n\u003cp\u003eThis is one concrete example of a trend covered elsewhere in the deck: AI's appetite for electricity is outrunning the grid, and some operators are filling the gap with fossil-fuel power on site. The health costs land on the neighbors, who, as Ars puts it, fear that million-dollar fines won't end the pollution.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Ashley Belanger"
+    ],
+    "url": "https://arstechnica.com/tech-policy/2026/09/new-jersey-fines-data-center-1-1m-after-satellite-pics-expose-62-gas-generators",
+    "published_at": "2026-09-24",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-energy",
+    "ai-news"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-28",
+  "date": "2026-09-24",
+  "related": [
+    {
+      "id": "card_d2b6b4",
+      "slug": "amazon-data-center-gas-plant",
+      "type": "news",
+      "title": "One Data Center, One of America's Dirtiest Power Plants",
+      "hook": "To feed a West Texas data center, Amazon is backing a new gas plant that could become one of the single largest greenhouse gas emitters in the United States.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-08"
+    },
+    {
+      "id": "card_e84ecb",
+      "slug": "data-center-pollution-rollback",
+      "type": "news",
+      "title": "Former EPA Officials Warn on Data Center Pollution Rules",
+      "hook": "A group of former EPA officials says weakening environmental rules to build AI data centers faster raises real health risks for the people living near them.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-12"
+    },
+    {
+      "id": "card_199fae",
+      "slug": "data-center-backlash",
+      "type": "news",
+      "title": "Communities Are Pushing Back on AI Data Centers",
+      "hook": "The warehouses that power AI need land, power, and water — and neighbors are starting to say no. New York just signed the nation's first statewide data center ban into law.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-05"
+    },
+    {
+      "id": "card_969523",
+      "slug": "ai-energy-and-water",
+      "type": "concept",
+      "title": "AI's Energy \u0026 Water",
+      "hook": "Every chatbot reply runs in a warehouse of power-hungry computers somewhere. AI's convenience has a real physical footprint — in electricity, water for cooling, and carbon.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_42b17e#0",
+      "format": "flip",
+      "prompt": "How was the data center's secret generator use exposed?",
+      "back_html": "\u003cp\u003eJournalists at The Guardian and Floodlight News flew thermal drones over the site. The\nfootage showed 45 of its 62 gas generators running, none of them permitted.\u003c/p\u003e"
+    },
+    {
+      "id": "card_42b17e#1",
+      "format": "quiz",
+      "prompt": "Why do states track on-site gas generators like these?",
+      "choices": [
+        {
+          "text": "They emit pollutants linked to asthma, heart attacks, and early deaths",
+          "correct": true
+        },
+        {
+          "text": "They interfere with nearby cell phone signals",
+          "correct": false
+        },
+        {
+          "text": "They make AI models run more slowly",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNew Jersey officials cite carbon dioxide, nitrogen oxides, carbon monoxide, and other\ncombustion pollutants, which harm the health of people living nearby.\u003c/p\u003e"
+    }
+  ]
+}

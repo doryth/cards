@@ -1,0 +1,97 @@
+{
+  "id": "card_7199b7",
+  "slug": "quantum-gates-remember-the-last-gate",
+  "type": "paper",
+  "title": "Quantum Gates Remember What Came Before",
+  "hook": "Engineers usually assume a quantum gate errs the same way every time. On an IBM chip, a gate's error changed, and even flipped sign, depending on the gate next to it in time.",
+  "key_points": [
+    "The team studied layers of two-qubit CZ gates on an IBM Heron processor.",
+    "A gate's error depended on whether another CZ hit the same pair just before or after, sometimes changing sign.",
+    "Tests point to a lingering memory of the control pulses, fading within 64 ns for the worst-hit qubit.",
+    "Context-aware corrections removed 92% of the single-qubit error above the noise floor in the worst region.",
+    "A fix calibrated on an isolated gate failed, and could make circuits worse."
+  ],
+  "content_html": "\u003cp\u003eQuantum computers fix many errors by calibration: measure how a gate misbehaves, then cancel it. That works only if the gate misbehaves the same way each time. Unai Pérez Uribe and Aitor Moreno Fdz de Leceta tested that on an IBM Heron processor and found that it doesn't always hold.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey ran sequences of up to six layers of CZ gates, a basic two-qubit operation, across five calibrations and two regions of the chip. A gate's error depended on whether another CZ acted on the same pair right before or after, sometimes to the point of reversing sign. An echo test puts the error in the later gate, consistent with a memory of the flux pulses that drive it.\u003c/p\u003e\n\u003cp\u003eKnowing the pattern makes it fixable. The authors applied small software-only adjustments, called virtual Z rotations, chosen by each gate's context and with predictions fixed in advance. In the region with the largest effect, this removed 92% of the error above the noise floor for single-qubit quantities in four- and six-layer circuits. In a calmer region it removed 56 to 65%. A part tied to pairs of qubits remains, which no virtual rotation can cancel.\u003c/p\u003e\n\u003cp\u003eThe lesson travels well beyond this chip: a component tested alone may behave differently in the system.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Unai Pérez Uribe",
+      "Aitor Moreno Fdz de Leceta"
+    ],
+    "url": "https://arxiv.org/abs/2612.40853",
+    "published_at": "2026-12-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-28",
+  "date": "2026-12-24",
+  "related": [
+    {
+      "id": "card_8d0f4e",
+      "slug": "second-long-defects-haunt-qubits",
+      "type": "paper",
+      "title": "Hidden Defects in Qubit Chips That Live for Over a Second",
+      "hook": "Superconducting qubits forget in microseconds to milliseconds. Lurking in the chip are tiny defects that hold their state for more than a second — and they can quietly correlate qubit errors.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-15"
+    },
+    {
+      "id": "card_2ad55b",
+      "slug": "entangled-logical-qubits-ibm-phoenix",
+      "type": "paper",
+      "title": "Entangling Error-Corrected Qubits on a 120-Qubit IBM Chip",
+      "hook": "Two surface-code logical qubits, entangled by lattice surgery, then used to teleport states and gates — a full logical toolkit running on superconducting hardware.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7199b7#0",
+      "format": "flip",
+      "prompt": "Why can calibrating a gate on its own backfire?",
+      "back_html": "\u003cp\u003eThe gate's error \u003cstrong\u003edepends on its neighbors in time\u003c/strong\u003e. A correction learned in isolation can be wrong, even in sign, inside a real circuit.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7199b7#1",
+      "format": "quiz",
+      "prompt": "What do the authors think causes the effect?",
+      "choices": [
+        {
+          "text": "A lingering memory of the flux pulses that drive the gates",
+          "correct": true
+        },
+        {
+          "text": "Cosmic rays striking the chip",
+          "correct": false
+        },
+        {
+          "text": "Qubits forgetting their state between gates",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAn echo test places the error in the gate that follows another, consistent with leftover effects of the earlier control pulse.\u003c/p\u003e"
+    }
+  ]
+}

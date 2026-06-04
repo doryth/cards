@@ -1,0 +1,98 @@
+{
+  "id": "card_3f4586",
+  "slug": "agents-interoperable-context",
+  "type": "news",
+  "title": "OpenAI, Microsoft and Nvidia Want AI Agents to Share Skills Across Apps",
+  "hook": "Rival tech giants are backing common standards so the skills and instructions you give one AI agent could work with another, instead of being locked into each app.",
+  "key_points": [
+    "OpenAI, Nvidia, Microsoft and Notion back a new initiative to connect AI agents across platforms.",
+    "They commit to adopting new and existing 'Interoperable Context' standards.",
+    "The goal: let different agents share skills, plugins and instructions.",
+    "For users, that could mean setting up an assistant once instead of re-teaching each new tool.",
+    "Shared plumbing also means a security slip in one tool could spread more widely, so trust still matters."
+  ],
+  "content_html": "\u003cp\u003eOpenAI, Nvidia, Microsoft and Notion are backing a new initiative to connect AI agents across platforms, The Verge's Emma Roth reports, following earlier reporting by Bloomberg. The companies commit to adopting new and existing \u0026quot;Interoperable Context\u0026quot; standards so different AI agents can share skills, plugins and instructions.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThink of it like a common plug shape. Today, teaching one assistant how you work often doesn't carry over to another. Shared standards could let that setup travel with you.\u003c/p\u003e\n\u003cp\u003eThe catch is the flip side of convenience: the more agents plug into each other, the more one bad plugin or instruction can travel too. Earlier cards in this lane show how agent-to-agent trust can be abused, so \u0026quot;works everywhere\u0026quot; should still come with \u0026quot;check what you're connecting.\u0026quot;\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "published_at": "2026-12-07",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-10",
+  "date": "2026-12-07",
+  "related": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_38a23f",
+      "slug": "mcp-agent-trust-flaw",
+      "type": "news",
+      "title": "A Flaw in How AI Agents Trust Each Other",
+      "hook": "A vulnerability in agents from Google and others shows a deeper problem: when AI agents pass work along, a poisoned instruction can spread from one to the next.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-10-05"
+    },
+    {
+      "id": "card_a6731f",
+      "slug": "the-agentic-web",
+      "type": "news",
+      "title": "The Agentic Web: When AI, Not People, Browses the Internet",
+      "hook": "Back in 2001, the web's inventor imagined software agents running errands online for us. It's finally happening, and it could change who the web is built for.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-11-02"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_3f4586#0",
+      "format": "flip",
+      "prompt": "What do 'Interoperable Context' standards aim to let AI agents share?",
+      "back_html": "\u003cp\u003eSkills, plugins and instructions, so what works with one company's agent can work with\nanother's.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3f4586#1",
+      "format": "quiz",
+      "prompt": "What's the main everyday benefit of AI agents sharing common standards?",
+      "choices": [
+        {
+          "text": "You don't have to re-teach every new assistant from scratch",
+          "correct": true
+        },
+        {
+          "text": "Agents no longer need any human approval",
+          "correct": false
+        },
+        {
+          "text": "All AI companies merge into one product",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eShared standards let skills and instructions carry over between agents, a bit like one\ncharger fitting many phones. The companies stay separate.\u003c/p\u003e"
+    }
+  ]
+}

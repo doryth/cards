@@ -1,0 +1,120 @@
+{
+  "id": "card_cfa5ee",
+  "slug": "third-species-enables-coexistence",
+  "type": "paper",
+  "title": "How a Third Species Can Stop Two Rivals From Wiping Each Other Out",
+  "hook": "Test microbes two at a time and one always wins. Put them all together and they can coexist, if one of them cleans up the others' toxins.",
+  "key_points": [
+    "Some species that exclude each other in pairs can still persist together in a larger community.",
+    "This model offers a mechanism: a third species breaks down the toxins others use as weapons.",
+    "That is a higher-order interaction, where one species changes how two others affect each other.",
+    "If the effect is strong enough, stable coexistence or lasting population cycles can appear.",
+    "You can't always predict a community by studying its members in pairs."
+  ],
+  "content_html": "\u003cp\u003eEcologists have long puzzled over why microbial communities are so diverse when competition\nshould crown a winner. A modeling study by Yiyuan Niu, Ju Kang, and Xin Wang shows how species\nthat always exclude each other in pairs can still live together.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir mechanism is detoxification. Some microbes suppress rivals with toxins. In the model, a\nthird species degrades those toxins, which changes the contest between the others. When the\neffect is strong, the community can settle into stable coexistence or into population cycles\nthat never die out.\u003c/p\u003e\n\u003cp\u003eThe model also reproduces the patterns of common and rare species seen in land and ocean\nmicrobial communities. The transferable idea is about method: testing species two at a time can\nmiss what holds a community together. This is an arXiv preprint based on a model, so it shows\nthe mechanism can work, not how often nature uses it.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yiyuan Niu",
+      "Ju Kang",
+      "Xin Wang"
+    ],
+    "url": "https://arxiv.org/abs/2612.38584",
+    "published_at": "2026-12-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "ecology",
+    "microbiology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-28",
+  "date": "2026-12-23",
+  "related": [
+    {
+      "id": "card_896d6c",
+      "slug": "population-dynamics",
+      "type": "concept",
+      "title": "Population Dynamics",
+      "hook": "No population grows forever. Food, space, and predators set a ceiling — and the dance between growth and limits drives booms, crashes, and balance.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ad51fc",
+      "slug": "symbiosis",
+      "type": "concept",
+      "title": "Symbiosis",
+      "hook": "Living things rarely go it alone. From gut microbes to coral reefs, species often share their lives — sometimes helping, sometimes harming, their partners.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_519fe2",
+      "slug": "keystone-species",
+      "type": "concept",
+      "title": "Keystone Species",
+      "hook": "Some species pull more than their weight. Remove them, and an entire ecosystem can unravel — even when they were never the most abundant thing around.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_f223e2",
+      "slug": "environment-switching-survival",
+      "type": "paper",
+      "title": "A Species That Always Loses Can Still Win — By Switching Fast Enough",
+      "hook": "A predator doomed to extinction in either of two environments can persist forever if the environment keeps flipping between them fast enough — a twist with a warning for drug-cycling strategies.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-05"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_896d6c",
+      "slug": "population-dynamics",
+      "type": "concept",
+      "title": "Population Dynamics",
+      "hook": "No population grows forever. Food, space, and predators set a ceiling — and the dance between growth and limits drives booms, crashes, and balance.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_cfa5ee#0",
+      "format": "flip",
+      "prompt": "What is a higher-order interaction in ecology?",
+      "back_html": "\u003cp\u003eWhen one species \u003cstrong\u003echanges how two others affect each other\u003c/strong\u003e, so the community can't be\nunderstood from pairs alone.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cfa5ee#1",
+      "format": "quiz",
+      "prompt": "In this model, how does the third species make coexistence possible?",
+      "choices": [
+        {
+          "text": "It degrades the toxins that suppress its competitors",
+          "correct": true
+        },
+        {
+          "text": "It eats whichever species is currently winning",
+          "correct": false
+        },
+        {
+          "text": "It supplies food that both rivals need to grow",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRemoving the toxins changes the terms of the contest, so a species that would lose\none-on-one can persist.\u003c/p\u003e"
+    }
+  ]
+}

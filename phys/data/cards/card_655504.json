@@ -1,0 +1,129 @@
+{
+  "id": "card_655504",
+  "slug": "isolated-galaxies-reject-megaparsec-mond",
+  "type": "paper",
+  "title": "MOND's Megaparsec Rotation Curves May Be a Selection Artifact",
+  "hook": "A lensing study claimed galaxy rotation curves stay flat out to a million light-years, as MOND predicts. Pick truly isolated galaxies and the curves fall — just as dark matter halos say they should.",
+  "key_points": [
+    "MOND predicts that flat galaxy rotation curves continue out to megaparsec scales; a recent weak-lensing study claimed to see this.",
+    "This team selected isolated galaxies using precise spectroscopic redshifts instead of photometric ones.",
+    "Their rotation curves decline at large radius (2.6σ), consistent with standard NFW dark matter halos.",
+    "The flat curve predicted by MOND is rejected at 6–7σ in the isolated sample.",
+    "Neighbouring halos and contaminating satellites in crowded regions can make curves look flat or even rising."
+  ],
+  "content_html": "\u003cp\u003eFlat galaxy rotation curves are the classic evidence for dark matter, and Modified Newtonian Dynamics (MOND) offers a rival explanation that predicts the flatness should persist to megaparsec distances. A recent weak-lensing analysis claimed to see exactly that. In a December 2026 preprint wryly titled \u0026quot;It's only a paper MOND\u0026quot;, Qinxun Li and colleagues argue that the signal came from how the galaxies were chosen.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eUsing galaxies with spectroscopic redshifts, they selected genuinely isolated systems and found rotation curves that decline at large radius, consistent with Navarro–Frenk–White dark matter halos and rejecting the flat MOND prediction at 6–7σ. In denser environments, the halos of neighbours and satellite contamination push curves flat or rising. The authors trace the earlier result to isolation cuts based on less precise photometric redshifts, and show that adding such redshift errors to their clean sample recreates the MOND-like curves. It's a lesson that reaches beyond MOND: in lensing statistics, sample selection can manufacture a signal.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Qinxun Li",
+      "Kyle Dawson",
+      "Martin Kilbinger",
+      "Shurui Lin",
+      "Wentao Luo",
+      "Zheng Zheng"
+    ],
+    "url": "https://arxiv.org/abs/2612.18036",
+    "published_at": "2026-12-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-17",
+  "date": "2026-12-11",
+  "related": [
+    {
+      "id": "card_2082d8",
+      "slug": "mond-vs-dark-matter-rotation-curves",
+      "type": "paper",
+      "title": "Dark Matter vs. MOND: Galaxy Rotation Curves Still Can't Decide",
+      "hook": "Fit 147 spiral galaxies with five dark matter models and MOND, then stretch their rotation curves out to a million light-years with lensing. The answer depends on the scale you look at.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "card_d479c5",
+      "slug": "mond-galaxy-clusters-missing-mass",
+      "type": "paper",
+      "title": "MOND's Galaxy-Cluster Problem: Could the Missing Mass Be Ordinary?",
+      "hook": "MOND nails galaxy rotation curves but still comes up short in galaxy clusters. A study of 106 clusters asks whether the leftover mass could be dark-but-ordinary matter.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "card_9c3949",
+      "slug": "wide-binary-stars-confirm-mond-anomaly",
+      "type": "paper",
+      "title": "Revisiting Data Quality Control and Multiple-star Modeling in Wide Binary Gravity Tests: Confirmation of MOND-type Gravitational Anomaly at Low Acceleration",
+      "hook": "Pairs of stars orbiting each other from far apart keep showing gravity is stronger than Newton predicts — a careful re-check just failed to make the anomaly disappear.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "card_c9a1ff",
+      "slug": "hidden-triples-mimic-mond",
+      "type": "paper",
+      "title": "Hidden Third Stars Can Fake a Gravity Anomaly",
+      "hook": "Wide binary stars are a clean test of whether gravity changes at low acceleration. But a pair that is secretly a trio can look exactly like modified gravity.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-12-01"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_655504#0",
+      "format": "flip",
+      "prompt": "According to this study, why did earlier lensing work find MOND-like flat curves at megaparsec scales?",
+      "back_html": "\u003cp\u003ePhotometric redshifts are too imprecise to pick out truly isolated galaxies, so neighbouring halos and\nsatellites leaked into the signal and kept the curves flat.\u003c/p\u003e"
+    },
+    {
+      "id": "card_655504#1",
+      "format": "quiz",
+      "prompt": "What do rotation curves of carefully isolated galaxies do at large radius?",
+      "choices": [
+        {
+          "text": "They decline, matching standard dark matter halos",
+          "correct": true
+        },
+        {
+          "text": "They stay flat indefinitely, as MOND predicts",
+          "correct": false
+        },
+        {
+          "text": "They rise steadily because of extra unseen mass",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWith spectroscopic redshifts, the isolated sample shows declining curves consistent with NFW halos and rejects the flat MOND curve at 6–7σ.\u003c/p\u003e"
+    },
+    {
+      "id": "card_655504#2",
+      "format": "flip",
+      "prompt": "How did the authors show that redshift errors were the culprit?",
+      "back_html": "\u003cp\u003eThey injected photometric-style redshift errors into their clean spectroscopic sample and reproduced the\nflat, MOND-like curves.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "card_b3f006",
+  "slug": "magnetic-vortices-map-hidden-defects",
+  "type": "news",
+  "title": "Magnetic Whirlpools That Find Buried Flaws",
+  "hook": "The bumps in the data looked like noise, until they came back in exactly the same places. They were a map of defects hidden inside a working device.",
+  "key_points": [
+    "Magnetic tunnel junctions store data as high or low current through a thin insulating barrier.",
+    "In a round magnetic layer of the right thickness, spins can curl into a tiny vortex.",
+    "Weak magnetic fields steer the vortex across the layer, which changes the resistance.",
+    "Bumps in the resistance recur wherever the vortex meets a defect.",
+    "The method located pits etched on purpose, without taking the device apart."
+  ],
+  "content_html": "\u003cp\u003eLiam Mitchell, a PhD student at Brown University, expected a smooth line. As a magnetic field nudged a swirl of spins across a tiny device, its electrical resistance should have changed steadily. Instead there were little bumps. The team first dismissed them as noise, but the same bumps returned in the same places, even at very different temperatures.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe device was a magnetic tunnel junction, a sandwich of two magnetic layers around a thin insulator. Electrons tunnel across easily when the layers' spins align, and poorly when they oppose. That makes it useful for memory and for magnetic sensors. In one layer, the spins had formed a vortex, like water circling a drain.\u003c/p\u003e\n\u003cp\u003eAs the vortex slides along, imperfections tug on it, and each tug shows up in the resistance. To check, the researchers etched tiny pits into some devices and used the technique to find them. Simulations traced the bumps in unaltered devices to grain boundaries, the seams where metal crystals meet. The result, in \u003cem\u003enpj Spintronics\u003c/em\u003e, could let manufacturers inspect finished devices cheaply, with no need for a costly electron microscope.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily (Brown University)",
+    "url": "https://sciencedaily.com/releases/2026/12/261229020619.htm",
+    "published_at": "2026-12-30",
+    "license": "Press release (link out)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "electricity-magnetism"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-31",
+  "date": "2026-12-30",
+  "related": [
+    {
+      "id": "card_e0eeea",
+      "slug": "skyrmion-lattice-melting-filmed",
+      "type": "news",
+      "title": "Watching Magnetic Whirlpools Melt",
+      "hook": "Skyrmions are tiny magnetic vortices that pack into neat lattices. Researchers have now filmed that lattice melting for the first time — a step toward brain-like hardware.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-26"
+    },
+    {
+      "id": "card_9719e0",
+      "slug": "atomic-steps-guide-quantum-vortices",
+      "type": "news",
+      "title": "One-Atom-High Steps Become Rails for Quantum Vortices",
+      "hook": "In an ultrathin superconductor, steps just one atom tall steer magnetic vortices so well that they slide along the steps over 1,000 times more easily than across them.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-16"
+    },
+    {
+      "id": "card_1c33ae",
+      "slug": "electromagnetism",
+      "type": "concept",
+      "title": "Electricity \u0026 Magnetism Are One Force",
+      "hook": "Move a magnet near a wire and you make electricity; run current through a wire and you make a magnet. They're two faces of the same force.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b3f006#0",
+      "format": "flip",
+      "prompt": "What convinced the team the resistance bumps weren't random noise?",
+      "back_html": "\u003cp\u003eThey \u003cstrong\u003ereappeared in the same places\u003c/strong\u003e in repeated tests at different temperatures, so they reflected something fixed inside the device.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b3f006#1",
+      "format": "quiz",
+      "prompt": "What caused the bumps in the unaltered devices?",
+      "choices": [
+        {
+          "text": "Pits etched by the researchers",
+          "correct": false
+        },
+        {
+          "text": "Leaks through the insulating barrier",
+          "correct": false
+        },
+        {
+          "text": "Grain boundaries, where metal crystals meet",
+          "correct": true
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSimulations pointed to grain boundaries. The etched pits were added to other devices as a test of the method.\u003c/p\u003e"
+    }
+  ]
+}

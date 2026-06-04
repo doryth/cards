@@ -1,0 +1,120 @@
+{
+  "id": "card_663321",
+  "slug": "planarian-regeneration-clonal-drift",
+  "type": "paper",
+  "title": "Planarians Regrow From a Handful of Stem-Cell Lineages",
+  "hook": "Flatworms can rebuild whole bodies from fragments — but tracking mutations shows each regrowth draws on just a few stem-cell clones, so genetic drift runs strong.",
+  "key_points": [
+    "Planarian flatworms carry thousands to millions of adult stem cells that can rebuild a whole body from a small fragment.",
+    "Researchers tracked rare somatic mutations with ultra-deep sequencing across repeated regeneration cycles.",
+    "Mutation frequencies swung widely between cycles, a hallmark of strong genetic drift.",
+    "A neutral model fit best if regeneration samples from an oligoclonal (few-clone) stem-cell pool.",
+    "The small effective pool size makes it harder for any one mutation to take over the body."
+  ],
+  "content_html": "\u003cp\u003ePlanarian flatworms are regeneration champions: thousands to millions of adult stem cells let them rebuild an entire body from a small fragment. Gibson, Wang and colleagues asked how the worm's genetic makeup changes when it regrows over and over.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eUsing ultra-deep exome sequencing of asexual Schmidtea mediterranea, they found a small number of genuine somatic mutations and tracked their frequencies across individuals and regeneration cycles. Frequencies fluctuated substantially — even for clones well mixed throughout the body — which signals strong genetic drift. Fitting the data to a neutral Wright-Fisher model, the authors conclude that planarians regenerate by sampling from an oligoclonal stem-cell population. That small effective population accelerates drift and, they argue, creates barriers against any single mutation taking over. Published in Cell Regeneration.\u003c/p\u003e",
+  "source": {
+    "name": "Cell Regeneration",
+    "authors": [
+      "Gibson J",
+      "Yoon J",
+      "Chai C",
+      "Wang B"
+    ],
+    "url": "https://doi.org/10.1186/s13619-026-00309-6",
+    "published_at": "2026-12-02",
+    "license": "© the authors"
+  },
+  "topic_ids": [
+    "the-cell",
+    "reproduction",
+    "evolution"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-10",
+  "date": "2026-12-02",
+  "related": [
+    {
+      "id": "card_f0fbb5",
+      "slug": "stem-cells",
+      "type": "concept",
+      "title": "Stem Cells: The Body's Blank Slates",
+      "hook": "Some cells haven't decided what to be yet — they can become muscle, nerve, or blood, and that flexibility makes them a frontier of medicine.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_75b0ad",
+      "slug": "genetic-drift",
+      "type": "concept",
+      "title": "Genetic Drift",
+      "hook": "Evolution isn't only survival of the fittest — sometimes traits spread or vanish purely by luck, especially in small populations.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_80bbc5",
+      "slug": "mutations",
+      "type": "concept",
+      "title": "Mutations: When DNA Changes",
+      "hook": "Every time a cell copies its DNA, tiny typos can slip in — most do nothing at all, a few cause disease, and rare ones fuel evolution.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_f0fbb5",
+      "slug": "stem-cells",
+      "type": "concept",
+      "title": "Stem Cells: The Body's Blank Slates",
+      "hook": "Some cells haven't decided what to be yet — they can become muscle, nerve, or blood, and that flexibility makes them a frontier of medicine.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_75b0ad",
+      "slug": "genetic-drift",
+      "type": "concept",
+      "title": "Genetic Drift",
+      "hook": "Evolution isn't only survival of the fittest — sometimes traits spread or vanish purely by luck, especially in small populations.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_663321#0",
+      "format": "flip",
+      "prompt": "What does 'oligoclonal' regeneration mean for planarians?",
+      "back_html": "\u003cp\u003eEach regrowth is built from \u003cstrong\u003ea small number of stem-cell clones\u003c/strong\u003e, not the whole\nstem-cell population — so which lineages contribute is partly a matter of chance.\u003c/p\u003e"
+    },
+    {
+      "id": "card_663321#1",
+      "format": "quiz",
+      "prompt": "What pattern in somatic mutation frequencies pointed to strong genetic drift?",
+      "choices": [
+        {
+          "text": "Frequencies fluctuated substantially across regeneration cycles, even for well-mixed clones",
+          "correct": true
+        },
+        {
+          "text": "Frequencies stayed perfectly constant across cycles",
+          "correct": false
+        },
+        {
+          "text": "Every mutation quickly spread to the whole body",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLarge random swings from cycle to cycle are what you expect when a small number of\ncells is sampled each time — the signature of drift.\u003c/p\u003e"
+    }
+  ]
+}

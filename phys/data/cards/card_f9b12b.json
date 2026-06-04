@@ -1,0 +1,103 @@
+{
+  "id": "card_f9b12b",
+  "slug": "identifying-w-state-entanglement",
+  "type": "news",
+  "title": "A Quick Test for a Tricky Kind of Entanglement",
+  "hook": "Some entangled states are hard to even recognize. Physicists have now shown a long-sought way to identify W states — a robust form of multi-photon entanglement.",
+  "key_points": [
+    "A W state is a specific pattern of entanglement shared among several particles, here photons.",
+    "Identifying which entangled state you have usually takes many measurements, which gets harder as systems grow.",
+    "Researchers developed and demonstrated a method for identifying W states directly, solving a problem open for about 25 years.",
+    "Easier measurement could help quantum teleportation, communication, and computing that rely on multi-particle entanglement."
+  ],
+  "content_html": "\u003cp\u003eEntanglement comes in different flavors once you have more than two particles. The W state is\none of them: a shared quantum pattern among several particles that's prized for being robust.\nThe catch is that telling which entangled state you've actually produced normally requires many\nmeasurements — a burden that grows quickly with the number of particles.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAccording to ScienceDaily, scientists have now developed and experimentally demonstrated a\nlong-sought method for identifying W states among multiple photons, tackling a challenge that\nhad stood for roughly 25 years. The researchers say the technique could make complex entangled\nsystems much easier to measure, which matters for quantum teleportation, secure communication,\nand quantum computing, all of which need reliable, verifiable entanglement. See the source link\nfor the experimental details.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260929053550.htm",
+    "published_at": "2026-09-29",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-01",
+  "date": "2026-09-29",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_08aa81",
+      "slug": "teleportation-over-hollow-core-fibre",
+      "type": "paper",
+      "title": "Quantum Teleportation Down a Fibre That's Mostly Empty Space",
+      "hook": "A quantum state was teleported across a deployed city fibre network while ordinary data traffic blasted through the same strands — because the fibre's core is hollow.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-28"
+    },
+    {
+      "id": "card_629c25",
+      "slug": "simple-recipe-for-entangled-states",
+      "type": "news",
+      "title": "A Simpler Recipe for Entangled Atoms",
+      "hook": "Highly entangled quantum states usually demand elaborate hardware. A team found you can coax atoms into them by gently nudging their energy levels instead.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-06"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f9b12b#0",
+      "format": "flip",
+      "prompt": "What problem does the new W-state method solve?",
+      "back_html": "\u003cp\u003eIt lets physicists \u003cstrong\u003eidentify\u003c/strong\u003e that a group of photons is in a W state — a specific\nmulti-photon entangled state — without the heavy measurement burden this normally takes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f9b12b#1",
+      "format": "quiz",
+      "prompt": "Why does easier identification of entangled states matter?",
+      "choices": [
+        {
+          "text": "Quantum teleportation, communication, and computing depend on knowing which entangled state you have",
+          "correct": true
+        },
+        {
+          "text": "It allows signals to travel faster than light",
+          "correct": false
+        },
+        {
+          "text": "It removes the need for entanglement in quantum computers",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMulti-particle entanglement is a resource; you need to verify what you've made. Easier\nmeasurement makes complex entangled systems practical to use. Nothing travels faster than light.\u003c/p\u003e"
+    }
+  ]
+}

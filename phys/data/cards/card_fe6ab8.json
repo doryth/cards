@@ -1,0 +1,114 @@
+{
+  "id": "card_fe6ab8",
+  "slug": "robot-builds-structure-in-orbit",
+  "type": "news",
+  "title": "A Robot Starts Building in Orbit",
+  "hook": "Everything we launch has to fold up inside a rocket's nose cone. Caltech's ASTRA robot tried the alternative: ship the parts, and build the structure once it's in space.",
+  "key_points": [
+    "A rocket's fairing caps how big any telescope or antenna can be, even if it's folded to fit.",
+    "Caltech's ASTRA robot, launched in March 2026, assembled a truss section by itself in low Earth orbit.",
+    "Its arm pulls tubes and joints from dispensers and joins them into repeating 'bays', like building with kit parts.",
+    "Of a planned 11-bay frame for a 1.4 m reflector antenna, it built one bay beyond the two prebuilt ones.",
+    "The goal is structures hundreds of meters across: giant telescopes, antennas, and space solar power arrays."
+  ],
+  "content_html": "\u003cp\u003eEvery satellite, space telescope, and antenna ever flown had to fit inside a rocket's fairing, the nose cone that shields cargo during launch. Engineers fold huge structures into those few meters and unfold them in orbit, but folding only gets you so far. A Caltech team led by Sergio Pellegrino tested another approach: launch a box of parts and a robot, and build the structure in space.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe demonstration, called ASTRA and funded by DARPA, launched on March 30, 2026, riding a Momentus Vigoride vehicle to low Earth orbit on a SpaceX rideshare. Its robotic arm pulls tubes and joints from motorized dispensers and joins them into repeating truss \u0026quot;bays\u0026quot;. Once a frame is finished, the robot is meant to stretch a perforated reflective film over it, held taut by spring-tensioned cable nets. The robot runs its sequences on its own. Ground controllers, who could reach it only in short windows a few times a day, watched through photos and sent fixes after testing them on an identical spare unit in the lab.\u003c/p\u003e\n\u003cp\u003eThe result was a first step, not a finished antenna. Starting from two prebuilt bays, ASTRA built a third. The full design has 11 bays, and the team doesn't expect to finish them before the mission ends in December. Still, it is the first time a robot has autonomously built part of a structure in space. DARPA's program is aiming for structures \u0026quot;hundreds of meters or kilometers in scale\u0026quot;, which no fairing could ever hold: giant telescopes, radio antennas, and orbital solar power stations.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily (Caltech)",
+    "url": "https://sciencedaily.com/releases/2026/11/261108233043.htm",
+    "published_at": "2026-11-09",
+    "license": "© ScienceDaily (summary; educational reference)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-09",
+  "date": "2026-11-09",
+  "related": [
+    {
+      "id": "card_b6a1bf",
+      "slug": "how-rockets-work",
+      "type": "concept",
+      "title": "How Rockets Work",
+      "hook": "A rocket doesn't push against the air or the ground — it pushes against its own exhaust. Throw mass backward fast enough and you get thrown forward, even in empty space.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_6a915d",
+      "slug": "roman-telescope-launches",
+      "type": "news",
+      "title": "Roman Is Off the Pad",
+      "hook": "NASA's Roman Space Telescope is on its way to L2, a million miles out. Its trick is speed: it surveys the sky roughly a thousand times faster than Hubble, at about 1.4 terabytes a day.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-31"
+    },
+    {
+      "id": "card_8f7ece",
+      "slug": "dual-mode-spacecraft-propulsion",
+      "type": "news",
+      "title": "One Fuel, Two Kinds of Rocket Engine",
+      "hook": "Spacecraft face a brutal trade-off: chemical engines give big shoves but guzzle fuel; electric ones sip fuel but barely push. MIT showed one propellant can do both.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_fe6ab8#0",
+      "format": "flip",
+      "prompt": "Why would you assemble a large structure in orbit instead of launching it fully built?",
+      "back_html": "\u003cp\u003eEverything launched has to fit inside the rocket's \u003cstrong\u003efairing\u003c/strong\u003e (nose cone). Even folding has\nlimits, so the biggest telescopes, antennas, and solar arrays would have to be built in space.\u003c/p\u003e"
+    },
+    {
+      "id": "card_fe6ab8#1",
+      "format": "quiz",
+      "prompt": "How does the ASTRA robot build its structure?",
+      "choices": [
+        {
+          "text": "An arm takes tubes and joints from dispensers and joins them into repeating truss bays",
+          "correct": true
+        },
+        {
+          "text": "It 3D-prints the frame from raw metal powder",
+          "correct": false
+        },
+        {
+          "text": "A structure folded up at launch unfolds on its own",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eASTRA uses modular parts. Its arm builds repeating bays, then attaches a reflective film held\ntaut by spring-tensioned cable nets.\u003c/p\u003e"
+    },
+    {
+      "id": "card_fe6ab8#2",
+      "format": "quiz",
+      "prompt": "What did the demonstration actually achieve?",
+      "choices": [
+        {
+          "text": "It added one truss bay to two prebuilt ones, but did not finish the antenna",
+          "correct": true
+        },
+        {
+          "text": "It finished a complete 11-bay, 1.4 m reflector antenna",
+          "correct": false
+        },
+        {
+          "text": "It built a solar power station hundreds of meters across",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA first, partial build. Technical problems and limited time stopped the 11-bay antenna from\nbeing finished, but it showed a robot can do the assembly autonomously in orbit.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "card_c9dfe2",
+  "slug": "kerr-black-hole-lensing-spin",
+  "type": "paper",
+  "title": "Reading a Black Hole's Spin From Its Lensed Images",
+  "hook": "A spinning black hole bends light differently from a still one. Measuring that difference for the Milky Way's black hole needs sharper vision than any telescope has today.",
+  "key_points": [
+    "Light near a rotating (Kerr) black hole follows paths that depend on the spin, shifting and reshaping lensed images.",
+    "The authors integrated light paths numerically in the strong-field regime and compared images at different spin values.",
+    "For the Milky Way's central black hole, separating true from lensed source positions needs hundreds of micro-arcseconds.",
+    "Pinning down the spin from lensing needs resolution below one micro-arcsecond."
+  ],
+  "content_html": "\u003cp\u003eEinstein's gravity bends light, and near a black hole the bending is extreme. Thomas\nKling and colleagues modeled lensing by a \u003cem\u003erotating\u003c/em\u003e (Kerr) black hole, integrating\nlight paths numerically in the strong-field regime and comparing where images of an\nextended background source land, and how they are distorted, for different spin values.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe result is a resolution budget for the black hole at the center of our galaxy. To\ntell a lensed image apart from the source's true position, a telescope needs angular\nresolution of order hundreds of micro-arcseconds. To read off the spin itself from\nlensing, it needs resolution below one micro-arcsecond, which marks how far\nobservations would have to go before lensing becomes a practical spin gauge. See the\narXiv paper for the simulated image comparisons.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Thomas P. Kling",
+      "Lia Troy",
+      "Shannon Harding",
+      "Timothy O'Leary"
+    ],
+    "url": "https://arxiv.org/abs/2610.22470",
+    "published_at": "2026-10-15",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 2,
+  "difficulty": "core",
+  "created_at": "2026-10-19",
+  "date": "2026-10-15",
+  "related": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_be32cb",
+      "slug": "a-decade-of-black-hole-spins",
+      "type": "paper",
+      "title": "Ten Years of Listening to Black Holes Spin",
+      "hook": "A decade after the first gravitational-wave detection, 100+ events let astronomers read black holes' spins — and spin turns out to reveal how the pairs were born.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_079340",
+      "slug": "star-orbiting-milky-ways-black-hole-spin",
+      "type": "paper",
+      "title": "A Star Fast Enough to Reveal Our Black Hole's Spin",
+      "hook": "A faint star discovered orbiting Sgr A*, the Milky Way's central black hole, whips around at 25,000 km/s — fast enough that its motion could finally reveal whether the black hole is spinning.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-07-14"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_c9dfe2#0",
+      "format": "flip",
+      "prompt": "Why would gravitational lensing reveal a black hole's spin?",
+      "back_html": "\u003cp\u003eLight paths near a rotating (Kerr) black hole depend on its spin parameter, so the\npositions and shapes of lensed images of a background source change with spin.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c9dfe2#1",
+      "format": "quiz",
+      "prompt": "Roughly what angular resolution is needed to measure the Milky Way black hole's spin via lensing?",
+      "choices": [
+        {
+          "text": "Below one micro-arcsecond",
+          "correct": true
+        },
+        {
+          "text": "Hundreds of micro-arcseconds",
+          "correct": false
+        },
+        {
+          "text": "About one arcsecond",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eHundreds of micro-arcseconds suffice only to tell a lensed image from the true\nsource position. Determining the spin needs resolution better than one\nmicro-arcsecond.\u003c/p\u003e"
+    }
+  ]
+}

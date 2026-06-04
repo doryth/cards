@@ -1,0 +1,114 @@
+{
+  "id": "card_40ce18",
+  "slug": "dark-subhalo-near-the-sun",
+  "type": "paper",
+  "title": "What a Dark Clump Near the Sun Would Tell Us",
+  "hook": "Pulsar timing hints at an unseen mass concentration near the Sun — possibly a dark matter subhalo. If real, it could discriminate among a dozen ideas about what dark matter is.",
+  "key_points": [
+    "Pulsar-timing accelerations point to a localized mass near the Sun, consistent with a dark matter subhalo.",
+    "The paper maps what such an object implies for many models: wave, warm, self-interacting, primordial black holes and more.",
+    "Current accelerations are measured outside the object's tidal radius, so they miss its interior, velocity and siblings.",
+    "Four routes could break the degeneracy: interior accelerations, lensing and accretion, emission morphology, comoving stars.",
+    "A search for a comoving stellar population would test whether the object is truly dark and measure its velocity."
+  ],
+  "content_html": "\u003cp\u003ePrecise pulsar timing can measure how the galaxy's gravity tugs on pulsars, and those accelerations point to a localized lump of mass near the Sun — consistent with a clump, or subhalo, of dark matter. Stefano Profumo and Sukanya Chakrabarti ask what such an object would mean for the nature of dark matter, and what data would settle it.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey organize the implications by observable effect: whether a model suppresses or enhances small-scale structure, how the subhalo's interior forms and survives, and whether its particles emit or scatter. The survey spans ultralight wave dark matter, warm dark matter, dark acoustic oscillations, self-interactions, decays, primordial black holes and a possible link to the LZ high-energy recoil candidate. The catch is that today's accelerations come from outside the object's tidal radius, where it looks like a featureless point mass. Four routes could lift that: accelerations measured inside the halo (separating point-like, cuspy and cored profiles), lensing and accretion (testing compactness), the shape of any annihilation or decay glow, and a search for comoving stars to test whether it is really dark and measure its velocity.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Stefano Profumo",
+      "Sukanya Chakrabarti"
+    ],
+    "url": "https://arxiv.org/abs/2611.25359",
+    "published_at": "2026-11-19",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-23",
+  "date": "2026-11-19",
+  "related": [
+    {
+      "id": "card_dceadc",
+      "slug": "stellar-aberration-hunts-dark-matter-subhalos",
+      "type": "paper",
+      "title": "Using Wobbling Starlight to Find Dark Matter Clumps",
+      "hook": "A passing dark matter clump would nudge the Earth, and that nudge would tilt every star's apparent position at once. TESS has the sky coverage to look for that shared tilt.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_c39c54",
+      "slug": "dark-subhalos-fake-galaxy-rotation",
+      "type": "paper",
+      "title": "Dark Matter Clumps Can Fake a Spinning Galaxy",
+      "hook": "Simulated dwarf galaxies with no rotation built in start looking like they rotate — after an invisible dark matter clump barrels through them.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_6f5fce",
+      "slug": "lz-high-energy-recoil-event",
+      "type": "paper",
+      "title": "LZ's One Unexplained Recoil",
+      "hook": "The world's most sensitive dark matter detector widened its search window and found exactly one hard nuclear recoil where almost no background should be. Not a discovery — but not nothing either.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-02"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_40ce18#0",
+      "format": "flip",
+      "prompt": "What evidence suggests a dark matter subhalo near the Sun?",
+      "back_html": "\u003cp\u003eAccelerations measured with pulsar timing point to a localized mass concentration nearby,\nconsistent with a dark matter subhalo.\u003c/p\u003e"
+    },
+    {
+      "id": "card_40ce18#1",
+      "format": "quiz",
+      "prompt": "Why can't current pulsar data tell which dark matter model the object supports?",
+      "choices": [
+        {
+          "text": "They are measured outside its tidal radius, blind to its interior, velocity and population",
+          "correct": true
+        },
+        {
+          "text": "Pulsars cannot be timed precisely enough to detect any acceleration",
+          "correct": false
+        },
+        {
+          "text": "The object is too far away, beyond the Milky Way",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOutside the tidal radius the object looks like a point mass, hiding the inner profile that\ndistinguishes dark matter models.\u003c/p\u003e"
+    },
+    {
+      "id": "card_40ce18#2",
+      "format": "flip",
+      "prompt": "How could astronomers test whether the object is genuinely dark?",
+      "back_html": "\u003cp\u003eSearch for a comoving stellar population — finding none supports a dark object, and any\nstars found would reveal its velocity.\u003c/p\u003e"
+    }
+  ]
+}

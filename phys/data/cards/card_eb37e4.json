@@ -1,0 +1,110 @@
+{
+  "id": "card_eb37e4",
+  "slug": "dark-cavity-strengthens-a-superconductor",
+  "type": "news",
+  "title": "Empty Space Made a Superconductor Stronger",
+  "hook": "With no light shining in, a tiny terahertz resonator raised a thin superconductor's critical temperature by up to 5.4%. The boost comes from reshaped vacuum fluctuations.",
+  "key_points": [
+    "A team in China and the US put six-layer NbSe2 inside a terahertz split-ring resonator.",
+    "The resonator is a 'dark cavity': no driving light, just a reshaped, amplified vacuum field.",
+    "The superconducting transition temperature rose by up to 5.4%; critical current and field also improved.",
+    "The boost peaked at particular cavity resonance frequencies, as a vacuum effect should.",
+    "Controls ruled out strain, degradation, inhomogeneity and metallic screening."
+  ],
+  "content_html": "\u003cp\u003ePlacing a material inside an optical cavity changes the vacuum around it, meaning the quantum\nfluctuations of the electromagnetic field that exist even in the dark. Theorists have argued\nabout whether that can strengthen superconductivity. A team led by Changgan Zeng and Guanghui\nCheng at the University of Science and Technology of China, with collaborators including\nQingdong Jiang and Frank Wilczek, now reports in Nature that it can. In their device, the\ncritical temperature of a six-layer NbSe2 superconductor rose by up to 5.4%.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe researchers fabricated a terahertz split-ring resonator around the ultrathin flake. No light\nis shone in. The resonator simply reshapes the local electromagnetic environment and amplifies\nits vacuum fluctuations. Besides the higher transition temperature, the critical current and\ncritical magnetic field near the transition also increased. The proposed mechanism is that the\nsuperconducting state exchanges virtual photons with the cavity, which lowers its energy. The\nenhancement peaked at specific resonance frequencies, a sign that the cavity is doing the work.\nControl experiments ruled out strain, degradation, inhomogeneity and metallic screening. The\nresult sits in tension with a recent theorem arguing that plain vacuum fluctuations can only\nweaken superconductivity unless a loophole applies, so the next question is which loophole is at\nwork here. If the result holds, engineered vacuum could become a contact-free knob for tuning\nquantum materials.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260930225456.htm",
+    "published_at": "2026-10-03",
+    "license": "© ScienceDaily (summary; educational reference)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-10-03",
+  "related": [
+    {
+      "id": "card_793c71",
+      "slug": "cavity-superconductivity-no-go",
+      "type": "paper",
+      "title": "The Vacuum Can't Boost Superconductivity (Directly)",
+      "hook": "Experiments hint that putting a superconductor in an optical cavity raises its transition temperature. A new theorem says plain vacuum fluctuations can only ever hurt — and shows the two loopholes.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_3dec3c",
+      "slug": "cavity-vacuum-tunes-2d-materials",
+      "type": "paper",
+      "title": "An Empty Mirror Box Can Nudge Atoms Apart",
+      "hook": "Put a 2D material inside an optical cavity, shine no light at all, and its layers drift further apart. The vacuum's own fluctuations become a design knob.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_5f57f5",
+      "slug": "superconductivity",
+      "type": "concept",
+      "title": "Superconductivity: Electricity with Zero Resistance",
+      "hook": "Cool certain materials cold enough and their electrical resistance vanishes completely. A current set flowing in a loop would, in principle, circle forever without fading.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_5f57f5",
+      "slug": "superconductivity",
+      "type": "concept",
+      "title": "Superconductivity: Electricity with Zero Resistance",
+      "hook": "Cool certain materials cold enough and their electrical resistance vanishes completely. A current set flowing in a loop would, in principle, circle forever without fading.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_eb37e4#0",
+      "format": "quiz",
+      "prompt": "What strengthened the superconductor in this experiment?",
+      "choices": [
+        {
+          "text": "Vacuum fluctuations amplified by a resonator, with no light shining in",
+          "correct": true
+        },
+        {
+          "text": "A strong laser pulse that drove the material",
+          "correct": false
+        },
+        {
+          "text": "Mechanical strain from the resonator pressing on the flake",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe split-ring resonator is a 'dark cavity'. It reshapes and amplifies the vacuum's\nelectromagnetic fluctuations. Controls ruled out strain and other mundane causes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_eb37e4#1",
+      "format": "flip",
+      "prompt": "How does the cavity lower the energy of the superconducting state?",
+      "back_html": "\u003cp\u003eThe superconducting state exchanges virtual photons with the cavity, which lowers its\nenergy and stabilizes it. The effect peaked at specific cavity resonance frequencies.\u003c/p\u003e"
+    },
+    {
+      "id": "card_eb37e4#2",
+      "format": "flip",
+      "prompt": "Why is this result exciting for controlling quantum materials?",
+      "back_html": "\u003cp\u003eIt suggests materials can be tuned by engineering their electromagnetic environment alone,\nwithout touching them or driving them with light.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "card_7dde8a",
+  "slug": "suno-model-laundering-lawsuit",
+  "type": "news",
+  "title": "Can You Clean Up an AI by Training It on Its Own Output?",
+  "hook": "Suno says its new music model was trained from the ground up. Sony and UMG say that training on the old model's output is 'model laundering' that carries the old infringement along.",
+  "key_points": [
+    "Sony and Universal Music Group filed a new lawsuit against Suno over its v6 music model.",
+    "They say v6 was trained on users' creations from older Suno models, which were built on unlicensed music.",
+    "They also allege distillation: v6 was trained to copy the results of older 'teacher' models.",
+    "Their argument: training on a tainted model's outputs 'launders' the infringement rather than removing it.",
+    "Sony and UMG are notable holdouts who never signed a licensing deal with Suno."
+  ],
+  "content_html": "\u003cp\u003eSony and Universal Music Group have filed yet another lawsuit against Suno, The Verge's Terrence O'Brien reports. This time the target is v6, the model Suno presented as a fresh start. The labels say v6 still infringes their copyrights because it was trained on user outputs from Suno's earlier models, which were themselves trained on unlicensed music ripped from YouTube and other sources.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe complaint calls this \u0026quot;model laundering.\u0026quot; Training a \u0026quot;new\u0026quot; model on the outputs of an infringing one, it argues, \u0026quot;does not eliminate the infringement; it launders it... V6 is not a fresh start; it is the fruit of the same poisoned tree.\u0026quot; The labels also allege distillation, meaning v6 was trained to reproduce the results of Suno's older \u0026quot;teacher\u0026quot; models. Suno says v6 was trained on content licensed from partners plus community \u0026quot;creations and preference signals,\u0026quot; but hasn't said whether that includes uploaded audio.\u003c/p\u003e\n\u003cp\u003eThe legal question is new and worth understanding: if an AI learns from another AI, does the original training data still count? The answer will matter well beyond music. Many AI systems are now built partly from other models' outputs, and a court ruling that the taint carries over would make \u0026quot;just retrain it\u0026quot; a much harder fix.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Terrence O'Brien"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1000758/suno-sony-umg-lawsuit-ai-music",
+    "published_at": "2026-09-25",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-ownership",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "training",
+    "generative"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-28",
+  "date": "2026-09-25",
+  "related": [
+    {
+      "id": "card_69d536",
+      "slug": "suno-v6-licensed-model",
+      "type": "news",
+      "title": "Suno Retrains From Scratch, This Time With Permission",
+      "hook": "After being sued over its training data, the AI music company built v6 on a new dataset made with record-industry support — an admission of what the old one contained.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-09"
+    },
+    {
+      "id": "card_18c21b",
+      "slug": "suno-scraped-streaming-platforms",
+      "type": "news",
+      "title": "A Hack Exposed What an AI Music Generator Trained On",
+      "hook": "Suno never said what music trained its AI. A hacking incident did the talking instead, reportedly exposing millions of songs and lyrics scraped from YouTube, Genius, and Deezer.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-15"
+    },
+    {
+      "id": "card_05ed3c",
+      "slug": "universal-music-elevenlabs",
+      "type": "news",
+      "title": "Universal Music Is Licensing Its Catalog to an AI Platform",
+      "hook": "Instead of only suing AI music companies, Universal is launching one — a platform with ElevenLabs that lets users remix its licensed catalog.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7dde8a#0",
+      "format": "flip",
+      "prompt": "What do Sony and UMG mean by 'model laundering'?",
+      "back_html": "\u003cp\u003eTraining a new model on the outputs of a model built on infringing data. They argue this\ncarries the copied value forward instead of starting clean: \u0026quot;fruit of the same poisoned tree.\u0026quot;\u003c/p\u003e"
+    },
+    {
+      "id": "card_7dde8a#1",
+      "format": "quiz",
+      "prompt": "In the labels' complaint, what is 'distillation'?",
+      "choices": [
+        {
+          "text": "Training a new model to replicate the results of an older 'teacher' model",
+          "correct": true
+        },
+        {
+          "text": "Compressing songs into smaller audio files",
+          "correct": false
+        },
+        {
+          "text": "Removing vocals from recorded tracks",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDistillation teaches a new model to imitate an existing one. The labels say v6 learned\nfrom older Suno models that were trained on their recordings without permission.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7dde8a#2",
+      "format": "flip",
+      "prompt": "What has Suno said about v6's training data?",
+      "back_html": "\u003cp\u003eThat v6 was trained on content licensed from partners plus interactions, including users'\ncreations and preference signals. It hasn't said whether that includes uploaded audio.\u003c/p\u003e"
+    }
+  ]
+}

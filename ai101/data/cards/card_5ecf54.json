@@ -1,0 +1,121 @@
+{
+  "id": "card_5ecf54",
+  "slug": "apple-photo-provenance",
+  "type": "news",
+  "title": "Proving Your Photo Came Out of a Real Camera",
+  "hook": "Apple has confirmed Reference Image, a camera mode that signs every pixel it captures — flipping deepfake defense from 'detect the fake' to 'prove the real'.",
+  "key_points": [
+    "First spotted as unannounced code in an iOS beta, Reference Image is now a confirmed feature.",
+    "Apple says it will arrive with the iPhone 18 Pro lineup and use the new camera sensor to 'sign every pixel it sees'.",
+    "It embeds provenance data into a photograph at the moment of capture.",
+    "The point is to let you prove a photo was shot on a real camera, not generated.",
+    "This is the inverse of AI detection: certify authentic media instead of hunting fakes.",
+    "The old metadata problem remains — it must survive editing, uploads, and platforms that strip it."
+  ],
+  "content_html": "\u003cp\u003eAs fake images get easier to make, the more tractable problem may be the opposite one: proving a photo is genuine. Apple's answer is Reference Image — first noticed as unannounced references in an iOS beta, and since confirmed as a shipping feature. The Verge reports it will arrive with the iPhone 18 Pro lineup, using the device's new camera sensor to \u0026quot;sign every pixel it sees,\u0026quot; so a photograph carries a record of its own origin from the instant it's taken.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat flip matters. AI detectors look at a finished file and make a statistical guess, which is why they're unreliable and why false accusations are common. Provenance works the other way around: the device signs a claim at the moment of capture, so instead of asking \u0026quot;does this look fake?\u0026quot; a viewer can ask \u0026quot;is there a valid record that this is real?\u0026quot;\u003c/p\u003e\n\u003cp\u003eThe catch is the same one that dogs all metadata. A signature has to survive editing, re-encoding, uploading, and the many platforms that quietly strip metadata on the way in — and it only ever helps for images shot on gear that supports it, which for now means one company's newest phones. An absent signature won't prove a photo is fake; it will usually just mean the photo went through something ordinary.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jess Weatherbed"
+    ],
+    "url": "https://theverge.com/tech/977921/apple-reference-image-iphone-metadata",
+    "published_at": "2026-08-11",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "deepfakes",
+    "spotting-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "vision"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-08-13",
+  "date": "2026-08-11",
+  "related": [
+    {
+      "id": "card_669b34",
+      "slug": "claude-watermarks-ai-text",
+      "type": "news",
+      "title": "Claude Will Start Signing Its Own Homework",
+      "hook": "Anthropic says Claude's text and files will carry invisible machine-readable marks — a nudge from EU transparency rules, and the first time watermarking reaches plain text.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "card_68958b",
+      "slug": "meta-content-seal-watermark",
+      "type": "news",
+      "title": "Meta Built Its Own AI Watermark Instead of Using the Shared One",
+      "hook": "Meta's new 'Content Seal' stamps an invisible mark on its AI images so they can be traced. The catch: Google already had a tool for that — and one shared standard works better than many.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-22"
+    },
+    {
+      "id": "card_cfc6cc",
+      "slug": "instagram-ai-labels-misfire",
+      "type": "news",
+      "title": "Instagram Is Labeling Real Photos as AI",
+      "hook": "Users say the 'AI Content' tag is landing on pictures they shot themselves — proof that an AI label is a guess, and guesses go wrong in both directions.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5ecf54#0",
+      "format": "flip",
+      "prompt": "What does Apple's 'Reference Image' mode do?",
+      "back_html": "\u003cp\u003eIt signs the pixels as the iPhone camera captures them, embedding\nprovenance data in the photo so you can later prove the image came from a\nreal camera rather than a generator.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5ecf54#1",
+      "format": "quiz",
+      "prompt": "How does capture-time provenance differ from an AI detector?",
+      "choices": [
+        {
+          "text": "It certifies that real media is real, instead of guessing whether media is fake",
+          "correct": true
+        },
+        {
+          "text": "It scans the internet for copies of your photo",
+          "correct": false
+        },
+        {
+          "text": "It blurs faces automatically before sharing",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDetectors examine a finished file and estimate. Provenance attaches a signed\nclaim at the source, so authenticity is proven rather than inferred.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5ecf54#2",
+      "format": "quiz",
+      "prompt": "What is the main practical limit on a signed-at-capture approach?",
+      "choices": [
+        {
+          "text": "The signature has to survive editing and uploads, and only covers supported cameras",
+          "correct": true
+        },
+        {
+          "text": "It makes photos too large to send",
+          "correct": false
+        },
+        {
+          "text": "It only works on photos of people",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eProvenance is metadata, and metadata gets stripped by editors and\nplatforms. It also says nothing about images from any other device.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "card_b8e799",
+  "slug": "squeezed-light-spots-loss-faster",
+  "type": "paper",
+  "title": "Listening to the Noise to Catch a Leak Sooner",
+  "hook": "When light leaks from a beam, the average signal dips. With squeezed light the noise changes too, and an experiment used that extra clue to raise the alarm far faster.",
+  "key_points": [
+    "Squeezed light has less noise than ordinary laser light in one chosen property.",
+    "Any optical loss mixes in random vacuum fluctuations, which spoils the squeezing.",
+    "Watching noise alone, squeezed light flagged a loss within 18.9 ms in all 50 trials.",
+    "Ordinary laser light managed it in just 6 of 50 trials within 150 ms.",
+    "Tripling the analysis bandwidth cut the average detection delay by a further 27%."
+  ],
+  "content_html": "\u003cp\u003eSuppose you need to notice, as quickly as possible, that a beam of light has started losing some of its power. The obvious approach is to watch for a drop in brightness. Xu Liu and colleagues show that a special kind of light offers a second giveaway: its noise.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eEven a perfect laser beam has quantum jitter. Squeezed light pushes that jitter below the usual level in one property. The state is delicate, though. When some light is lost, random fluctuations from empty space take its place, and the noise climbs back up. That fragility is normally a nuisance. Here it becomes an alarm.\u003c/p\u003e\n\u003cp\u003eUsing the noise alone, the squeezed beam triggered an alarm within 18.9 milliseconds in all 50 trials, while an ordinary beam of the same power did so in only 6 of 50 within 150 milliseconds. Combining noise and brightness, the ideal model predicts a more modest 19% cut in delay for the squeezing used. The team also found that how wide a frequency range is squeezed matters, not just how strongly.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Xu Liu",
+      "Junjie Jin",
+      "Tao Wang",
+      "Jingzheng Huang",
+      "Peng Huang",
+      "Guihua Zeng"
+    ],
+    "url": "https://arxiv.org/abs/2612.44560",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_f1d1ea",
+      "slug": "squeezed-light-quiets-ligo",
+      "type": "paper",
+      "title": "How LIGO Engineers the Quantum Vacuum",
+      "hook": "LIGO is so sensitive that empty space limits it: vacuum fluctuations leak in and jostle the readout. Squeezing that vacuum, tuned by frequency, pushes the noise where it hurts least.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-11-04"
+    },
+    {
+      "id": "card_904b90",
+      "slug": "imaging-vacuum-fluctuations",
+      "type": "paper",
+      "title": "Taking a Picture of Empty Space Twitching",
+      "hook": "Quantum fields jitter even in their lowest-energy state. Physicists have now photographed that jitter directly, in a cold-atom system engineered to imitate a relativistic field.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b8e799#0",
+      "format": "flip",
+      "prompt": "Why does losing light change the noise of a squeezed beam?",
+      "back_html": "\u003cp\u003eLost light is replaced by random \u003cstrong\u003evacuum fluctuations\u003c/strong\u003e, which push the noise back up from its squeezed level.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b8e799#1",
+      "format": "quiz",
+      "prompt": "Besides squeezing strength, what helps detect a loss faster?",
+      "choices": [
+        {
+          "text": "A longer beam path",
+          "correct": false
+        },
+        {
+          "text": "A wider usable squeezing bandwidth",
+          "correct": true
+        },
+        {
+          "text": "A dimmer beam",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWidening the analysis band from 1 to 3 MHz cut the mean noise-only delay by 27%.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "card_ebb9cd",
+  "slug": "optimized-pulses-slash-memory-energy",
+  "type": "news",
+  "title": "Flipping a Bit for Almost Nothing",
+  "hook": "Magnetic memory wastes most of its energy on the shape of the pulse that flips a bit. Optimize that pulse mathematically and the cost drops by orders of magnitude — close to physics' hard floor.",
+  "key_points": [
+    "Researchers designed a new way to switch magnetic computer memory using far less energy.",
+    "The gain comes from mathematically optimizing the pulse waveform that flips each bit, not new materials.",
+    "Simulations suggest energy use could fall by several orders of magnitude versus leading technologies.",
+    "That would put memory devices surprisingly close to the fundamental physical limit for processing a bit.",
+    "The same optimization idea should transfer to electrical currents or ultrafast laser pulses."
+  ],
+  "content_html": "\u003cp\u003eEvery time a computer writes a bit, it pays an energy toll — and across the world's data centres those tolls add up to a serious fraction of global electricity. Physics says there is a floor to that cost: erasing or writing a bit of information has an unavoidable minimum energy price. Real memory devices miss it by an embarrassing margin, and the reason is often mundane. Much of the energy goes not into changing the bit's state but into the brute-force way we push it there.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eResearchers have now attacked that inefficiency directly, by treating the switching pulse as something to be optimized rather than assumed. Instead of hitting a magnetic bit with a simple pulse, they solve mathematically for the waveform that flips the magnetization with the least wasted energy. In simulation the saving is dramatic — ScienceDaily reports a reduction of several orders of magnitude against today's leading technologies, bringing future devices surprisingly close to the fundamental limit. The appealing part is how portable the idea is: nothing depends on an exotic new material, so the same optimization should carry over to bits switched by electrical currents or by ultrafast lasers.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260906170132.htm",
+    "published_at": "2026-09-06",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "heat-thermo"
+  ],
+  "tags": [
+    "news",
+    "efficiency"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-10",
+  "date": "2026-09-06",
+  "related": [
+    {
+      "id": "card_c00178",
+      "slug": "altermagnets-a-new-class-of-magnet",
+      "type": "news",
+      "title": "Altermagnets: A Third Kind of Magnet",
+      "hook": "For a century, magnets came in two flavors. A new class called altermagnets blends the best of both — and a flaw in a diamond could be the tool that finally spots them.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-23"
+    },
+    {
+      "id": "card_5fb13c",
+      "slug": "light-controlled-magnetism-2d-materials",
+      "type": "news",
+      "title": "Quantum breakthrough links light and magnetism in atomically thin materials",
+      "hook": "In materials just atoms thick, light doesn't just illuminate anymore — it can directly flip magnetic behavior, a step toward memory and quantum devices run purely on light.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_ebb9cd#0",
+      "format": "quiz",
+      "prompt": "Where does the energy saving in this magnetic memory scheme come from?",
+      "choices": [
+        {
+          "text": "Mathematically optimizing the shape of the pulse used to flip each bit",
+          "correct": true
+        },
+        {
+          "text": "Cooling the memory chip to cryogenic temperatures",
+          "correct": false
+        },
+        {
+          "text": "Replacing magnetic storage with optical storage",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNo exotic material or new physics is required — the win is in the control waveform.\nA better-shaped pulse steers the magnetization where it needs to go with far less\nwasted energy.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ebb9cd#1",
+      "format": "flip",
+      "prompt": "What is notable about how close this method gets to the 'fundamental physical limit'?",
+      "back_html": "\u003cp\u003eSimulations suggest it approaches the hard thermodynamic floor for processing a bit\nof information — a limit set by physics itself, not by engineering, and one real\ndevices normally miss by many orders of magnitude.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ebb9cd#2",
+      "format": "flip",
+      "prompt": "Why might this idea generalize beyond magnetic memory?",
+      "back_html": "\u003cp\u003eBecause the insight is about control, not hardware. The same optimization approach\nshould apply to switching driven by electrical currents or by ultrafast laser pulses.\u003c/p\u003e"
+    }
+  ]
+}

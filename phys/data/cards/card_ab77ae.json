@@ -1,0 +1,125 @@
+{
+  "id": "card_ab77ae",
+  "slug": "gw250114-horizon-echo-test",
+  "type": "paper",
+  "title": "Does a Black Hole's Horizon Echo? GW250114 Says No",
+  "hook": "If black holes had a reflective surface instead of a true horizon, a merger signal should come with a delayed echo. In the loud GW250114 event, there isn't one.",
+  "key_points": [
+    "A true event horizon absorbs everything; an 'exotic compact object' with a surface could reflect some waves back.",
+    "Reflected waves would leak out as a delayed echo after the merger's main gravitational-wave signal.",
+    "The authors built an echo template from GW250114's 'Direct Wave', a prompt component of its ringdown.",
+    "They found no echo, limiting surface reflectivity to under 6% — under 0.4% of the energy reflected.",
+    "The bound holds for surfaces from 0.1 remnant masses down to a Planck length outside the would-be horizon."
+  ],
+  "content_html": "\u003cp\u003eThe defining feature of a black hole is its event horizon: a one-way surface that absorbs everything. Some speculative alternatives — exotic compact objects — replace it with a surface that could reflect part of what falls in. R. Prasad, Subhodeep Sarkar and Sudipta Sarkar use the exceptionally loud merger GW250114 to test this directly, and find no sign of reflection.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eGW250114's ringdown contains a recently identified prompt component, the Direct Wave, that isn't one of the remnant's ordinary quasinormal \u0026quot;ringing\u0026quot; modes. If the remnant had a partially reflecting surface, inward-going plunge radiation would bounce off it and leak back out as a delayed echo of that Direct Wave, with amplitude set by the reflectivity. The authors build such an echo template, normalized to the observed Direct Wave, and search quasinormal-mode-filtered data. The result: no echo (ln B = −2.9), and a 90% bound on reflectivity below 0.06 — less than 0.4% of the energy reflected — for surfaces anywhere from 0.1 remnant masses to a Planck length outside where the horizon would be. They pitch this as turning the prompt ringdown into a direct test of horizon reflectivity.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "R. Prasad",
+      "Subhodeep Sarkar",
+      "Sudipta Sarkar"
+    ],
+    "url": "https://arxiv.org/abs/2610.12429",
+    "published_at": "2026-10-08",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-12",
+  "date": "2026-10-08",
+  "related": [
+    {
+      "id": "card_80b0d1",
+      "slug": "gw250114-quadratic-ringdown-mode",
+      "type": "paper",
+      "title": "Measuring Gravity's Echo of Itself",
+      "hook": "A merged black hole rings like a bell — and general relativity predicts some tones come from the others interacting. A first measurement of that coupling from GW250114 matches Einstein.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-24"
+    },
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a9dd8c",
+      "slug": "gravastar-instead-of-black-hole",
+      "type": "news",
+      "title": "What If a Dying Star Made a Universe, Not a Black Hole?",
+      "hook": "A new theoretical study floats a wild alternative to the black hole: a collapsing star might birth a tiny dark-energy-filled universe inside itself, halting the crush before a singularity forms.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-14"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_ab77ae#0",
+      "format": "flip",
+      "prompt": "Why would a reflective surface instead of a horizon produce gravitational-wave 'echoes'?",
+      "back_html": "\u003cp\u003eWaves falling inward would bounce off the surface and partly leak back out through the\ngravitational potential barrier, arriving as a \u003cstrong\u003edelayed echo\u003c/strong\u003e after the main signal.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ab77ae#1",
+      "format": "quiz",
+      "prompt": "What did the search for echoes in GW250114 find?",
+      "choices": [
+        {
+          "text": "No echo; reflectivity is below about 6%, so under 0.4% of the energy could be reflected",
+          "correct": true
+        },
+        {
+          "text": "A clear echo proving the remnant is an exotic compact object",
+          "correct": false
+        },
+        {
+          "text": "An echo too faint to measure, so no limit could be set",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe data disfavor an echo (ln B = −2.9), giving a 90% bound |R| \u0026lt; 0.06 — consistent with a\ntrue, perfectly absorbing horizon.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ab77ae#2",
+      "format": "flip",
+      "prompt": "What makes GW250114's 'Direct Wave' useful for this test?",
+      "back_html": "\u003cp\u003eIt is a prompt, non-quasinormal part of the ringdown; any echo would be a reflected copy of it,\nso it can \u003cstrong\u003enormalize the echo template\u003c/strong\u003e for a null test of reflectivity.\u003c/p\u003e"
+    }
+  ]
+}

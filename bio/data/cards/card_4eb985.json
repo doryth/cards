@@ -1,0 +1,142 @@
+{
+  "id": "card_4eb985",
+  "slug": "creatine-feedback-regulation",
+  "type": "paper",
+  "title": "Creatine Shuts Down Its Own Production — at Two Levels",
+  "hook": "When cells have enough creatine, they make less. A new study shows how: creatine both slows its key enzyme's gene and speeds up the destruction of its mRNA.",
+  "key_points": [
+    "Creatine and phosphocreatine act as an energy buffer that keeps a cell's ATP/ADP balance stable.",
+    "Cells either import creatine or make it, starting with the enzyme AGAT.",
+    "Creatine represses AGAT — a negative feedback loop — but how was unknown.",
+    "It slows transcription of the AGAT gene, via an 88-nucleotide promoter region.",
+    "It also speeds up degradation of AGAT mRNA, a second, post-transcriptional brake."
+  ],
+  "content_html": "\u003cp\u003eCells keep their energy supply steady partly with creatine: creatine and phosphocreatine shuttle energy around to keep the ratio of ATP to ADP stable. Cells get creatine by importing it or making it, and synthesis is kept in check by a negative feedback loop in which creatine represses AGAT, the enzyme that starts the pathway. Lee, Schulze and colleagues, in the Journal of Inherited Metabolic Disease, worked out how.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn several human cell lines, extra creatine lowered AGAT mRNA and protein in a dose- and time-dependent way. Deleting parts of the AGAT promoter pinpointed an 88-nucleotide stretch needed for the response, and nascent-RNA labeling confirmed creatine slows transcription of the gene. But that wasn't the whole story: creatine also made AGAT mRNA break down faster. The result is a two-level brake, a neat example of how cells fine-tune metabolism by controlling gene expression at more than one step.\u003c/p\u003e",
+  "source": {
+    "name": "Journal of Inherited Metabolic Disease",
+    "authors": [
+      "Lee A",
+      "Tropak M",
+      "Wang D",
+      "Tkachyova I",
+      "Matthew K",
+      "Atienza J",
+      "Schulze A"
+    ],
+    "url": "https://doi.org/10.1002/jimd.70287",
+    "published_at": "2027-01-01",
+    "license": "© the authors"
+  },
+  "topic_ids": [
+    "molecules-of-life",
+    "energy-in-life"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-14",
+  "date": "2027-01-01",
+  "related": [
+    {
+      "id": "card_32c407",
+      "slug": "atp-energy-currency",
+      "type": "concept",
+      "title": "ATP: The Cell's Energy Currency",
+      "hook": "Cells don't store usable energy as sugar or fat alone — they spend it through ATP, a tiny rechargeable molecule that powers almost everything they do.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_9d1582",
+      "slug": "enzymes",
+      "type": "concept",
+      "title": "Enzymes: Life's Catalysts",
+      "hook": "The chemical reactions that keep you alive would crawl too slowly to matter — enzymes speed them up millions of times without being used up themselves.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_88ba5a",
+      "slug": "from-dna-to-protein",
+      "type": "concept",
+      "title": "From DNA to Protein: The Central Dogma",
+      "hook": "Your DNA is a recipe book locked in the nucleus — so the cell copies a single recipe to RNA, carries it out, and reads it to build a protein.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_82a753",
+      "slug": "homeostasis",
+      "type": "concept",
+      "title": "Homeostasis: Staying Balanced",
+      "hook": "Your body works hard to keep its inside world steady — temperature, water, blood sugar — no matter what's happening outside. That balancing act is homeostasis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_88ba5a",
+      "slug": "from-dna-to-protein",
+      "type": "concept",
+      "title": "From DNA to Protein: The Central Dogma",
+      "hook": "Your DNA is a recipe book locked in the nucleus — so the cell copies a single recipe to RNA, carries it out, and reads it to build a protein.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_4eb985#0",
+      "format": "flip",
+      "prompt": "What is the negative feedback loop in creatine synthesis?",
+      "back_html": "\u003cp\u003eThe product, \u003cstrong\u003ecreatine\u003c/strong\u003e, represses \u003cstrong\u003eAGAT\u003c/strong\u003e, the enzyme that starts its own synthesis —\nso more creatine means less made.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4eb985#1",
+      "format": "quiz",
+      "prompt": "How does creatine reduce AGAT, according to the study?",
+      "choices": [
+        {
+          "text": "It slows AGAT gene transcription and speeds up AGAT mRNA degradation",
+          "correct": true
+        },
+        {
+          "text": "It only blocks the AGAT enzyme's active site, like ornithine",
+          "correct": false
+        },
+        {
+          "text": "It deletes the AGAT gene from the genome",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors found a \u003cstrong\u003edual mechanism\u003c/strong\u003e: transcriptional (via a promoter region) and\npost-transcriptional (faster mRNA breakdown).\u003c/p\u003e"
+    },
+    {
+      "id": "card_4eb985#2",
+      "format": "quiz",
+      "prompt": "What role does the creatine–phosphocreatine system play in cells?",
+      "choices": [
+        {
+          "text": "It buffers the ATP/ADP balance to keep energy supply stable",
+          "correct": true
+        },
+        {
+          "text": "It stores genetic information",
+          "correct": false
+        },
+        {
+          "text": "It forms the cell membrane",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePhosphocreatine acts as an energy reserve that helps keep ATP/ADP levels steady.\u003c/p\u003e"
+    }
+  ]
+}

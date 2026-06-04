@@ -1,0 +1,114 @@
+{
+  "id": "card_ae8102",
+  "slug": "ai-agents-beat-qubit-code-tables",
+  "type": "paper",
+  "title": "Random Codes, Pruned Smartly, Beat the Quantum Code Tables",
+  "hook": "The standard tables of best-known quantum error-correcting codes just lost 1,873 entries — to random codes with their weak spots cut out, found by a search run by AI agents.",
+  "key_points": [
+    "Grassl's tables list the best-known distance for qubit stabilizer codes of each size.",
+    "192 new codes beat the listed bound by one or two, lifting 1,873 table entries via standard propagation rules.",
+    "Recipe: a random Clifford encoder, then 'expurgation' — promoting a few logical operators to stabilizers to kill low-weight ones.",
+    "Every distance is certified exactly, with exhaustive enumeration of up to 4×10^13 Pauli operators.",
+    "A counting argument explains it: the tables are beatable wherever their best codes are no better than random.",
+    "The search was run by AI agents; codes, certificates and a checker are public."
+  ],
+  "content_html": "\u003cp\u003eFor each size of quantum error-correcting code, Markus Grassl's widely used tables record the best distance anyone has achieved. Marin Girard reports on arXiv 192 new binary stabilizer codes (lengths 53–254, distances 5–13) that beat those listings — enough, through standard propagation rules, to raise 1,873 entries.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe method is almost brute simple: take a random Clifford encoder, enumerate every logical operator lighter than the target distance, and promote a few logical operators to stabilizers so each light one is caught. Distances are certified exactly — lower bounds by exhaustive enumeration of up to 4×10^13 Pauli operators, upper bounds by an explicit logical operator. A counting argument explains the win: expurgated random codes hold about eight more logical qubits than typical random ones, so they beat the table wherever its best is no better than random, with the biggest gains at large length and distance. The same count predicts 619 more improvable spots. Notably, the search was run by AI agents, and everything needed to check it is public.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Marin Girard"
+    ],
+    "url": "https://arxiv.org/abs/2611.08744",
+    "published_at": "2026-11-05",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-09",
+  "date": "2026-11-05",
+  "related": [
+    {
+      "id": "card_b6cd84",
+      "slug": "ai-scientist-designs-error-correcting-codes",
+      "type": "paper",
+      "title": "An AI That Invents Quantum Error-Correcting Codes",
+      "hook": "Designing a good quantum code means balancing code structure, hardware layout, syndrome extraction and decoding at once. An LLM-driven search now beats the standard codes at equal qubit budgets.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-28"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_7fc51e",
+      "slug": "llms-discover-better-quantum-circuits",
+      "type": "paper",
+      "title": "Language Models Find Leaner Quantum Circuits",
+      "hook": "Pair an LLM that proposes circuit designs with an independent checker that scores them, and the loop beat state-of-the-art quantum circuits on seven of eight tasks.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-15"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_ae8102#0",
+      "format": "flip",
+      "prompt": "What does 'expurgation' do to a random stabilizer code?",
+      "back_html": "\u003cp\u003eIt enumerates logical operators lighter than the target distance and promotes a few logical operators\nto stabilizers so each low-weight one anticommutes with one — removing them and raising the distance.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ae8102#1",
+      "format": "quiz",
+      "prompt": "Why could random codes beat entries in a curated table of best-known codes?",
+      "choices": [
+        {
+          "text": "Many table entries are no better than a typical random code, and expurgated random codes do better than typical",
+          "correct": true
+        },
+        {
+          "text": "The table's codes were found to contain calculation errors",
+          "correct": false
+        },
+        {
+          "text": "Random codes use more physical qubits than the table allows",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA first-moment count shows expurgated random codes carry about eight more logical qubits than typical\nrandom codes, so they win wherever the table's best is merely random-quality.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ae8102#2",
+      "format": "flip",
+      "prompt": "How are the new codes' distances made trustworthy?",
+      "back_html": "\u003cp\u003eLower bounds come from exhaustive meet-in-the-middle enumeration of Pauli operators; upper bounds from an\nexplicit logical operator of that weight. Codes, certificates and an independent checker are public.\u003c/p\u003e"
+    }
+  ]
+}

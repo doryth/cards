@@ -1,0 +1,77 @@
+{
+  "id": "card_b64f9a",
+  "slug": "two-photon-interference-hbt-hom",
+  "type": "paper",
+  "title": "Two-Particle Interference: Hanbury Brown–Twiss and Hong–Ou–Mandel",
+  "hook": "Two landmark quantum optics experiments depend on particles interfering with each other, not just themselves. A new review argues the two effects are closely related.",
+  "key_points": [
+    "Hanbury Brown–Twiss (HBT) and Hong–Ou–Mandel (HOM) are classic experiments built on two-particle interference.",
+    "In both, what matters is correlations between detections — whether particles tend to arrive together or apart.",
+    "Many variants followed the originals, including versions with atoms in place of photons.",
+    "Christoph Westbrook's pedagogical chapter argues HBT and HOM are closely related effects, not separate curiosities."
+  ],
+  "content_html": "\u003cp\u003eMost people meet quantum interference through one particle at a time: a photon or electron going through two slits and interfering with itself. Two of the most instructive experiments in quantum optics work differently — they depend on two particles interfering. Christoph Westbrook's pedagogical chapter (arXiv, October 2026) walks through both: the Hanbury Brown–Twiss experiment and the Hong–Ou–Mandel experiment.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn these experiments, the interesting signal lives in correlations: how often two detectors click together, or whether two particles meeting at a beam splitter tend to leave together or separately. Since the original demonstrations, many variants have appeared, including ones where atoms rather than photons do the interfering — which helps separate what is special about light from what is general about identical quantum particles.\u003c/p\u003e\n\u003cp\u003eThe chapter's central argument is that HBT and HOM, often taught as separate topics, are closely related effects. It is a good entry point for anyone who wants to understand why \u0026quot;which particle went where\u0026quot; can be a meaningless question in quantum mechanics.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Christoph I Westbrook"
+    ],
+    "url": "https://arxiv.org/abs/2610.30002",
+    "published_at": "2026-10-21",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "tutorial"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-22",
+  "date": "2026-10-21",
+  "related": [
+    {
+      "id": "card_85a233",
+      "slug": "photon-polariton-quantum-interference",
+      "type": "paper",
+      "title": "A Quantum Handshake Between Light and a Metal Ripple",
+      "hook": "Turn a single photon into a wave of jiggling electrons on a metal surface and it stays quantum-mechanically identical to the photon it came from — proof the conversion loses nothing.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-02"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b64f9a#0",
+      "format": "flip",
+      "prompt": "What sets HBT and HOM apart from the familiar single-particle double-slit interference?",
+      "back_html": "\u003cp\u003eThey rely on \u003cstrong\u003etwo-particle interference\u003c/strong\u003e: the signal shows up in correlations between two\ndetections, not in where a single particle lands.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b64f9a#1",
+      "format": "quiz",
+      "prompt": "Which statement matches the review's main argument about HBT and HOM?",
+      "choices": [
+        {
+          "text": "The two effects are closely related manifestations of two-particle interference",
+          "correct": true
+        },
+        {
+          "text": "HBT is purely classical while HOM is purely quantum, so they are unrelated",
+          "correct": false
+        },
+        {
+          "text": "Both only work with photons and cannot be done with atoms",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWestbrook argues the effects are closely related, and notes variants that use atoms instead of\nphotons as the interfering particles.\u003c/p\u003e"
+    }
+  ]
+}

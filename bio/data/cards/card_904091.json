@@ -1,0 +1,121 @@
+{
+  "id": "card_904091",
+  "slug": "savanna-trees-evolve-fire-resistance",
+  "type": "paper",
+  "title": "When Is It Worth It for a Tree to Fireproof Itself?",
+  "hook": "Thick bark saves a savanna tree in a fire but slows its growth. A model finds a tipping point: enough fires, and the armor pays off.",
+  "key_points": [
+    "Many savanna trees survive frequent fires with defenses such as thick bark, but grow more slowly.",
+    "In this model, resistance evolves once fires are frequent enough to outweigh that growth cost.",
+    "What matters is the long-term frequency of fires, not the timing of each one.",
+    "If fires strike regardless of vegetation, evolution maximizes average tree biomass, not fire resistance.",
+    "So less fire-resistant trees aren't necessarily doing worse."
+  ],
+  "content_html": "\u003cp\u003eSavannas are among the most frequently burnt ecosystems on Earth, and their trees face a\nchoice: invest in protection such as thick bark, or grow faster. Amelie Sims, Lukas Eigentler,\nand Mrinal Kanti Pal modeled how evolution settles it.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe answer is a threshold. Fire resistance evolves when fires come often enough that better\nsurvival outweighs slower growth, though under some trade-off shapes it can appear below that\npoint too. The timing of individual fires doesn't matter, only how frequent they are over the\nlong run.\u003c/p\u003e\n\u003cp\u003eThere is a twist for anyone judging a savanna's health. When fires strike independently of the\nvegetation, evolution maximizes average tree biomass, not toughness. So a population's fire\nresistance alone is a poor guide to how well it holds up under repeated fires. The work is an\narXiv preprint and a model, not a field study.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Amelie Sims",
+      "Lukas Eigentler",
+      "Mrinal Kanti Pal"
+    ],
+    "url": "https://arxiv.org/abs/2612.39007",
+    "published_at": "2026-12-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "evolution",
+    "plants",
+    "ecology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-28",
+  "date": "2026-12-23",
+  "related": [
+    {
+      "id": "card_89dd5d",
+      "slug": "natural-selection",
+      "type": "concept",
+      "title": "Natural Selection",
+      "hook": "No designer, no goal — just heritable variation, a struggle to survive, and the slow accumulation of whatever happens to work. That's how life adapts.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d50d41",
+      "slug": "animal-adaptations",
+      "type": "concept",
+      "title": "Animal Adaptations",
+      "hook": "A camel's hump, a chameleon's color, a polar bear's fat — these aren't accidents. Each is a trait shaped over generations to fit a particular way of life.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_74ae50",
+      "slug": "biomes-of-the-world",
+      "type": "concept",
+      "title": "Biomes of the World",
+      "hook": "Deserts, rainforests, tundra, ocean — Earth sorts its life into great zones, each shaped mostly by temperature and rainfall, with similar communities appearing wherever the climate repeats.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_aa2c1d",
+      "slug": "how-plants-are-built",
+      "type": "concept",
+      "title": "How a Plant Is Built",
+      "hook": "Most plants are made of three working parts — roots that drink, stems that lift, and leaves that catch sunlight — and together they turn dirt and light into a living thing.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_89dd5d",
+      "slug": "natural-selection",
+      "type": "concept",
+      "title": "Natural Selection",
+      "hook": "No designer, no goal — just heritable variation, a struggle to survive, and the slow accumulation of whatever happens to work. That's how life adapts.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_904091#0",
+      "format": "flip",
+      "prompt": "Why don't all savanna trees evolve the thickest possible bark?",
+      "back_html": "\u003cp\u003eFire resistance is a \u003cstrong\u003etrade-off\u003c/strong\u003e. It improves survival in a fire but slows growth, so it\nonly pays when fires are frequent enough.\u003c/p\u003e"
+    },
+    {
+      "id": "card_904091#1",
+      "format": "quiz",
+      "prompt": "In the model, which feature of fires shapes how resistant trees become?",
+      "choices": [
+        {
+          "text": "Their long-term frequency",
+          "correct": true
+        },
+        {
+          "text": "The exact timing of each fire",
+          "correct": false
+        },
+        {
+          "text": "The season of the first fire",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe most common trait depended on the fire regime only through its long-term frequency,\neven when fires were randomly timed.\u003c/p\u003e"
+    }
+  ]
+}

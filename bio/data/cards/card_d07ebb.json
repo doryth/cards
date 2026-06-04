@@ -1,0 +1,115 @@
+{
+  "id": "card_d07ebb",
+  "slug": "competitive-exclusion-counterexample",
+  "type": "paper",
+  "title": "A Loophole in One of Ecology's Oldest Rules",
+  "hook": "Two species, one food source: the thriftier one should always win. Mathematicians just built a case where the loser never leaves.",
+  "key_points": [
+    "Competitive exclusion says that when species fight over one limiting resource, the best competitor drives out the rest.",
+    "In a chemostat, a tank with steady inflow and outflow, the winner should be the species that survives on the least food.",
+    "Researchers constructed a two-species case where both persist forever, cycling instead of settling down.",
+    "The trick needs unequal removal rates: one species is lost from the tank twice as fast as the other.",
+    "One counterexample disproves the general conjecture, but it doesn't show that such cycles are common in nature."
+  ],
+  "content_html": "\u003cp\u003ePut two microbes in a tank with one limiting nutrient, and theory says only one survives: whichever\ncan break even on the least food. Junping Shi and Yixiang Wu have now disproved a long-standing\ngeneral version of that claim.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe setting is a chemostat, where fresh nutrient flows in while liquid and cells flow out. The\nconjecture said the thriftiest species always wins, even if the species are removed at different\nrates. The authors constructed growth curves, with one species removed twice as fast as the other,\nfor which the nutrient and both populations cycle forever without anyone dying out.\u003c/p\u003e\n\u003cp\u003eThis is a mathematical result in an arXiv preprint. The authors' computations suggest the cycle is\nprobably a delicate one that nearby populations would drift away from, so don't expect to spot it\neasily in a real tank. The broader lesson is that \u0026quot;the best competitor wins\u0026quot; is a strong rule of\nthumb that depends on its assumptions.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Junping Shi",
+      "Yixiang Wu"
+    ],
+    "url": "https://arxiv.org/abs/2612.45542",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "ecology",
+    "microbiology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_cfa5ee",
+      "slug": "third-species-enables-coexistence",
+      "type": "paper",
+      "title": "How a Third Species Can Stop Two Rivals From Wiping Each Other Out",
+      "hook": "Test microbes two at a time and one always wins. Put them all together and they can coexist, if one of them cleans up the others' toxins.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "card_896d6c",
+      "slug": "population-dynamics",
+      "type": "concept",
+      "title": "Population Dynamics",
+      "hook": "No population grows forever. Food, space, and predators set a ceiling — and the dance between growth and limits drives booms, crashes, and balance.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_f223e2",
+      "slug": "environment-switching-survival",
+      "type": "paper",
+      "title": "A Species That Always Loses Can Still Win — By Switching Fast Enough",
+      "hook": "A predator doomed to extinction in either of two environments can persist forever if the environment keeps flipping between them fast enough — a twist with a warning for drug-cycling strategies.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-05"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_896d6c",
+      "slug": "population-dynamics",
+      "type": "concept",
+      "title": "Population Dynamics",
+      "hook": "No population grows forever. Food, space, and predators set a ceiling — and the dance between growth and limits drives booms, crashes, and balance.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d07ebb#0",
+      "format": "flip",
+      "prompt": "What does the competitive exclusion principle predict?",
+      "back_html": "\u003cp\u003eWhen species compete for \u003cstrong\u003eone limiting resource\u003c/strong\u003e, the best competitor ends up driving\nout the others.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d07ebb#1",
+      "format": "quiz",
+      "prompt": "In the counterexample, how do the two species manage to persist together?",
+      "choices": [
+        {
+          "text": "Their populations and the nutrient keep cycling",
+          "correct": true
+        },
+        {
+          "text": "They settle at a steady balance point",
+          "correct": false
+        },
+        {
+          "text": "They switch to eating different nutrients",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe solution is periodic: food and both populations rise and fall without any of them\nreaching zero.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d07ebb#2",
+      "format": "flip",
+      "prompt": "Why is a single constructed example enough to overturn the conjecture?",
+      "back_html": "\u003cp\u003eThe conjecture claimed the thriftiest species wins in \u003cstrong\u003eevery\u003c/strong\u003e such case. One valid\nexception makes that false, however rare it is.\u003c/p\u003e"
+    }
+  ]
+}

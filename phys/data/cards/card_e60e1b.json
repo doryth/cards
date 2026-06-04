@@ -1,0 +1,110 @@
+{
+  "id": "card_e60e1b",
+  "slug": "milligram-rotor-free-particle-control",
+  "type": "paper",
+  "title": "Quantum Measurement Tames a Free-Floating Milligram",
+  "hook": "Textbook quantum mechanics starts with the free particle, yet controlling a massive one has eluded labs. A 1-milligram rotor, watched continuously, was localized to an effective 140 nanokelvin.",
+  "key_points": [
+    "Quantum control of massive oscillators has advanced, but free (unconfined) masses were out of reach.",
+    "The free-particle regime is low-frequency, where dissipation and environmental noise dominate.",
+    "A suspended 1 mg rotor showed damping of only 7 nHz, letting its thermal motion be resolved directly.",
+    "Continuous quantum measurement localized the motion to conditional states as cold as 140 nK.",
+    "That's two orders of magnitude colder than earlier tabletop optomechanics, and it already constrains modified quantum mechanics."
+  ],
+  "content_html": "\u003cp\u003eThe free particle is the first system every quantum mechanics course solves, but in the lab it is the hardest to tame when the particle is big. Oscillators — masses on springs — have been pushed into the quantum regime at ever larger sizes; a mass with no spring at all lives at very low frequencies, where friction and environmental noise overwhelm its motion.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eUmang Mishra, Teodor Strömberg and colleagues report on arXiv a suspended 1-milligram rotor that behaves as a free particle with exceptional isolation: its damping rate is just 7 nHz, low enough that they directly resolve its thermal fluctuations. Pairing that isolation with a low-noise measurement scheme, they continuously monitor the rotor and use the measurement record to localize its otherwise unconfined motion. The resulting conditional states have entropic temperatures as low as 140 nK — about two orders of magnitude below previous tabletop optomechanics. The authors put the regime straight to work, setting new constraints on proposed modifications of quantum mechanics and benchmarking how entanglement competes with decoherence for massive objects.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Umang Mishra",
+      "Teodor Strömberg",
+      "Gabriela Valencia-Guzman",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2611.03159",
+    "published_at": "2026-11-02",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-05",
+  "date": "2026-11-02",
+  "related": [
+    {
+      "id": "card_dc491e",
+      "slug": "squeezing-a-levitated-nanoparticle",
+      "type": "paper",
+      "title": "Squeezing a Speck of Glass at Room Temperature",
+      "hook": "Quantum-squeezed mechanical motion normally demands a dilution fridge. This team squeezed a levitated nanoparticle 11 dB below vacuum noise in 250 nanoseconds — in a room-temperature vacuum chamber.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_b7f136",
+      "slug": "quantum-back-action-on-a-40-kilogram-mirror",
+      "type": "paper",
+      "title": "Dodging Heisenberg on a 40-Kilogram Mirror",
+      "hook": "Watching something precisely enough kicks it — that's quantum back-action, and in LIGO it kicks 40 kilograms of glass. The team just cancelled almost half of that kick.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_e60e1b#0",
+      "format": "flip",
+      "prompt": "Why is a free mass harder to control quantum-mechanically than an oscillator?",
+      "back_html": "\u003cp\u003eFree-particle dynamics live at very low frequencies, where dissipation and environmental noise\nswamp the motion — so extreme isolation and low-noise measurement are needed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e60e1b#1",
+      "format": "quiz",
+      "prompt": "How did the team 'localize' a rotor that has no restoring force?",
+      "choices": [
+        {
+          "text": "Continuous quantum measurement of its motion produced well-defined conditional states",
+          "correct": true
+        },
+        {
+          "text": "They clamped it with a stiff mechanical spring",
+          "correct": false
+        },
+        {
+          "text": "They cooled the whole apparatus to 140 nK in a cryostat",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe 140 nK is an entropic temperature of the measurement-conditioned state, not the lab\ntemperature — measurement itself provides the control.\u003c/p\u003e"
+    }
+  ]
+}

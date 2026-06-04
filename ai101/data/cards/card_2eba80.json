@@ -1,0 +1,99 @@
+{
+  "id": "card_2eba80",
+  "slug": "anthropic-biology-conjecture-grants",
+  "type": "news",
+  "title": "Claude Has Thousands of Biology Ideas. Anthropic Will Pay Scientists to Test Them",
+  "hook": "Anthropic says its Claude agents have come up with tens of thousands of possible biology discoveries. None count until a real lab tests them, so it's offering up to $100 million in grants.",
+  "key_points": [
+    "Anthropic says Claude agents have generated \"tens of thousands\" of potential biology discoveries.",
+    "The company calls them conjectures: ideas that still need checking in the real world.",
+    "It's offering up to $100 million in grants for human scientists to test them.",
+    "An AI-generated hypothesis isn't a discovery until experiments back it up.",
+    "Biologists are split on the first 250-plus published: \"trivialities\" to some, \"legitimately cool\" to others."
+  ],
+  "content_html": "\u003cp\u003eAI can now produce scientific ideas far faster than anyone can check them. Anthropic says its Claude agents have generated \u0026quot;tens of thousands\u0026quot; of potential discoveries in biology, The Verge's Robert Hart reported on December 18, 2026. To find out which ones are real, the company is offering up to $100 million in grants to human scientists who test Claude's \u0026quot;conjectures\u0026quot; in the real world.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe word choice matters. A conjecture is a plausible idea that hasn't been proven yet. Coming up with hypotheses is only the first step in science. Most of the work, and most of the cost, is in designing experiments and running them in a lab. Ars Technica, carrying Wired's coverage, sums it up: Anthropic wants to solve biology, and it needs scientists' help.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eUpdate, December 21:\u003c/strong\u003e MIT Technology Review's James O'Donnell reports that Anthropic has published more than 250 of the conjectures, and that biologists are split. A Johns Hopkins professor called them \u0026quot;trivialities,\u0026quot; while UC Berkeley's Michael Eisen called them \u0026quot;legitimately cool\u0026quot; thesis proposals. The filtering was steep: Claude generated 2.3 million leads, and only 690 reached expert reviewers. Grants run up to $120,000 each, with six months to publish, which one biologist said is too short to test most of the ideas.\u003c/p\u003e\n\u003cp\u003eSo treat headlines about AI \u0026quot;discoveries\u0026quot; with care. Until the experiments come back, what Claude has made is a very long to-do list for scientists.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Robert Hart"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "published_at": "2026-12-18",
+    "license": "© The Verge (linked, not reproduced); see also Ars Technica / Wired and MIT Technology Review coverage"
+  },
+  "topic_ids": [
+    "ai-healthcare",
+    "ai-hype",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-21",
+  "date": "2026-12-18",
+  "related": [
+    {
+      "id": "card_496fc9",
+      "slug": "when-ai-makes-discovery",
+      "type": "news",
+      "title": "When Can We Say AI Made a Scientific Discovery?",
+      "hook": "Anthropic now runs a biology lab where Claude agents come up with ideas and humans run the experiments. So who made the discovery?",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-28"
+    },
+    {
+      "id": "card_63018c",
+      "slug": "claude-science-launch",
+      "type": "news",
+      "title": "Anthropic Launches Claude Science, an AI Lab Assistant for Researchers",
+      "hook": "Anthropic's new Claude Science autonomously runs experiments for researchers — the same 'give it a goal, let it work' approach behind Claude Code, now aimed at biology and chemistry.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-30"
+    },
+    {
+      "id": "card_282b12",
+      "slug": "claude-crispr-like-discovery",
+      "type": "news",
+      "title": "Anthropic Says Claude Found a Crispr-Like Enzyme System",
+      "hook": "The first result from Anthropic's new wet lab: Claude, the company says, 'autonomously discovered' a gene-editing-style enzyme system. Big if confirmed — and a claim to hold loosely until it is.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_2eba80#0",
+      "format": "flip",
+      "prompt": "Why does Anthropic call Claude's biology ideas \"conjectures\" rather than discoveries?",
+      "back_html": "\u003cp\u003eThey are untested ideas. They only become discoveries if human scientists run real\nexperiments that back them up.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2eba80#1",
+      "format": "quiz",
+      "prompt": "What is Anthropic's up-to-$100 million grant program for?",
+      "choices": [
+        {
+          "text": "Paying scientists to test Claude's biology conjectures in the real world",
+          "correct": true
+        },
+        {
+          "text": "Training a new Claude model on medical records",
+          "correct": false
+        },
+        {
+          "text": "Building hospitals that use Claude for diagnosis",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eClaude can generate ideas at huge scale. The grants fund the human lab work needed to\ncheck whether any of them hold up.\u003c/p\u003e"
+    }
+  ]
+}

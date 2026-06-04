@@ -1,0 +1,97 @@
+{
+  "id": "card_1426bf",
+  "slug": "whittaker-ai-private-messaging",
+  "type": "news",
+  "title": "Signal's President: AI Could End Private Messaging Within Two Years",
+  "hook": "Encrypted apps protect your messages in transit. Meredith Whittaker, who runs Signal, warns that AI could make private messaging impossible within two years anyway.",
+  "key_points": [
+    "Meredith Whittaker is president of the Signal Foundation and cofounder of the AI Now Institute.",
+    "On a Verge podcast with Nilay Patel, she warned that AI could end private messaging within two years.",
+    "Her work on AI and on secure messaging, once separate, has now converged.",
+    "Encryption guards messages in transit; AI on your device or in your apps can still reach them."
+  ],
+  "content_html": "\u003cp\u003eMeredith Whittaker leads the Signal Foundation, the nonprofit behind the encrypted messaging app Signal, and cofounded the AI Now Institute, an independent AI research group. On a Verge podcast interview with Nilay Patel (December 17, 2026), she warned that AI could end private messaging within two years. As Patel puts it, her two areas of work used to be fairly separate, and now they aren't.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWhy would AI matter to an encrypted app? Encryption protects a message while it travels between phones. AI assistants and agents work at the ends, on your device and inside your apps, where messages are already unlocked and readable. This deck has covered how Signal started blocking AI assistants from screenshotting chats for exactly this reason.\u003c/p\u003e\n\u003cp\u003eThe episode also touches on cybersecurity and post-quantum encryption. It's worth a listen if you rely on private messaging.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Nilay Patel"
+    ],
+    "url": "https://theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "published_at": "2026-12-17",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-21",
+  "date": "2026-12-17",
+  "related": [
+    {
+      "id": "card_1cd161",
+      "slug": "signal-blocks-ai-screen-reading",
+      "type": "news",
+      "title": "Signal Is Blocking AI Assistants From Reading Your Chats",
+      "hook": "Phone AI assistants increasingly 'look' at your screen to help you. Signal says that undermines its privacy promise, so it's blocking screenshots to keep AI agents out of your messages.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-11-20"
+    },
+    {
+      "id": "card_1ecc91",
+      "slug": "ai-threat-to-encryption-explained",
+      "type": "news",
+      "title": "Could AI Break Encryption? What Keeps Your Data Locked, Explained",
+      "hook": "Encryption works because some math is easy one way and brutally hard in reverse. A rumor that AI had found a shortcut showed why that matters, and why the world is already switching locks.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "card_8d6659",
+      "slug": "ai-agent-privacy-promises",
+      "type": "news",
+      "title": "Every AI Agent Promises Privacy. Can They Keep It?",
+      "hook": "Meta pitched Muse as the safe agent. Now OpenAI pitches Dots as safer than Muse. Agents need far more of your data than chatbots, so the promise matters, and so does the track record.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_1426bf#0",
+      "format": "flip",
+      "prompt": "What is Meredith Whittaker's warning about AI and private messaging?",
+      "back_html": "\u003cp\u003eThat AI could end private messaging within about two years, even for encrypted apps\nlike Signal.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1426bf#1",
+      "format": "quiz",
+      "prompt": "Why can AI threaten private messages even when an app is encrypted?",
+      "choices": [
+        {
+          "text": "Encryption protects messages in transit, but AI on your device can still read them",
+          "correct": true
+        },
+        {
+          "text": "Encrypted apps send copies of every message to AI companies",
+          "correct": false
+        },
+        {
+          "text": "Encryption only works on phones without a camera",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEncryption locks a message while it travels. AI assistants that read your screen or\napps sit at the ends, where messages are already unlocked.\u003c/p\u003e"
+    }
+  ]
+}

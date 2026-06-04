@@ -1,0 +1,100 @@
+{
+  "id": "card_be6c1c",
+  "slug": "bird-compass-needs-memory",
+  "type": "paper",
+  "title": "The Bird Compass Needs a Memory",
+  "hook": "The leading theory of how birds sense magnetic north relies on fragile quantum spins. A new simulation finds that the environment's memory is a crucial part of how it works.",
+  "key_points": [
+    "In the radical-pair model, light creates two molecules with linked electron spins inside a photoreceptor.",
+    "Earth's field and hyperfine interactions mix singlet and triplet states, so reaction yields depend on orientation.",
+    "This study models a spin bath and a vibrational (bosonic) bath acting on the pair at the same time.",
+    "It uses an exact non-Markovian method (HEOM/DEOM) and compares it with a memoryless Lindblad model.",
+    "The authors find non-Markovian memory to be a crucial ingredient of the compass."
+  ],
+  "content_html": "\u003cp\u003eMigratory birds seem to sense the direction of Earth's magnetic field, and the leading\nexplanation is quantum. Light striking a protein in the eye creates a radical pair: two\nmolecules whose unpaired electron spins are linked. Earth's weak field, together with\ninteractions with nearby nuclear spins, mixes the pair between singlet and triplet states.\nThat makes the reaction's products depend on which way the bird is facing.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe hard part is that these spins sit in a warm, noisy cell. Chen, Wang, Xu, and Yan model two\nenvironments at once in a new arXiv paper: a bath of surrounding spins and a bath of molecular\nvibrations. They treat the spin bath as an effective Gaussian environment and evolve the system\nwith hierarchical (dissipaton) equations of motion. That method is exact for such environments\nand keeps track of the bath's memory.\u003c/p\u003e\n\u003cp\u003eComparing it with the standard memoryless Lindblad description, they report that the\nenvironment's non-Markovian memory is a crucial ingredient for the compass to work. The\nmemoryless shortcut leaves out something that matters. This is a numerical model, not a bird\nexperiment, but it suggests the noise around the radical pair could shape the signal rather than\nsimply destroying it.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Shixuan Chen",
+      "Yao Wang",
+      "Rui-Xue Xu",
+      "YiJing Yan"
+    ],
+    "url": "https://arxiv.org/abs/2610.02712",
+    "published_at": "2026-10-02",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "electricity-magnetism",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-05",
+  "date": "2026-10-02",
+  "related": [
+    {
+      "id": "card_275a24",
+      "slug": "electric-and-magnetic-fields",
+      "type": "concept",
+      "title": "Electric and Magnetic Fields",
+      "hook": "How does a magnet pull a paperclip it isn't touching? Through a field — an invisible region of influence that tells other charges and magnets how to feel a force.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_be6c1c#0",
+      "format": "flip",
+      "prompt": "In the radical-pair model, how does a magnetic field affect a chemical reaction?",
+      "back_html": "\u003cp\u003eEarth's field, together with hyperfine interactions, shifts how the pair's spins switch\nbetween singlet and triplet states. That changes the reaction yields depending on orientation.\u003c/p\u003e"
+    },
+    {
+      "id": "card_be6c1c#1",
+      "format": "quiz",
+      "prompt": "What does 'non-Markovian' mean for the environment around the radical pair?",
+      "choices": [
+        {
+          "text": "The environment remembers its past interactions, which feed back into the spins' dynamics",
+          "correct": true
+        },
+        {
+          "text": "The environment has no effect on the spins at all",
+          "correct": false
+        },
+        {
+          "text": "The environment is at absolute zero temperature",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA Markovian (Lindblad) model treats the bath as memoryless. This study keeps the bath's\nmemory and finds it is a crucial ingredient of the compass.\u003c/p\u003e"
+    }
+  ]
+}

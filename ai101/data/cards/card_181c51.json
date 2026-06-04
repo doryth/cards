@@ -1,0 +1,119 @@
+{
+  "id": "card_181c51",
+  "slug": "alphagenome-atlas",
+  "type": "news",
+  "title": "A Map of Every Single-Letter Change in Your DNA",
+  "hook": "Google DeepMind's AlphaGenome Atlas predicts the effect of every possible one-letter change to the human genome — a way to guess which mutations actually matter.",
+  "key_points": [
+    "AlphaGenome Atlas is a DeepMind AI system that scores every possible single-base change in human DNA.",
+    "DNA is written in four letters; most single-letter changes do nothing, but a few are significant.",
+    "The hard part has never been finding mutations — it's knowing which ones matter.",
+    "DeepMind describes it as a predictive map, offered to speed up disease research.",
+    "These are model predictions, not lab results — each one still needs experimental confirmation."
+  ],
+  "content_html": "\u003cp\u003eGoogle DeepMind has released AlphaGenome Atlas, which its scientists describe as a predictive map of every possible single-letter change in human DNA. Your genome is written in four chemical letters, and swapping any one of them is a mutation. Nearly all of those swaps are harmless. A few cause disease. The Atlas is an attempt to guess, computationally, which is which — across the whole genome at once.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat framing matters because it inverts the usual bottleneck. Sequencing has become cheap enough that finding variants in a person's DNA is routine; the hard, slow, expensive part is interpretation. A doctor looking at an unfamiliar mutation often has no way to know whether it's the cause of a patient's illness or one of the millions of meaningless differences everyone carries. A prescored map gives researchers somewhere to start.\u003c/p\u003e\n\u003cp\u003eDeepMind's own claims, as relayed by Ars Technica and The Verge, are ambitious: unraveling the mysteries of the genome, accelerating research, eventually new treatments. Worth separating the tool from the promise. What exists today is a large set of predictions, and a prediction about a mutation is a lead to follow in a lab, not a finding. Its real test will be how often those leads pan out.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "John Timmer"
+    ],
+    "url": "https://arstechnica.com/science/2026/09/googles-ai-genome-system-evaluates-every-possible-one-base-change",
+    "published_at": "2026-09-09",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-healthcare",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "dataset",
+    "generative"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-10",
+  "date": "2026-09-09",
+  "related": [
+    {
+      "id": "card_d7d1dd",
+      "slug": "genome-models-design-viruses",
+      "type": "news",
+      "title": "AI Designed Viruses That Don't Exist in Nature",
+      "hook": "Researchers used genome models — a chatbot's idea, trained on DNA instead of text — to design bacteria-killing viruses unlike anything in nature. Promising medicine, and an obvious dual-use problem.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-06"
+    },
+    {
+      "id": "card_eb781a",
+      "slug": "ai-in-healthcare",
+      "type": "concept",
+      "title": "AI in Healthcare",
+      "hook": "AI can spot a tumor on a scan faster than a tired radiologist and flag patterns no one would catch by eye. It's a powerful assistant to doctors — not a replacement for one.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_993110",
+      "slug": "ai-for-science-needs-reasoning",
+      "type": "blog",
+      "title": "AI for Science Needs Reasoning, Not Just Data",
+      "hook": "AlphaFold-style wins need a data mountain most fields will never have. The argument: the next leap comes from AI that imitates a researcher's reasoning, not one that memorizes measurements.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_181c51#0",
+      "format": "flip",
+      "prompt": "What problem is AlphaGenome Atlas built to attack?",
+      "back_html": "\u003cp\u003eNot finding DNA mutations — we already find plenty — but predicting which\nof them actually matter. Most single-letter changes do nothing; a few are\nsignificant, and telling them apart is the bottleneck.\u003c/p\u003e"
+    },
+    {
+      "id": "card_181c51#1",
+      "format": "quiz",
+      "prompt": "What does the Atlas actually contain?",
+      "choices": [
+        {
+          "text": "Predicted effects for every possible single-letter change in the human genome",
+          "correct": true
+        },
+        {
+          "text": "The sequenced genomes of every living human",
+          "correct": false
+        },
+        {
+          "text": "A list of approved drugs for genetic diseases",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDeepMind describes it as a predictive map of every possible DNA letter\nchange — a computed atlas, not a collection of people's genomes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_181c51#2",
+      "format": "quiz",
+      "prompt": "What is the main caution when reading results like these?",
+      "choices": [
+        {
+          "text": "They are predictions that still need experimental confirmation",
+          "correct": true
+        },
+        {
+          "text": "They only apply to non-human DNA",
+          "correct": false
+        },
+        {
+          "text": "They replace the need for clinical trials",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA model's guess about a mutation is a hypothesis worth testing. The value\nis in narrowing where scientists look, not in settling the answer.\u003c/p\u003e"
+    }
+  ]
+}

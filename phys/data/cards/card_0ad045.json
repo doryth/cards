@@ -1,0 +1,101 @@
+{
+  "id": "card_0ad045",
+  "slug": "gaia-dr4-gravitational-wave-search",
+  "type": "paper",
+  "title": "Watching 1.7 Million Quasars Wobble for Gravitational Waves",
+  "hook": "Passing gravitational waves should make distant quasars appear to jiggle. A first search through Gaia's raw position timeline saw nothing, but it opened a new band.",
+  "key_points": [
+    "The search uses 120 million position measurements of 1.67 million quasars from Gaia Data Release 4.",
+    "Earlier searches used only each quasar's average drift, limiting them to waves below about 6 nanohertz.",
+    "Following positions over time extends the reach to between 6 and 150 nanohertz.",
+    "No gravitational-wave background was found, so the result is an upper limit.",
+    "Pulsar timing remains more sensitive; astrometry offers an independent, complementary probe."
+  ],
+  "content_html": "\u003cp\u003eGravitational waves stretch space, so they also nudge the apparent positions of things behind them. Quasars are so far away that they should look essentially fixed, which makes them good markers: if many of them shift in a coordinated pattern, spacetime itself may be rippling. The Gaia spacecraft measured those positions again and again for years.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003ePast searches squeezed each quasar's data into one number, its steady drift across the sky. That is fine for waves slower than the mission itself, but it erases anything faster. Pedro Bautista Navarro and colleagues instead used the individual position measurements now available in Gaia DR4.\u003c/p\u003e\n\u003cp\u003eAfter removing instrumental errors shared by all the quasars, they found no evidence for a background of waves and set upper limits from 6 to 150 nanohertz. These are the first limits of this kind from astrometry above the frequency set by the observing span. They do not yet compete with pulsar timing arrays, but they offer an independent way of looking at the same part of the gravitational-wave spectrum.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Pedro Bautista Navarro",
+      "Carlo R. Contaldi",
+      "Giorgio Mentasti",
+      "Andrea Mitridate",
+      "David Wright"
+    ],
+    "url": "https://arxiv.org/abs/2612.45278",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_4b25a6",
+      "slug": "pulsar-timing-meets-astrometry",
+      "type": "paper",
+      "title": "Two Ways to Watch Spacetime Creak",
+      "hook": "Below the nanohertz band, gravitational waves are too slow for any detector to catch a cycle. So you look for the drift they leave in quasar positions and pulsar orbits instead.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-18"
+    },
+    {
+      "id": "card_9d2d30",
+      "slug": "gaia-star-accelerations-hunt-gravitational-waves",
+      "type": "paper",
+      "title": "Hunting black hole binaries in how Gaia's stars speed up",
+      "hook": "A passing gravitational wave makes the whole sky wobble. Comparing two Gaia data releases turns that wobble into a first search for individual supermassive black hole pairs using star accelerations.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "card_67d2a9",
+      "slug": "stochastic-gravitational-wave-background-limits",
+      "type": "paper",
+      "title": "Closing In on the Gravitational-Wave Hum",
+      "hook": "Every merger the universe has ever had leaves a faint background rumble. LIGO-Virgo-KAGRA still can't hear it — but their new limit is now within a factor of a few of where it should be.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_0ad045#0",
+      "format": "flip",
+      "prompt": "How can quasars reveal gravitational waves?",
+      "back_html": "\u003cp\u003ePassing waves shift their \u003cstrong\u003eapparent positions\u003c/strong\u003e. Because quasars should look nearly fixed, a coordinated wobble across the sky would be a signal.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0ad045#1",
+      "format": "quiz",
+      "prompt": "What did using individual position measurements add over average drifts?",
+      "choices": [
+        {
+          "text": "A confirmed detection of the background",
+          "correct": false
+        },
+        {
+          "text": "Direct distances to the quasars",
+          "correct": false
+        },
+        {
+          "text": "Sensitivity to faster waves, above about 6 nanohertz",
+          "correct": true
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAveraging into one steady drift erases oscillations quicker than the observing span. The time series keeps them.\u003c/p\u003e"
+    }
+  ]
+}

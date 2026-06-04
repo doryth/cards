@@ -1,0 +1,107 @@
+{
+  "id": "card_0388d1",
+  "slug": "classical-algorithm-for-quantum-chaos-signal",
+  "type": "paper",
+  "title": "A Proven Classical Shortcut for a Quantum Chaos Signal",
+  "hook": "OTOCs, a measure of how quantum information scrambles, are a candidate for quantum advantage. For the simplest version in 1D, a classical algorithm can now provably keep up.",
+  "key_points": [
+    "Out-of-time-order correlators (OTOCs) track how fast information scrambles in a quantum system — a signature of quantum chaos.",
+    "Estimating higher-order OTOCs in random circuits has been proposed as a route to quantum advantage.",
+    "'Window propagation' is the first provably polynomial-time classical algorithm for first-order OTOCs in 1D random circuits.",
+    "It works at any circuit depth, checked against exact results on up to 512 qubits for Clifford circuits with T gates.",
+    "It does not cover second-order OTOCs in 2D, the regime targeted by recent advantage proposals."
+  ],
+  "content_html": "\u003cp\u003eQuantum-advantage claims live or die by one question: could a clever classical algorithm do the\nsame job? Out-of-time-order correlators (OTOCs), which measure how quickly information scrambles\nin a quantum system, have recently been pitched as a promising task for quantum computers, so\nmapping which OTOCs classical computers can handle matters.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eLewis, Mele, de Wolf, McClean and Abbas introduce \u0026quot;window propagation\u0026quot;, the first classical\nalgorithm proven to approximate first-order OTOCs in one-dimensional random brickwork circuits\nin polynomial time, at any depth and with small average error. Evidence had already hinted\nthat this case was classically tractable; the paper supplies a rigorous guarantee. Numerical\ntests matched exact results on up to 512 qubits for Clifford circuits with 768 T gates, and up\nto 22 qubits for fully random circuits. The authors are explicit about the limits: the result\ndoes not reach second-order OTOCs in two dimensions, which is where current quantum-advantage\nproposals sit. It is a boundary marker, not a refutation.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Laura Lewis",
+      "Antonio A. Mele",
+      "Ronald de Wolf",
+      "Jarrod R. McClean",
+      "Amira Abbas"
+    ],
+    "url": "https://arxiv.org/abs/2611.24640",
+    "published_at": "2026-11-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-19",
+  "date": "2026-11-18",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_0d948d",
+      "slug": "tensor-networks-outrun-a-quantum-simulation",
+      "type": "paper",
+      "title": "A Classical Method Redid a Quantum Chip's Showcase Run — Faster",
+      "hook": "A quantum processor simulated 7,260 measurement trajectories of a Fermi-Hubbard model. Classical tensor networks reproduced all of them more quickly, more accurately, and for longer.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-13"
+    },
+    {
+      "id": "card_9ababf",
+      "slug": "quantum-speedups-need-structure-or-depth",
+      "type": "paper",
+      "title": "Why Quantum Speedups Need Structure",
+      "hook": "A long-standing conjecture says quantum computers can't beat classical ones on unstructured problems. It's now settled for parallel algorithms — and depth is the deciding resource.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-19"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_0388d1#0",
+      "format": "flip",
+      "prompt": "What does an out-of-time-order correlator (OTOC) measure?",
+      "back_html": "\u003cp\u003eHow information scrambles through a quantum system over time — a widely used diagnostic of\nquantum chaos.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0388d1#1",
+      "format": "quiz",
+      "prompt": "Does window propagation undercut the recent OTOC-based quantum advantage proposals?",
+      "choices": [
+        {
+          "text": "Not directly: it handles first-order OTOCs in 1D, while the proposals target second-order OTOCs in 2D",
+          "correct": true
+        },
+        {
+          "text": "Yes: it efficiently simulates every OTOC in any dimension",
+          "correct": false
+        },
+        {
+          "text": "No: it only works for circuits of fixed, shallow depth",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe algorithm is provably efficient at arbitrary depth, but only for first-order OTOCs in 1D\nrandom circuits; the authors stress it does not reach the 2D second-order case.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0388d1#2",
+      "format": "flip",
+      "prompt": "Why does a provable classical algorithm matter even for a case people suspected was easy?",
+      "back_html": "\u003cp\u003eEvidence of classical tractability is not proof. A rigorous algorithm sharpens where the line\nbetween classically easy and potentially quantum-hard OTOC estimation actually sits.\u003c/p\u003e"
+    }
+  ]
+}

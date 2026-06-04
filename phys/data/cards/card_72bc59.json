@@ -1,0 +1,120 @@
+{
+  "id": "card_72bc59",
+  "slug": "gravity-entangling-quantum-clocks",
+  "type": "paper",
+  "title": "Can Gravity Entangle a Particle With Quantum Clocks?",
+  "hook": "Most gravity-entanglement proposals test whether fixed masses in superposition get entangled. This one asks a sharper question: does a clock's internal energy gravitate quantum mechanically?",
+  "key_points": [
+    "Proposal: a levitated micrometre-scale particle interacting gravitationally with an array of nuclear clocks.",
+    "The collective clock array boosts the tiny gravitational coupling to a conceivably measurable level.",
+    "The effect needs internal clock energy to contribute to active gravitational mass — a relativistic effect.",
+    "It cannot arise from the Newtonian pull between fixed masses.",
+    "Seeing the entanglement would evidence quantised active gravitational mass, never tested before."
+  ],
+  "content_html": "\u003cp\u003eExperiments that hope to show gravity is quantum usually aim to entangle two masses through their gravitational pull. Germain Tobar, Markus Aspelmeyer and Magdalena Zych propose a twist on arXiv: entangle a levitated particle with an array of quantum clocks.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe scheme uses the collective interaction between a micrometre-scale particle and an array of ultra-precise nuclear clocks to make the effect conceivably observable in the lab. What makes it different is the physics it probes. The entanglement relies on the clocks' internal energy contributing to their active gravitational mass — a genuinely relativistic effect that cannot arise from the Newtonian interaction between fixed masses. So a positive result would be evidence that active gravitational mass is quantised, which the authors note has never been tested, rather than another confirmation of spatial superpositions of fixed masses, which matter-wave interferometers already test routinely.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Germain Tobar",
+      "Markus Aspelmeyer",
+      "Magdalena Zych"
+    ],
+    "url": "https://arxiv.org/abs/2611.08313",
+    "published_at": "2026-11-05",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-09",
+  "date": "2026-11-05",
+  "related": [
+    {
+      "id": "card_bfae6a",
+      "slug": "gravitational-redshift-on-a-single-atom",
+      "type": "news",
+      "title": "Einstein's Gravity, Measured Inside a Single Atom's Wavefunction",
+      "hook": "Physicists split one atom's quantum wave in two — held one half still, let the other fall — then recombined them to read off the tiny difference gravity had written into each.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-09-08"
+    },
+    {
+      "id": "card_302533",
+      "slug": "nuclear-clock-thorium-229",
+      "type": "paper",
+      "title": "The First Clock That Ticks With a Nucleus",
+      "hook": "Atomic clocks keep time with jumps in an atom's electrons. Physicists just ran a clock that ticks on a jump inside the atom's nucleus instead — a far more shielded, stabler reference.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-07"
+    },
+    {
+      "id": "card_564986",
+      "slug": "gravity-collapse-test-comes-up-empty",
+      "type": "news",
+      "title": "What Kills Schrödinger's Cat? Probably Not Gravity",
+      "hook": "A germanium detector a kilometre under an Italian mountain watched for 62 days for the faint glow gravity-driven wavefunction collapse should emit. It saw nothing.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-21"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_45c4fe",
+      "slug": "e-equals-mc-squared",
+      "type": "concept",
+      "title": "E = mc²: Mass Is Energy",
+      "hook": "The most famous equation in physics says mass and energy are the same thing. Because the speed of light squared is a colossal number, a tiny bit of mass holds a staggering amount of energy.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_72bc59#0",
+      "format": "flip",
+      "prompt": "What new question does this gravity-entanglement proposal test?",
+      "back_html": "\u003cp\u003eWhether a clock's internal energy contributes to active gravitational mass in a quantised way —\nnot merely whether fixed masses in superposition get entangled.\u003c/p\u003e"
+    },
+    {
+      "id": "card_72bc59#1",
+      "format": "quiz",
+      "prompt": "Why couldn't the predicted entanglement come from ordinary Newtonian gravity?",
+      "choices": [
+        {
+          "text": "It requires internal energy to gravitate, a relativistic effect absent between fixed masses",
+          "correct": true
+        },
+        {
+          "text": "Newtonian gravity is too strong and would swamp the signal",
+          "correct": false
+        },
+        {
+          "text": "Nuclear clocks don't have mass in Newtonian theory",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEnergy contributing to gravitational mass is a relativistic idea (E = mc²); the Newtonian\ninteraction between fixed masses can't produce this clock-dependent entanglement.\u003c/p\u003e"
+    }
+  ]
+}

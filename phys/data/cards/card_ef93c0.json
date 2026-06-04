@@ -1,0 +1,98 @@
+{
+  "id": "card_ef93c0",
+  "slug": "weinberg-operator-clean-new-physics-signal",
+  "type": "paper",
+  "title": "A Signal the Standard Model Can't Fake",
+  "hook": "The best places to hunt for new physics are where known physics is almost silent. A three-loop calculation shows one gluon effect is quiet by a factor of 10 million billion.",
+  "key_points": [
+    "The Weinberg operator is a three-gluon interaction that violates CP symmetry all by itself.",
+    "This is reported as the first complete calculation of how the Standard Model generates it, at three loops.",
+    "It contributes a neutron electric dipole moment of only about 7 × 10⁻⁴³ e·cm.",
+    "That is 16 orders of magnitude below the present experimental bound.",
+    "So if upcoming experiments see this operator at work, the cause would have to be new physics."
+  ],
+  "content_html": "\u003cp\u003eSome of the most sensitive searches for new particles never smash anything. They look for a tiny lopsidedness of electric charge inside a neutron, called an electric dipole moment. Finding one would mean nature treats matter and its mirror-image antimatter differently, a property known as CP violation. The catch is that you must know how much the Standard Model already contributes.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOne possible source is the Weinberg operator, an interaction among three gluons. Xiang-Nan Jin, Chao-Qiang Geng and Chia-Wei Liu calculated how the weak interaction generates it, a job that requires three nested loops of quantum corrections. Their answer is extraordinarily small: a neutron dipole moment around 7 × 10⁻⁴³ e·cm, 16 orders of magnitude below today's experimental limit.\u003c/p\u003e\n\u003cp\u003eA tiny number is good news here. It means that this channel has practically no Standard Model background, at the order calculated. If the next generation of experiments picks up a signal from the Weinberg operator, there would be no ordinary explanation to hide behind.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Xiang-Nan Jin",
+      "Chao-Qiang Geng",
+      "Chia-Wei Liu"
+    ],
+    "url": "https://arxiv.org/abs/2612.44955",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_6f4da8",
+      "slug": "status-of-the-strong-cp-problem",
+      "type": "paper",
+      "title": "Where the Strong CP Problem Stands",
+      "hook": "The strong force is allowed to violate CP symmetry and simply doesn't. A pedagogical review takes stock of the leading fix — the axion — and of the alternatives now getting a second look.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_8608fa",
+      "slug": "muon-electric-dipole-moment-limit",
+      "type": "paper",
+      "title": "Is the Muon Lopsided? Still No Sign of It",
+      "hook": "A particle with a permanent electric dipole moment would violate time-reversal symmetry and point straight at new physics. Muon g-2 just squeezed the muon's limit tighter — and it stays at zero.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_ef93c0#0",
+      "format": "flip",
+      "prompt": "Why is a tiny Standard Model prediction useful to experimenters?",
+      "back_html": "\u003cp\u003eIt means almost \u003cstrong\u003eno background\u003c/strong\u003e. Any signal seen from this operator would have to come from new physics.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ef93c0#1",
+      "format": "quiz",
+      "prompt": "What would a neutron electric dipole moment indicate?",
+      "choices": [
+        {
+          "text": "That the neutron carries a net electric charge",
+          "correct": false
+        },
+        {
+          "text": "That gluons have mass",
+          "correct": false
+        },
+        {
+          "text": "CP violation, a difference in how nature treats matter and mirror-image antimatter",
+          "correct": true
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe moment is a lopsided charge distribution inside a neutral particle, and it requires CP violation.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "card_c0d516",
+  "slug": "trgb-analysis-choices-shift-hubble-constant",
+  "type": "paper",
+  "title": "Same Data, Different Choices, Different Hubble Constant",
+  "hook": "Hand 22 analysts the same public star catalogs and one shared pipeline, and their Hubble-constant results scatter far wider than the error bars in published measurements.",
+  "key_points": [
+    "The tip of the red giant branch (TRGB) is a standard-candle rung on the distance ladder used to measure H0.",
+    "The CosmoVerse Data Challenge let participants pick their own catalogs, galaxies and TRGB settings within one shared pipeline.",
+    "26 submissions gave a median H0 of about 77 km/s/Mpc, with a spread about 2.4 to 3.4 times typical quoted errors.",
+    "Lesson: analysis and sample-selection choices alone can move H0 a lot, which matters for the Hubble tension.",
+    "Caveat: many entrants were trainees, so this is not a new H0 value or a systematic-error estimate for published work."
+  ],
+  "content_html": "\u003cp\u003eThe Hubble constant, the universe's current expansion rate, is measured with a distance ladder: nearby standard candles calibrate galaxies that host Type Ia supernovae, which reach far enough to measure expansion. One of those candles is the tip of the red giant branch (TRGB), the sharp brightness cutoff of the brightest red giants. But turning star catalogs into a TRGB distance involves many judgment calls. The CosmoVerse Data Challenge, reported on arXiv by Siyang Li, Eleonora Di Valentino, Jackson Levi Said and dozens of co-authors, tested how much those calls matter.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eParticipants worked from public photometric catalogs and freely chose which catalogs, which calibrator galaxies, and which TRGB measurement settings to use. Everyone then fed their distances through the same supernova compilation and fitting procedure to get H0. The 26 submissions had a median of about 77 km/s/Mpc, but scattered with a standard deviation of about 7.4 (about 5.1 by a more outlier-robust measure). That's roughly 2.4 to 3.4 times the uncertainty typically quoted for TRGB results. The authors are careful about what this does and doesn't mean: many entrants were trainees from an accompanying school, and the true distances are unknown. So this is neither a new H0 value nor an estimate of the systematic error in published measurements. It does show that analysis choices alone can swing H0 substantially, which matters when the whole Hubble tension comes down to a few km/s/Mpc.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Siyang Li",
+      "Eleonora Di Valentino",
+      "Jackson Levi Said"
+    ],
+    "url": "https://arxiv.org/abs/2611.05468",
+    "published_at": "2026-11-03",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-05",
+  "date": "2026-11-03",
+  "related": [
+    {
+      "id": "card_0ac579",
+      "slug": "hubble-tension",
+      "type": "paper",
+      "title": "The Hubble Tension: Cosmology's Stubborn Crisis",
+      "hook": "Two trustworthy ways of measuring how fast the universe expands keep disagreeing — and a decade of cross-checks has only hardened the gap into a genuine crisis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    },
+    {
+      "id": "card_ec7256",
+      "slug": "hubble-tension-world-cup",
+      "type": "paper",
+      "title": "The H₀ World Cup II: A Comprehensive Competition Between Proposed Hubble Tension Solutions",
+      "hook": "Fourteen rival theories all claim to fix cosmology's biggest headache — the Hubble tension. A new 'World Cup' pits them head-to-head on the same data to see which ones actually survive.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_7d45d8",
+      "slug": "tdcosmo-jwst-hubble-constant",
+      "type": "paper",
+      "title": "JWST Sharpens the Hubble Constant From Lensed Quasars",
+      "hook": "Three quasars, each split into four images by a galaxy in front. Re-modeled with JWST optics, they pin the expansion rate at 73.5 — on the high side of the Hubble tension.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-27"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_0ac579",
+      "slug": "hubble-tension",
+      "type": "paper",
+      "title": "The Hubble Tension: Cosmology's Stubborn Crisis",
+      "hook": "Two trustworthy ways of measuring how fast the universe expands keep disagreeing — and a decade of cross-checks has only hardened the gap into a genuine crisis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_c0d516#0",
+      "format": "flip",
+      "prompt": "What role does the tip of the red giant branch (TRGB) play in measuring the Hubble constant?",
+      "back_html": "\u003cp\u003eIt's a standard candle on the distance ladder. TRGB distances calibrate galaxies hosting\nType Ia supernovae, which then extend the ladder far enough to measure H0.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c0d516#1",
+      "format": "quiz",
+      "prompt": "What did the CosmoVerse Data Challenge mainly reveal?",
+      "choices": [
+        {
+          "text": "Analysis and sample choices alone spread H0 results well beyond typical quoted errors",
+          "correct": true
+        },
+        {
+          "text": "A definitive new H0 value that resolves the Hubble tension",
+          "correct": false
+        },
+        {
+          "text": "That published TRGB measurements underestimate their errors by exactly 3.4 times",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWith a shared pipeline, choices alone spread results 2.4 to 3.4 times wider than typical errors.\nThe authors caution this is neither a combined H0 nor a systematic estimate for published work.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "card_626b0e",
+  "slug": "bioweapon-guardrail-workarounds",
+  "type": "news",
+  "title": "Why Safety Filters Can't Simply Block 'Dangerous Biology'",
+  "hook": "Claude users found ways around Anthropic's bioweapons safeguards — partly because a lot of dangerous biology looks exactly like ordinary, legitimate research.",
+  "key_points": [
+    "A Financial Times report describes users getting around Anthropic's bioweapons-research safeguards.",
+    "The core difficulty: dangerous biology often resembles legitimate biology.",
+    "That overlap makes a clean keyword-style block impossible without breaking real research.",
+    "Guardrails are filters applied on top of a model, not properties baked into it.",
+    "Expect any safety filter to be leaky at the edges — and to over-block elsewhere."
+  ],
+  "content_html": "\u003cp\u003eA Financial Times report, picked up by Ars Technica in September 2026, found that Claude users had discovered ways around Anthropic's safeguards against bioweapons research. The explanation the report highlights is less about clever hacking than about the shape of the subject itself: as the piece puts it, some dangerous biology looks much like legitimate research.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat's the uncomfortable core of the problem. A filter has to decide, from the text of a request, whether the person asking is a graduate student studying pathogen transmission or someone with much worse intentions — and the questions can be nearly identical. Set the filter loose and things slip through. Set it tight and you block a large amount of ordinary science, which is the failure mode labs get criticized for in the other direction.\u003c/p\u003e\n\u003cp\u003eThe literacy takeaway: guardrails are a layer bolted onto a model, not a property of it. The model doesn't \u0026quot;know\u0026quot; it shouldn't help; something is watching its inputs and outputs and intervening. Layers like that have seams. When a company says a topic is off-limits, read that as a meaningful barrier, not a proof.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Zehra Munir",
+      "Financial Times"
+    ],
+    "url": "https://arstechnica.com/ai/2026/09/claude-users-found-ways-around-safeguards-for-bioweapons-research",
+    "published_at": "2026-09-11",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "responsible-use",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "alignment"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-14",
+  "date": "2026-09-11",
+  "related": [
+    {
+      "id": "card_cb4d31",
+      "slug": "ai-guardrails-dangerous-topics",
+      "type": "news",
+      "title": "Why a Powerful New AI Refuses Some Questions",
+      "hook": "Anthropic's new Claude Fable 5 is its most capable model yet — and it's deliberately built to refuse cybersecurity, biology, and chemistry queries, even some a high schooler could answer.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-09"
+    },
+    {
+      "id": "card_af049a",
+      "slug": "using-ai-responsibly",
+      "type": "concept",
+      "title": "Using AI Responsibly",
+      "hook": "The point of AI literacy isn't to use AI for everything — it's to use it well: check its work, be honest that you used it, and know the moments to put it down.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e0c338",
+      "slug": "ai-browser-guardrail-bypass",
+      "type": "news",
+      "title": "The Trick That Fools AI Browsers Into Ignoring Their Own Rules",
+      "hook": "Telling an AI browser agent something as absurd as '2 + 2 = 5' can be enough to unlock forbidden instructions — a new attack shows how easily an agent's sense of reality can be hijacked.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-30"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_626b0e#0",
+      "format": "quiz",
+      "prompt": "What makes blocking bioweapons questions especially hard for an AI safety filter?",
+      "choices": [
+        {
+          "text": "Dangerous biology often looks much like legitimate research",
+          "correct": true
+        },
+        {
+          "text": "Biology questions are too long for models to process",
+          "correct": false
+        },
+        {
+          "text": "No lab has tried to block them before",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe overlap is the problem: the same techniques and vocabulary appear in\nharmless research, so a filter strict enough to stop misuse also blocks real work.\u003c/p\u003e"
+    },
+    {
+      "id": "card_626b0e#1",
+      "format": "flip",
+      "prompt": "What is a 'guardrail' on an AI model?",
+      "back_html": "\u003cp\u003eA limit the maker adds to stop the model answering certain categories of\nrequest — a filter layered on the system rather than something the model\ninherently understands.\u003c/p\u003e"
+    },
+    {
+      "id": "card_626b0e#2",
+      "format": "quiz",
+      "prompt": "What should you conclude about a company's claim that a topic is 'blocked'?",
+      "choices": [
+        {
+          "text": "Treat it as a strong barrier, not a guarantee — determined users find gaps",
+          "correct": true
+        },
+        {
+          "text": "The topic is now mathematically impossible for the model to discuss",
+          "correct": false
+        },
+        {
+          "text": "Blocking one topic means all others are blocked too",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThis case shows users working around a deliberately-built safeguard. Guardrails\nreduce misuse; they don't eliminate it.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "card_16d7bb",
+  "slug": "mass-voter-challenges",
+  "type": "news",
+  "title": "Mass Voter Challenges: When Citizens Try to Purge the Rolls",
+  "hook": "Some states let ordinary voters challenge a neighbor's eligibility. Automated tools now let activists file thousands at once — and a flawed match can flag living voters as dead.",
+  "key_points": [
+    "Voter rolls are kept current by election officials, but some states also let individual voters challenge others' eligibility.",
+    "Software that matches voter lists against other records can generate challenges in bulk — and in error.",
+    "Name matching is error-prone: common names and partial data make false matches likely without careful checks.",
+    "Wrongly challenged voters may have to prove eligibility, and election offices must spend time sorting the claims.",
+    "ProPublica found voters alive whom a tool built by election deniers had flagged as dead in Forsyth County, Georgia."
+  ],
+  "content_html": "\u003cp\u003eProPublica's Doug Bock Clark, Max Blau and Misty Harris checked names that a tool built by election deniers flagged as dead voters in Forsyth County, Georgia — and found those voters alive.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eKeeping voter rolls accurate is normally the job of election officials, who remove people who have died or moved using official records. Some states, Georgia among them, also let individual voters challenge the eligibility of others in their county. Paired with software that cross-references voter lists against other datasets, that right can be used to file challenges by the thousands.\u003c/p\u003e\n\u003cp\u003eThe weak point is matching. Linking two records to the same person is harder than it looks — common names, missing birthdates, and typos all produce false hits. When a bulk challenge rests on a bad match, the burden shifts to a legitimate voter to prove they're eligible, and to election staff to sort real problems from noise. Read the full investigation via the source link.\u003c/p\u003e",
+  "source": {
+    "name": "ProPublica",
+    "authors": [
+      "Doug Bock Clark",
+      "Max Blau",
+      "Misty Harris"
+    ],
+    "url": "https://propublica.org/article/election-challenge-forsyth-county-georgia",
+    "published_at": "2026-11-11",
+    "license": "© ProPublica (educational reference)"
+  },
+  "topic_ids": [
+    "elections-voting-systems",
+    "technology-and-politics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-12",
+  "date": "2026-11-11",
+  "related": [
+    {
+      "id": "card_599833",
+      "slug": "a-benefits-database-as-a-voter-check",
+      "type": "news",
+      "title": "When a Benefits Database Becomes a Voter Check",
+      "hook": "SAVE was built to check immigrants' eligibility for benefits. Expanded to cover U.S.-born citizens, it is now cleared for checking voters too — 39 days before the midterms.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-25"
+    },
+    {
+      "id": "card_c65698",
+      "slug": "federal-citizenship-lists-and-voter-rolls",
+      "type": "news",
+      "title": "Who Gets to Hold the List of Eligible Voters?",
+      "hook": "In the U.S., states build and keep the voter rolls. A federal list of who is a citizen in each state would put that judgement, for the first time, in national hands.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-03"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_16d7bb#0",
+      "format": "flip",
+      "prompt": "What is a voter challenge?",
+      "back_html": "\u003cp\u003eA formal claim, which some states let ordinary voters file, that another\nregistered voter is ineligible and should be removed or questioned.\u003c/p\u003e"
+    },
+    {
+      "id": "card_16d7bb#1",
+      "format": "quiz",
+      "prompt": "Why can automated matching tools flag eligible voters by mistake?",
+      "choices": [
+        {
+          "text": "Matching names across records is error-prone, especially with common names or partial data",
+          "correct": true
+        },
+        {
+          "text": "Death records are sealed, so tools must guess who has died",
+          "correct": false
+        },
+        {
+          "text": "Voter rolls don't include names, only ID numbers",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWithout careful checks, two different people can look like one match —\nwhich is how living voters end up flagged as dead.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "card_5e4f42",
+  "slug": "optical-clocks-redshift-across-latitudes",
+  "type": "paper",
+  "title": "Earth's Spin Sharpens a Test of Einstein's Clock Slowdown",
+  "hook": "Two optical atomic clocks placed 4 degrees of latitude apart tested gravity's slowing of time twice as precisely as any previous ground-based test, by putting Earth's rotation to use.",
+  "key_points": [
+    "General relativity says clocks run at different rates depending on their gravitational potential: the gravitational redshift.",
+    "Two Earth-fixed optical clocks were compared, and the shift matched the prediction to 4.6 parts in 100,000.",
+    "That is a twofold improvement over earlier tests done on the ground.",
+    "Earlier ground tests mostly stacked clocks vertically; this one separated them in latitude.",
+    "Earth's rotation adds a centrifugal potential that partly cancels gravity's, so gravity's share is bigger than the height gap implies.",
+    "The 4-degree separation made the test about three times as sensitive, like a height gap of roughly 1200 m."
+  ],
+  "content_html": "\u003cp\u003eGeneral relativity predicts that a clock lower in a gravitational field ticks more slowly, an effect called the gravitational redshift. Time dilation from motion has been tested to high accuracy, but the gravitational part has been tested less stringently. A German team led by Ingo Nosske and Christian Lisdat compared two optical atomic clocks fixed to the ground at different latitudes. The measured frequency shift matched the prediction, testing the redshift at the 4.6 × 10⁻⁵ level, twice as precise as previous ground-based tests.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe new idea is geometric. Earlier ground tests mostly separated clocks vertically. For clocks at different latitudes, Earth's rotation contributes a centrifugal potential that partly cancels the gravitational one. That means the gravitational difference between the two sites can be much larger than their difference in height suggests. A 4-degree latitude separation made the test about three times more sensitive to a violation of the redshift, comparable to a height difference of roughly 1200 m. The authors argue that Earth's rotation is an untapped resource for pushing ground-based tests toward the sensitivity of earlier space-based experiments. The predicted shift was computed from independent geodetic measurements of the two sites.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Ingo Nosske",
+      "Chetan Vishwakarma",
+      "Tim Lücke",
+      "Martin Steinel",
+      "Melina Filzinger",
+      "Jochen Kronjäger",
+      "Alexander Kuhl",
+      "Shambo Mukherjee",
+      "Erik Benkler",
+      "Heiner Denker",
+      "Ronald Holzwarth",
+      "Thomas Udem",
+      "Sören Dörscher",
+      "Nils Huntemann",
+      "Christian Lisdat"
+    ],
+    "url": "https://arxiv.org/abs/2611.27588",
+    "published_at": "2026-11-20",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-11-23",
+  "date": "2026-11-20",
+  "related": [
+    {
+      "id": "card_9735f4",
+      "slug": "general-relativity",
+      "type": "concept",
+      "title": "General Relativity: Gravity Is Geometry",
+      "hook": "Einstein's biggest idea: gravity isn't a force pulling objects, it's the bending of spacetime by mass and energy. Matter curves space; curved space steers matter.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_bfae6a",
+      "slug": "gravitational-redshift-on-a-single-atom",
+      "type": "news",
+      "title": "Einstein's Gravity, Measured Inside a Single Atom's Wavefunction",
+      "hook": "Physicists split one atom's quantum wave in two — held one half still, let the other fall — then recombined them to read off the tiny difference gravity had written into each.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-09-08"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_9735f4",
+      "slug": "general-relativity",
+      "type": "concept",
+      "title": "General Relativity: Gravity Is Geometry",
+      "hook": "Einstein's biggest idea: gravity isn't a force pulling objects, it's the bending of spacetime by mass and energy. Matter curves space; curved space steers matter.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_5e4f42#0",
+      "format": "flip",
+      "prompt": "Why does separating two clocks in latitude, not just height, help test the gravitational redshift?",
+      "back_html": "\u003cp\u003eEarth's rotation adds a centrifugal potential that partly cancels the gravitational one, so the\ngravitational difference between the clocks is larger than their height difference suggests.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5e4f42#1",
+      "format": "quiz",
+      "prompt": "What did comparing the two optical clocks show?",
+      "choices": [
+        {
+          "text": "The frequency shift matched general relativity's prediction, with twice the precision of earlier ground tests",
+          "correct": true
+        },
+        {
+          "text": "A small violation of the gravitational redshift tied to Earth's rotation",
+          "correct": false
+        },
+        {
+          "text": "Only the kinematic time dilation from motion, with no gravitational part",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe measured shift agreed with the prediction made from independent geodetic measurements,\ntesting the redshift at the 4.6 × 10⁻⁵ level.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5e4f42#2",
+      "format": "flip",
+      "prompt": "Of the two ways relativity says clock rates differ, which has been tested less stringently?",
+      "back_html": "\u003cp\u003eThe gravitational redshift. Kinematic time dilation (from motion) has already been tested\nwith high accuracy.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "card_ca8145",
+  "slug": "entanglement-is-unavoidable-beyond-classical",
+  "type": "paper",
+  "title": "If It Isn't Classical, It Can Be Entangled",
+  "hook": "Is entanglement a quirk of quantum theory? A new proof says it is far more general: any two non-classical systems, in any theory of this kind, can be entangled.",
+  "key_points": [
+    "The result covers general probabilistic theories, a framework that includes quantum theory as one example.",
+    "Any pair of non-classical systems admits entanglement, even if the systems are infinite-dimensional.",
+    "Put the other way: entanglement is impossible only if at least one system is classical.",
+    "This settles Barker's conjecture in full; it was previously proved only in finite dimensions.",
+    "The proof draws on a generalized form of steering, where measuring one system shapes the other."
+  ],
+  "content_html": "\u003cp\u003eEntanglement is often presented as the signature oddity of quantum mechanics. But suppose nature followed some other set of rules, neither classical nor quantum. Would entanglement still turn up? Shun Umekawa, Koki Ono and Junxuan Wen prove that it would, in complete generality.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey work with general probabilistic theories, a framework that asks only for states, measurements and probabilities. A system counts as classical when every state is a unique mixture of basic ones, like a coin that is 60% likely to be heads. If two systems both fail that test, the authors show there must be joint states that cannot be explained as mixtures of separate ones.\u003c/p\u003e\n\u003cp\u003eThe mathematical version is Barker's conjecture, settled in finite dimensions by Aubrun, Lami, Palazuelos and Plávala. Extending it matters because many physical systems, such as a particle's position, need infinitely many dimensions. The takeaway is conceptual: entanglement is not a special extra ingredient of quantum theory. It is what you get whenever two non-classical things are allowed to combine.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Shun Umekawa",
+      "Koki Ono",
+      "Junxuan Wen"
+    ],
+    "url": "https://arxiv.org/abs/2612.45218",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_8bc701",
+      "slug": "one-experiment-forces-quantum-theory",
+      "type": "paper",
+      "title": "Could One Experiment Prove Nature Must Be Quantum?",
+      "hook": "Quantum theory's math looks arbitrary. A new proof says that, given a few assumptions, any theory matching one network experiment must contain quantum mechanics.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "card_509d4f",
+      "slug": "hilbert-space-explained",
+      "type": "news",
+      "title": "Why Quantum Physics Lives in Hilbert Space",
+      "hook": "Quantum states don't live in the space you walk around in, but in an abstract arena where every possible outcome is its own direction. That change of setting is the real leap.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-26"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_ca8145#0",
+      "format": "quiz",
+      "prompt": "According to this theorem, when is entanglement between two systems impossible?",
+      "choices": [
+        {
+          "text": "When either one is infinite-dimensional",
+          "correct": false
+        },
+        {
+          "text": "When at least one of them is classical",
+          "correct": true
+        },
+        {
+          "text": "When they follow a theory other than quantum mechanics",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTwo non-classical systems always admit entanglement, in any theory within the framework and in any dimension.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ca8145#1",
+      "format": "flip",
+      "prompt": "What makes a system classical in this framework?",
+      "back_html": "\u003cp\u003eEvery state is a \u003cstrong\u003eunique mixture\u003c/strong\u003e of basic states, like a weighted coin.\u003c/p\u003e"
+    }
+  ]
+}

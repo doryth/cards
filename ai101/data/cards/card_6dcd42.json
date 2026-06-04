@@ -1,0 +1,118 @@
+{
+  "id": "card_6dcd42",
+  "slug": "gemini-mac-computer-use",
+  "type": "news",
+  "title": "Gemini on Mac Can Now Use Your Computer for You",
+  "hook": "Google's Gemini app for macOS can now click, type and move between your files, apps and the web to finish multi-step tasks. Apple is hiring people to build an agent of its own.",
+  "key_points": [
+    "'Computer use' means an AI that operates your apps directly instead of just giving advice.",
+    "Gemini on macOS can now handle multi-step tasks across local files, desktop apps and the web.",
+    "Google suggests uses like filling in forms, making presentations and listing items for sale.",
+    "A job listing shows Apple is building its own agent to browse, work across apps and write code.",
+    "More power means more risk: an agent that can act can also act wrongly."
+  ],
+  "content_html": "\u003cp\u003eGoogle's Gemini app for macOS now offers computer use, The Verge reported on November 19, 2026. That means it can help you \u0026quot;get multi-step tasks done across your local files, desktop apps, and the web,\u0026quot; in Google's words. Suggested uses include speeding up workflows, filling in forms, making presentations and listing items for sale.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe shift is from an assistant that \u003cem\u003etells\u003c/em\u003e you what to do to one that \u003cem\u003edoes\u003c/em\u003e it, clicking and typing on your behalf. Apple appears to be heading the same way. Also on November 19, The Verge reported a Bloomberg-spotted job listing for an engineer to lead an agentic assistant that can browse the web, work across apps, write code and call services.\u003c/p\u003e\n\u003cp\u003eThe convenience is real, and so are the risks. An agent that can act on your files can also make mistakes with them, and an assistant that \u0026quot;sees\u0026quot; your screen raises privacy questions. Signal, for one, is already blocking that kind of access. A good habit is to start with low-stakes tasks and check what the agent did before trusting it with anything important.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jay Peters"
+    ],
+    "url": "https://theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
+    "published_at": "2026-11-19",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-news"
+  ],
+  "tags": [
+    "agent",
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-23",
+  "date": "2026-11-19",
+  "related": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_061e03",
+      "slug": "copilot-controls-windows",
+      "type": "news",
+      "title": "Microsoft Lets Copilot Reach Into Your Windows Files",
+      "hook": "Copilot on Windows is moving from a chat box to an assistant that can open your local files and take actions across the PC. That makes the permissions you grant matter more.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-07"
+    },
+    {
+      "id": "card_1cd161",
+      "slug": "signal-blocks-ai-screen-reading",
+      "type": "news",
+      "title": "Signal Is Blocking AI Assistants From Reading Your Chats",
+      "hook": "Phone AI assistants increasingly 'look' at your screen to help you. Signal says that undermines its privacy promise, so it's blocking screenshots to keep AI agents out of your messages.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-11-20"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_6dcd42#0",
+      "format": "flip",
+      "prompt": "What does 'computer use' mean for an AI assistant?",
+      "back_html": "\u003cp\u003eThe AI operates your computer directly, working across files, apps and the\nweb to complete a task, rather than just telling you what to do.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6dcd42#1",
+      "format": "quiz",
+      "prompt": "Which task fits Google's pitch for Gemini's computer use on Mac?",
+      "choices": [
+        {
+          "text": "Filling in a form using information from your files",
+          "correct": true
+        },
+        {
+          "text": "Repairing your laptop's hardware",
+          "correct": false
+        },
+        {
+          "text": "Replacing macOS with a different operating system",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eGoogle suggests multi-step chores such as filling in forms, making\npresentations and listing items for sale.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6dcd42#2",
+      "format": "quiz",
+      "prompt": "What's the main trade-off of letting an AI use your computer?",
+      "choices": [
+        {
+          "text": "It can get more done, but its mistakes become real actions",
+          "correct": true
+        },
+        {
+          "text": "It makes the computer run slower forever",
+          "correct": false
+        },
+        {
+          "text": "There's no trade-off, since agents can't make mistakes",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA chatbot's mistake is a bad answer. An agent's mistake might be a wrong\nform submitted or a file changed.\u003c/p\u003e"
+    }
+  ]
+}

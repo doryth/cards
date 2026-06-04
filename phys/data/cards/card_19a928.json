@@ -1,0 +1,108 @@
+{
+  "id": "card_19a928",
+  "slug": "km-baseline-optical-stellar-interferometer",
+  "type": "paper",
+  "title": "A Kilometer-Wide Optical Telescope Made of Fiber",
+  "hook": "Linking telescopes 1.1 km apart with optical fiber, a team measured a real star's size with about ten times the angular resolution of any existing optical interferometer.",
+  "key_points": [
+    "Interferometry combines light from separated telescopes to resolve finer detail than any single mirror allows.",
+    "Optical interferometers have been stuck at baselines of a few hundred meters by phase-control and beam-transport limits.",
+    "This team linked telescopes 1.1 km apart with fiber, borrowing tools from quantum communication and metrology.",
+    "On the sky, they measured the angular diameter of the star 102 Herculis at nanoradian-level resolution.",
+    "The authors say the method could scale to baselines of tens of kilometers."
+  ],
+  "content_html": "\u003cp\u003eThe sharpness of a telescope is set by its size: a wider aperture resolves finer detail. Interferometry gets around building one giant mirror by combining light from separated telescopes coherently, so they act like a single instrument as wide as the distance between them. For visible light this is very hard, because the light's phase must be controlled extremely precisely as it travels between telescopes, and existing optical interferometers have been limited to baselines of a few hundred meters.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eCheng Wu and colleagues borrowed techniques from long-distance fiber quantum communication and precision metrology to link telescopes 1.1 km apart. In what they describe as the first on-sky field test of such a system, they directly measured the angular diameter of the star 102 Herculis, reaching nanoradian-level angular resolution, roughly an order of magnitude better than existing optical stellar interferometers. The authors say the approach could scale to baselines of tens of kilometers and lead toward quantum-enhanced stellar interferometry.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Cheng Wu",
+      "Zhou-Yu Tu",
+      "Yu-Yang Songsheng",
+      "Liang Huang",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2612.16860",
+    "published_at": "2026-12-10",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-14",
+  "date": "2026-12-10",
+  "related": [
+    {
+      "id": "card_0b484e",
+      "slug": "fiber-interferometer-beats-diffraction-limit",
+      "type": "paper",
+      "title": "A 170km Fiber Link Just Beat the Diffraction Limit by 4x",
+      "hook": "Borrowing phase-stabilization tricks from quantum communications, physicists turned a 170km optical fiber into an interferometer sharp enough to beat the diffraction limit by 4x.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-13"
+    },
+    {
+      "id": "card_bbcba7",
+      "slug": "quantum-telescopes-beat-diffraction",
+      "type": "paper",
+      "title": "Quantum Telescopes: Seeing Past the Diffraction Limit",
+      "hook": "Telescope sharpness has always been capped by the diffraction limit. Quantum measurement theory says that cap is a property of how we look, not of the light itself.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_18e1b9",
+      "slug": "interference-and-resonance",
+      "type": "concept",
+      "title": "Interference \u0026 Resonance",
+      "hook": "When waves overlap they add up — in step they reinforce, out of step they cancel. Drive a system at its natural beat and it swings ever bigger: resonance.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_19a928#0",
+      "format": "flip",
+      "prompt": "How does combining light from separated telescopes beat a single telescope's resolution?",
+      "back_html": "\u003cp\u003eInterfering the light coherently makes the pair act like an aperture as wide as their separation,\ngoing past the single-mirror diffraction limit.\u003c/p\u003e"
+    },
+    {
+      "id": "card_19a928#1",
+      "format": "quiz",
+      "prompt": "What has kept optical interferometers to baselines of about a hundred meters?",
+      "choices": [
+        {
+          "text": "Strict requirements for controlling phase and transporting the light between telescopes",
+          "correct": true
+        },
+        {
+          "text": "Earth's curvature blocking the line of sight between distant telescopes",
+          "correct": false
+        },
+        {
+          "text": "Starlight being too dim to split between two telescopes",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe light must be combined with its phase precisely controlled. Fiber links and stabilization\ntools from quantum communication are what made 1.1 km possible.\u003c/p\u003e"
+    },
+    {
+      "id": "card_19a928#2",
+      "format": "flip",
+      "prompt": "What did the 1.1 km interferometer actually measure on the sky?",
+      "back_html": "\u003cp\u003eThe angular diameter of the star 102 Herculis, at nanoradian-level resolution, about ten times\nfiner than existing optical stellar interferometers.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "card_5b06b3",
+  "slug": "ai-models-simultaneous-outage",
+  "type": "news",
+  "title": "Four Big AI Assistants Went Dark at Once",
+  "hook": "ChatGPT, Claude, Grok, and Gemini all started failing within the same hour — a reminder that most of the world's AI runs through very few doors.",
+  "key_points": [
+    "Ars Technica reports rare overlapping downtime across ChatGPT, Claude, Grok, and Gemini on September 3.",
+    "The Verge says ChatGPT began returning errors around 11AM ET, with 'elevated errors across ChatGPT and Codex.'",
+    "All the affected services came back online the same day.",
+    "Four rivals faltering together points at shared plumbing — cloud, networking, or capacity — not one company's bug.",
+    "If your work depends on one assistant, an outage is your outage too: keep a fallback and a manual path."
+  ],
+  "content_html": "\u003cp\u003eOn September 3, ChatGPT, Claude, Grok, and Gemini all started misbehaving inside the same stretch of the morning. Ars Technica called the overlap rare; The Verge reported ChatGPT throwing errors from about 11AM ET, with OpenAI's status page citing \u0026quot;elevated errors across ChatGPT and Codex.\u0026quot; Everything was back by the end of the day.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe reason a simultaneous stumble is worth noticing isn't the lost hour — it's what it implies. These are four competing companies with four different models, so a shared failure window points less at any one team's mistake and more at shared foundations: the same handful of cloud providers, the same network backbones, the same squeeze on the same scarce chips.\u003c/p\u003e\n\u003cp\u003eNeither outlet published a confirmed root cause, so treat the shared-plumbing reading as the obvious inference rather than an established fact. Either way, the lesson for anyone who now leans on an assistant daily is unglamorous and durable: know your fallback, and keep knowing how to do the task yourself.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Kyle Orland"
+    ],
+    "url": "https://arstechnica.com/ai/2026/09/four-major-ai-models-suffer-rare-overlapping-downtime",
+    "published_at": "2026-09-03",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "who-controls-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "inference"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-07",
+  "date": "2026-09-03",
+  "related": [
+    {
+      "id": "card_737672",
+      "slug": "who-controls-ai",
+      "type": "concept",
+      "title": "Who Controls AI?",
+      "hook": "The most powerful AI models are built by a handful of giant companies, because training them costs a fortune. Who holds that power — and whether 'open' AI can balance it — shapes everything.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_af34d5",
+      "slug": "ai-in-everyday-tools",
+      "type": "concept",
+      "title": "AI in Everyday Tools",
+      "hook": "You've used AI for years without calling it that — every time your phone unlocks with your face, your maps reroute around traffic, or your inbox filters spam.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5b06b3#0",
+      "format": "quiz",
+      "prompt": "Why is four rival AI assistants breaking at the same time more interesting than one going down?",
+      "choices": [
+        {
+          "text": "It suggests they share underlying infrastructure rather than each having its own bug",
+          "correct": true
+        },
+        {
+          "text": "It proves the models were secretly the same model",
+          "correct": false
+        },
+        {
+          "text": "It means the internet itself was offline",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIndependent companies failing in the same window points at common plumbing —\ncloud, networking, or capacity — that they all sit on top of.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5b06b3#1",
+      "format": "flip",
+      "prompt": "What's the practical takeaway if you've built a routine around one AI assistant?",
+      "back_html": "\u003cp\u003eIts outage becomes your outage. Keep a second tool you know how to use, and a\nway to finish the task by hand.\u003c/p\u003e"
+    }
+  ]
+}

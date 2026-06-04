@@ -1,0 +1,96 @@
+{
+  "id": "card_3cf4b6",
+  "slug": "comet-first-muon-beam",
+  "type": "paper",
+  "title": "COMET Gets Its First Slow Muons",
+  "hook": "An experiment looking for a muon that turns straight into an electron has passed its first real test: delivering slow negative muons where the detector will sit.",
+  "key_points": [
+    "COMET at J-PARC will search for muon-to-electron conversion, a process the Standard Model effectively forbids.",
+    "Phase-alpha (2023) was the facility's first beam run, commissioning the proton beam and the muon beamline.",
+    "A Range Counter found stopped muons by catching the delayed electrons they emit in a copper absorber.",
+    "Slow negative muons did make it through the curved Transport Solenoid, mostly at low momentum.",
+    "Measured yields came in roughly 30% above the Geant4 simulation."
+  ],
+  "content_html": "\u003cp\u003eCOMET, at Japan's J-PARC, is one of a handful of experiments looking for a muon that converts\ndirectly into an electron. The Standard Model treats this as effectively forbidden, so even one\nclean event would point to new physics. To get there, COMET first has to make an intense\nbeam of slow negative muons and steer them through a curved superconducting solenoid.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThis arXiv paper from the COMET Collaboration reports on Phase-alpha, the facility's first\nbeam operation in 2023. A dedicated Range Counter identified muons that stopped in a copper\nabsorber by detecting the electrons they emit as they decay. From those decay-time spectra the\nteam reconstructed how many muons arrived, their momentum spectrum, and the beam's transverse\nprofile.\u003c/p\u003e\n\u003cp\u003eSlow muons did get through the Transport Solenoid, mostly at low momentum, and the uneven beam\nprofile roughly matches the charge drift you'd expect in a curved magnetic field. The yields were\nabout 30% higher than the Geant4 simulation predicted. That isn't a physics result yet, but it\nis the first measured benchmark the full search will be built on.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "COMET Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2610.02855",
+    "published_at": "2026-10-02",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 2,
+  "difficulty": "deep",
+  "created_at": "2026-10-05",
+  "date": "2026-10-02",
+  "related": [
+    {
+      "id": "card_cd7808",
+      "slug": "belle-ii-tau-to-muon-gamma",
+      "type": "paper",
+      "title": "Hunting a Decay the Standard Model Forbids",
+      "hook": "A tau lepton turning into a muon and a photon is essentially impossible in the Standard Model. Belle II looked hard and found nothing — which is exactly how you corner new physics.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_e2c56f",
+      "slug": "the-muon-puzzle",
+      "type": "paper",
+      "title": "The muon puzzle: air showers make more muons than physics predicts",
+      "hook": "Cosmic rays hitting the atmosphere produce far more muons than any collider-tuned model expects. Auger now says the fix is that proton collisions must dump several times more energy into hadrons.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_3cf4b6#0",
+      "format": "flip",
+      "prompt": "What process is COMET ultimately built to look for?",
+      "back_html": "\u003cp\u003eA muon converting directly into an electron. That would change lepton flavor without\nneutrinos, which the Standard Model effectively forbids, so seeing it would mean new physics.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3cf4b6#1",
+      "format": "quiz",
+      "prompt": "How did the Range Counter show that muons had stopped in its absorber?",
+      "choices": [
+        {
+          "text": "It caught the delayed electrons emitted after muons came to rest in copper",
+          "correct": true
+        },
+        {
+          "text": "It photographed the muons' tracks in a cloud chamber",
+          "correct": false
+        },
+        {
+          "text": "It measured the heat the muons deposited in the magnet",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA stopped negative muon decays a short time later and emits an electron. The decay-time\nspectrum of those electrons gives the number of stopped muons.\u003c/p\u003e"
+    }
+  ]
+}

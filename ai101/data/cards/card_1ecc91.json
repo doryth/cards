@@ -1,0 +1,95 @@
+{
+  "id": "card_1ecc91",
+  "slug": "ai-threat-to-encryption-explained",
+  "type": "news",
+  "title": "Could AI Break Encryption? What Keeps Your Data Locked, Explained",
+  "hook": "Encryption works because some math is easy one way and brutally hard in reverse. A rumor that AI had found a shortcut showed why that matters, and why the world is already switching locks.",
+  "key_points": [
+    "RSA encryption multiplies two huge secret primes; working backwards from the product is exceptionally hard.",
+    "A fast way to reverse that, called factoring, would threaten RSA. Quantum computers could one day do it.",
+    "Post-quantum cryptography is newer math built to resist quantum attacks; much web traffic already uses it.",
+    "Apps like iMessage and WhatsApp don't rely on RSA, MIT Technology Review notes.",
+    "The bigger worry is old systems that are hard to upgrade, like hospital networks and air traffic control."
+  ],
+  "content_html": "\u003cp\u003eAlmost everything you do online, from banking to messaging, is protected by math that's easy in one direction and hard in the other. MIT Technology Review's Amit Katwala used a late-November rumor, that a frontier AI lab had found a fast way to factor large numbers, to explain how that works and what would break if it didn't.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eRSA, a classic encryption method, starts with two large secret prime numbers multiplied into a public key. Multiplying is easy; working backwards from the product to the primes is \u0026quot;exceptionally hard.\u0026quot; A method to factor quickly would threaten RSA. A big enough quantum computer could do that one day, which is why \u0026quot;Q-Day\u0026quot; fears exist and why some worry spies are stockpiling encrypted data to decrypt later. The defense is post-quantum cryptography: newer schemes, such as lattice-based ones, built to resist quantum attacks. Much web traffic has already switched, and apps like iMessage and WhatsApp don't rely on RSA. Even a fast method on paper could still take thousands of years of computing, the article notes.\u003c/p\u003e\n\u003cp\u003eThe rumor itself fizzled: see the companion card on what Anthropic actually published. The lasting lesson is that the riskiest systems are the ones nobody can easily upgrade.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Amit Katwala"
+    ],
+    "url": "https://technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+    "published_at": "2026-11-30",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-jargon",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-04",
+  "date": "2026-11-30",
+  "related": [
+    {
+      "id": "card_29fbcb",
+      "slug": "anthropic-lattice-crypto-paper",
+      "type": "news",
+      "title": "The 'AI Broke Encryption' Panic Ended With a Paper That's Kind of Fine",
+      "hook": "For days, rumors said an AI lab had cracked the encryption that protects the internet. Anthropic's actual paper turned out to be a real but wildly impractical result. Your data is fine.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_1ecc91#0",
+      "format": "flip",
+      "prompt": "Why is RSA encryption hard to break?",
+      "back_html": "\u003cp\u003eMultiplying two huge prime numbers is easy, but working backwards from the product to find them\n(factoring) is exceptionally hard. RSA's security rests on that one-way difficulty.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1ecc91#1",
+      "format": "quiz",
+      "prompt": "What is post-quantum cryptography?",
+      "choices": [
+        {
+          "text": "Encryption built on different math, designed to resist future quantum computers",
+          "correct": true
+        },
+        {
+          "text": "Encryption that runs only on quantum computers",
+          "correct": false
+        },
+        {
+          "text": "A longer version of RSA keys",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eQuantum computers could one day factor numbers quickly, so post-quantum schemes use other math,\nsuch as lattices, that quantum machines aren't known to crack easily.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1ecc91#2",
+      "format": "flip",
+      "prompt": "Even if encryption were broken, which systems would be most at risk?",
+      "back_html": "\u003cp\u003eOnes that are hard to upgrade, such as hospital networks, critical infrastructure, and air traffic\ncontrol. Modern web traffic has largely moved to post-quantum key exchange already.\u003c/p\u003e"
+    }
+  ]
+}

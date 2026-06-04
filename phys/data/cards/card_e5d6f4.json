@@ -1,0 +1,119 @@
+{
+  "id": "card_e5d6f4",
+  "slug": "rsa-2048-under-a-billion-toffolis",
+  "type": "paper",
+  "title": "Quantum RSA-2048 Factoring Drops Below a Billion Toffolis",
+  "hook": "The paper price of breaking RSA-2048 on a quantum computer just fell again. An LLM-guided redesign claims the first circuits under one billion Toffoli gates.",
+  "key_points": [
+    "In Shor's algorithm for RSA-2048, modular exponentiation dominates the logical cost.",
+    "Residue-number-system (RNS) designs already slashed qubit counts but still needed billions of Toffolis.",
+    "The authors used LLM-driven search to redesign the RNS pipeline across stages, then a deterministic compiler.",
+    "Rare register overflows are bounded analytically, since random simulation would almost never catch them.",
+    "Versus Gidney's 2025 baseline, expected Toffolis drop by up to 78.6% and qubit-Toffoli product by 70.1%."
+  ],
+  "content_html": "\u003cp\u003eHow expensive is it to break RSA-2048 with a quantum computer? The estimates keep falling. A team\non arXiv reports circuits that need fewer than one billion Toffoli gates — the costly non-Clifford\noperations — for the first time, by redesigning the arithmetic at the heart of Shor's algorithm.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eModular exponentiation dominates the cost. Recent approximate residue-number-system designs cut\nthe number of logical qubits sharply but still called for billions of Toffolis, and their stages\nare hard to optimize because shared ancilla qubits and measurement-based uncomputation tie them\ntogether. The authors used large-language-model-driven search to rework the pipeline across stages,\nthen built a deterministic compiler that outputs a Pareto frontier of circuits. Rare overflows are\nbounded analytically, and gate sequences are verified across all the RNS primes on representative\ncircuits. Against Gidney's 2025 baseline with matched accounting, they report a 70.1% smaller\nqubit-Toffoli product and up to 78.6% fewer expected Toffolis. These are logical-level resource\ncounts, not a working machine. Paper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Xiaodi Li",
+      "Yuqing Wang",
+      "Xue Chen",
+      "Yang-Yang Tang",
+      "Linghui Chen",
+      "Tao Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2611.31158",
+    "published_at": "2026-11-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper",
+    "efficiency"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-26",
+  "date": "2026-11-23",
+  "related": [
+    {
+      "id": "card_f6a56e",
+      "slug": "cheaper-quantum-rsa-2048-factoring",
+      "type": "paper",
+      "title": "Shaving the Gate Cost of Quantum RSA-2048 Factoring",
+      "hook": "Breaking RSA-2048 on a quantum computer keeps getting cheaper on paper. Two circuit tricks cut the costliest gate count by up to 46% at the same logical-qubit budget.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "card_cdd348",
+      "slug": "quantum-resource-estimates-need-error-bars",
+      "type": "paper",
+      "title": "How Many Qubits to Break RSA? Probably Not One Number",
+      "hook": "Headline qubit counts for breaking encryption assume error rates real hardware hasn't hit. Feed in measured rates and the estimates grow — and spread out — dramatically.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-07"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_e5d6f4#0",
+      "format": "quiz",
+      "prompt": "Which part of Shor's algorithm dominates the logical cost of factoring RSA-2048?",
+      "choices": [
+        {
+          "text": "Modular exponentiation",
+          "correct": true
+        },
+        {
+          "text": "The final quantum Fourier transform",
+          "correct": false
+        },
+        {
+          "text": "Preparing the initial superposition",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe arithmetic of modular exponentiation is where the Toffoli gates pile up, so that is\nwhat this work redesigns.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e5d6f4#1",
+      "format": "flip",
+      "prompt": "Why bound overflow probabilities analytically instead of testing by simulation?",
+      "back_html": "\u003cp\u003eOverflows in compressed registers are so rare that random simulation would almost never\nhit them — so correctness needs a proof-style bound, not sampling.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e5d6f4#2",
+      "format": "flip",
+      "prompt": "What role did the LLM play in this work?",
+      "back_html": "\u003cp\u003eIt drove the \u003cstrong\u003esearch\u003c/strong\u003e for a redesigned RNS pipeline; the actual circuits come from a\ndeterministic compiler and are verified gate by gate.\u003c/p\u003e"
+    }
+  ]
+}

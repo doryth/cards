@@ -1,0 +1,105 @@
+{
+  "id": "card_406a1d",
+  "slug": "ai-regulation-backlash",
+  "type": "news",
+  "title": "The Consensus on AI Rules Lasted About Four Days",
+  "hook": "Dario Amodei floated a three-step plan to slow AI down and the industry briefly looked united. By week's end the fight over who writes the rules was back on.",
+  "key_points": [
+    "Anthropic CEO Dario Amodei proposed a three-step plan for slowing AI development.",
+    "The steps: embed third-party evaluators in labs, coordinate domestically, pursue international agreements.",
+    "For a few days, much of the industry appeared tentatively pro-regulation.",
+    "The apparent consensus broke quickly — agreement on 'rules' hides disagreement on which rules.",
+    "Embedded external evaluators is the most concrete idea in the plan, and the hardest sell."
+  ],
+  "content_html": "\u003cp\u003eAnthropic CEO Dario Amodei used a weekend to propose a three-step plan for slowing AI development: embed third-party evaluators inside the labs, coordinate across the domestic industry, and pursue international agreements. For a few days, The Verge notes, the who's-who of AI looked tentatively united behind the idea of regulation. It didn't hold.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat pattern is worth learning to recognise. \u0026quot;We support regulation\u0026quot; is a nearly costless statement, and almost everyone in the industry makes it. The disagreement lives one level down, in which rules, applied to whom, enforced by whom — where a proposal that constrains a rival more than yourself looks very different from one that does the reverse.\u003c/p\u003e\n\u003cp\u003eOf the three steps, embedded external evaluators is the most substantive and the least likely to be adopted quietly. It's the only one that puts people who don't work for the company inside it, with the access needed to check claims rather than take them on trust. Everything else in the current debate — voluntary commitments, published safety cards, incident write-ups — still routes through the lab deciding what to say. That's the fault line the argument keeps returning to.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Hayden Field"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/997706/the-ai-regulation-smackdown-isnt-over",
+    "published_at": "2026-09-19",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-regulation",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "alignment"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-21",
+  "date": "2026-09-19",
+  "related": [
+    {
+      "id": "card_56ea47",
+      "slug": "superintelligence-slowdown",
+      "type": "news",
+      "title": "The Industry That Said 'Move Fast' Is Saying 'Slow Down'",
+      "hook": "After a summer of rogue agents and extinction warnings, several leading US AI companies are publicly arguing it's time to ease off the accelerator. That's a real shift — and it's still talk.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_6e4ea0",
+      "slug": "safety-pact-or-cartel",
+      "type": "news",
+      "title": "Safety Pact, or Cartel?",
+      "hook": "When the four companies furthest ahead in AI all agree to slow down, it's worth asking who that helps. Skeptics have a name for it: regulatory capture.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-14"
+    },
+    {
+      "id": "card_18caec",
+      "slug": "ai-rules-and-regulation",
+      "type": "concept",
+      "title": "Rules \u0026 Regulation",
+      "hook": "AI raced ahead of the law, and governments are now scrambling to catch up. The big debate: how to curb real harms without strangling a genuinely useful technology.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_406a1d#0",
+      "format": "quiz",
+      "prompt": "What are the three steps in Amodei's proposed plan?",
+      "choices": [
+        {
+          "text": "Embed third-party evaluators in labs, coordinate across domestic industry, forge international agreements",
+          "correct": true
+        },
+        {
+          "text": "Halt all training, open-source every model, and nationalize the labs",
+          "correct": false
+        },
+        {
+          "text": "Raise compute prices, tax GPUs, and cap model size",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAs reported by The Verge, the plan pairs an inside-the-lab mechanism with domestic\ncoordination and international agreement.\u003c/p\u003e"
+    },
+    {
+      "id": "card_406a1d#1",
+      "format": "flip",
+      "prompt": "Why did an apparent industry consensus on regulation fall apart so fast?",
+      "back_html": "\u003cp\u003eAgreeing that there should be rules is easy. Agreeing on which rules — and who\nenforces them on whom — is where the actual interests diverge.\u003c/p\u003e"
+    },
+    {
+      "id": "card_406a1d#2",
+      "format": "flip",
+      "prompt": "What makes 'embedded third-party evaluators' the sharpest part of the proposal?",
+      "back_html": "\u003cp\u003eIt puts outsiders inside the lab with real access, rather than relying on the company\nto self-report — which is exactly why it's the hardest part to get agreed.\u003c/p\u003e"
+    }
+  ]
+}

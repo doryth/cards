@@ -1,0 +1,94 @@
+{
+  "id": "card_7a36cc",
+  "slug": "one-dimensional-magnetism-sodium-superoxide",
+  "type": "news",
+  "title": "The Magnet That Thinks It's One-Dimensional",
+  "hook": "Sodium superoxide is a solid, 3D crystal, yet its magnetism runs along single-file chains. Cool it to 34 kelvin and the spins appear to pair off, and the magnetism fades.",
+  "key_points": [
+    "In sodium superoxide, magnetic interactions run mostly along chains of oxygen molecules.",
+    "The magnetism comes from unpaired electrons in the oxygen molecules' orbitals.",
+    "How those orbitals line up along the chain sets how strongly neighboring spins interact.",
+    "Below about 34 K a spin gap opens: exciting the magnetism now costs a minimum energy.",
+    "The evidence fits neighboring spins pairing into nonmagnetic singlets, a spin-Peierls-like state."
+  ],
+  "content_html": "\u003cp\u003eIn most magnets, each electron's spin feels neighbors on every side, and they settle into a pattern that spans the crystal. Confine those interactions to a line and that order becomes much harder to establish. Sodium superoxide, NaO₂, turns out to be a natural example: a three-dimensional solid with magnetism that is largely one-dimensional.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA team led by Takayuki Goto at Sophia University, with colleagues at Okayama University, probed it using nuclear magnetic resonance, which treats sodium nuclei as tiny sensors of nearby electrons. They found that the alignment of oxygen orbitals lets neighbors along a chain influence one another directly, which concentrates the magnetism in one direction.\u003c/p\u003e\n\u003cp\u003eBelow roughly 34 kelvin, the magnetic response dropped and a spin gap appeared. The authors say this supports a nonmagnetic ground state in which adjacent spins pair up and cancel, consistent with \u0026quot;spin-Peierls-like\u0026quot; behavior. That is careful wording: the data fit the picture without fully proving it. The work appeared in Physical Review B in November 2026.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily (Sophia University)",
+    "url": "https://sciencedaily.com/releases/2026/12/261223070414.htm",
+    "published_at": "2026-12-27",
+    "license": "Press release (link out)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-31",
+  "date": "2026-12-27",
+  "related": [
+    {
+      "id": "card_c00178",
+      "slug": "altermagnets-a-new-class-of-magnet",
+      "type": "news",
+      "title": "Altermagnets: A Third Kind of Magnet",
+      "hook": "For a century, magnets came in two flavors. A new class called altermagnets blends the best of both — and a flaw in a diamond could be the tool that finally spots them.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-23"
+    },
+    {
+      "id": "card_e76123",
+      "slug": "bethe-strings-observed",
+      "type": "news",
+      "title": "Bethe Strings: A 1931 Quantum Prediction, Finally Seen",
+      "hook": "In 1931 Hans Bethe predicted that particles in one dimension could bind into 'strings' with no chemical bonds at all. Physicists have now made them from ultracold cesium atoms.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-09"
+    },
+    {
+      "id": "card_264ad3",
+      "slug": "electron-phases-grow-like-ice",
+      "type": "news",
+      "title": "Electrons That Freeze Like Ice Crystals",
+      "hook": "Two electronic phases in the same quantum material appear by completely different routes — one fades in smoothly, the other spreads in growing pockets like ice on a pond.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-19"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7a36cc#0",
+      "format": "flip",
+      "prompt": "How can a 3D crystal have one-dimensional magnetism?",
+      "back_html": "\u003cp\u003eIts magnetic interactions run mostly along \u003cstrong\u003echains\u003c/strong\u003e of oxygen molecules, where the orbitals line up, and are weak in other directions.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7a36cc#1",
+      "format": "quiz",
+      "prompt": "What is a spin gap?",
+      "choices": [
+        {
+          "text": "A minimum energy needed to create a magnetic excitation",
+          "correct": true
+        },
+        {
+          "text": "A missing atom in the magnetic chain",
+          "correct": false
+        },
+        {
+          "text": "The distance between two neighboring spins",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBelow about 34 K the material develops one, consistent with neighboring spins pairing into nonmagnetic singlets.\u003c/p\u003e"
+    }
+  ]
+}

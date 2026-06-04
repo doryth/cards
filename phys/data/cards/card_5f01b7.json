@@ -1,0 +1,98 @@
+{
+  "id": "card_5f01b7",
+  "slug": "euclid-dr1-billion-objects",
+  "type": "paper",
+  "title": "Euclid's First Data Release: A Billion Objects Go Public",
+  "hook": "Europe's dark-universe telescope has opened its first big data vault — about a billion catalogued objects — and the cosmology payoff is scheduled for the second half.",
+  "key_points": [
+    "Euclid DR1 holds around a billion catalogued objects, mostly from the Wide Survey (about 1,975 square degrees).",
+    "A further 77 square degrees come from the Euclid Deep Fields, which look much fainter.",
+    "Part one, 'DR1-Foundation', releases images, spectra and catalogues in November 2026.",
+    "The shear measurements needed for dark-matter and dark-energy analyses follow in June 2027.",
+    "A suite of companion papers documents every processing step, from calibration to photometric redshifts."
+  ],
+  "content_html": "\u003cp\u003eThe European Space Agency's Euclid telescope was built to map the dark side of the universe — dark matter through the way it bends light, dark energy through how cosmic structure has grown. Its first major data release is now out, and it is enormous: roughly a billion catalogued objects.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAccording to the Euclid Collaboration's overview paper, DR1 comes in two stages. The first, \u0026quot;DR1-Foundation,\u0026quot; releases images, spectra and catalogues in November 2026, drawn mainly from the Euclid Wide Survey (about 1,975 square degrees) and the much deeper Euclid Deep Fields (77 square degrees). The second stage, due in June 2027, adds the shear measurements — tiny, coherent distortions in galaxy shapes caused by intervening mass — and the \u0026quot;Level 3\u0026quot; products that the headline cosmology analyses need.\u003c/p\u003e\n\u003cp\u003eSo the dark-energy verdicts are still to come. What arrives now is the foundation: a large set of companion papers describing calibration, processing, photometric redshifts and early science such as a catalogue of strong gravitational lenses.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Euclid Collaboration",
+      "Herve Aussel"
+    ],
+    "url": "https://arxiv.org/abs/2611.16510",
+    "published_at": "2026-11-12",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper",
+    "dataset"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-11-16",
+  "date": "2026-11-12",
+  "related": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1d07ca",
+      "slug": "is-dark-energy-evolving",
+      "type": "paper",
+      "title": "Is Dark Energy Changing Over Time?",
+      "hook": "For decades dark energy looked like a constant. New galaxy-survey data hints it may evolve — and that would shift even our measured value of the cosmic expansion rate.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-03"
+    },
+    {
+      "id": "card_a317d7",
+      "slug": "superbit-balloon-weak-lensing-maps",
+      "type": "paper",
+      "title": "Mapping Dark Mass From a Balloon in the Stratosphere",
+      "hook": "A telescope hanging from a giant balloon has made the first weak-lensing mass maps from above most of the atmosphere — no rocket required.",
+      "importance": 2,
+      "difficulty": "core",
+      "date": "2026-10-05"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5f01b7#0",
+      "format": "quiz",
+      "prompt": "Which part of Euclid DR1 is held back until June 2027?",
+      "choices": [
+        {
+          "text": "The shear measurements and higher-level products needed for cosmology",
+          "correct": true
+        },
+        {
+          "text": "The raw images from the Wide Survey",
+          "correct": false
+        },
+        {
+          "text": "The galaxy spectra from the Deep Fields",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDR1-Foundation ships images, spectra and catalogues first; the weak-lensing\nshear and 'Level 3' products that cosmological analyses rely on come later.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5f01b7#1",
+      "format": "flip",
+      "prompt": "Why does a survey like Euclid trade a huge Wide Survey against small Deep Fields?",
+      "back_html": "\u003cp\u003eThe wide area (about 1,975 deg²) gives sheer numbers of galaxies for statistics; the\ndeep fields (77 deg²) reach much fainter objects over a small patch of sky.\u003c/p\u003e"
+    }
+  ]
+}

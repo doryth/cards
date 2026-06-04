@@ -1,0 +1,110 @@
+{
+  "id": "card_282b12",
+  "slug": "claude-crispr-like-discovery",
+  "type": "news",
+  "title": "Anthropic Says Claude Found a Crispr-Like Enzyme System",
+  "hook": "The first result from Anthropic's new wet lab: Claude, the company says, 'autonomously discovered' a gene-editing-style enzyme system. Big if confirmed — and a claim to hold loosely until it is.",
+  "key_points": [
+    "Anthropic says Claude 'autonomously discovered' a new enzyme system similar to the machinery behind Crispr.",
+    "Crispr is the gene-editing tool that lets scientists cut and change DNA at precise spots.",
+    "It's the first result from Anthropic's newly launched wet lab — a real lab with physical experiments.",
+    "The Verge frames it as an early test of whether AI like Claude is genuinely useful for science.",
+    "It lands as Anthropic prepares to go public, so the company has reasons to promote big wins."
+  ],
+  "content_html": "\u003cp\u003eAnthropic says its AI has made a real scientific find. According to The Verge, the company claims Claude \u0026quot;autonomously discovered\u0026quot; a new enzyme system similar to the molecular machinery behind Crispr, the gene-editing tool that lets scientists cut and rewrite DNA at precise locations. It's the first result from Anthropic's newly launched wet lab — a physical lab, not just computer simulations.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWhy it matters: the big promise of AI in science is that it can speed up the slow, expensive search for useful biology. Finding a new tool in nature's toolbox — the way Crispr itself was found in bacteria — is exactly the kind of result people hope for, and The Verge describes this as an early test of Claude's usefulness for science.\u003c/p\u003e\n\u003cp\u003eWhy to stay measured: this is a company announcement, arriving as Anthropic prepares to go public, when a headline-grabbing win is especially valuable. \u0026quot;Autonomously\u0026quot; is doing a lot of work in that sentence, too — how much the humans in the lab steered the search matters. The real verdict comes when independent researchers examine and reproduce the finding.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Robert Hart"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/999470/anthropic-biolab-claude-crispr",
+    "published_at": "2026-09-23",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-healthcare",
+    "ai-hype",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent",
+    "reasoning"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-24",
+  "date": "2026-09-23",
+  "related": [
+    {
+      "id": "card_63018c",
+      "slug": "claude-science-launch",
+      "type": "news",
+      "title": "Anthropic Launches Claude Science, an AI Lab Assistant for Researchers",
+      "hook": "Anthropic's new Claude Science autonomously runs experiments for researchers — the same 'give it a goal, let it work' approach behind Claude Code, now aimed at biology and chemistry.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-30"
+    },
+    {
+      "id": "card_4b011a",
+      "slug": "alphafold-safer-gene-editing",
+      "type": "news",
+      "title": "AI Helps Redesign Gene Editors to Make Fewer Mistakes",
+      "hook": "Researchers used AlphaFold to work out which parts of a gene-editing protein cause it to cut the wrong DNA — then redesigned those parts. AI as a lab instrument, not a chatbot.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "card_993110",
+      "slug": "ai-for-science-needs-reasoning",
+      "type": "blog",
+      "title": "AI for Science Needs Reasoning, Not Just Data",
+      "hook": "AlphaFold-style wins need a data mountain most fields will never have. The argument: the next leap comes from AI that imitates a researcher's reasoning, not one that memorizes measurements.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-10"
+    },
+    {
+      "id": "card_d29646",
+      "slug": "hype-or-real",
+      "type": "concept",
+      "title": "Hype or Real?",
+      "hook": "AI coverage swings between 'this changes everything' and 'it's all a bubble.' The truth is usually in between — and a few questions help you judge any big AI claim for yourself.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_282b12#0",
+      "format": "flip",
+      "prompt": "Why compare Claude's discovery to Crispr?",
+      "back_html": "\u003cp\u003eAnthropic says the enzyme system Claude found resembles the machinery behind Crispr —\nthe tool scientists use to cut and edit DNA precisely.\u003c/p\u003e"
+    },
+    {
+      "id": "card_282b12#1",
+      "format": "quiz",
+      "prompt": "What's the healthiest way to read this announcement right now?",
+      "choices": [
+        {
+          "text": "Interesting, but a company claim that outside scientists still need to confirm",
+          "correct": true
+        },
+        {
+          "text": "Proof that AI now does science better than human researchers",
+          "correct": false
+        },
+        {
+          "text": "Meaningless, since AI can't contribute to real lab work",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIt's Anthropic's own announcement, timed as it prepares to go public. Promising early\nresults in science earn trust only after independent checking.\u003c/p\u003e"
+    }
+  ]
+}

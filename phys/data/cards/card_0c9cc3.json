@@ -1,0 +1,104 @@
+{
+  "id": "card_0c9cc3",
+  "slug": "classical-methods-catch-up-with-willow",
+  "type": "paper",
+  "title": "Two Classical Methods Catch Up With Quantum Showcases",
+  "hook": "Quantum chips recently ran simulations thought to be beyond classical reach. Within a day of each other, two teams posted classical methods that keep up.",
+  "key_points": [
+    "PathTube keeps only the important Feynman paths, using a basis that moves along with the system.",
+    "On a 72-qubit electron simulation, it tracks the exact magnetization more closely than Google's Willow does.",
+    "On a 65-qubit scrambling experiment no exact answer exists, so its accuracy there is inferred.",
+    "A second method, ASOC, lets the state and the observable guide each other's compression.",
+    "ASOC converges a 97-qubit Willow experiment and goes beyond the timescale of a 56-qubit Quantinuum run."
+  ],
+  "content_html": "\u003cp\u003eA quantum system explores exponentially many paths at once, which is why simulating one looks hopeless for ordinary computers. But an experiment does not report every path. It reports an average, such as a magnetization, and most of that value can come from a small share of the paths. Two new preprints exploit that kind of gap.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eHao Zhang and Matthew Otten's PathTube picks a \u0026quot;tube\u0026quot; of important paths in a basis that moves with the system. For interacting electrons, the paths then concentrate and the method follows the few that matter. For circuits that scramble information, they stay spread out, so it keeps a random selection and lets the errors largely average away. The authors say this beats Willow's accuracy in two very different experiments. In the 65-qubit scrambling case that rests on an indirect estimate, since exact values are unavailable.\u003c/p\u003e\n\u003cp\u003eSeparately, \u003ca href=\"https://arxiv.org/abs/2612.46167\"\u003eRunze Chi, Garnet Chan and colleagues\u003c/a\u003e introduce alternating state-operator compression. It converges magnon dynamics from a 97-qubit Willow experiment over a full oscillation, a regime previously estimated to be infeasible for tensor networks. These are preprints about specific experiments, not proof that quantum advantage is impossible.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Hao Zhang",
+      "Matthew Otten"
+    ],
+    "url": "https://arxiv.org/abs/2612.44801",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_0d948d",
+      "slug": "tensor-networks-outrun-a-quantum-simulation",
+      "type": "paper",
+      "title": "A Classical Method Redid a Quantum Chip's Showcase Run — Faster",
+      "hook": "A quantum processor simulated 7,260 measurement trajectories of a Fermi-Hubbard model. Classical tensor networks reproduced all of them more quickly, more accurately, and for longer.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-13"
+    },
+    {
+      "id": "card_cf6284",
+      "slug": "laptop-beats-77-qubit-chemistry-run",
+      "type": "paper",
+      "title": "A Laptop Redoes a 77-Qubit Chemistry Experiment in Under a Minute",
+      "hook": "One of the largest quantum-chemistry runs ever took 77 qubits and a supercomputer's worth of post-processing. A new classical algorithm reproduces it on a laptop — and does better.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_2e7be4",
+      "slug": "prethermal-shortcut-quantum-advantage-claim",
+      "type": "paper",
+      "title": "One GPU Matches a 74-Qubit Quantum Advantage Challenge",
+      "hook": "An IBM processor simulated a driven magnet that supercomputers couldn't. A new classical method matches the measured results in under an hour on one GPU — by skipping the hard part entirely.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-12-02"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_0c9cc3#0",
+      "format": "flip",
+      "prompt": "Why can a classical computer sometimes match a quantum simulation without tracking every path?",
+      "back_html": "\u003cp\u003eExperiments report the \u003cstrong\u003eaverage value of an observable\u003c/strong\u003e, and most of that value can be carried by only part of the exponentially many paths.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0c9cc3#1",
+      "format": "quiz",
+      "prompt": "How does PathTube handle circuits whose paths stay widely spread?",
+      "choices": [
+        {
+          "text": "It follows only the single most likely path",
+          "correct": false
+        },
+        {
+          "text": "It keeps a random selection so errors largely average out",
+          "correct": true
+        },
+        {
+          "text": "It runs the hard part on a quantum chip",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eScrambling circuits have no small set of dominant paths, so random sampling replaces careful selection.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0c9cc3#2",
+      "format": "flip",
+      "prompt": "Why is the 65-qubit scrambling comparison less certain than the 72-qubit one?",
+      "back_html": "\u003cp\u003eNo exact values are available at 65 qubits, so accuracy is \u003cstrong\u003einferred\u003c/strong\u003e from agreement with the processor and an estimate of its noise.\u003c/p\u003e"
+    }
+  ]
+}

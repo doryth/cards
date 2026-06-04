@@ -1,0 +1,136 @@
+{
+  "id": "card_2a3181",
+  "slug": "c4-helix-fault-tolerant-architecture",
+  "type": "paper",
+  "title": "A Fault-Tolerant Architecture, Not Just a Better Memory",
+  "hook": "Most error-correction demos protect stored qubits. This one runs the whole stack — encoding, logical gates, a bridge to a second code — with no postselection.",
+  "key_points": [
+    "The architecture is built on the [[20,2,6]] C4-Helix code, targeting the early fault-tolerant regime.",
+    "It was validated on Quantinuum Helios, a 98-qubit trapped-ion processor.",
+    "Repeated error correction reached about 4.6e-5 error per logical qubit per QEC cycle.",
+    "Two-qubit logical Clifford gates under active correction reached about 2.8e-4 error.",
+    "A fault-tolerant chain-map interface linked C4-Helix to a distance-5 surface code, producing a three-logical-qubit GHZ state above 99.9% fidelity.",
+    "Every result beat the unencoded physical baseline without relying on postselection."
+  ],
+  "content_html": "\u003cp\u003eQuantum error correction has reached the point where a logical qubit can be stored more reliably than a bare physical one. That is a real milestone, but it is also the easy half of the problem. A machine that computes needs to encode efficiently, apply logical gates cheaply, and reach the non-Clifford operations that make the gate set universal — and a good memory guarantees none of those.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eBerthusen and colleagues introduce an architecture built on the [[20,2,6]] C4-Helix code and validate its main components on Quantinuum Helios, a 98-qubit trapped-ion processor. Repeated error correction ran at roughly 4.6e-5 error per logical qubit per QEC cycle. Benchmarking the full Clifford group on the two logical qubits of one codeblock, under active correction, gave about 2.8e-4 error per two-qubit logical Clifford. They also demonstrated a fault-tolerant chain-map interface between C4-Helix and a distance-5 surface code, preparing a heterogeneous three-logical-qubit GHZ state with a fidelity lower bound above 99.9%.\u003c/p\u003e\n\u003cp\u003eTwo things make the numbers credible. Each encoded result beat its unencoded physical baseline, and none of them leaned on postselection — no discarding of runs that went wrong. Circuit-level simulations suggest that improving the physical fidelity carries the same architecture into the 1e-6 to 1e-8 logical-error range that early fault-tolerant applications are aimed at. The mixed-code interface is the more forward-looking piece: it hints at systems that use different codes for different jobs and move logical information between them.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Noah Berthusen",
+      "Ali Lavasani",
+      "Asmae Benhemou",
+      "M. S. Allman",
+      "Joan Dreiling",
+      "Brian Estey",
+      "Cameron Foltz",
+      "Trent Jacobs",
+      "Michael Mills",
+      "Annie Jihyun Park",
+      "Adam P. Reed",
+      "David Hayes",
+      "Tzvetan S. Metodi",
+      "Andrew C. Potter"
+    ],
+    "url": "https://arxiv.org/abs/2609.03194",
+    "published_at": "2026-09-02",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-09-07",
+  "date": "2026-09-02",
+  "related": [
+    {
+      "id": "card_97bae5",
+      "slug": "million-gate-decoder-on-one-cpu",
+      "type": "paper",
+      "title": "A Million Quantum Gates, Decoded on a Laptop-Class CPU",
+      "hook": "Error correction has to keep up with the quantum computer in real time or the machine stalls. A new decoding stack handles a million-gate workload on one ordinary CPU.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-25"
+    },
+    {
+      "id": "card_0a3bcb",
+      "slug": "more-gates-can-mean-fewer-errors",
+      "type": "paper",
+      "title": "When More Gates Means Fewer Errors",
+      "hook": "The textbook-optimal Toffoli gate uses six two-qubit gates. On a real chip where qubits only talk to neighbours, an eight-gate version wins — hardware layout can reverse which circuit is better.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-21"
+    },
+    {
+      "id": "card_d0f1bd",
+      "slug": "neural-decoder-doubles-code-threshold",
+      "type": "paper",
+      "title": "Teaching a Neural Net to Read Quantum Error Syndromes",
+      "hook": "A decoder that passes soft beliefs up and down a code's concatenation levels — with small neural nets learning only how to combine them — nearly doubles the noise a code can tolerate.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_80bcaa",
+      "slug": "scale-up-or-scale-out-quantum",
+      "type": "paper",
+      "title": "Quantum Computers Face the Scale-Up vs Scale-Out Choice",
+      "hook": "Datacentres learned to scale out by networking many machines. For quantum processors that choice costs dearly — a stress test finds distributed designs pay up to an exponential space-time penalty.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-20"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_2a3181#0",
+      "format": "quiz",
+      "prompt": "Why do the authors stress this is an *architecture* rather than a quantum memory?",
+      "choices": [
+        {
+          "text": "It demonstrates encoding, logical gates, and access to non-Clifford resources — not just protected storage",
+          "correct": true
+        },
+        {
+          "text": "Because it stores qubits for longer than any previous experiment",
+          "correct": false
+        },
+        {
+          "text": "Because it runs without any error correction at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLow-error storage is necessary but not sufficient. Useful computation also needs\nlow-overhead logical operations and the non-Clifford resources for universality.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2a3181#1",
+      "format": "flip",
+      "prompt": "Why does 'without relying on postselection' matter for a QEC result?",
+      "back_html": "\u003cp\u003ePostselection means throwing away runs that went badly, which flatters the numbers. Beating\nthe physical baseline without it means the advantage survives in a real computation.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2a3181#2",
+      "format": "flip",
+      "prompt": "What did the chain-map interface accomplish?",
+      "back_html": "\u003cp\u003eIt connected the C4-Helix code to a \u003cstrong\u003edistance-5 surface code\u003c/strong\u003e fault-tolerantly, letting\nthe two codes share a three-logical-qubit GHZ state — a heterogeneous, mixed-code system.\u003c/p\u003e"
+    }
+  ]
+}

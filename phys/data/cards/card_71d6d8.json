@@ -1,0 +1,125 @@
+{
+  "id": "card_71d6d8",
+  "slug": "exothermic-dark-matter-at-lz",
+  "type": "paper",
+  "title": "Dark Matter That Pays You to Scatter",
+  "hook": "Most explanations of LZ's odd recoil have dark matter climbing uphill into a heavier state. Flip it around — let it fall downhill and release energy — and a much lighter, lighter-touch candidate fits.",
+  "key_points": [
+    "Exothermic dark matter starts in the heavier state and releases energy when it scatters down.",
+    "The released energy sets a floor on the recoil, so one hard event needs no soft companions.",
+    "A preferred region has dark matter mass around 30-200 GeV with a 0.5-1 MeV mass splitting.",
+    "The scenario is realised in a minimal inelastic dark photon model with GeV-scale mediators and small kinetic mixing.",
+    "Both freeze-out and low-reheating freeze-in cosmologies can reproduce the observed rate.",
+    "It is largely insensitive to halo uncertainties and predicts events above the xenon window in argon and germanium detectors."
+  ],
+  "content_html": "\u003cp\u003eThe reason LZ's single 248 keV recoil is interesting is not just that it is hard to explain as background — it is that a real dark matter signal would normally come with a swarm of softer events, and there are none. Inelastic models fix this by giving the scatter an energy threshold. Most proposals so far are endothermic: the particle climbs uphill into a heavier partner state, which pushes the spectrum away from zero.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eDe Lima works the opposite direction. In an exothermic scenario the dark matter already occupies the heavier state and releases the splitting energy when it scatters down. That release sets a floor on the recoil energy, so again there is no low-energy pile-up — but the energetics now come from the mass splitting rather than from the particle's velocity, which changes the parameter space considerably. The preferred region sits at dark matter masses of roughly 30-200 GeV with a splitting of 0.5-1 MeV, far lighter than the TeV Higgsino candidates.\u003c/p\u003e\n\u003cp\u003eHe realises this in a minimal inelastic dark photon model with GeV-scale mediator masses and small kinetic mixing, and shows that both standard freeze-out and a low-reheating-temperature freeze-in history can produce the right abundance and rate. Two features make the scenario attractive to test. Because the recoil energy is dominated by the released splitting, it barely depends on the uncertain local halo velocity distribution. And it predicts that argon and germanium detectors should see events at energies above the current xenon window — a concrete cross-target signature rather than a fit that only ever describes one event.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Carlos Henrique de Lima"
+    ],
+    "url": "https://arxiv.org/abs/2609.05204",
+    "published_at": "2026-09-04",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-07",
+  "date": "2026-09-04",
+  "related": [
+    {
+      "id": "card_6f5fce",
+      "slug": "lz-high-energy-recoil-event",
+      "type": "paper",
+      "title": "LZ's One Unexplained Recoil",
+      "hook": "The world's most sensitive dark matter detector widened its search window and found exactly one hard nuclear recoil where almost no background should be. Not a discovery — but not nothing either.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "card_449869",
+      "slug": "higgsino-dark-matter-lz-event",
+      "type": "paper",
+      "title": "Could One Odd Recoil Be a Higgsino?",
+      "hook": "LUX-ZEPLIN saw a single 248 keV nuclear recoil it couldn't explain away. Two theorists point out that a TeV-mass Higgsino would produce exactly that kind of event — with no free parameters to tune.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_f8f692",
+      "slug": "lz-higgsino-sideband-tension",
+      "type": "paper",
+      "title": "Check the Sideband Before You Believe the Signal",
+      "hook": "If a TeV Higgsino caused LZ's odd recoil, it should have left companions at higher energies. LZ reports none there — which strains the tidiest explanation.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-03"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_6f5fce",
+      "slug": "lz-high-energy-recoil-event",
+      "type": "paper",
+      "title": "LZ's One Unexplained Recoil",
+      "hook": "The world's most sensitive dark matter detector widened its search window and found exactly one hard nuclear recoil where almost no background should be. Not a discovery — but not nothing either.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-02"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_71d6d8#0",
+      "format": "quiz",
+      "prompt": "How does exothermic dark matter differ from the endothermic (uphill) case?",
+      "choices": [
+        {
+          "text": "It starts in the heavier state and releases energy when it scatters down to the lighter one",
+          "correct": true
+        },
+        {
+          "text": "It scatters only off electrons, never nuclei",
+          "correct": false
+        },
+        {
+          "text": "It has no mass splitting between states at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEndothermic scattering must pay an energy cost to reach a heavier state. Exothermic\nscattering runs the other way and deposits the splitting energy into the recoil.\u003c/p\u003e"
+    },
+    {
+      "id": "card_71d6d8#1",
+      "format": "flip",
+      "prompt": "Why is the exothermic scenario 'largely insensitive to halo uncertainties'?",
+      "back_html": "\u003cp\u003eThe recoil energy comes mostly from the released mass splitting rather than from the\nparticle's kinetic energy, so it barely depends on how fast the local dark matter moves.\u003c/p\u003e"
+    },
+    {
+      "id": "card_71d6d8#2",
+      "format": "flip",
+      "prompt": "What testable prediction does the model make for other detector materials?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eArgon and germanium\u003c/strong\u003e detectors should see events at energies above the current xenon\nwindow — a cross-target signature that either confirms or kills the scenario.\u003c/p\u003e"
+    }
+  ]
+}

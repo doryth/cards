@@ -1,0 +1,127 @@
+{
+  "id": "card_e21b25",
+  "slug": "unconditional-shallow-circuit-advantage",
+  "type": "paper",
+  "title": "Quantum Advantage With No Assumptions Attached",
+  "hook": "Most quantum advantage claims rest on an unproven hardness assumption. This one rests on a theorem — and the quantum circuit only needs depth eight in a line.",
+  "key_points": [
+    "The task is a relation problem built from the CHSH game, played over two rounds.",
+    "The second round's questions arrive only after the Pauli-frame data is fixed, killing the trivial classical strategy.",
+    "A 2N-qubit circuit using only neighbouring two-qubit gates solves it at operational depth eight.",
+    "Any classical circuit matching its success rate needs depth growing like log N.",
+    "The separation is unconditional — no LWE, no complexity conjecture needed.",
+    "Notably, the quantum circuit does not even win perfectly; near-optimal CHSH success is enough."
+  ],
+  "content_html": "\u003cp\u003eThere are two kinds of quantum advantage result. The common kind says: assuming some problem is classically hard — lattice problems, say — a quantum computer beats every classical one. That assumption can in principle be wrong. The rarer and stronger kind proves the separation outright. This paper delivers one of those, for a geometrically constrained quantum circuit.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe setup is a relation problem the authors call the two-round one-dimensional CHSH problem, built on the familiar Bell-inequality game. The two-round structure is the crucial design choice: the CHSH questions only arrive after the relevant Pauli-frame data has been fixed. Hand a classical algorithm everything at once and it can solve the corresponding problem perfectly, so the delay is what makes the problem meaningful at all.\u003c/p\u003e\n\u003cp\u003eOn the quantum side they construct a circuit on 2N qubits that uses only adjacent two-qubit gates — a strictly one-dimensional layout, the kind real hardware actually has — with operational depth at most eight, achieving the optimal quantum CHSH success probability. On the classical side they prove that any randomized circuit with fixed wiring and bounded fan-in that comes within a small margin of that success rate needs depth growing like log N, and this holds even though the classical circuit is allowed arbitrary non-local connectivity. The neatest takeaway is that the quantum circuit does not win perfectly and does not need to: near-optimal is enough to force the classical side to grow deeper.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yonghae Lee",
+      "Jeonghyeon Shin",
+      "Soojoon Lee"
+    ],
+    "url": "https://arxiv.org/abs/2609.21237",
+    "published_at": "2026-09-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_363e98",
+      "slug": "shallow-circuit-quantum-advantage",
+      "type": "paper",
+      "title": "Quantum Advantage From an Extremely Shallow Circuit",
+      "hook": "A proof of quantumness you can check on a laptop, run by a quantum circuit only log-log-deep — no mid-circuit measurements, no feed-forward, just run the circuit and sample.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_9ababf",
+      "slug": "quantum-speedups-need-structure-or-depth",
+      "type": "paper",
+      "title": "Why Quantum Speedups Need Structure",
+      "hook": "A long-standing conjecture says quantum computers can't beat classical ones on unstructured problems. It's now settled for parallel algorithms — and depth is the deciding resource.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d97533",
+      "slug": "loophole-free-bell-test-time-bin",
+      "type": "paper",
+      "title": "Closing the Last Loophole in a Fiber-Based Bell Test",
+      "hook": "Time-bin entanglement is how quantum signals travel down real optical fiber — but the standard measurement quietly throws away photons. This test finally plugs that hole.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-28"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_e21b25#0",
+      "format": "quiz",
+      "prompt": "What does 'unconditional' mean for a quantum advantage separation like this one?",
+      "choices": [
+        {
+          "text": "It is proved outright, without assuming any unproven computational hardness conjecture",
+          "correct": true
+        },
+        {
+          "text": "It holds for every possible quantum computer ever built",
+          "correct": false
+        },
+        {
+          "text": "The quantum circuit succeeds with probability one",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMany advantage results assume something like the hardness of Learning With Errors. Here the\nclassical depth lower bound is a theorem, so no assumption can fail underneath it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e21b25#1",
+      "format": "flip",
+      "prompt": "Why does the problem use two rounds instead of handing over all inputs at once?",
+      "back_html": "\u003cp\u003eWith all inputs supplied simultaneously, a simple classical strategy solves it perfectly.\nDelaying the CHSH questions until after the Pauli-frame data is fixed rules that out.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e21b25#2",
+      "format": "flip",
+      "prompt": "What is surprising about the quantum circuit's success probability?",
+      "back_html": "\u003cp\u003eIt is strictly less than one — just the optimal CHSH value. \u003cstrong\u003ePerfect\u003c/strong\u003e quantum success turns\nout not to be necessary for an unconditional shallow-circuit advantage.\u003c/p\u003e"
+    }
+  ]
+}

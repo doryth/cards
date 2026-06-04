@@ -1,0 +1,108 @@
+{
+  "id": "card_990b5c",
+  "slug": "neoclouds-nvidia-lifeline",
+  "type": "news",
+  "title": "The Companies Renting Out AI Chips May Lose Their Lifeline",
+  "hook": "Nvidia funds companies that borrow heavily to buy Nvidia chips. If it steps back, one of AI's shakier foundations gets tested in 2027.",
+  "key_points": [
+    "\"Neoclouds\" buy Nvidia chips, often with debt, and rent the computing power to AI companies.",
+    "Nvidia can be their supplier, investor, and customer all at once.",
+    "After a scandal over chips reaching China, Nvidia says it will rent chips out directly, becoming a rival.",
+    "Nscale paused building an Anthropic data center because it couldn't get financing.",
+    "Gartner predicts only 20% of today's neoclouds will still be independent by 2030."
+  ],
+  "content_html": "\u003cp\u003eA lot of AI runs on rented computers. Companies nicknamed \u0026quot;neoclouds,\u0026quot; such as CoreWeave, Lambda, and Nscale, buy Nvidia chips and rent out the computing power. The Verge's Elizabeth Lopatto reported on December 30, 2026, that they face a rough 2027, because the company propping them up may be pulling back.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat company is Nvidia. It invests in neoclouds, sells to them, and in CoreWeave's case has been a major customer too. But after a scandal over whether one neocloud helped send restricted chips to China, Nvidia faces investigations and has a new chief compliance officer. It also plans to rent chips directly, which could make it a competitor.\u003c/p\u003e\n\u003cp\u003eMeanwhile, the bills are large. CoreWeave's debt has more than tripled in a year, and lenders are growing nervous. Nscale has already paused a data center meant for Anthropic because it couldn't get financing.\u003c/p\u003e\n\u003cp\u003eNot everyone will sink. CoreWeave says it's funded through 2027, and delays to new data centers could make existing ones more valuable. Still, Columbia professor Mattan Griffel sees \u0026quot;the house of cards around AI\u0026quot; in all this: if credit tightens, he warns, \u0026quot;the whole thing could unravel.\u0026quot;\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Elizabeth Lopatto"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "published_at": "2026-12-30",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-hype",
+    "who-controls-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-31",
+  "date": "2026-12-30",
+  "related": [
+    {
+      "id": "card_471acf",
+      "slug": "coreweave-debt-ai-bubble",
+      "type": "news",
+      "title": "CoreWeave's Debt Has Investors Asking If AI Is a Bubble",
+      "hook": "The company that rents out AI chips owes more than $35 billion, and its bonds just slid into 'distressed' territory. Is this the AI bubble popping? Not quite yet.",
+      "importance": 2,
+      "difficulty": "core",
+      "date": "2026-10-19"
+    },
+    {
+      "id": "card_d76205",
+      "slug": "compute-as-asset-class",
+      "type": "news",
+      "title": "Wall Street Wants to Turn Computing Power Into an Asset Class",
+      "hook": "Six of the biggest names in finance are working with Nvidia on $500 billion of financing built around GPUs — treating compute like real estate or oil.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_bbc580",
+      "slug": "ai-trillion-dollar-bet-payoff",
+      "type": "news",
+      "title": "What Has to Go Right for AI's Trillion-Dollar Bet",
+      "hook": "A handful of companies are spending on a scale normally reserved for national infrastructure. MIT Technology Review asks the blunt question: what would AI have to deliver to be worth it?",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-15"
+    },
+    {
+      "id": "card_dc76b4",
+      "slug": "china-spy-nvidia-huang",
+      "type": "news",
+      "title": "A Spy Story Shows AI Chips Are Now a National-Security Prize",
+      "hook": "China's intelligence agency reportedly recruited an AI executive to get close to Nvidia's CEO and push for its best chips to reach China. Jensen Huang resigned, then was reinstated.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-08"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_990b5c#0",
+      "format": "flip",
+      "prompt": "Why would Nvidia help fund companies that buy its own chips?",
+      "back_html": "\u003cp\u003eThey compete with giants like Google and Amazon. That keeps the giants from buying up most of the chips and makes it harder for them to demand discounts.\u003c/p\u003e"
+    },
+    {
+      "id": "card_990b5c#1",
+      "format": "quiz",
+      "prompt": "Why could trouble at neoclouds spread to labs like OpenAI and Anthropic?",
+      "choices": [
+        {
+          "text": "The labs depend on outside computing power to train and run AI",
+          "correct": true
+        },
+        {
+          "text": "The labs guarantee the neoclouds' loans",
+          "correct": false
+        },
+        {
+          "text": "The neoclouds own the labs' models",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIf neoclouds can't borrow, data centers get delayed. Nscale's paused project for Anthropic is an early example.\u003c/p\u003e"
+    }
+  ]
+}

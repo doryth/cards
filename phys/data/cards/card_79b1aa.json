@@ -1,0 +1,110 @@
+{
+  "id": "card_79b1aa",
+  "slug": "record-attosecond-hard-x-ray-focus",
+  "type": "news",
+  "title": "Record Attosecond X-Ray Flashes Squeezed Into a Nanoscale Spot",
+  "hook": "European XFEL focused 300-attosecond hard-X-ray pulses into a spot far thinner than a hair, hitting record intensity — enough to watch electrons before the X-rays wreck the sample.",
+  "key_points": [
+    "Each hard-X-ray flash lasted an estimated 300 attoseconds — billionths of a billionth of a second.",
+    "A two-mirror Kirkpatrick-Baez system focused the beam to about 180 × 330 nanometres.",
+    "Peak intensity exceeded 10^20 W/cm², a record for hard-X-ray attosecond pulses.",
+    "Ultrashort pulses can snapshot electrons before the X-rays significantly disturb the sample.",
+    "High intensity also opens nonlinear X-ray–matter experiments and, eventually, steering electron motion."
+  ],
+  "content_html": "\u003cp\u003eTo see electrons rearrange during a chemical reaction you need light that's both extremely brief and intense. A team at the European XFEL, led by first author Ichiro Inoue (University of Tokyo) with Jiawei Yan (DESY), reports in \u003cem\u003eOptica\u003c/em\u003e hard-X-ray flashes lasting an estimated 300 attoseconds, focused tightly enough to set a record for intensity and fluence for such pulses.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eUsing an advanced Kirkpatrick-Baez mirror system — two precision mirrors that focus the beam in perpendicular directions — the team concentrated the pulses into a spot about 180 by 330 nanometres. Hitting a thin copper sheet confirmed a peak intensity above 10^20 W/cm². Brevity matters because electron motion drives bonding, and a short enough flash can record it before the X-rays significantly disturb the sample; intensity matters because it unlocks nonlinear interactions between X-rays and matter. The authors suggest this could eventually lead to ways of steering electron motion during reactions. Per ScienceDaily, European XFEL expects its own such mirror system in early 2027.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "authors": [
+      "Ichiro Inoue",
+      "Jiawei Yan",
+      "et al."
+    ],
+    "url": "https://sciencedaily.com/releases/2026/11/261104012329.htm",
+    "published_at": "2026-11-07",
+    "license": "ScienceDaily (link only)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-09",
+  "date": "2026-11-07",
+  "related": [
+    {
+      "id": "card_1b79ec",
+      "slug": "two-electrons-beat-x-ray-cutoff",
+      "type": "news",
+      "title": "Two Electrons Push Laser-Made X-Rays Past Their Textbook Limit",
+      "hook": "Laser-driven X-ray sources were thought to hit a hard energy ceiling set by one electron's round trip. In helium, two electrons returning together blew past it.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-28"
+    },
+    {
+      "id": "card_0018f3",
+      "slug": "hidden-electronic-state-in-30-femtoseconds",
+      "type": "news",
+      "title": "Catching a Material Switch States in 30 Femtoseconds",
+      "hook": "A laser pulse can flip a material into a hidden phase it never reaches on its own. Researchers finally watched the first step of that flip — and it takes 30 femtoseconds.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-21"
+    },
+    {
+      "id": "card_80e637",
+      "slug": "electromagnetic-spectrum",
+      "type": "concept",
+      "title": "The Electromagnetic Spectrum",
+      "hook": "Radio, microwaves, the warmth of sunlight, the colors you see, and a hospital X-ray are all the same thing — electromagnetic waves, differing only in wavelength.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_65937b",
+      "slug": "how-lasers-work",
+      "type": "concept",
+      "title": "How Lasers Work",
+      "hook": "A flashlight sprays a jumble of colors every which way. A laser does the opposite: one pure color, marching in perfect step, in a beam so tight it can reach the Moon.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_79b1aa#0",
+      "format": "flip",
+      "prompt": "Why do you need extremely short X-ray pulses to watch electrons?",
+      "back_html": "\u003cp\u003eElectron motion is ultrafast, and a short enough pulse captures it before the X-rays significantly\nalter the sample.\u003c/p\u003e"
+    },
+    {
+      "id": "card_79b1aa#1",
+      "format": "quiz",
+      "prompt": "What does a Kirkpatrick-Baez mirror system do?",
+      "choices": [
+        {
+          "text": "Uses two mirrors to focus the X-ray beam vertically and horizontally",
+          "correct": true
+        },
+        {
+          "text": "Compresses a long X-ray pulse into an attosecond one",
+          "correct": false
+        },
+        {
+          "text": "Converts visible laser light into hard X-rays",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOne precision mirror focuses in one direction and the other in the perpendicular direction,\nproducing the tiny 180 × 330 nm spot.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "card_d3e315",
+  "slug": "quantum-critical-energy-ladder-measured",
+  "type": "news",
+  "title": "Measuring the Energy Ladder of a Quantum Tipping Point",
+  "hook": "For about 40 years, theory has said that at a quantum critical point the energy levels sit in exact, universal ratios. A Caltech atom simulator has now measured those rungs directly.",
+  "key_points": [
+    "At a quantum critical point (a tipping point between phases), conformal field theory predicts energy levels in fixed ratios, like rungs on a ladder.",
+    "Caltech's Endres lab built chains of up to 35 strontium atoms held in optical tweezers and excited to strongly interacting Rydberg states.",
+    "They tuned the chain to two different critical points: the Ising point and the tricritical Ising point.",
+    "After rescaling for chain length, the measured spectra collapsed onto one universal curve, with levels in the predicted ratios.",
+    "The method doesn't need the answer in advance, so it can probe critical systems that classical computers can't solve."
+  ],
+  "content_html": "\u003cp\u003eWhen matter sits right on a quantum tipping point, poised between two phases, theory makes a striking claim: its energy levels stop depending on microscopic details and line up in exact, universal ratios. Conformal field theory has predicted this \u0026quot;energy ladder\u0026quot; for about 40 years, but no one had read the rungs off directly in an experiment. Researchers in Manuel Endres's lab at Caltech now have, using a quantum simulator made of laser-trapped atoms (reported in \u003cem\u003eNature\u003c/em\u003e, 2026).\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe team arranged strontium atoms into chains of up to 35 using optical tweezers, which are tightly focused laser beams. They excited the atoms to Rydberg states, where neighbouring atoms interact strongly. By tuning the chain to two different critical points, the Ising point and the more exotic tricritical Ising point (both descended from Ernst Ising's 1920s model of magnetism), they measured the energy spectrum at each. Once rescaled for chain size, the spectra collapsed onto a single universal curve, with levels in the ratios theory predicts. The work was done with Jason Alicea's theory group and collaborators at Université Paris-Saclay and the Technical University of Munich.\u003c/p\u003e\n\u003cp\u003eThe bigger point, the researchers say, is that the technique doesn't need to know the answer in advance. That makes it a way to explore critical quantum systems where classical computation runs out. The ScienceDaily article linked here has the full story.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260928100554.htm",
+    "published_at": "2026-09-30"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-01",
+  "date": "2026-09-30",
+  "related": [
+    {
+      "id": "card_a31c8e",
+      "slug": "ion-simulator-particle-creation",
+      "type": "news",
+      "title": "Making Matter on a Quantum Computer",
+      "hook": "A 13-ion quantum simulator recreated a process in which particles form out of extreme conditions like those just after the Big Bang — a hint that quantum hardware could become a cosmology lab.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-26"
+    },
+    {
+      "id": "card_8c8155",
+      "slug": "rydberg-time-crystal-ultralong-lifetime",
+      "type": "paper",
+      "title": "A Time Crystal That Kept Ticking for Nearly 17 Hours",
+      "hook": "Time crystals oscillate forever without needing energy input to keep going — in theory. A new Rydberg-atom version kept its rhythm for almost 17 hours, orders of magnitude longer than any before it.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_d3e315#0",
+      "format": "flip",
+      "prompt": "What does conformal field theory predict about the energy levels of a system sitting exactly at a quantum critical point?",
+      "back_html": "\u003cp\u003eThey sit in \u003cstrong\u003eprecise, universal ratios\u003c/strong\u003e, like rungs on a ladder. The pattern depends on\nwhich kind of critical point it is, not on the microscopic details of the material.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d3e315#1",
+      "format": "quiz",
+      "prompt": "How did the team show that their measured spectra matched the universal prediction?",
+      "choices": [
+        {
+          "text": "After rescaling for chain size, spectra from different chain lengths collapsed onto one curve",
+          "correct": true
+        },
+        {
+          "text": "They cooled the chain to absolute zero so that only the ground state remained",
+          "correct": false
+        },
+        {
+          "text": "They compared the atoms with a classical computer's exact solution for 35 atoms",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eUniversality shows up as \u003cstrong\u003edata collapse\u003c/strong\u003e. Once you rescale for system size, chains of\ndifferent lengths give the same curve, with level ratios matching theory.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d3e315#2",
+      "format": "flip",
+      "prompt": "Why does it matter that this measurement technique doesn't need the answer in advance?",
+      "back_html": "\u003cp\u003eIt can be pointed at quantum critical systems whose spectra nobody can calculate, where\nclassical computers fail. The simulator becomes a discovery tool, not just a check on\nknown theory.\u003c/p\u003e"
+    }
+  ]
+}

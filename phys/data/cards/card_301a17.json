@@ -1,0 +1,97 @@
+{
+  "id": "card_301a17",
+  "slug": "entangled-coins-still-binomial",
+  "type": "paper",
+  "title": "Entangled Qubits Can Still Look Like Fair Coin Tosses",
+  "hook": "Toss many independent coins and the totals follow Pascal's triangle. Surprisingly, a set of maximally entangled qubits can produce exactly the same pattern.",
+  "key_points": [
+    "Independent two-outcome trials, like coin tosses, give totals that follow the binomial distribution.",
+    "Pascal's triangle gives the binomial counts for each number of heads.",
+    "Intuition says entangled qubits can't do this — their outcomes are correlated, not independent.",
+    "Yet maximally entangled states that are symmetric under swapping any two qubits can give binomial totals.",
+    "Lesson: matching a 'no-correlation' statistic doesn't prove there's no entanglement."
+  ],
+  "content_html": "\u003cp\u003eFlip a fair coin n times and count the heads: the chances follow the binomial distribution, whose\ncounts are the rows of Pascal's triangle. Replace the coins with identical, independent qubits and\nyou get the same pattern. It seems obvious that entanglement would break this — entangled qubits\nhave correlated outcomes, so the trials are no longer independent.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAsma Al-Qasimi checks that assumption and finds it doesn't hold in general. Maximally entangled qubit\nstates that are symmetric under swapping any pair of qubits (technically, eigenvectors of the SWAP\noperator with eigenvalue +1) can also produce a binomially distributed total. The takeaway is a\nuseful caution: a statistic that looks just like independent coin tosses is not, by itself, evidence\nthat a quantum system is unentangled.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Asma Al-Qasimi"
+    ],
+    "url": "https://arxiv.org/abs/2612.05049",
+    "published_at": "2026-12-03",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-07",
+  "date": "2026-12-03",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_fbcad2",
+      "slug": "classical-probability-double-slit",
+      "type": "paper",
+      "title": "Can Classical Probability Alone Explain the Double-Slit Pattern?",
+      "hook": "The double-slit interference pattern is physics' go-to symbol of quantum weirdness. A theoretical study shows classical probability alone can reproduce it, given the right ingredients.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-13"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_301a17#0",
+      "format": "quiz",
+      "prompt": "Which entangled states can still give binomially distributed totals?",
+      "choices": [
+        {
+          "text": "Maximally entangled states symmetric under swapping any pair of qubits",
+          "correct": true
+        },
+        {
+          "text": "Only states with no entanglement at all",
+          "correct": false
+        },
+        {
+          "text": "Any state, as long as it has an even number of qubits",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe paper shows that maximally entangled states that are eigenvectors of the SWAP operator with\neigenvalue +1 can reproduce the binomial distribution.\u003c/p\u003e"
+    },
+    {
+      "id": "card_301a17#1",
+      "format": "flip",
+      "prompt": "Why is a binomial result from entangled qubits surprising?",
+      "back_html": "\u003cp\u003eThe binomial distribution is the signature of independent trials, and entangled qubits have\ncorrelated outcomes — so you'd expect the totals to deviate from it.\u003c/p\u003e"
+    }
+  ]
+}

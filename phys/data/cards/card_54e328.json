@@ -1,0 +1,114 @@
+{
+  "id": "card_54e328",
+  "slug": "walking-droplet-builds-schrodinger-states",
+  "type": "paper",
+  "title": "A Particle That Writes Its Own Wave Recovers Schrödinger's States",
+  "hook": "Bouncing droplets guided by their own ripples mimic quantum behaviour. A new model shows how to extend that picture until the Schrödinger eigenstates themselves emerge from a single trajectory.",
+  "key_points": [
+    "Walking droplets that create the wave guiding them show quantized orbits and wavelike statistics.",
+    "This model keeps a particle and a memory-laden wave field, but adds an internal phase that accumulates the particle's action.",
+    "At each instant the particle deposits a wavelet carrying its de Broglie wavelength.",
+    "For the harmonic oscillator, the averaged wave of a closed orbit is exactly the Schrödinger eigenfunction.",
+    "That wave only builds up at energies (n+½)ħω, and trajectories lock onto these states from many starting points."
+  ],
+  "content_html": "\u003cp\u003eDroplets bouncing on a vibrating fluid bath create ripples that then steer them, and this \u0026quot;pilot-wave hydrodynamics\u0026quot; reproduces surprisingly quantum-like effects such as quantized orbits. In a December 2026 preprint, J. Montes asks what such a system would need for the Schrödinger eigenproblem itself to emerge, without simply assuming a Schrödinger-type wave equation as de Broglie–Bohm theory does.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe answer in this model is a particle that deposits a complex wavelet at every instant, carrying its de Broglie wavelength and an internal phase that tracks its accumulated action. For the harmonic oscillator, Montes shows analytically that in the long-memory limit the average wave of a closed orbit is exactly the Schrödinger eigenfunction, and only builds up at the quantized energies. With feedback, trajectories lock onto these states, and a self-consistent loop approximately yields a Schrödinger equation. It's a theoretical model, not an experiment, but it sharpens what a classical pilot-wave picture would need.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "J. Montes"
+    ],
+    "url": "https://arxiv.org/abs/2612.18737",
+    "published_at": "2026-12-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-17",
+  "date": "2026-12-11",
+  "related": [
+    {
+      "id": "card_50048a",
+      "slug": "pilot-wave-theory",
+      "type": "paper",
+      "title": "The Quantum Theory Where Particles Have Positions",
+      "hook": "Pilot-wave theory takes the radical step of saying particles always have definite positions, guided by the wave function. It reproduces all of quantum mechanics — at a price.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_cd3838",
+      "slug": "relativistic-bohmian-photon-trajectories",
+      "type": "paper",
+      "title": "Tracing the Path a Photon 'Really' Took",
+      "hook": "Standard quantum mechanics says particles have no trajectories. Bohmian mechanics says they do — and now a single photon's relativistic Bohmian path has been reconstructed in the lab.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "card_fbcad2",
+      "slug": "classical-probability-double-slit",
+      "type": "paper",
+      "title": "Can Classical Probability Alone Explain the Double-Slit Pattern?",
+      "hook": "The double-slit interference pattern is physics' go-to symbol of quantum weirdness. A theoretical study shows classical probability alone can reproduce it, given the right ingredients.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-13"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_50048a",
+      "slug": "pilot-wave-theory",
+      "type": "paper",
+      "title": "The Quantum Theory Where Particles Have Positions",
+      "hook": "Pilot-wave theory takes the radical step of saying particles always have definite positions, guided by the wave function. It reproduces all of quantum mechanics — at a price.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-19"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_54e328#0",
+      "format": "flip",
+      "prompt": "What ingredient does this model add to the walking-droplet picture to recover Schrödinger states?",
+      "back_html": "\u003cp\u003eAn internal phase that accumulates the particle's action, carried by the complex wavelets the particle\ndeposits along with its de Broglie wavelength.\u003c/p\u003e"
+    },
+    {
+      "id": "card_54e328#1",
+      "format": "quiz",
+      "prompt": "How does this approach differ from de Broglie–Bohm pilot-wave theory?",
+      "choices": [
+        {
+          "text": "It does not postulate a Schrödinger-type wave equation; the eigenstates emerge from the particle's own wave",
+          "correct": true
+        },
+        {
+          "text": "It abandons definite particle trajectories altogether",
+          "correct": false
+        },
+        {
+          "text": "It assumes the wave function collapses at each measurement",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDe Broglie–Bohm starts from the Schrödinger equation. Here the particle builds its wave, and the eigenstates appear without being assumed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_54e328#2",
+      "format": "flip",
+      "prompt": "What happens to the trajectories once the wave acts back on the particle?",
+      "back_html": "\u003cp\u003eFrom a broad range of starting conditions, they lock dynamically onto the quantized eigenstates.\u003c/p\u003e"
+    }
+  ]
+}

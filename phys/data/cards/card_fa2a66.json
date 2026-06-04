@@ -1,0 +1,107 @@
+{
+  "id": "card_fa2a66",
+  "slug": "cassinis-oval-vs-keplers-ellipse",
+  "type": "paper",
+  "title": "The Orbit Shape That Almost Rivalled Kepler's Ellipse",
+  "hook": "Before Newton settled it, Cassini proposed planets move on 'ovals', not ellipses. Why it lost says something deep about the inverse-square law.",
+  "key_points": [
+    "In the late 1600s, Kepler's elliptical orbits were still not universally accepted.",
+    "Around 1675–1680 Giovanni Domenico Cassini proposed an alternative curve: the Cassini oval.",
+    "The oval reproduced key features of Kepler's model closely, and has no closed-form Kepler equation.",
+    "Run backwards, the force needed to make a planet trace an oval isn't inverse-square — and its exponent changes with the oval.",
+    "No single force law covers all ovals; that lack of universality is why the ellipse, not the oval, fits Newton's gravity."
+  ],
+  "content_html": "\u003cp\u003eKepler published his elliptical orbits in 1609, but decades later they were still contested. Around 1675–1680, Giovanni Domenico Cassini, director of the Paris Observatory, proposed a different curve for planetary paths — the \u0026quot;Cassini oval,\u0026quot; a fourth-degree curve. In a new history-of-physics paper, Pascal Descamps asks why it never displaced the ellipse.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOn paper, the oval was a reasonable competitor: its eccentric anomaly matches Kepler's to leading order, and for the Sun its empty focus sits much closer to a true equant point, a feature astronomers of the time valued. The difference shows up in dynamics. Using Binet's formula with the area law, Descamps shows that the force required to make a planet trace an oval deviates from the inverse square, by an amount that depends on the oval's shape. No single exponent works for the whole family.\u003c/p\u003e\n\u003cp\u003eThat missing universality — not a failure of the area law — is what separates the oval from the ellipse, and, Descamps argues, why Cassini, the Académie and Leibniz still treated the question as open even after Newton's \u003cem\u003ePrincipia\u003c/em\u003e in 1687.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Pascal Descamps"
+    ],
+    "url": "https://arxiv.org/abs/2611.21336",
+    "published_at": "2026-11-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 2,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-16",
+  "related": [
+    {
+      "id": "card_89b222",
+      "slug": "keplers-egg-shaped-orbits-and-the-equant",
+      "type": "paper",
+      "title": "The Egg-Shaped Orbits Kepler Tried Before the Ellipse",
+      "hook": "Before landing on the ellipse, Kepler fought Mars with egg-shaped orbits. Physicists rebuilt that detour: orbits obeying his second law and Ptolemy's ancient equant at once.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-04"
+    },
+    {
+      "id": "card_e376f9",
+      "slug": "geometric-proof-of-keplers-first-law",
+      "type": "paper",
+      "title": "Why Orbits Are Ellipses, Geometrically",
+      "hook": "Newton's inverse-square law implies planets trace conic sections. Most proofs are a calculus slog — this one finds a constant ratio hiding in the velocity and lets geometry finish the job.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_fa2a66#0",
+      "format": "quiz",
+      "prompt": "What fatal weakness does Descamps identify in Cassini's oval as a planetary orbit?",
+      "choices": [
+        {
+          "text": "No single force law (exponent) produces the whole family of ovals",
+          "correct": true
+        },
+        {
+          "text": "Planets on ovals would violate the equal-areas law",
+          "correct": false
+        },
+        {
+          "text": "Ovals can't be closed curves",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe force needed to trace an oval departs from inverse-square by an amount that depends on\nthe oval's shape — so it lacks the universality of the ellipse.\u003c/p\u003e"
+    },
+    {
+      "id": "card_fa2a66#1",
+      "format": "flip",
+      "prompt": "Why does the ellipse fit Newton's gravity better than Cassini's oval?",
+      "back_html": "\u003cp\u003eEvery ellipse (with the Sun at a focus) comes from the \u003cstrong\u003esame\u003c/strong\u003e inverse-square force; ovals\nwould each need a different force law.\u003c/p\u003e"
+    }
+  ]
+}

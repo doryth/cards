@@ -1,0 +1,107 @@
+{
+  "id": "card_80c061",
+  "slug": "chern-simons-black-hole-mergers-simulated",
+  "type": "paper",
+  "title": "Black Hole Mergers Simulated in a Rival to Einstein's Gravity",
+  "hook": "To test Einstein with gravitational waves, you need to know what a non-Einstein merger would sound like. For dynamical Chern-Simons gravity, that waveform has now been simulated for the first time.",
+  "key_points": [
+    "Dynamical Chern-Simons gravity is a leading alternative theory that adds a scalar field coupled to spacetime's twist.",
+    "Its equations had resisted full numerical relativity, because they are not well-posed as written.",
+    "A 'regularisation' prescription makes the problem solvable in the gauges numerical relativists already use.",
+    "The team simulated head-on collisions and binary mergers, extracting both gravitational and scalar waves.",
+    "The method opens a path to test effective theories of gravity, including higher-derivative ones, against detector data."
+  ],
+  "content_html": "\u003cp\u003eGravitational-wave detectors let physicists test Einstein's general relativity in its most\nviolent regime, but a test needs a rival: you have to know what a merger would look like if\ngravity worked differently. Dynamical Chern-Simons gravity, which couples an extra scalar field\nto the \u0026quot;twist\u0026quot; of spacetime, is one of the best-motivated rivals, yet its equations had never\nbeen evolved through a full nonlinear merger.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAresté Saló, Corman, Figueras, Kovács and Yao report the first numerical-relativity study of the\ntheory. The obstacle was mathematical: as written, the equations are not well-posed, so a\ncomputer cannot reliably evolve them. Using a regularisation prescription, the team obtained a\nwell-posed formulation in standard numerical-relativity gauges, then simulated head-on collisions\nand binary black hole mergers within the range where the theory is valid as an effective field\ntheory, extracting both the gravitational and the scalar waves. The authors say the approach\nextends to general effective theories of gravity, including ones with higher-than-second-order\nequations, which could then be tested directly against gravitational-wave data.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Llibert Aresté Saló",
+      "Maxence Corman",
+      "Pau Figueras",
+      "Áron D. Kovács",
+      "Shunhui Yao"
+    ],
+    "url": "https://arxiv.org/abs/2611.24420",
+    "published_at": "2026-11-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-19",
+  "date": "2026-11-18",
+  "related": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b01732",
+      "slug": "ringdown-test-of-black-hole-no-hair",
+      "type": "paper",
+      "title": "Precision Ringdown Measurements of Binary Black Hole Remnants",
+      "hook": "After two black holes merge, the remnant 'rings' like a struck bell — general relativity says that tone depends only on its mass and spin. A sharper measurement says: still true.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_80c061#0",
+      "format": "quiz",
+      "prompt": "Why do we need simulated mergers in alternative theories of gravity at all?",
+      "choices": [
+        {
+          "text": "To know what deviations from Einstein would look like in gravitational-wave signals",
+          "correct": true
+        },
+        {
+          "text": "Because Einstein's theory cannot describe black hole mergers",
+          "correct": false
+        },
+        {
+          "text": "To calibrate the lasers inside gravitational-wave detectors",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTesting general relativity with detector data means comparing it against concrete\npredictions from rival theories, which requires their merger waveforms.\u003c/p\u003e"
+    },
+    {
+      "id": "card_80c061#1",
+      "format": "flip",
+      "prompt": "What stopped full numerical-relativity simulations in dynamical Chern-Simons gravity until now?",
+      "back_html": "\u003cp\u003eIts equations were not well-posed as an initial-value problem. A regularisation prescription\nfixes that in the gauges numerical relativists commonly use.\u003c/p\u003e"
+    },
+    {
+      "id": "card_80c061#2",
+      "format": "flip",
+      "prompt": "Besides gravitational waves, what else did the simulated mergers emit?",
+      "back_html": "\u003cp\u003eScalar waves, from the extra scalar field that dynamical Chern-Simons gravity adds to\nEinstein's theory.\u003c/p\u003e"
+    }
+  ]
+}

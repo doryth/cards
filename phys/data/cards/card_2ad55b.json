@@ -1,0 +1,145 @@
+{
+  "id": "card_2ad55b",
+  "slug": "entangled-logical-qubits-ibm-phoenix",
+  "type": "paper",
+  "title": "Entangling Error-Corrected Qubits on a 120-Qubit IBM Chip",
+  "hook": "Two surface-code logical qubits, entangled by lattice surgery, then used to teleport states and gates — a full logical toolkit running on superconducting hardware.",
+  "key_points": [
+    "Ran on ibm_phoenix, a square lattice of 120 coupled superconducting qubits that can be reset quickly.",
+    "Surface codes at distance 3 and 5 routinely reached a logical error per round below 1%.",
+    "Lattice surgery entangled two logical qubits, with logical Bell-state fidelities above 93%.",
+    "With three logical qubits they teleported a range of states and gates, at fidelities of 78-93%.",
+    "Excluding weak components and using noise-informed decoding were key to the performance.",
+    "Fast reset curbs qubit leakage, so repeated stabilizer rounds kept improving over 170 rounds."
+  ],
+  "content_html": "\u003cp\u003eError-corrected \u0026quot;logical\u0026quot; qubits are only useful if you can compute with them, not just store them. Robin Harper, Benjamin Brown and colleagues show a fuller set of logical operations on \u003ccode\u003eibm_phoenix\u003c/code\u003e, an IBM processor with 120 superconducting qubits on a square lattice: surface codes at distance 3 and 5 with logical error per round under 1%, entanglement between two logical qubits, and logical teleportation using three.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe entangling step uses lattice surgery, the standard way to make surface-code patches interact: Bell states between two logical qubits came out with fidelity above 93%. Adding a third logical qubit, the team teleported a range of states and gates, with fidelities between 78% and 93%. Two practical tricks carried the results: leaving out underperforming components, and decoding with a noise model informed by the real device.\u003c/p\u003e\n\u003cp\u003eA separate stability experiment targets leakage, where qubits slip out of their computational states and quietly poison later rounds. Using the chip's fast reset, the authors found that repeated stabilizer measurements kept improving over 170 rounds. The preprint was posted to arXiv in October 2026.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Robin Harper",
+      "Xanda C. Kolesnikow",
+      "Campbell K. McLauchlan",
+      "Georgia M. Nixon",
+      "Stephen D. Bartlett",
+      "Benjamin J. Brown"
+    ],
+    "url": "https://arxiv.org/abs/2610.32347",
+    "published_at": "2026-10-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "benchmark"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-26",
+  "date": "2026-10-23",
+  "related": [
+    {
+      "id": "card_90cbf9",
+      "slug": "what-counts-as-a-scalable-logical-qubit",
+      "type": "paper",
+      "title": "What Should Count as a Logical Qubit?",
+      "hook": "Every quantum company now announces 'logical qubits'. Troyer, Nayak and Martinis argue the term has become useless without four specific requirements attached.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_9e4ffc",
+      "slug": "ibm-links-two-quantum-chips-by-cable",
+      "type": "paper",
+      "title": "IBM Wires Two 120-Qubit Chips Together With Meter-Scale Cables",
+      "hook": "Modular quantum computers need links between chips. IBM ran four 80 cm superconducting cables between two 120-qubit processors and entangled qubits across them.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-21"
+    },
+    {
+      "id": "card_4c996d",
+      "slug": "distributed-quantum-error-correction",
+      "type": "paper",
+      "title": "Error Correction Across Two Separate Machines",
+      "hook": "A useful quantum computer will be too big to fit in one box. Oxford physicists have now run error correction across two trapped-ion processors linked only by photons.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-11"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_2ad55b#0",
+      "format": "quiz",
+      "prompt": "How did the team entangle two logical qubits?",
+      "choices": [
+        {
+          "text": "Lattice surgery between two surface-code patches",
+          "correct": true
+        },
+        {
+          "text": "Direct two-qubit gates between single physical qubits",
+          "correct": false
+        },
+        {
+          "text": "Sending photons between two separate chips",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLattice surgery merges and splits surface-code patches, entangling the encoded qubits\nwithout leaving the error-corrected setting; Bell fidelities topped 93%.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2ad55b#1",
+      "format": "flip",
+      "prompt": "Why does fast qubit reset matter for repeated error-correction rounds?",
+      "back_html": "\u003cp\u003eReset reduces \u003cstrong\u003eleakage\u003c/strong\u003e — qubits drifting out of their two working levels — so\nstabilizer measurements kept improving across 170 rounds instead of degrading.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2ad55b#2",
+      "format": "quiz",
+      "prompt": "Besides better hardware, what helped push logical error per round below 1%?",
+      "choices": [
+        {
+          "text": "Excluding underperforming components and noise-informed decoding",
+          "correct": true
+        },
+        {
+          "text": "Switching from surface codes to repetition codes",
+          "correct": false
+        },
+        {
+          "text": "Running the chip at room temperature to cut wiring noise",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors route around weak qubits and couplers and feed a model of the device's\nactual noise into the decoder.\u003c/p\u003e"
+    }
+  ]
+}

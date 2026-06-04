@@ -1,0 +1,125 @@
+{
+  "id": "card_3f23d4",
+  "slug": "dna-repair-powers-gene-editing",
+  "type": "blog",
+  "title": "Gene Editing Only Works Because Cells Already Know How to Fix DNA",
+  "hook": "Your cells patch thousands of DNA injuries every day. Gene-editing tools like CRISPR don't rewrite genes on their own — they cut, then hand the job to that ancient repair crew.",
+  "key_points": [
+    "DNA's information is sturdy, but the physical molecule is fragile: every cell takes thousands of hits to its DNA each day.",
+    "Cells carry built-in repair systems that detect and fix this damage to keep the genome intact.",
+    "Gene editors like CRISPR mainly make a targeted cut; the actual edit happens when the cell's own repair machinery mends it.",
+    "So which repair pathway a cell uses shapes what the final edit looks like — a key reason editing outcomes vary."
+  ],
+  "content_html": "\u003cp\u003eDNA is a paradox: the information it stores can last for millions of years, yet the molecule itself is surprisingly delicate. Every cell suffers thousands of injuries to its DNA each day, and it survives only because it carries an elegant set of repair tools that spot and fix the damage.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAs Annie Melchor explains in Quanta Magazine, those natural repair systems are the hidden engine of modern gene editing. Tools like CRISPR are often described as \u0026quot;molecular scissors\u0026quot; that rewrite genes, but the scissors only make the cut. What happens next — whether a gene gets disrupted or a new sequence gets written in — is decided by the cell's own repair machinery as it mends the break. Understanding that machinery is therefore central to making gene editing more precise. See the CRISPR card for how the cutting step works.\u003c/p\u003e",
+  "source": {
+    "name": "Quanta Magazine",
+    "authors": [
+      "Annie Melchor"
+    ],
+    "url": "https://quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123",
+    "published_at": "2026-11-23",
+    "license": "© Quanta Magazine"
+  },
+  "topic_ids": [
+    "dna-genetics",
+    "biotechnology"
+  ],
+  "tags": [],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-11-30",
+  "date": "2026-11-23",
+  "related": [
+    {
+      "id": "card_9fc450",
+      "slug": "crispr-gene-editing",
+      "type": "concept",
+      "title": "CRISPR: Molecular Scissors for DNA",
+      "hook": "Borrowed from a bacterial immune system, CRISPR lets scientists find a precise spot in the genome and cut it — turning gene editing into something almost routine.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_80bbc5",
+      "slug": "mutations",
+      "type": "concept",
+      "title": "Mutations: When DNA Changes",
+      "hook": "Every time a cell copies its DNA, tiny typos can slip in — most do nothing at all, a few cause disease, and rare ones fuel evolution.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4a593e",
+      "slug": "base-editing-human-embryos",
+      "type": "news",
+      "title": "Sharper Gene Editing in Embryos — and Sharper Ethics Questions",
+      "hook": "Next-gen CRISPR 'base editors' edit DNA more precisely than the old cut-and-paste — and using them on early embryos is revealing how human development works while reigniting the ethics debate.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-25"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1bc8aa",
+      "slug": "what-is-dna",
+      "type": "concept",
+      "title": "What Is DNA?",
+      "hook": "A four-letter chemical code, coiled into a double helix, carries the full instruction manual for building and running a living thing.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_3f23d4#0",
+      "format": "flip",
+      "prompt": "In CRISPR-style gene editing, what does the editor do, and what does the cell do?",
+      "back_html": "\u003cp\u003eThe editor makes a \u003cstrong\u003etargeted cut\u003c/strong\u003e in the DNA. The cell's own \u003cstrong\u003erepair\nmachinery\u003c/strong\u003e then mends the break — and that repair is what produces the edit.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3f23d4#1",
+      "format": "quiz",
+      "prompt": "Why do cells need DNA repair systems at all?",
+      "choices": [
+        {
+          "text": "The DNA molecule is physically fragile and gets damaged thousands of times a day",
+          "correct": true
+        },
+        {
+          "text": "DNA only gets damaged when scientists edit it in the lab",
+          "correct": false
+        },
+        {
+          "text": "Repair systems exist mainly to copy DNA during cell division",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eGenetic information is stable, but the molecule carrying it is easily\ninjured. Constant everyday damage is why repair machinery evolved — long\nbefore anyone invented gene editing.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3f23d4#2",
+      "format": "quiz",
+      "prompt": "Why can two cells given the same CRISPR cut end up with different edits?",
+      "choices": [
+        {
+          "text": "The outcome depends on how each cell's repair machinery fixes the break",
+          "correct": true
+        },
+        {
+          "text": "CRISPR cuts at a random location in every cell",
+          "correct": false
+        },
+        {
+          "text": "Cells ignore CRISPR cuts most of the time",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eCRISPR supplies the cut, but the cell decides how to patch it. Different\nrepair routes leave different results, so outcomes vary.\u003c/p\u003e"
+    }
+  ]
+}

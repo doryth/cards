@@ -1,0 +1,97 @@
+{
+  "id": "card_e277fc",
+  "slug": "qubit-noise-simulates-fluids",
+  "type": "paper",
+  "title": "Using a Qubit's Noise to Simulate a Fluid",
+  "hook": "Engineers fight to stop qubits losing their quantumness. This experiment puts the loss to work, letting decoherence play the part of colliding particles in a flowing fluid.",
+  "key_points": [
+    "Simulating friction on a quantum computer usually means suppressing noise, then recreating it with gates.",
+    "Here the hardware's own decoherence supplies the collisions between fluid particles.",
+    "Controlled rotations of the qubit play the part of particles streaming along.",
+    "Coherence left over after each collision makes the simulated viscosity adjustable.",
+    "Tests on IBM Chicago support a predicted viscosity range of more than a factor of ten."
+  ],
+  "content_html": "\u003cp\u003eThere is something wasteful about simulating a sticky fluid on a quantum computer. You work hard to remove the processor's natural losses, then spend extra gates putting artificial losses back in, because friction is part of the problem. Xiantao Li's proposal is to skip the detour and use the losses you already have.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn a simple particle picture of a fluid, two things alternate: particles stream freely, then collide and settle toward balance. On a superconducting qubit, deliberate rotations can act as the streaming, and decoherence, the natural decay of quantum behavior, can act as the collisions.\u003c/p\u003e\n\u003cp\u003eThe twist is that a little coherence survives each collision, and that remnant gives a control knob. Without changing the hardware's decay rates, the effective viscosity can be tuned over a predicted range of more than ten to one. Measurements on IBM Chicago, tracking how a shear wave dies away, support that prediction. The fluid equations here are simplified models, so this is a demonstration of principle rather than a rival to engineering software.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Xiantao Li"
+    ],
+    "url": "https://arxiv.org/abs/2612.45360",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "fluids-pressure"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_874515",
+      "slug": "decoherence-quantum-classical-boundary",
+      "type": "blog",
+      "title": "Where Does the Quantum World End?",
+      "hook": "Nothing in quantum mechanics forbids a cat in superposition. Decoherence explains why you never see one: the environment reads out the system faster than you can.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_732b88",
+      "slug": "thermodynamic-computers-use-noise",
+      "type": "news",
+      "title": "Computers That Compute With Randomness, Not Despite It",
+      "hook": "Ordinary chips burn power fighting random thermal noise. A new class of 'thermodynamic computers' does the opposite — it lets that noise do the computing.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-15"
+    },
+    {
+      "id": "card_984952",
+      "slug": "annealer-reservoir-computing-4500-qubits",
+      "type": "paper",
+      "title": "Machine Learning With 4,500 Qubits You Never Train",
+      "hook": "Most quantum machine learning stalls on expensive training loops. This one skips training entirely — it feeds data into a 4,500-qubit annealer and lets the messy physics do the work.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_e277fc#0",
+      "format": "flip",
+      "prompt": "In this scheme, what stands in for collisions between fluid particles?",
+      "back_html": "\u003cp\u003eThe qubit's natural \u003cstrong\u003edecoherence\u003c/strong\u003e. Deliberate rotations stand in for the streaming between collisions.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e277fc#1",
+      "format": "quiz",
+      "prompt": "What makes the simulated viscosity adjustable at fixed hardware decay rates?",
+      "choices": [
+        {
+          "text": "Heating the processor during the run",
+          "correct": false
+        },
+        {
+          "text": "The coherence that survives each collision step",
+          "correct": true
+        },
+        {
+          "text": "Adding more error-correcting qubits",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLeftover coherence affects the transport, giving a control knob without altering the hardware's relaxation.\u003c/p\u003e"
+    }
+  ]
+}

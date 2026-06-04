@@ -1,0 +1,99 @@
+{
+  "id": "card_cfc6cc",
+  "slug": "instagram-ai-labels-misfire",
+  "type": "news",
+  "title": "Instagram Is Labeling Real Photos as AI",
+  "hook": "Users say the 'AI Content' tag is landing on pictures they shot themselves — proof that an AI label is a guess, and guesses go wrong in both directions.",
+  "key_points": [
+    "Instagram users report the 'AI Content' label being auto-applied to images they didn't generate, per The Verge.",
+    "The labels are meant to let people spot synthetic content at a glance.",
+    "Automatic labeling relies on detection signals, and detection produces false positives.",
+    "A wrong label on a real photo is a false positive; unlabeled synthetic content is a false negative.",
+    "Both errors cut the same way: the label stops being information you can act on.",
+    "Meta has had recurring trouble with this system — 'again' is the operative word."
+  ],
+  "content_html": "\u003cp\u003eInstagram's visible AI labels exist so you can tell at a glance that an image was machine-made. The Verge reports users have spent recent weeks watching the system misfire: Meta has been automatically stamping an \u0026quot;AI Content\u0026quot; label onto photos people didn't create or edit with generative AI at all.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThis is the recurring hard truth about automated detection. Deciding whether an image was generated is a guess based on signals — file metadata, editing traces, statistical fingerprints — and any guess has two failure modes. A false positive tags a real photo as synthetic; a false negative lets a generated one through clean.\u003c/p\u003e\n\u003cp\u003eThe two errors sound opposite but degrade the label identically. If \u0026quot;AI Content\u0026quot; sometimes appears on your friend's actual holiday snapshot, then seeing it tells you very little, and \u003cem\u003enot\u003c/em\u003e seeing it tells you less. Platform labels are still worth having as a first hint — Instagram's separate account-level labels for synthetic personas do useful work — but they can't replace the older skill of looking closely at the image and asking who benefits from you believing it.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jess Weatherbed"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/989617/instagram-ai-content-label-confusion",
+    "published_at": "2026-09-04",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "spotting-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "generative"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-07",
+  "date": "2026-09-04",
+  "related": [
+    {
+      "id": "card_18c8b8",
+      "slug": "instagram-ai-profile-labels",
+      "type": "news",
+      "title": "Instagram Renamed Its AI Label So People Would Actually Get It",
+      "hook": "'AI creator' sounded like a job title. 'AI-generated profile' says what it means — the person in the photos does not exist.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-31"
+    },
+    {
+      "id": "card_03fe8f",
+      "slug": "ai-detectors-distrust",
+      "type": "news",
+      "title": "AI Detectors Are Making Everyone Suspicious of Everyone",
+      "hook": "Tools that claim to spot AI writing are unreliable enough to flag honest work — and the damage isn't just false accusations. It's that nobody trusts anything anymore.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-09"
+    },
+    {
+      "id": "card_798d26",
+      "slug": "spotting-ai-content",
+      "type": "concept",
+      "title": "Spotting AI-Made Content",
+      "hook": "There are real tells for AI text and images — but they're fading fast, and 'AI detector' tools are unreliable. The durable skill is judging the source, not squinting at the pixels.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_cfc6cc#0",
+      "format": "quiz",
+      "prompt": "What are users reporting about Instagram's 'AI Content' label?",
+      "choices": [
+        {
+          "text": "It's being applied automatically to images they neither generated nor edited with AI",
+          "correct": true
+        },
+        {
+          "text": "It has been removed from the app entirely",
+          "correct": false
+        },
+        {
+          "text": "It only appears on posts by verified accounts",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe complaint is false positives: real photographs getting flagged as synthetic by\nthe automatic labeling system.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cfc6cc#1",
+      "format": "flip",
+      "prompt": "Why do false positives damage an AI label as much as missed detections?",
+      "back_html": "\u003cp\u003eOnce a label appears on things that aren't AI, its presence stops meaning anything —\nso you can't use it to judge either the flagged or the unflagged posts.\u003c/p\u003e"
+    }
+  ]
+}

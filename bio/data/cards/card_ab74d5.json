@@ -1,0 +1,129 @@
+{
+  "id": "card_ab74d5",
+  "slug": "genes-paused-at-the-starting-line",
+  "type": "paper",
+  "title": "Many of Your Genes Are Paused at the Starting Line",
+  "hook": "Switching on a gene isn't just about starting. In most animals, the machine that reads DNA often starts, stops almost at once, and waits for a signal to continue.",
+  "key_points": [
+    "RNA polymerase II is the enzyme that copies genes into RNA, the first step in using them.",
+    "At most animal gene starts, it stalls after only tens of DNA letters, still ready to go.",
+    "This gives cells a second control point: releasing the pause, not only starting the copy.",
+    "Sharp, stable pausing is typical of animals and is linked to a protein complex called NELF.",
+    "Why it evolved is unsettled. Ideas include quality control and responding to distant DNA switches."
+  ],
+  "content_html": "\u003cp\u003eTo use a gene, a cell first copies it into RNA. You might picture the copying enzyme, RNA polymerase\nII, landing on the gene and running to the end. In animals it often sets off, goes a few dozen DNA\nletters, and stops.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe paused enzyme isn't broken. It is waiting, like a runner past the start line but held in place.\nA mini-review in Biochemical Society Transactions looks at why animals would evolve this. The pause\ncould allow quality checks, keep the DNA around the gene accessible, or give distant control\nswitches called enhancers something to act on.\u003c/p\u003e\n\u003cp\u003eComparing species offers a clue. Sharp pausing goes along with a protein complex called NELF, and\nalso with long-distance gene control. The authors find that link intriguing, but they stress that\ncause and effect haven't been established.\u003c/p\u003e",
+  "source": {
+    "name": "Biochemical Society Transactions",
+    "authors": [
+      "Panfilova M",
+      "Barshad G"
+    ],
+    "url": "https://doi.org/10.1042/bst20260776",
+    "published_at": "2027-01-01",
+    "license": "© the authors"
+  },
+  "topic_ids": [
+    "dna-genetics",
+    "evolution"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-31",
+  "date": "2027-01-01",
+  "related": [
+    {
+      "id": "card_88ba5a",
+      "slug": "from-dna-to-protein",
+      "type": "concept",
+      "title": "From DNA to Protein: The Central Dogma",
+      "hook": "Your DNA is a recipe book locked in the nucleus — so the cell copies a single recipe to RNA, carries it out, and reads it to build a protein.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_fda1b0",
+      "slug": "genome-not-a-blueprint",
+      "type": "blog",
+      "title": "The Genome Isn't a Blueprint",
+      "hook": "We love to call DNA the 'code of life,' but a Quanta essay argues the genome is a tangled, 3D physical object — and that messiness may trip up the AI now trying to read it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    },
+    {
+      "id": "card_99197a",
+      "slug": "nucleic-acids-dna-and-rna",
+      "type": "concept",
+      "title": "Nucleic Acids: DNA and RNA",
+      "hook": "DNA and RNA are the cell's information molecules — long chains of nucleotides that store the instructions for building and running every living thing.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_88ba5a",
+      "slug": "from-dna-to-protein",
+      "type": "concept",
+      "title": "From DNA to Protein: The Central Dogma",
+      "hook": "Your DNA is a recipe book locked in the nucleus — so the cell copies a single recipe to RNA, carries it out, and reads it to build a protein.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_ab74d5#0",
+      "format": "flip",
+      "prompt": "What is promoter-proximal pausing?",
+      "back_html": "\u003cp\u003eRNA polymerase II begins copying a gene, then \u003cstrong\u003estalls just past the start\u003c/strong\u003e, ready to\ncontinue.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ab74d5#1",
+      "format": "quiz",
+      "prompt": "What does pausing add to gene control?",
+      "choices": [
+        {
+          "text": "A second checkpoint after copying has begun",
+          "correct": true
+        },
+        {
+          "text": "A way to edit the gene's DNA sequence",
+          "correct": false
+        },
+        {
+          "text": "A way to skip making RNA altogether",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA gene can be regulated at the start of copying and again when the paused enzyme is\nreleased.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ab74d5#2",
+      "format": "quiz",
+      "prompt": "How does this pausing vary across complex life?",
+      "choices": [
+        {
+          "text": "It is sharp in most animals and weaker or absent in some other groups",
+          "correct": true
+        },
+        {
+          "text": "It is identical in all organisms with a nucleus",
+          "correct": false
+        },
+        {
+          "text": "It is found only in humans",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOther eukaryotes range from little or no buildup to a broad slowdown. Most animals show a\nfocused pause.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "card_0dc4bd",
+  "slug": "quantum-ml-null-circuit-test",
+  "type": "paper",
+  "title": "A Quantum Circuit With No Data Still 'Predicted' Trades",
+  "hook": "A reported quantum machine-learning win in bond trading appeared only on noisy hardware. A test with an empty circuit shows why: each hardware job leaves a fingerprint that can leak the answer.",
+  "key_points": [
+    "Quantum processors are used as feature generators: a circuit encodes each record and a classical model learns from the outputs.",
+    "A quantum device drifts from job to job, so its outputs can carry a job 'fingerprint' unrelated to the data.",
+    "If records are batched by outcome and a job lands on both sides of the train/test split, that fingerprint leaks the label.",
+    "A circuit carrying no data predicted trade fills above chance under that setup; purging job overlap removed the effect.",
+    "With controlled assignment on 129 qubits of an IBM Heron chip, hardware features gave no gain over classical ones.",
+    "A separate study finds tuned quantum kernels statistically indistinguishable from a tuned classical kernel on real datasets."
+  ],
+  "content_html": "\u003cp\u003eQuantum machine learning on everyday tabular data often works like this: a quantum circuit encodes each record, the processor returns measured values, and an ordinary classical model learns from them. A study by HSBC and IBM reported a large gain predicting whether bond trades would fill — a gain that showed up only on real, noisy hardware. Muhammad Faryad's preprint on arXiv proposes a pre-registered protocol to test such claims, and applies it on a 129-qubit chain of an IBM Heron processor using a public analog task.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe key insight is that a quantum device is not a fixed function: its state shifts from job to job and between calibrations. The protocol runs a \u0026quot;null\u0026quot; circuit carrying no data in the same jobs as the real one, checks whether jobs leave recognisable marks, compares random versus natural record-to-job assignments, and finally closes the leak with a job-purged backtest. Under controlled assignment the hardware features gave no gain, and the device reproduced the ideal features about as well as shot noise allows. Yet every job carried a distinct fingerprint — and when records were batched by outcome with the same job on both sides of the train/test split, the empty circuit predicted fills well above chance. Removing the overlap removed the effect. The whole check costs under an hour of processor time.\u003c/p\u003e\n\u003cp\u003eA companion preprint by Ronak Bhalgami (\u003ca href=\"https://arxiv.org/abs/2610.42029\"\u003earXiv:2610.42029\u003c/a\u003e) reaches a similar verdict for quantum kernel methods: once comparisons are protocol-controlled and the quantum feature map is tuned as carefully as the classical kernel, tuned quantum kernels are statistically indistinguishable from a tuned classical RBF kernel on four real datasets. Both papers argue the field's contradictory results come from how the comparisons are run, not from quantum physics itself.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Muhammad Faryad"
+    ],
+    "url": "https://arxiv.org/abs/2610.41268",
+    "published_at": "2026-10-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-11-02",
+  "date": "2026-10-30",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_984952",
+      "slug": "annealer-reservoir-computing-4500-qubits",
+      "type": "paper",
+      "title": "Machine Learning With 4,500 Qubits You Never Train",
+      "hook": "Most quantum machine learning stalls on expensive training loops. This one skips training entirely — it feeds data into a 4,500-qubit annealer and lets the messy physics do the work.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_9ababf",
+      "slug": "quantum-speedups-need-structure-or-depth",
+      "type": "paper",
+      "title": "Why Quantum Speedups Need Structure",
+      "hook": "A long-standing conjecture says quantum computers can't beat classical ones on unstructured problems. It's now settled for parallel algorithms — and depth is the deciding resource.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-19"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_0dc4bd#0",
+      "format": "flip",
+      "prompt": "How can a quantum circuit that encodes no data still appear to predict outcomes?",
+      "back_html": "\u003cp\u003eThe hardware drifts between jobs, so every job's outputs carry a distinct fingerprint. If records\nare batched by outcome and the same job sits in both training and test data, the model learns the\njob, not the data.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0dc4bd#1",
+      "format": "quiz",
+      "prompt": "What made the apparent hardware-only advantage disappear?",
+      "choices": [
+        {
+          "text": "Assigning records to jobs in a controlled way and purging job overlap between train and test",
+          "correct": true
+        },
+        {
+          "text": "Running the circuit on more qubits",
+          "correct": false
+        },
+        {
+          "text": "Adding stronger error mitigation to the hardware",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eUnder controlled assignment and a job-purged backtest, hardware features gave no gain over\nclassical features — the effect came from leakage, not quantum computation.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0dc4bd#2",
+      "format": "quiz",
+      "prompt": "In the companion quantum-kernel study, what mattered more than quantum vs. classical?",
+      "choices": [
+        {
+          "text": "Tuning the quantum feature map's bandwidth",
+          "correct": true
+        },
+        {
+          "text": "The number of qubits in the processor",
+          "correct": false
+        },
+        {
+          "text": "Gate and readout noise on the hardware",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBandwidth tuning moved accuracy more than any quantum-classical difference; once tuned, quantum\nkernels matched a tuned classical RBF kernel on all four real datasets.\u003c/p\u003e"
+    }
+  ]
+}

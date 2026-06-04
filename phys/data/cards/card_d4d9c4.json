@@ -1,0 +1,99 @@
+{
+  "id": "card_d4d9c4",
+  "slug": "magic-square-is-the-simplest-perfect-strategy",
+  "type": "paper",
+  "title": "The Magic Square Is Nature's Simplest Perfect Quantum Strategy",
+  "hook": "Quantum players can win the magic-square game every single time. A new proof shows no smaller two-party setup can pull off that trick.",
+  "key_points": [
+    "In a nonlocal game, two separated players answer questions; entanglement can boost their winning odds.",
+    "The magic-square correlation lets quantum players win with certainty — something classical players cannot.",
+    "It was conjectured to be the smallest bipartite correlation (fewest inputs and outputs) allowing a perfect win.",
+    "The authors prove it: if one party has three measurements with at most three outcomes each, perfect wins are impossible.",
+    "The result holds for any state, measurement, and dimension, explaining the magic square's ubiquity in quantum computing."
+  ],
+  "content_html": "\u003cp\u003eIn a nonlocal game, two players who cannot communicate each receive a question and must answer\nso their replies satisfy a rule. Shared entanglement can raise their winning odds beyond any\nclassical strategy — and in the magic-square game, all the way to 100%. Emmanuel Zambrini\nCruzeiro and Adán Cabello now prove that this is the smallest possible setup that allows a\nperfect quantum win.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe work follows a recent experiment (Kumar et al., Science 2026) that reported the largest\nmeasured quantum winning probability for a nonlocal game by preparing the magic-square\ncorrelation. It had been conjectured that the magic square is the bipartite correlation with the\nfewest inputs and outputs that still permits perfect winning. The authors prove a stronger\nstatement: no bipartite quantum correlation where one party has three measurements, each with at\nmost three outcomes, can win perfectly — regardless of the state, measurements, or Hilbert-space\ndimension. That pins the magic square as a fundamental building block, which the authors say\nexplains why it keeps turning up in quantum computation. Paper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Emmanuel Zambrini Cruzeiro",
+      "Adán Cabello"
+    ],
+    "url": "https://arxiv.org/abs/2611.36617",
+    "published_at": "2026-11-26",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-30",
+  "date": "2026-11-26",
+  "related": [
+    {
+      "id": "card_d97533",
+      "slug": "loophole-free-bell-test-time-bin",
+      "type": "paper",
+      "title": "Closing the Last Loophole in a Fiber-Based Bell Test",
+      "hook": "Time-bin entanglement is how quantum signals travel down real optical fiber — but the standard measurement quietly throws away photons. This test finally plugs that hole.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_602a8a",
+      "slug": "pbr-theorem-quantum-state-is-real",
+      "type": "news",
+      "title": "The Theorem That Says the Wave Function Is Real",
+      "hook": "Einstein hoped the wave function was just our incomplete knowledge of a deeper reality. The 2012 PBR theorem says no: if anything is real, the quantum state is.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-11-06"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_d4d9c4#0",
+      "format": "flip",
+      "prompt": "What is special about the magic-square correlation in a nonlocal game?",
+      "back_html": "\u003cp\u003ePlayers sharing entanglement can win the game with \u003cstrong\u003ecertainty\u003c/strong\u003e, a perfect strategy no\nclassical (local) players can match.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d4d9c4#1",
+      "format": "quiz",
+      "prompt": "What did the new proof establish?",
+      "choices": [
+        {
+          "text": "No smaller bipartite setup (one party with 3 measurements, ≤3 outcomes) allows a perfect win",
+          "correct": true
+        },
+        {
+          "text": "The magic-square game can also be won perfectly by classical players",
+          "correct": false
+        },
+        {
+          "text": "Perfect wins require infinite-dimensional entangled states",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors proved the conjecture that the magic square is minimal: below its size, no\nquantum correlation wins with certainty, for any state, measurement, or dimension.\u003c/p\u003e"
+    }
+  ]
+}

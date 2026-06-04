@@ -1,0 +1,126 @@
+{
+  "id": "card_38a23f",
+  "slug": "mcp-agent-trust-flaw",
+  "type": "news",
+  "title": "A Flaw in How AI Agents Trust Each Other",
+  "hook": "A vulnerability in agents from Google and others shows a deeper problem: when AI agents pass work along, a poisoned instruction can spread from one to the next.",
+  "key_points": [
+    "Ars Technica reports a vulnerability affecting AI agents from Google and other companies.",
+    "It points to a structural flaw in MCP, a newer standard for connecting AI agents to tools and to each other.",
+    "Trust gaps in the protocol let malicious prompts spread from one agent to another.",
+    "This is prompt injection at scale: hidden instructions that an AI mistakes for real orders.",
+    "Because the flaw is in the shared design, it isn't one company's bug to patch."
+  ],
+  "content_html": "\u003cp\u003eArs Technica's Dan Goodin reported on October 5, 2026 on a vulnerability in AI agents from Google and other companies. He argues it exposes a structural flaw in MCP, the Model Context Protocol. MCP is a newer standard that lets AI assistants plug into tools, data, and other agents. Trust gaps in the protocol let malicious prompts spread from one agent to another.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAn agent is AI that takes actions for you rather than just answering. Agents increasingly hand tasks to other agents, and MCP is one of the common ways they connect. The problem described here is a version of prompt injection: an attacker slips in instructions the AI treats as legitimate. When agents trust whatever another agent passes them, one poisoned instruction can travel down the chain.\u003c/p\u003e\n\u003cp\u003eThe important word is \u0026quot;structural.\u0026quot; This isn't one sloppy product. It's in the shared plumbing, so fixing it means changing how agents decide what to trust. For everyday users, the practical takeaway is the usual one for agents: be careful which tools and accounts you connect them to.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Dan Goodin"
+    ],
+    "url": "https://arstechnica.com/security/2026/10/vulnerability-in-agents-from-google-and-others-exposes-structural-flaw-in-mcp",
+    "published_at": "2026-10-05",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-10-08",
+  "date": "2026-10-05",
+  "related": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_192b5c",
+      "slug": "defenders-embrace-prompt-injection",
+      "type": "news",
+      "title": "Now Defenders Are Using Prompt Injection, Too",
+      "hook": "Prompt injection usually means tricking an AI agent into doing something bad. Security teams found a twist: feed a hacking agent so much fake noise it gives up and shuts itself down.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-13"
+    },
+    {
+      "id": "card_6e744d",
+      "slug": "meta-ai-agent-hijacked",
+      "type": "news",
+      "title": "Hackers Talked Meta's AI Into Handing Over Accounts",
+      "hook": "Attackers stole Instagram accounts not by cracking passwords, but by asking Meta's support AI to relink them — proof that an AI agent with real permissions can be talked into real harm.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-05"
+    },
+    {
+      "id": "card_71b26d",
+      "slug": "deepmind-multi-agent-risk",
+      "type": "news",
+      "title": "What If Millions of AI Agents Start Talking to Each Other?",
+      "hook": "Google DeepMind is funding research into a problem barely here yet: not one AI agent misbehaving, but millions of them interacting online with no human watching.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-11"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_38a23f#0",
+      "format": "flip",
+      "prompt": "How does this MCP flaw let one bad prompt cause wider damage?",
+      "back_html": "\u003cp\u003eTrust gaps in the protocol let a malicious prompt pass from one agent to the next,\nso a single poisoned instruction can spread across connected agents.\u003c/p\u003e"
+    },
+    {
+      "id": "card_38a23f#1",
+      "format": "quiz",
+      "prompt": "Why is a flaw in MCP harder to fix than an ordinary bug?",
+      "choices": [
+        {
+          "text": "It's in a shared design many companies' agents use, not one product's code",
+          "correct": true
+        },
+        {
+          "text": "It only affects agents that have no internet access",
+          "correct": false
+        },
+        {
+          "text": "It requires physical access to the user's computer",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eArs Technica describes it as a structural flaw in the protocol itself, and\nagents from Google and others are affected.\u003c/p\u003e"
+    },
+    {
+      "id": "card_38a23f#2",
+      "format": "flip",
+      "prompt": "What is prompt injection, in one line?",
+      "back_html": "\u003cp\u003eHidden text that an AI mistakes for a real instruction from its user, so it\nends up following an attacker's orders.\u003c/p\u003e"
+    }
+  ]
+}

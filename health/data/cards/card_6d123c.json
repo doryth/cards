@@ -1,0 +1,102 @@
+{
+  "id": "card_6d123c",
+  "slug": "mesothelioma-drug-prx3",
+  "type": "news",
+  "title": "A Mesothelioma Drug That Turns the Cancer's Own Defenses Against It",
+  "hook": "Tumor cells run hot with oxidative stress and lean hard on one enzyme to survive it. An experimental drug jams that enzyme — and controlled disease in two-thirds of a small first trial.",
+  "key_points": [
+    "RSO-021, based on the natural antibiotic thiostrepton, blocks PRX3 — an antioxidant enzyme inside mitochondria.",
+    "Cancer cells generate far more reactive oxygen species than normal cells, so they depend on PRX3 to stay alive.",
+    "With PRX3 disabled, hydrogen peroxide builds up in tumor mitochondria and the cell dies; healthy tissue is largely spared.",
+    "A UK phase 1 trial in 15 patients with relapsed mesothelioma delivered the drug by catheter straight into the chest.",
+    "Disease progression was controlled in 67% of participants, with average progression-free survival of 4.2 months and no drug-related deaths.",
+    "Published in Nature Communications by University of Vermont researchers; oral second-generation versions are in development."
+  ],
+  "content_html": "\u003cp\u003eMesothelioma, the asbestos-linked cancer of the lining around the lungs, has stubbornly few good treatments. A new experimental drug tries a backwards approach: rather than poisoning the tumor, it takes away the shield the tumor needs to survive itself.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eCancer cells churn out reactive oxygen species at levels that would kill a normal cell, and they get away with it by leaning on antioxidant machinery — in particular an enzyme called PRX3 sitting inside their mitochondria. The drug, RSO-021, is built from thiostrepton, a naturally occurring antibiotic, and it disables PRX3. Hydrogen peroxide then piles up inside the tumor's mitochondria until the cell dies. Healthy cells, running at lower oxidative stress in the first place, are far less dependent on that shield.\u003c/p\u003e\n\u003cp\u003eIn a UK phase 1 trial run in 2022–2023, 15 patients with relapsed mesothelioma received the drug by catheter directly into the chest. Disease progression was controlled in 67% of them, some tumors shrank, progression-free survival averaged 4.2 months, and there were no drug-related deaths. The University of Vermont team behind the work, reporting in Nature Communications, calls the approach a potential game changer and is eyeing gastric, gastrointestinal, and peritoneal cancers next, with oral versions in development. Worth keeping in proportion: 15 patients is a first look at safety, not evidence that it beats existing care.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260915232136.htm",
+    "published_at": "2026-09-17",
+    "license": "© ScienceDaily (educational use)"
+  },
+  "topic_ids": [
+    "health-news"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-17",
+  "date": "2026-09-17",
+  "related": [
+    {
+      "id": "card_54df72",
+      "slug": "pancreatic-cancer-self-destruct",
+      "type": "news",
+      "title": "Making Pancreatic Cancer Cells Self-Destruct",
+      "hook": "Instead of blocking cancer signals, an experimental compound cranks them into overdrive until pancreatic cancer cells destroy themselves — and blocked over 90% of tumor cell migration in lab tests.",
+      "importance": 2,
+      "difficulty": "intro",
+      "date": "2026-06-29"
+    },
+    {
+      "id": "card_a20f71",
+      "slug": "melanomas-immortality-trick",
+      "type": "news",
+      "title": "Melanoma's Secret to Cheating Death",
+      "hook": "Scientists say they've found the missing genetic ingredient that lets melanoma cells become effectively immortal — a discovery that could open new lines of attack on the cancer.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-30"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_6d123c#0",
+      "format": "flip",
+      "prompt": "What is the counterintuitive idea behind RSO-021?",
+      "back_html": "\u003cp\u003eInstead of attacking the tumor directly, it \u003cstrong\u003eremoves the tumor's defense\u003c/strong\u003e. Cancer cells\nmake unusually high levels of reactive oxygen species and depend on the enzyme PRX3 to\nmop them up; blocking PRX3 lets hydrogen peroxide build up until the cell dies.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6d123c#1",
+      "format": "quiz",
+      "prompt": "Why does blocking PRX3 hit tumor cells harder than healthy ones?",
+      "choices": [
+        {
+          "text": "Tumor cells produce far more reactive oxygen species, so they rely on PRX3 much more",
+          "correct": true
+        },
+        {
+          "text": "Healthy cells do not have mitochondria",
+          "correct": false
+        },
+        {
+          "text": "The drug can only physically enter tumor cells",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe selectivity comes from need, not access: normal cells run at lower oxidative stress\nand can cope without PRX3, while tumor cells are already near the edge.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6d123c#2",
+      "format": "quiz",
+      "prompt": "What did the phase 1 trial actually show?",
+      "choices": [
+        {
+          "text": "Disease control in 67% of 15 relapsed patients, averaging 4.2 months progression-free",
+          "correct": true
+        },
+        {
+          "text": "A cure in most patients treated",
+          "correct": false
+        },
+        {
+          "text": "No effect on tumors, but fewer side effects than chemotherapy",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThis was a small, early safety-focused trial: 15 patients, drug delivered by catheter\ninto the chest, generally well tolerated with no drug-related deaths. Encouraging, but\nfar from proof that it beats standard care.\u003c/p\u003e"
+    }
+  ]
+}

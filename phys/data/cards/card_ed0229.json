@@ -1,0 +1,100 @@
+{
+  "id": "card_ed0229",
+  "slug": "quantum-memory-cannot-shortcut-learning",
+  "type": "paper",
+  "title": "Even Quantum Memory Can't Cheat at Learning",
+  "hook": "Some puzzles are easy if you can take notes and hopeless if you can't. A new proof shows that swapping your notebook for qubits doesn't rescue you.",
+  "key_points": [
+    "The task: recover a hidden string of n bits from a stream of random parity clues.",
+    "With under about n²/10 qubits of memory, success is exponentially unlikely.",
+    "That stays true even after seeing exponentially many clues.",
+    "The same quadratic limit was known for classical memory since 2016.",
+    "Earlier quantum results allowed only a small quantum memory alongside the classical one."
+  ],
+  "content_html": "\u003cp\u003eImagine a secret string of bits. Clues arrive one at a time, each telling you whether some random subset of the bits adds up to odd or even. With enough paper, you write the clues down and solve the equations. With too little, you are stuck, however many clues go by. Would a quantum notebook help? Yassine Hamoudi, Frédéric Magniez, Thomas Vidick and Pei Wu prove it would not.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn 2016 Ran Raz showed that a classical learner needs memory growing as the square of the string's length, or else an exponential number of clues. Quantum memory was the open worry, since qubits can sometimes store information in ways ordinary bits cannot. The new proof treats both alike: any memory of at most n²/10 qubits fails with near certainty, even after exponentially many samples.\u003c/p\u003e\n\u003cp\u003eThe argument compares the real learner with an imagined one whose memory depends on the secret only through a small set of clues, regularly forgetting some to make room. The two stay almost indistinguishable, so the real learner cannot know much either. It is a useful reminder that quantum resources help with particular tasks, not everything.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yassine Hamoudi",
+      "Frédéric Magniez",
+      "Thomas Vidick",
+      "Pei Wu"
+    ],
+    "url": "https://arxiv.org/abs/2612.45339",
+    "published_at": "2026-12-28",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-31",
+  "date": "2026-12-28",
+  "related": [
+    {
+      "id": "card_9ababf",
+      "slug": "quantum-speedups-need-structure-or-depth",
+      "type": "paper",
+      "title": "Why Quantum Speedups Need Structure",
+      "hook": "A long-standing conjecture says quantum computers can't beat classical ones on unstructured problems. It's now settled for parallel algorithms — and depth is the deciding resource.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b1fdb9",
+      "slug": "quantum-proofs-more-powerful",
+      "type": "news",
+      "title": "Quantum Proofs Really Are More Powerful Than Classical Ones",
+      "hook": "For 20+ years it was open whether a 'quantum-shaped' proof gives a quantum computer more power than checking an ordinary one. Researchers just found strong evidence that it does.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-06"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_ed0229#0",
+      "format": "flip",
+      "prompt": "Why does memory matter so much in this learning problem?",
+      "back_html": "\u003cp\u003eEach clue alone reveals little. You must \u003cstrong\u003estore many equations\u003c/strong\u003e at once to solve for the secret, and too little memory cannot be offset by seeing more clues.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ed0229#1",
+      "format": "quiz",
+      "prompt": "What happens to a learner with less than about n²/10 qubits of memory?",
+      "choices": [
+        {
+          "text": "It succeeds but takes twice as many clues",
+          "correct": false
+        },
+        {
+          "text": "It almost certainly fails, even after exponentially many clues",
+          "correct": true
+        },
+        {
+          "text": "It succeeds because qubits store more than bits here",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe bound is quadratic for quantum memory just as it was for classical memory.\u003c/p\u003e"
+    }
+  ]
+}

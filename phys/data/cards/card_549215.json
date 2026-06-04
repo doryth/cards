@@ -1,0 +1,108 @@
+{
+  "id": "card_549215",
+  "slug": "ion-trap-quantum-device-on-the-move",
+  "type": "paper",
+  "title": "An Ion-Trap Quantum Device Takes a Road Trip",
+  "hook": "Paul traps power much of trapped-ion quantum science, but they had never been moved with ions inside. A team just drove thousands of trapped ions several kilometers without losing the trap.",
+  "key_points": [
+    "Trapped-ion devices hold charged atoms in place with electromagnetic fields, usually on a fixed lab table.",
+    "Moving trapped ions had only been shown before in magnetic (Penning) traps.",
+    "Radiofrequency (Paul) traps are the dominant platform in quantum science, yet had never been transported loaded.",
+    "The team moved a few thousand ions in a linear Paul trap over several kilometers, in trips of 15 and 45 minutes.",
+    "The goal: portable quantum devices that work while moving, and shipping exotic ions between labs."
+  ],
+  "content_html": "\u003cp\u003eTrapped ions are one of the leading ways to build quantum computers and precision sensors, but the hardware is usually bolted to a lab table. Sara Alfaro, Thomas Monz, Rainer Blatt, Giovanni Cerchiari and colleagues report the first transport of a few thousand ions held in a linear Paul trap over several kilometers, with trips lasting 15 and 45 minutes.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA Paul trap holds charged atoms with rapidly oscillating electric fields, and it is the workhorse of trapped-ion quantum science. Until now, only magnetic Penning traps had carried ions from place to place. Showing that a loaded Paul trap survives a road trip, the authors argue, lays the groundwork for mobile trapped-ion quantum devices that keep working while they move, and for shipping rare or exotic ions between experimental facilities.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Sara Alfaro",
+      "Dipesh Bhanushali",
+      "Thomas Monz",
+      "Rainer Blatt",
+      "Giovanni Cerchiari",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2610.20487",
+    "published_at": "2026-10-14",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-15",
+  "date": "2026-10-14",
+  "related": [
+    {
+      "id": "card_c48964",
+      "slug": "thousand-ion-3d-crystal-qubits",
+      "type": "paper",
+      "title": "A 3D Crystal of 1,200 Ions Becomes an Optical Qubit Register",
+      "hook": "Trapped ions naturally stack into dense 3D crystals, but their jiggling had made them impossible to control with light. Cooling 3,600 vibration modes at once changed that.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-13"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_f74f33",
+      "slug": "nmr-spectrum-on-a-trapped-ion-computer",
+      "type": "paper",
+      "title": "A Trapped-Ion Computer Simulates a Real NMR Spectrum",
+      "hook": "NMR is the workhorse of chemical analysis, and its spectra get hard to compute fast. Quantinuum's H2 reproduced one for a molecule that stumps classical methods.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-15"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_549215#0",
+      "format": "flip",
+      "prompt": "What was new about this ion-transport demonstration?",
+      "back_html": "\u003cp\u003eIons had only been transported in magnetic Penning traps before. This was the first time\nions were moved kilometers while held in a radiofrequency Paul trap.\u003c/p\u003e"
+    },
+    {
+      "id": "card_549215#1",
+      "format": "quiz",
+      "prompt": "Why does moving a Paul trap matter more than moving a Penning trap?",
+      "choices": [
+        {
+          "text": "Paul traps are the dominant platform in trapped-ion quantum science",
+          "correct": true
+        },
+        {
+          "text": "Penning traps cannot hold more than one ion",
+          "correct": false
+        },
+        {
+          "text": "Paul traps need no electric fields, so they are easier to ship",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMost trapped-ion quantum experiments use radiofrequency Paul traps, so making them mobile\nopens the door to portable versions of the mainstream technology.\u003c/p\u003e"
+    },
+    {
+      "id": "card_549215#2",
+      "format": "flip",
+      "prompt": "Name two uses the authors see for mobile ion traps.",
+      "back_html": "\u003cp\u003ePortable quantum devices that operate while in motion, and carrying exotic ions in Paul\ntraps from one experimental facility to another.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "card_2082d8",
+  "slug": "mond-vs-dark-matter-rotation-curves",
+  "type": "paper",
+  "title": "Dark Matter vs. MOND: Galaxy Rotation Curves Still Can't Decide",
+  "hook": "Fit 147 spiral galaxies with five dark matter models and MOND, then stretch their rotation curves out to a million light-years with lensing. The answer depends on the scale you look at.",
+  "key_points": [
+    "Stars at a spiral galaxy's edge orbit faster than its visible mass allows: the rotation-curve problem.",
+    "The team fit 147 SPARC galaxies with cold, warm and fuzzy dark matter models and with MOND.",
+    "Inner curves slightly prefer cold dark matter with baryonic feedback, but distance and tilt errors blur the result.",
+    "Adding weak lensing pushes the curves out to ~1 Mpc, where MOND reproduces the flatness better.",
+    "Dark matter models also predict halo masses larger than abundance matching expects."
+  ],
+  "content_html": "\u003cp\u003eThe outer parts of spiral galaxies spin too fast for their visible mass, and the two main explanations are dark matter halos and Modified Newtonian Dynamics (MOND). Amy Smith, Francesco Shankar and colleagues test both on the same data.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey fit rotation curves of 147 late-type galaxies from the SPARC database with cold dark matter (with and without baryonic feedback), warm dark matter, fuzzy dark matter, and MOND. Then they use weak gravitational lensing to extend the average curves out to about 1 Mpc. Galaxy by galaxy, the inner curves slightly favor cold dark matter with feedback, but realistic distance and inclination errors make the models hard to separate. All the dark matter models need heavier halos than abundance matching predicts. At the largest scales, MOND reproduces the flat curves with reasonable stellar mass-to-light ratios. The dark matter models struggle there unless mass outside the bound halo is included. The authors expect Euclid and Rubin lensing to settle it.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Amy Smith",
+      "Francesco Shankar",
+      "Daeun Jeong",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2610.33157",
+    "published_at": "2026-10-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-29",
+  "date": "2026-10-23",
+  "related": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_9c3949",
+      "slug": "wide-binary-stars-confirm-mond-anomaly",
+      "type": "paper",
+      "title": "Revisiting Data Quality Control and Multiple-star Modeling in Wide Binary Gravity Tests: Confirmation of MOND-type Gravitational Anomaly at Low Acceleration",
+      "hook": "Pairs of stars orbiting each other from far apart keep showing gravity is stronger than Newton predicts — a careful re-check just failed to make the anomaly disappear.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-16"
+    },
+    {
+      "id": "card_c39c54",
+      "slug": "dark-subhalos-fake-galaxy-rotation",
+      "type": "paper",
+      "title": "Dark Matter Clumps Can Fake a Spinning Galaxy",
+      "hook": "Simulated dwarf galaxies with no rotation built in start looking like they rotate — after an invisible dark matter clump barrels through them.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_2082d8#0",
+      "format": "flip",
+      "prompt": "What is the galaxy rotation-curve problem?",
+      "back_html": "\u003cp\u003eStars and gas far from a spiral galaxy's center orbit faster than the visible mass can explain. Either unseen dark matter or modified gravity (MOND) is needed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2082d8#1",
+      "format": "quiz",
+      "prompt": "According to this study, where does MOND do better than the dark matter models?",
+      "choices": [
+        {
+          "text": "At the largest scales, out to about 1 Mpc, when weak-lensing data are included",
+          "correct": true
+        },
+        {
+          "text": "In the innermost regions of galaxies",
+          "correct": false
+        },
+        {
+          "text": "Only in warm dark matter halos",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eInner curves slightly favor cold dark matter with feedback. But the flat curves out to ~1 Mpc from lensing are reproduced better by MOND unless mass outside the halo is added.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2082d8#2",
+      "format": "flip",
+      "prompt": "Why do distance and inclination uncertainties matter for these fits?",
+      "back_html": "\u003cp\u003eThey change the inferred speeds and sizes of galaxies. Including them makes the dark matter models and MOND harder to tell apart.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "card_2475ca",
+  "slug": "flash-flood-ai-warnings",
+  "type": "news",
+  "title": "Flash Floods Arrive Before the Warning. Satellites and ML Might Fix That.",
+  "hook": "Flash floods can go from heavy rain to a flooded yard faster than any alert system reacts. A new satellite-plus-machine-learning approach is trying to buy people minutes.",
+  "key_points": [
+    "Flash floods develop too fast for traditional warning systems built around river gauges.",
+    "The TACLS approach pairs satellite observation with machine learning to spot flooding earlier.",
+    "Rural areas often have no gauge nearby — satellites cover ground sensors never will.",
+    "The payoff is measured in minutes of warning, which is the difference that matters in a flash flood.",
+    "This is the unglamorous, high-value end of AI: better prediction from data we already collect."
+  ],
+  "content_html": "\u003cp\u003eOn a June morning in rural southern Indiana, Laura Lin was on a Zoom call when she noticed the rain outside had started flooding her yard. That's the defining problem with flash floods: the gap between \u0026quot;heavy rain\u0026quot; and \u0026quot;water in the house\u0026quot; can be shorter than the gap between a sensor reading and an alert on your phone.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMost flood warning infrastructure was built around river gauges — physical instruments watching water rise in a channel. That works for a river cresting over hours. It works badly for water that appears in twenty minutes, and it works not at all where there's no gauge, which describes an enormous fraction of rural America.\u003c/p\u003e\n\u003cp\u003eThe approach The Verge describes, called TACLS, pairs satellite observation with machine learning to detect developing flooding from data that already covers everywhere. This is the quiet, genuinely valuable end of applied AI: no new sensors to install, no chatbot involved, just a model squeezing earlier signal out of observations we were already collecting. The success metric isn't an impressive demo — it's minutes of extra warning, which in a flash flood is the whole thing.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Megan Wollerton"
+    ],
+    "url": "https://theverge.com/science/997083/flash-flood-warning-tacls-satellite-machine-learning",
+    "published_at": "2026-09-18",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-everyday",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "benchmark",
+    "dataset"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_8415d3",
+      "slug": "deepmind-hurricane-forecast",
+      "type": "news",
+      "title": "An AI Weather Model Bought Forecasters an Extra Day",
+      "hook": "DeepMind's hurricane forecasts surprised weather scientists by earning roughly a day of extra warning — and the open-source model works from lower-resolution data than traditional forecasting needs.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-08"
+    },
+    {
+      "id": "card_6e9316",
+      "slug": "firesat-wildfire-satellites",
+      "type": "news",
+      "title": "Satellites Now Use AI to Catch Wildfires the Size of a Tennis Court",
+      "hook": "Three new satellites just launched with one job: spot a wildfire early enough to matter — using AI that checks every image against a thousand before it, to tell smoke from a false alarm.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-17"
+    },
+    {
+      "id": "card_6943b7",
+      "slug": "weathernext-3-forecasts",
+      "type": "news",
+      "title": "Google's AI Weather Model Gets Sharper on Rain and Snow",
+      "hook": "WeatherNext 3 is Google's updated forecasting model, and the claimed gains land where forecasts most often disappoint you: precipitation.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-03"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_2475ca#0",
+      "format": "quiz",
+      "prompt": "Why do traditional systems struggle to warn about flash floods?",
+      "choices": [
+        {
+          "text": "Flash floods develop faster than gauge-based systems can react, and rural areas often lack gauges",
+          "correct": true
+        },
+        {
+          "text": "Flash floods are too rare to justify monitoring",
+          "correct": false
+        },
+        {
+          "text": "Rainfall is impossible to measure accurately",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWarning infrastructure was built around river gauges and slower-rising water. A flash\nflood can arrive before that chain produces an alert — and many places have no gauge.\u003c/p\u003e"
+    },
+    {
+      "id": "card_2475ca#1",
+      "format": "flip",
+      "prompt": "What does satellite data add that ground sensors can't?",
+      "back_html": "\u003cp\u003eCoverage. Satellites see rural and ungauged areas where no sensor was ever installed,\ngiving a model something to work from everywhere rather than only near instruments.\u003c/p\u003e"
+    }
+  ]
+}

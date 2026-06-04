@@ -1,0 +1,100 @@
+{
+  "id": "card_36295f",
+  "slug": "gemini-edits-files-in-chat",
+  "type": "news",
+  "title": "Gemini Can Now Create and Edit Docs, Sheets, and PDFs Right in the Chat",
+  "hook": "Instead of copying an AI's answer into a document, you can now have Gemini generate, preview, and edit the file itself, from PDFs to slide decks, available to all users.",
+  "key_points": [
+    "Gemini can now generate, preview, and edit PDFs, Google Docs, Sheets, slide decks, and more in chat.",
+    "It also handles Markdown, plain text, and code files.",
+    "Available starting now for all Gemini users, per The Verge.",
+    "PDF previews and editing work on web and mobile; the other formats have narrower availability.",
+    "The shift: from AI that answers questions to AI that hands you a finished file to review."
+  ],
+  "content_html": "\u003cp\u003eYou can now generate, preview, and edit files directly inside Google Gemini: PDFs, Google Docs, Sheets, slide decks, Markdown, plain text, and code. The Verge's Stevie Bonifield reports that the feature is available to all Gemini users. PDF previews and editing work on both web and mobile, while the other formats have narrower availability.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThis removes a familiar step at work: asking a chatbot for a draft, then copying it into a document and fixing the formatting by hand. Now the AI produces the file itself and you edit from there.\u003c/p\u003e\n\u003cp\u003eThe usual caveat applies, and maybe more so. A polished-looking file is easy to trust. Check the numbers in a generated spreadsheet and the facts in a generated report before you send them on.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Stevie Bonifield"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1022519/google-gemini-file-editing-documents-pdfs",
+    "published_at": "2026-10-29",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-at-work",
+    "chatbots",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-02",
+  "date": "2026-10-29",
+  "related": [
+    {
+      "id": "card_a0dcb3",
+      "slug": "ai-at-work",
+      "type": "concept",
+      "title": "AI at Work",
+      "hook": "The biggest everyday payoff from AI is at work: drafting the email, summarizing the meeting, untangling the spreadsheet formula. The trick is using it without leaking secrets or trust.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_9ad573",
+      "slug": "google-gemini-work-agent",
+      "type": "news",
+      "title": "Google Launches One Gemini Agent for All Your Work Tasks",
+      "hook": "Google's new 'universal' Gemini agent takes on work tasks in the background, across your apps. You hand it a goal instead of step-by-step instructions, so checking its work becomes your job.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-08"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_a0dcb3",
+      "slug": "ai-at-work",
+      "type": "concept",
+      "title": "AI at Work",
+      "hook": "The biggest everyday payoff from AI is at work: drafting the email, summarizing the meeting, untangling the spreadsheet formula. The trick is using it without leaking secrets or trust.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_36295f#0",
+      "format": "flip",
+      "prompt": "What's new about Gemini's file editing compared with ordinary chat answers?",
+      "back_html": "\u003cp\u003eInstead of giving you text to paste somewhere, Gemini creates and edits the actual file\n(Doc, Sheet, PDF, slide deck) and previews it in the chat.\u003c/p\u003e"
+    },
+    {
+      "id": "card_36295f#1",
+      "format": "quiz",
+      "prompt": "Which file type can you preview and edit in Gemini on both web and mobile?",
+      "choices": [
+        {
+          "text": "PDFs",
+          "correct": true
+        },
+        {
+          "text": "Slide decks",
+          "correct": false
+        },
+        {
+          "text": "Google Sheets",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePer The Verge, PDF previews and editing work on web and mobile, while the other formats\nare more limited.\u003c/p\u003e"
+    }
+  ]
+}

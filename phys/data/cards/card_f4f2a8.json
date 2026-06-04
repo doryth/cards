@@ -1,0 +1,111 @@
+{
+  "id": "card_f4f2a8",
+  "slug": "hawking-radiation-in-a-spin-chain",
+  "type": "paper",
+  "title": "Hawking Radiation From a Black Hole Made of Spins",
+  "hook": "Start a chain of quantum spins in its calmest state, let a 'black hole' form in its effective geometry, and Hawking radiation appears on its own — matching field theory's prediction.",
+  "key_points": [
+    "Hawking radiation is particle creation by a black hole, predicted from quantum fields in curved spacetime.",
+    "The authors mapped dynamical black-hole formation onto a local quantum spin model.",
+    "Starting from the ground state with no excitations, Hawking-like energy appears spontaneously.",
+    "A local spin observable reproduces the continuum prediction, including its dependence on surface gravity.",
+    "The agreement lasts a window that grows logarithmically with system size, before lattice effects take over."
+  ],
+  "content_html": "\u003cp\u003eHawking radiation — black holes slowly emitting particles — comes from treating quantum fields in curved spacetime, and it's far too faint to see from real black holes. In an arXiv preprint, Shunichiro Kinoshita and colleagues show it can be realized in a local quantum spin model, where the spins play the role of a field living in an effective geometry that collapses into a black hole.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThey start the chain in the ground state corresponding to the early-time vacuum, with nothing excited, and let the geometry evolve. A local spin observable then picks up exactly the energy density that continuum field theory predicts from Hawking particle creation, including how it depends on the black hole's surface gravity. The match holds for a time window that grows logarithmically with system size, after which the lattice's graininess takes over. The authors pitch this as a microscopic route to simulating quantum fields in curved spacetime on many-body quantum hardware.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Shunichiro Kinoshita",
+      "Keiju Murata",
+      "Daisuke Yamamoto",
+      "Ryosuke Yoshii"
+    ],
+    "url": "https://arxiv.org/abs/2610.07794",
+    "published_at": "2026-10-06",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-08",
+  "date": "2026-10-06",
+  "related": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_48a0fb",
+      "slug": "black-hole-lightring-in-optical-fiber",
+      "type": "paper",
+      "title": "A Black Hole's Ring of Light, Rebuilt in an Optical Fiber",
+      "hook": "Around a black hole, light can circle on an unstable ring that rings like a bell when disturbed. Physicists recreated that ringing with a light pulse in 5 km of optical fiber.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-01"
+    },
+    {
+      "id": "card_a31c8e",
+      "slug": "ion-simulator-particle-creation",
+      "type": "news",
+      "title": "Making Matter on a Quantum Computer",
+      "hook": "A 13-ion quantum simulator recreated a process in which particles form out of extreme conditions like those just after the Big Bang — a hint that quantum hardware could become a cosmology lab.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-26"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f4f2a8#0",
+      "format": "flip",
+      "prompt": "What makes the Hawking radiation in this spin model 'spontaneous'?",
+      "back_html": "\u003cp\u003eThe chain starts in its ground state with no excitations prepared; the radiation is generated\npurely by the evolving effective geometry as the black hole forms.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f4f2a8#1",
+      "format": "quiz",
+      "prompt": "Why does the spin model match continuum Hawking physics only for a limited time?",
+      "choices": [
+        {
+          "text": "Eventually the lattice cutoff dominates; the window grows logarithmically with system size",
+          "correct": true
+        },
+        {
+          "text": "The spins heat up and melt the black hole",
+          "correct": false
+        },
+        {
+          "text": "Hawking radiation only lasts a fixed number of seconds in any system",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe paper finds a crossover from universal Hawking physics to lattice-cutoff dynamics.\u003c/p\u003e"
+    }
+  ]
+}

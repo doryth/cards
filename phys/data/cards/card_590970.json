@@ -1,0 +1,107 @@
+{
+  "id": "card_590970",
+  "slug": "h-dibaryon-six-quark-resonance",
+  "type": "paper",
+  "title": "A Six-Quark Particle May Finally Have Shown Up",
+  "hook": "Protons are made of three quarks. Theorists have long wondered about a single particle made of six. An experiment at J-PARC now reports a narrow bump that fits.",
+  "key_points": [
+    "The H-dibaryon is a hypothetical particle of six quarks: two up, two down and two strange.",
+    "The J-PARC E42 experiment fired kaons at carbon and looked at pairs of Lambda particles.",
+    "It saw a narrow, resonance-like bump at about 2,250.6 MeV, with a width of about 9.4 MeV.",
+    "The estimated global significance is 5.6 sigma.",
+    "The bump lies above the two-Lambda threshold, so it can fall apart into two Lambdas."
+  ],
+  "content_html": "\u003cp\u003eQuarks usually come in threes, as in protons, or in quark-antiquark pairs. Nothing obvious forbids a compact six-quark particle, and the most famous candidate is the H-dibaryon: two up, two down and two strange quarks. In a December 2026 arXiv paper, the J-PARC E42 team reports what its title calls the first observation of an H-dibaryon state.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAt high energies, many reactions can make strange particles, which muddies the search. E42 instead hit carbon nuclei with a kaon beam at 1.8 GeV/c, a reaction that selects a single system with two units of strangeness. The team then measured the combined mass of pairs of Lambda particles.\u003c/p\u003e\n\u003cp\u003eA narrow bump appeared between two thresholds: the mass of two Lambdas and the mass of a Xi plus a nucleon. The fit gives a mass of 2250.6 ± 1.5 MeV and an intrinsic width of 9.4 ± 4.3 MeV (statistical errors). The local significance is 6.1 sigma, or an estimated 5.6 sigma once the freedom to find a bump anywhere is included.\u003c/p\u003e\n\u003cp\u003eThat clears the usual five-sigma bar. Still, this is one experiment's preprint, and the abstract itself describes a \u0026quot;resonance-like structure.\u0026quot; Independent confirmation, and work on what the six quarks are really doing inside, come next.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Woo Seung Jung",
+      "Byung Min Kang",
+      "Yudai Ichikawa",
+      "Jung Keun Ahn",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2612.40369",
+    "published_at": "2026-12-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 5,
+  "difficulty": "core",
+  "created_at": "2026-12-28",
+  "date": "2026-12-24",
+  "related": [
+    {
+      "id": "card_5147d6",
+      "slug": "glueballs-hadrons-without-quarks",
+      "type": "paper",
+      "title": "Glueballs: Particles Made of Pure Force",
+      "hook": "The strong force's carrier sticks to itself, so QCD says you can build a particle out of nothing but glue. Fifty years on, nobody has cleanly identified one.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-15"
+    },
+    {
+      "id": "card_978967",
+      "slug": "fully-charmed-tetraquark-family",
+      "type": "paper",
+      "title": "From One Predicted Particle to a Whole Family",
+      "hook": "Four charm quarks bound together were a theorist's conjecture for decades. LHC experiments have not just found one — they've found a family, complete with interference between its members.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-30"
+    },
+    {
+      "id": "card_d6127d",
+      "slug": "inside-the-atom",
+      "type": "concept",
+      "title": "Inside the Atom",
+      "hook": "An atom is almost entirely empty space wrapped around a tiny, dense nucleus — and the number of protons in that nucleus is what makes an atom gold instead of oxygen.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_590970#0",
+      "format": "flip",
+      "prompt": "Why fire kaons at carbon to look for the H-dibaryon?",
+      "back_html": "\u003cp\u003eThe reaction selects a \u003cstrong\u003esingle system with two strange quarks\u003c/strong\u003e in the final state, so the two-Lambda spectrum has little background.\u003c/p\u003e"
+    },
+    {
+      "id": "card_590970#1",
+      "format": "quiz",
+      "prompt": "What did the experiment actually see?",
+      "choices": [
+        {
+          "text": "A narrow bump in the combined mass of Lambda pairs",
+          "correct": true
+        },
+        {
+          "text": "A stable six-quark particle collected in a trap",
+          "correct": false
+        },
+        {
+          "text": "Missing energy from an invisible particle",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe evidence is a resonance-like structure in the two-Lambda mass spectrum, lying between two particle-pair thresholds.\u003c/p\u003e"
+    },
+    {
+      "id": "card_590970#2",
+      "format": "flip",
+      "prompt": "What does lying above the two-Lambda threshold tell you?",
+      "back_html": "\u003cp\u003eThe state has \u003cstrong\u003emore mass than two Lambdas\u003c/strong\u003e, so it is a short-lived resonance that can decay into them, not a bound pair.\u003c/p\u003e"
+    }
+  ]
+}

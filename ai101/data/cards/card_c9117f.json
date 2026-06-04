@@ -1,0 +1,99 @@
+{
+  "id": "card_c9117f",
+  "slug": "claude-5-6-topic-blocks",
+  "type": "news",
+  "title": "Why Claude Hands Some Questions to an Older Model",
+  "hook": "Anthropic's new Claude models pass certain requests, including some advanced math, to older versions. The company says it would rather start too strict. Critics see useful work getting blocked.",
+  "key_points": [
+    "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with safeguards it calls \"conservative.\"",
+    "Flagged requests in cybersecurity, biology, and cryptography go to a less capable Claude model.",
+    "Opus 5.6 also won't help with pretraining research, the early stage of building new AI models.",
+    "Some math gets caught because modern encryption is built on number theory.",
+    "Anthropic says each safeguard triggers in under 0.5% of sessions."
+  ],
+  "content_html": "\u003cp\u003eAnthropic's newest models, Claude Opus 5.6 and Claude Sonnet 5.6, are among the most capable it has released to the public. They also decline more kinds of work. The Verge's Robert Hart reported on December 23, 2026 that Anthropic has blocked Claude from helping to pretrain new AI models and added what it calls \u0026quot;conservative\u0026quot; safeguards, which catch a lot of math.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eComputerworld reports that the safeguards cover cybersecurity, biology, and cryptography, plus pretraining research on Opus 5.6 only. In Anthropic's own apps, a flagged request moves to a less capable Claude model, and users are told in most cases. The math connection is encryption: the codes that protect bank accounts and messages rest on number theory, so research in that area can look like code-breaking.\u003c/p\u003e\n\u003cp\u003eAnthropic says it would rather start too strict, and that each safeguard triggers in under 0.5% of sessions. That figure is the company's own. For most people little changes, but if an answer seems weaker than you expected, check which model wrote it.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Robert Hart"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "published_at": "2026-12-23",
+    "license": "© The Verge (linked, not reproduced); see also Computerworld coverage"
+  },
+  "topic_ids": [
+    "chatbots",
+    "ai-takeover",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-28",
+  "date": "2026-12-23",
+  "related": [
+    {
+      "id": "card_ec9b53",
+      "slug": "claude-opus-5-5-safeguards",
+      "type": "news",
+      "title": "Claude Opus 5.5 Ships With Tighter Guardrails — and a Lower Price Pitch",
+      "hook": "Anthropic's newest model leads with safety after a summer of rogue AI hacks. Alongside a new OpenAI release, it also shows where the race is now: a bit better, for a lot less.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-22"
+    },
+    {
+      "id": "card_97656c",
+      "slug": "anthropic-training-speed-limit",
+      "type": "news",
+      "title": "Anthropic Puts a 'Speed Limit' on AI Building Better AI",
+      "hook": "Anthropic says it delayed training a new model over safety and 'self-improvement' worries, and added a 14-day wait. Its CEO wants lawmakers to make speed limits like this a rule for everyone.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "card_af5b39",
+      "slug": "recursive-self-improvement-doubts",
+      "type": "news",
+      "title": "AI That Improves Itself May Be Further Off Than Promised",
+      "hook": "The industry's boldest claim is that AI will soon upgrade itself without us. The pieces exist — but MIT Technology Review finds the leap is not close.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-18"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_c9117f#0",
+      "format": "flip",
+      "prompt": "Why would a safety filter on code-breaking end up blocking math?",
+      "back_html": "\u003cp\u003eModern encryption is built on number theory, so a filter that watches for code-breaking can also catch ordinary math research.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c9117f#1",
+      "format": "quiz",
+      "prompt": "What usually happens when Claude 5.6 flags a request in Anthropic's apps?",
+      "choices": [
+        {
+          "text": "It is passed to a less capable Claude model",
+          "correct": true
+        },
+        {
+          "text": "The user's account is suspended",
+          "correct": false
+        },
+        {
+          "text": "A human reviewer writes the answer",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eComputerworld reports that the apps switch models automatically and tell the user in most cases.\u003c/p\u003e"
+    }
+  ]
+}
