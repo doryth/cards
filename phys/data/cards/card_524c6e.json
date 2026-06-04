@@ -1,0 +1,96 @@
+{
+  "id": "card_524c6e",
+  "slug": "quantum-key-theft-within-block-time",
+  "type": "paper",
+  "title": "Quantum Fleets Could Crack Crypto Keys Before a Block Closes",
+  "hook": "Shor's algorithm has a slow setup phase that doesn't need your key. Split the fast part across a networked fleet and a private key could fall in ~21 seconds — inside a cryptocurrency's block time.",
+  "key_points": [
+    "Shor's discrete-log attack splits into a key-independent 'pre-key' setup and a key-dependent 'post-key' phase.",
+    "Machines can be primed in advance; the primed state can be reused against many keys one at a time.",
+    "Spreading the post-key work across a networked fleet cuts its latency to roughly one group operation.",
+    "Estimate: ≤13 quantum-networked or ≤37 classically networked machines recover a secp256k1 key in ~21 s.",
+    "That raises the success of Bitcoin 'on-spend' attacks from ~61% to ~96% and brings Ethereum into range."
+  ],
+  "content_html": "\u003cp\u003eBreaking elliptic-curve cryptography with Shor's algorithm is usually discussed as \u0026quot;could a quantum\ncomputer do it at all?\u0026quot; A team of Tanuj Khattar, Adam Zalcman, Martin Ekerå, Ryan\nBabbush and Craig Gidney asks a sharper question: how fast? Shor's discrete-log attack has a pre-key\nphase that only needs the elliptic-curve group and a post-key phase that needs the target public key.\nPrime the machines ahead of time, distribute the post-key work across a networked fleet, and the\nlatency drops to about one windowed group operation.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe authors estimate that at most 13 quantum-networked or 37 classically networked machines could cut\nprivate-key recovery to about 21 seconds for secp256k1, the curve used by major cryptocurrencies,\nassuming a fast-clock superconducting architecture. The primed state can be reused against many keys.\nThat matters for \u0026quot;on-spend\u0026quot; attacks, where the public key is exposed when a coin is spent: they estimate\nBitcoin success rising from ~61% to ~96%, and for the first time put Ethereum in range. These are\nresource estimates for future fault-tolerant machines, not a demonstrated attack.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Tanuj Khattar",
+      "Adam Zalcman",
+      "Martin Ekerå",
+      "Ryan Babbush",
+      "Craig Gidney"
+    ],
+    "url": "https://arxiv.org/abs/2612.13694",
+    "published_at": "2026-12-08",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-12-10",
+  "date": "2026-12-08",
+  "related": [
+    {
+      "id": "card_f6a56e",
+      "slug": "cheaper-quantum-rsa-2048-factoring",
+      "type": "paper",
+      "title": "Shaving the Gate Cost of Quantum RSA-2048 Factoring",
+      "hook": "Breaking RSA-2048 on a quantum computer keeps getting cheaper on paper. Two circuit tricks cut the costliest gate count by up to 46% at the same logical-qubit budget.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_524c6e#0",
+      "format": "flip",
+      "prompt": "What makes it possible to prepare a quantum attack before seeing the target key?",
+      "back_html": "\u003cp\u003eShor's discrete-log algorithm has a pre-key phase that depends only on the elliptic-curve group,\nso machines can be primed in advance and only the short post-key phase runs once a key appears.\u003c/p\u003e"
+    },
+    {
+      "id": "card_524c6e#1",
+      "format": "quiz",
+      "prompt": "Why does recovery time — not just feasibility — matter for cryptocurrency attacks?",
+      "choices": [
+        {
+          "text": "An on-spend attack must recover the key after it's revealed but before the transaction settles",
+          "correct": true
+        },
+        {
+          "text": "Keys expire automatically after a few minutes",
+          "correct": false
+        },
+        {
+          "text": "Quantum computers lose their memory after each block",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe public key appears when a coin is spent; an attacker must derive the private key and front-run\nthe transaction within the block time, which is why cutting latency to ~21 s matters.\u003c/p\u003e"
+    },
+    {
+      "id": "card_524c6e#2",
+      "format": "flip",
+      "prompt": "What does networking many primed quantum machines buy the attacker?",
+      "back_html": "\u003cp\u003eIt splits the post-key work so each machine does a fraction, cutting latency from about m/w\ngroup operations on one machine to roughly one.\u003c/p\u003e"
+    }
+  ]
+}

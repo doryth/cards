@@ -1,0 +1,93 @@
+{
+  "id": "card_a9dbc3",
+  "slug": "rockcube-ancient-rocks-as-neutrino-detectors",
+  "type": "paper",
+  "title": "RockCube: A Meter of Ancient Rock as a Neutrino Telescope",
+  "hook": "Minerals keep scars from nuclear recoils for geological ages. A one-meter rock could hold a billion years of exposure to the universe's most energetic neutrinos.",
+  "key_points": [
+    "'Paleo-detectors' read damage tracks that nuclear recoils leave in minerals over geological time.",
+    "Earlier ideas used them for dark matter or past atmospheric neutrino fluxes.",
+    "RockCube aims to spot individual cosmic electron-antineutrino hits via the Glashow resonance.",
+    "The signature: recoils from one shower cluster along the shower axis in an elongated pattern.",
+    "Simulations use halite (rock salt) as a benchmark; experiments must test whether real tracks preserve it."
+  ],
+  "content_html": "\u003cp\u003eBig neutrino telescopes like IceCube use a cubic kilometer of ice and watch for a few years. RockCube\nflips the trade-off: use a small, meter-scale chunk of rock and let it watch for a billion years.\nMinerals can preserve damage from nuclear recoils over geological timescales, and earlier\n\u0026quot;paleo-detector\u0026quot; studies proposed reading these records to search for dark matter or reconstruct past\natmospheric neutrino fluxes.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eJinhong Shen and colleagues propose using the trick to identify individual ultra-high-energy cosmic\nelectron-antineutrinos interacting through the Glashow resonance. The key is the event signature: in\nsimulations with halite (rock salt) as a benchmark, the nuclear recoils from a single shower form an\nelongated cluster concentrated near the shower axis. It's a concept paper — the authors frame the recoil\npattern as a basis for experimental tests of whether real preserved tracks can reveal such events.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jinhong Shen",
+      "Leyun Gao",
+      "Youpeng Wu",
+      "Rongfeng Zhang",
+      "Chen Zhou",
+      "Qite Li",
+      "Qiang Li"
+    ],
+    "url": "https://arxiv.org/abs/2612.11083",
+    "published_at": "2026-12-07",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-10",
+  "date": "2026-12-07",
+  "related": [
+    {
+      "id": "card_5ac508",
+      "slug": "amaterasu-particle",
+      "type": "news",
+      "title": "The Amaterasu Particle Might Not Be a Proton",
+      "hook": "One of the most energetic cosmic rays ever caught hit Earth with the energy of a thrown brick — packed into a single particle. New work says it may be a heavy nucleus, not a proton.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-09"
+    },
+    {
+      "id": "card_bb8286",
+      "slug": "geoneutrinos-map-earths-mantle",
+      "type": "news",
+      "title": "Neutrinos From Inside the Earth Are Mapping the Mantle",
+      "hook": "You can't drill to the mantle, but its radioactive decays leak neutrinos straight through the planet — and detectors are starting to read them.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-07"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a9dbc3#0",
+      "format": "flip",
+      "prompt": "What is a paleo-detector?",
+      "back_html": "\u003cp\u003eA mineral used as a particle detector: it preserves damage tracks from nuclear recoils over\ngeological timescales, so old rock records a huge accumulated exposure.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a9dbc3#1",
+      "format": "quiz",
+      "prompt": "How would RockCube tell a single cosmic-neutrino event from scattered background recoils?",
+      "choices": [
+        {
+          "text": "Recoils from one Glashow-resonance shower cluster in an elongated pattern along the shower axis",
+          "correct": true
+        },
+        {
+          "text": "Each neutrino leaves one unusually long, straight track",
+          "correct": false
+        },
+        {
+          "text": "Neutrino hits change the rock's color in a sphere",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe defining idea is spatial correlation: many recoils from the same shower line up near its axis,\nwhich isolated background recoils don't do.\u003c/p\u003e"
+    }
+  ]
+}

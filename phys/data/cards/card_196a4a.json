@@ -1,0 +1,83 @@
+{
+  "id": "card_196a4a",
+  "slug": "solar-absorber-cuts-charge-loss",
+  "type": "news",
+  "title": "A Solar Material That Absorbs Strongly Yet Loses Less Charge",
+  "hook": "Solar materials that soak up light well usually also lose their charges fast. Oxford researchers found a semiconductor that cuts that charge loss by about 75%.",
+  "key_points": [
+    "A solar cell turns absorbed light into free charges — but some of those charges recombine and are lost.",
+    "Materials that absorb light strongly usually also lose charge quickly, a long-standing trade-off.",
+    "The new semiconductor absorbs sunlight strongly while losing charge about 75% more slowly than comparable absorbers.",
+    "Breaking that link could make thinner, more efficient solar panels possible."
+  ],
+  "content_html": "\u003cp\u003eEvery solar cell does two jobs: absorb sunlight, and get the resulting electrical charges out before\nthey recombine and disappear as waste heat or light. In most materials those jobs pull against each\nother — the features that make a material grab light strongly also tend to make its charges vanish\nquickly. Oxford scientists report an unusual semiconductor that sidesteps this: it absorbs sunlight\nstrongly but loses charge at roughly a quarter of the rate of conventional materials with similar\nabsorption.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIf a material can absorb well \u003cem\u003eand\u003c/em\u003e hold onto its charges, panels can be thinner, cheaper and closer\nto their theoretical efficiency. The press release frames it as challenging a fundamental limitation\nof solar energy; how far it goes from lab sample to working device is still open. See the source link\nfor the full report.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/12/261202080901.htm",
+    "published_at": "2026-12-02",
+    "license": "Press release summary"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-07",
+  "date": "2026-12-02",
+  "related": [
+    {
+      "id": "card_b123c0",
+      "slug": "semiconductors-and-transistors",
+      "type": "concept",
+      "title": "Semiconductors and the Transistor",
+      "hook": "The entire digital world rests on a tiny switch with no moving parts. The transistor — made from carefully tuned silicon — is the on/off building block behind every chip.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_b123c0",
+      "slug": "semiconductors-and-transistors",
+      "type": "concept",
+      "title": "Semiconductors and the Transistor",
+      "hook": "The entire digital world rests on a tiny switch with no moving parts. The transistor — made from carefully tuned silicon — is the on/off building block behind every chip.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_196a4a#0",
+      "format": "flip",
+      "prompt": "What trade-off does this new solar material appear to break?",
+      "back_html": "\u003cp\u003eStrong light absorption normally comes with fast charge loss. This semiconductor absorbs\nstrongly while losing charge about 75% more slowly than similar absorbers.\u003c/p\u003e"
+    },
+    {
+      "id": "card_196a4a#1",
+      "format": "quiz",
+      "prompt": "Why does slower charge loss matter in a solar cell?",
+      "choices": [
+        {
+          "text": "More of the charges freed by light survive long enough to be collected as current",
+          "correct": true
+        },
+        {
+          "text": "It lets the cell absorb a wider range of colors",
+          "correct": false
+        },
+        {
+          "text": "It keeps the panel from heating up in direct sun",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLight creates charges; any that recombine before reaching the contacts are wasted. Losing fewer\nof them means more electricity from the same sunlight.\u003c/p\u003e"
+    }
+  ]
+}

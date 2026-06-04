@@ -1,0 +1,120 @@
+{
+  "id": "card_efb9d4",
+  "slug": "classical-client-controls-quantum-server",
+  "type": "paper",
+  "title": "Running a Quantum Computer You Don't Trust, From a Laptop",
+  "hook": "A purely classical user can drive an untrusted, even malicious, quantum server as if it were their own private quantum computer — memory included.",
+  "key_points": [
+    "A classical client with no quantum hardware can privately run quantum computations on one untrusted quantum server.",
+    "The client can keep quantum memory on the server, hidden from the server itself, and reuse it across rounds.",
+    "This lets a classical party act as a quantum party inside interactive protocols.",
+    "It resolves classical verification of quantum sampling and remote preparation of arbitrary efficiently preparable states.",
+    "Security rests on the post-quantum hardness of learning with errors (LWE), a standard lattice assumption."
+  ],
+  "content_html": "\u003cp\u003eAs quantum computers move into the cloud, an awkward question follows: how can a user with only a classical computer trust what a remote quantum machine does, or keep their computation private from it? Yael Tauman Kalai, Dakshita Khurana and Justin Raizes show the client can have both. Their protocol lets a classical party use a single untrusted, possibly malicious, quantum server as if it were its own trusted quantum computer.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThrough the server, the client can privately choose and run quantum computations, prepare quantum states, and process quantum states sent by other parties. It can even keep quantum memory on the server, hidden from the server, and pick it up again later, so its quantum state persists across rounds of interaction. That makes a classical participant a full quantum participant in interactive protocols.\u003c/p\u003e\n\u003cp\u003eUnderneath is a general-purpose, maliciously secure two-party computation protocol between a classical client and a quantum server, assuming only that learning with errors stays hard for quantum computers. As immediate applications the authors resolve two open problems: classical verification of quantum sampling with negligible soundness error, and remote preparation of arbitrary efficiently preparable quantum states.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yael Tauman Kalai",
+      "Dakshita Khurana",
+      "Justin Raizes"
+    ],
+    "url": "https://arxiv.org/abs/2610.31775",
+    "published_at": "2026-10-22",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-26",
+  "date": "2026-10-22",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_251b1c",
+      "slug": "unclonable-encryption",
+      "type": "paper",
+      "title": "Encryption a Thief Can't Even Copy",
+      "hook": "Classical ciphertext can be stolen now and cracked later. Quantum ciphertext can't be duplicated at all — and this construction gets that guarantee with no unproven assumptions.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_efb9d4#0",
+      "format": "quiz",
+      "prompt": "What hardware does the client need in this protocol?",
+      "choices": [
+        {
+          "text": "None quantum — an ordinary classical computer",
+          "correct": true
+        },
+        {
+          "text": "A small trusted quantum device to prepare single qubits",
+          "correct": false
+        },
+        {
+          "text": "A quantum channel to send photons to the server",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe point is that a purely classical client uses a single untrusted quantum server as\nif it were its own trusted quantum computer.\u003c/p\u003e"
+    },
+    {
+      "id": "card_efb9d4#1",
+      "format": "flip",
+      "prompt": "What does 'quantum memory hidden from the server' let the client do?",
+      "back_html": "\u003cp\u003eKeep quantum state on the server between rounds, without the server learning it, and\nuse it in later computations — so the client acts like a persistent quantum party.\u003c/p\u003e"
+    },
+    {
+      "id": "card_efb9d4#2",
+      "format": "quiz",
+      "prompt": "What assumption is the protocol's security built on?",
+      "choices": [
+        {
+          "text": "Post-quantum hardness of learning with errors",
+          "correct": true
+        },
+        {
+          "text": "Hardness of factoring large integers",
+          "correct": false
+        },
+        {
+          "text": "The server being honest but curious",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIt assumes LWE stays hard even for quantum computers, and it tolerates a fully\nmalicious server, not just an honest-but-curious one.\u003c/p\u003e"
+    }
+  ]
+}

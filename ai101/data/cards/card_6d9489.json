@@ -1,0 +1,99 @@
+{
+  "id": "card_6d9489",
+  "slug": "siri-news-licensing-deals",
+  "type": "news",
+  "title": "Apple Is Paying News Publishers So Siri Can Answer With Real Reporting",
+  "hook": "Apple signed deals with several news publishers so Siri's AI answers can draw on licensed, up-to-date reporting. It's the latest sign AI companies will pay for news rather than just scrape it.",
+  "key_points": [
+    "Apple announced 'commercial partnerships' with several news publishers around the world.",
+    "The goal: let Siri AI answer with 'accurate, up-to-date information from the web'.",
+    "Siri responses can now include past and real-time reporting licensed from those outlets.",
+    "Apple follows Meta, Anthropic, and OpenAI, which have struck similar news deals.",
+    "Licensed sources can make AI answers fresher, but you should still check what the source actually said."
+  ],
+  "content_html": "\u003cp\u003eApple has announced \u0026quot;commercial partnerships\u0026quot; with several news publishers, The Verge's Andrew Liszewski reports. The aim is to expand Siri AI's ability to respond with \u0026quot;accurate, up-to-date information from the web\u0026quot;: Siri answers can now include past and real-time reporting licensed from news outlets around the world.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThis addresses a basic weakness of AI assistants. A model only knows what was in its training data, so for anything recent it needs to look things up. Licensing news gives it a reliable, legal source to draw from, and gives publishers a cut. Apple is following Meta, Anthropic, and OpenAI, which have made similar deals.\u003c/p\u003e\n\u003cp\u003eFor you, it should mean fresher answers to news questions. But an AI summary of a news story is still a summary. When something matters, open the original report.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Andrew Liszewski"
+    ],
+    "url": "https://theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+    "published_at": "2026-11-30",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-and-news",
+    "voice-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "rag"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-12-04",
+  "date": "2026-11-30",
+  "related": [
+    {
+      "id": "card_82f0f6",
+      "slug": "ai-and-the-news",
+      "type": "concept",
+      "title": "AI \u0026 the News",
+      "hook": "AI now writes news, fakes whole 'outlets,' and powers the feed deciding what you see. Staying informed increasingly means knowing how the sausage is made — and who made it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d4ed9f",
+      "slug": "siri-ai-third-party-apps",
+      "type": "news",
+      "title": "Siri AI Can Now Take Actions Inside Other Apps",
+      "hook": "Siri is moving from answering questions to doing things across the apps on your phone, a step toward the assistant-as-agent idea.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "card_0b31af",
+      "slug": "google-pays-publishers-ai-overviews",
+      "type": "news",
+      "title": "Google Starts Paying Websites for Its AI Answers — a Little",
+      "hook": "Google is piloting payments to around 100 publishers whose work feeds its AI search answers. For many, the checks are a rounding error next to their ad revenue.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-30"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_6d9489#0",
+      "format": "flip",
+      "prompt": "Why would Apple license news for Siri instead of relying on what its AI already knows?",
+      "back_html": "\u003cp\u003eAn AI model's training data goes stale. Licensed past and real-time reporting lets Siri answer\nwith accurate, up-to-date information.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6d9489#1",
+      "format": "quiz",
+      "prompt": "What trend does Apple's deal fit into?",
+      "choices": [
+        {
+          "text": "AI companies paying news publishers for access to their reporting",
+          "correct": true
+        },
+        {
+          "text": "News publishers building their own voice assistants",
+          "correct": false
+        },
+        {
+          "text": "AI companies banning news content from chatbot answers",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMeta, Anthropic, and OpenAI struck similar news partnerships before Apple did.\u003c/p\u003e"
+    }
+  ]
+}

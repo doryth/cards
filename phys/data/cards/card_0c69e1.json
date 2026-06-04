@@ -1,0 +1,108 @@
+{
+  "id": "card_0c69e1",
+  "slug": "muon-to-electron-conversion-searches",
+  "type": "paper",
+  "title": "Hunting for a Muon That Turns Into an Electron",
+  "hook": "In the Standard Model, a muon stuck to a nucleus essentially never becomes a lone electron. COMET and Mu2e are built to catch it doing exactly that — a clean window on new physics.",
+  "key_points": [
+    "Charged lepton flavor violation (CLFV) — a muon becoming an electron with no neutrinos — is a sensitive probe of new physics.",
+    "In μ→e conversion, a muon captured by a nucleus emits a single electron of one fixed energy.",
+    "That monoenergetic signature, plus huge samples of stopped muons, makes the search unusually clean.",
+    "Next-generation experiments COMET and Mu2e aim far beyond past limits.",
+    "If seen, comparing different target nuclei would help pin down the underlying interaction."
+  ],
+  "content_html": "\u003cp\u003eMuons and electrons are cousins, and in the Standard Model a muon never simply converts into an electron without neutrinos carrying away the \u0026quot;muon-ness.\u0026quot; Many extensions of the Standard Model break that rule, which makes charged lepton flavor violation (CLFV) one of the most sensitive probes of new physics. In a new arXiv review, Yoshitaka Kuno — a leader of the COMET experiment — walks through the cleanest version of the search: μ→e conversion in nuclei.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe idea: stop a beam of negative muons in a target so they get captured into atomic orbits around nuclei. Usually they decay or are absorbed; but if CLFV exists, occasionally one converts into a single electron with a sharply defined energy. That monoenergetic line, and the ability to accumulate vast numbers of stopped muons, is what makes the search so powerful. The review covers the motivation, the experimental principles, the key backgrounds and how to beat them, and the status of past and next-generation experiments such as COMET in Japan and Mu2e at Fermilab. Kuno stresses that a discovery would be just the start: comparing rates in different nuclei, and against other muon CLFV modes, is how physicists would identify what is actually causing it.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yoshitaka Kuno"
+    ],
+    "url": "https://arxiv.org/abs/2611.02579",
+    "published_at": "2026-11-02",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-05",
+  "date": "2026-11-02",
+  "related": [
+    {
+      "id": "card_3cf4b6",
+      "slug": "comet-first-muon-beam",
+      "type": "paper",
+      "title": "COMET Gets Its First Slow Muons",
+      "hook": "An experiment looking for a muon that turns straight into an electron has passed its first real test: delivering slow negative muons where the detector will sit.",
+      "importance": 2,
+      "difficulty": "deep",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "card_cd7808",
+      "slug": "belle-ii-tau-to-muon-gamma",
+      "type": "paper",
+      "title": "Hunting a Decay the Standard Model Forbids",
+      "hook": "A tau lepton turning into a muon and a photon is essentially impossible in the Standard Model. Belle II looked hard and found nothing — which is exactly how you corner new physics.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-24"
+    },
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_0c69e1#0",
+      "format": "flip",
+      "prompt": "What makes μ→e conversion in nuclei such a clean experimental signature?",
+      "back_html": "\u003cp\u003eThe outgoing electron has a single, fixed energy, and experiments can stop enormous numbers of\nmuons in a target — so a signal stands out sharply from backgrounds.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0c69e1#1",
+      "format": "quiz",
+      "prompt": "Why would observing μ→e conversion be a big deal?",
+      "choices": [
+        {
+          "text": "It is a charged-lepton-flavor-violating process, effectively forbidden in the Standard Model",
+          "correct": true
+        },
+        {
+          "text": "It would prove muons are unstable",
+          "correct": false
+        },
+        {
+          "text": "It would measure the electron's mass more precisely",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eCharged lepton flavor violation is a highly sensitive probe of physics beyond the Standard Model,\nso any signal would point to new interactions.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "card_77ee02",
+  "slug": "qkd-over-entanglement-swapped-photons",
+  "type": "paper",
+  "title": "Secret Keys From Photons That Never Met",
+  "hook": "Quantum repeaters work by entanglement swapping, but nobody had used swapped photons to make a secret key. This quantum-dot experiment checks whether they can.",
+  "key_points": [
+    "Long-range quantum key distribution needs quantum repeaters, which have not yet been combined with cryptographic protocols.",
+    "The test asks whether photons correlated by entanglement swapping can carry a secure key: a repeater's basic step.",
+    "Photons come from a deterministic source: a strain-tuned GaAs quantum dot inside a photonic cavity.",
+    "A source-independent QKD protocol runs between two nodes, so the source itself doesn't have to be trusted.",
+    "High-resolution timing post-selection is what makes key exchange secure, and the authors expect higher rates with optimization."
+  ],
+  "content_html": "\u003cp\u003eQuantum key distribution lets two parties share a secret key whose security rests on physics, not on how hard a math problem is. Range is the catch. Photons get lost in fibre, and the fix, a quantum repeater, has not yet been shown working together with a cryptographic protocol. A repeater's elementary move is entanglement swapping: a joint measurement in the middle leaves two distant photons correlated even though they never met.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMichele Rota, Rinaldo Trotta and colleagues test whether photons distributed this way can actually carry a key. Their photons come from a deterministic source: a strain-tuned gallium arsenide quantum dot embedded in a photonic cavity. Between two nodes they run a source-independent QKD protocol on the entanglement-swapped photons, so security doesn't depend on trusting the source.\u003c/p\u003e\n\u003cp\u003eThey benchmark the system and show that high-resolution temporal post-selection is what makes secure key exchange possible. They expect higher rates from realistic device and protocol improvements. Because quantum dots like this one can pair with many kinds of quantum memory, the authors present the work as a significant step toward long-distance quantum-safe communication. It is still a two-node building block, not a repeater chain.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Michele B. Rota",
+      "Francesco Basso Basset",
+      "Alessandro Laneve",
+      "Francesco Salusti",
+      "Nicolas Claro-Rodriguez",
+      "Giuseppe Ronco",
+      "Mattia Beccaceci",
+      "Tobias M. Krieger",
+      "Quirin Buchinger",
+      "Saimon F. Covre da Silva",
+      "Sandra Stroj",
+      "Mariia Gumberidze",
+      "Vladyslav Usenko",
+      "Sven Höfling",
+      "Tobias Huber-Loyola",
+      "Mario A. Usuga Castaneda",
+      "Armando Rastelli",
+      "Klaus D. Jöns",
+      "Rinaldo Trotta"
+    ],
+    "url": "https://arxiv.org/abs/2610.03351",
+    "published_at": "2026-10-02",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-10-02",
+  "related": [
+    {
+      "id": "card_bc3515",
+      "slug": "entanglement-swapping-shares-a-live-fibre",
+      "type": "paper",
+      "title": "Entanglement Swapping Down a Fibre Already Carrying 10 Gbps",
+      "hook": "The quantum internet won't get its own cables. This five-node relay swapped entanglement over 40km of fibre while ordinary 10 Gbps data ran through the very same strands.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_7fad4e",
+      "slug": "qkd-hardware-leaks-radio-signals",
+      "type": "paper",
+      "title": "Quantum Key Distribution Boxes Can Leak Through Radio Noise",
+      "hook": "Quantum key distribution is secure in theory because of physics. But the real box that prepares the quantum states also radiates electromagnetic noise, and that noise differs by state.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-01"
+    },
+    {
+      "id": "card_8d492c",
+      "slug": "quantum-secure-time-transfer-satellites",
+      "type": "paper",
+      "title": "Syncing Clocks in Orbit Without Trusting GPS",
+      "hook": "Everything from power grids to finance runs on GPS time, and GPS can be spoofed. An entanglement-based link now synchronises clocks and distributes keys at 30 times the Micius rate.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-25"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_77ee02#0",
+      "format": "flip",
+      "prompt": "Why does long-distance QKD need quantum repeaters?",
+      "back_html": "\u003cp\u003ePhotons are lost over distance and can't simply be amplified. Repeaters extend range\nby entanglement swapping between shorter links.\u003c/p\u003e"
+    },
+    {
+      "id": "card_77ee02#1",
+      "format": "quiz",
+      "prompt": "What question does this experiment actually answer?",
+      "choices": [
+        {
+          "text": "Whether photons correlated by entanglement swapping can support a secure key",
+          "correct": true
+        },
+        {
+          "text": "Whether quantum dots can store photons for hours",
+          "correct": false
+        },
+        {
+          "text": "Whether QKD works without any photons at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSwapping is the repeater's basic operation. The test checks that photons correlated\nthis way can still produce a secret key.\u003c/p\u003e"
+    },
+    {
+      "id": "card_77ee02#2",
+      "format": "quiz",
+      "prompt": "What made the secure key exchange possible in this setup?",
+      "choices": [
+        {
+          "text": "High-resolution timing post-selection of the detected photons",
+          "correct": true
+        },
+        {
+          "text": "Cooling the fibre to near absolute zero",
+          "correct": false
+        },
+        {
+          "text": "Sending each photon many times and averaging",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors show that sorting detections by precise arrival time is what gets the key\npast the security threshold.\u003c/p\u003e"
+    }
+  ]
+}

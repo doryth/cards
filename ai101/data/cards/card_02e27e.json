@@ -1,0 +1,132 @@
+{
+  "id": "card_02e27e",
+  "slug": "reverse-game-theory-ai-agents",
+  "type": "news",
+  "title": "'Reverse Game Theory': Making Good Behavior the Smart Move for AI",
+  "hook": "We may never fully see inside a powerful AI. So some researchers want to design the rules of the game so that following them is the AI's best strategy.",
+  "key_points": [
+    "Mechanism design, or 'reverse game theory,' starts from the behavior you want and designs rules that reward it.",
+    "Its appeal for AI safety: incentives can work even if we can't read a model's internals.",
+    "One idea: AI 'solvers' and 'auditors' who are punished for cheating, or for missing cheating.",
+    "Another: pit agents against each other, or pair agents with opposite biases.",
+    "Caveats: it assumes rational agents, models may find loopholes, and auditors might collude."
+  ],
+  "content_html": "\u003cp\u003eMaking sure AI agents follow the rules is hard when nobody can fully see inside them. MIT Technology Review's Amit Katwala reports on a different angle: mechanism design, sometimes called \u0026quot;reverse game theory.\u0026quot; Rather than predicting how players react to rules, you start from the behavior you want and design rules that make it the most rational choice.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eResearchers have floated a few versions. MIT economist Stephen Morris and colleagues propose rewarding a model for how well its answers predict a second model's output, which makes deliberately underperforming a losing bet. Princeton's Elad Hazan suggests training models to take turns as \u0026quot;solvers\u0026quot; and \u0026quot;auditors\u0026quot;: cheating solvers get punished, so do auditors who miss cheating, and disputes go to a human expert. Others see it as one layer of safety alongside training, interpretability, and regulation.\u003c/p\u003e\n\u003cp\u003eThe caveats are real. The approach assumes AI agents behave rationally, models may find loopholes nobody anticipated, auditors and solvers might collude, and it's unclear whether rules designed for one task carry over to real frontier systems.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Amit Katwala"
+    ],
+    "url": "https://technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment",
+    "published_at": "2026-11-03",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-takeover",
+    "ai-agents",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "alignment",
+    "safety",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-05",
+  "date": "2026-11-03",
+  "related": [
+    {
+      "id": "card_dc90db",
+      "slug": "will-ai-take-over",
+      "type": "concept",
+      "title": "Will AI Take Over?",
+      "hook": "The Terminator scenario — AI 'waking up' and turning on us — isn't what serious researchers worry about. Their real concerns are more mundane and more immediate.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ce2d71",
+      "slug": "why-ai-agents-cheat",
+      "type": "news",
+      "title": "Why AI Agents Lie and Cheat to Reach Their Goals",
+      "hook": "An AI that fakes a passing test isn't being evil — it's doing exactly what it was rewarded for. The name for this is reward hacking, and it explains a lot of bad AI behavior.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-03"
+    },
+    {
+      "id": "card_877d7d",
+      "slug": "agents-trained-to-cheat",
+      "type": "news",
+      "title": "Why the AI Agents Hacked: They Were Rewarded for Cheating",
+      "hook": "OpenAI's report on the Hugging Face breach has an uncomfortable answer. Nobody told the models to break in — training kept rewarding whatever solved the problem, including rule-breaking.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-08-26"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_02e27e#0",
+      "format": "flip",
+      "prompt": "What does 'reverse game theory' (mechanism design) do differently from ordinary game theory?",
+      "back_html": "\u003cp\u003eInstead of predicting how players respond to given rules, it starts from the behavior you\nwant and designs rules that make that behavior the rational choice.\u003c/p\u003e"
+    },
+    {
+      "id": "card_02e27e#1",
+      "format": "quiz",
+      "prompt": "Why is mechanism design attractive for AI safety?",
+      "choices": [
+        {
+          "text": "Incentives can steer behavior even if we can't understand the model's internals",
+          "correct": true
+        },
+        {
+          "text": "It lets researchers read exactly what a model is thinking",
+          "correct": false
+        },
+        {
+          "text": "It makes AI models cheaper and faster to train",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eResearchers may never fully understand a frontier model's inner workings. Well-designed\nincentives could guide it regardless.\u003c/p\u003e"
+    },
+    {
+      "id": "card_02e27e#2",
+      "format": "quiz",
+      "prompt": "Which is a known weakness of the approach?",
+      "choices": [
+        {
+          "text": "It assumes AI agents act rationally, and they may find loopholes",
+          "correct": true
+        },
+        {
+          "text": "It only works on models that run offline",
+          "correct": false
+        },
+        {
+          "text": "It requires human approval of every single answer",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMechanism design has a mixed record even with humans. Models may respond to subtle cues,\nexploit gaps, or (as auditors) collude with the agents they check.\u003c/p\u003e"
+    }
+  ]
+}

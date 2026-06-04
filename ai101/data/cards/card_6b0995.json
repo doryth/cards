@@ -1,0 +1,105 @@
+{
+  "id": "card_6b0995",
+  "slug": "dead-startup-data-for-ai",
+  "type": "news",
+  "title": "When a Startup Dies, Its Slack Messages Can Become AI Training Data",
+  "hook": "A new industry sells failed startups' emails, chats, and code to AI labs. Workers usually get no say and no cut, and no federal law stops it.",
+  "key_points": [
+    "Shutdown firms like SimpleClosure and Sunset now broker dead companies' code and workspace data to AI buyers.",
+    "SimpleClosure says 47% of its deals now include code or data sales; it has handled over 150.",
+    "Buyers want real workplace messiness, like arguments and judgment calls, to train AI agents.",
+    "Sellers scrub personal details, but emails and calendars hide things like doctor appointments.",
+    "Proceeds go to creditors and investors, not the employees whose messages are sold."
+  ],
+  "content_html": "\u003cp\u003eMost startups fail, and a growing number are now selling their leftovers to AI labs, MIT Technology Review's Matthew King reported on October 13, 2026. Shutdown services like SimpleClosure and Sunset help founders sell their code and \u0026quot;workspace data\u0026quot; (emails, chats, documents in tools like Slack, Notion, and Google) to frontier labs and companies that build practice environments for AI agents.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe demand appeared suddenly last year as labs hit the limits of public and synthetic data. Real archives capture how people actually work, including arguments and tough calls. Deals range from tens of thousands of dollars for a small startup to the $10 million Google paid for bankrupt Spirit Airlines' records, which included 100 million emails.\u003c/p\u003e\n\u003cp\u003eThe catch is everyone in those messages. Sellers and buyers say they scrub personal information, but one attorney calls such data \u0026quot;legally radioactive\u0026quot; and points to the private details that hide in calendars. Employees usually see none of the money, and as Emory law professor Ifeoma Ajunwa notes, no federal law bans selling workers' data. A practical lesson: assume anything you write in a work tool could outlive the company.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Matthew King"
+    ],
+    "url": "https://technologyreview.com/2026/10/13/1145755/ai-labs-buying-data-from-dead-startups-to-train-models",
+    "published_at": "2026-10-13",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "training",
+    "dataset"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-10-15",
+  "date": "2026-10-13",
+  "related": [
+    {
+      "id": "card_5e2cf6",
+      "slug": "spirit-bankruptcy-data-sale",
+      "type": "news",
+      "title": "When a Company Goes Bankrupt, Your Data Is an Asset",
+      "hook": "Bankrupt Spirit Airlines' customer data may be sold to Google, and critics are alarmed: 'Bankruptcy cannot become the new land grab for AI.'",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-10"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1db842",
+      "slug": "pokemon-go-data-repurposed",
+      "type": "news",
+      "title": "Your Game Data Can End Up Somewhere You Never Imagined",
+      "hook": "Data that Pokémon Go players generated for fun has reportedly been repurposed toward tech with military drone uses — a sharp reminder that data has a long, unpredictable second life.",
+      "importance": 2,
+      "difficulty": "intro",
+      "date": "2026-06-12"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_6b0995#0",
+      "format": "flip",
+      "prompt": "Why do AI labs want a failed startup's old Slack and email archives?",
+      "back_html": "\u003cp\u003ePublic and synthetic data are running thin. Real workplace records capture the\ndisagreements and tricky judgment calls that AI agents practice on.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6b0995#1",
+      "format": "quiz",
+      "prompt": "Who typically gets the money when a dead startup's data is sold?",
+      "choices": [
+        {
+          "text": "Senior creditors and investors",
+          "correct": true
+        },
+        {
+          "text": "The employees whose messages are in the archive",
+          "correct": false
+        },
+        {
+          "text": "The startup's former customers",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eProceeds usually flow to creditors and investors. One law professor calls this\n\u0026quot;captured capital\u0026quot; and argues workers should have to consent.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6b0995#2",
+      "format": "flip",
+      "prompt": "Why does scrubbing names not fully protect workers in these sales?",
+      "back_html": "\u003cp\u003ePrivate life leaks into work tools: emails and calendars hold doctor appointments,\nschool pickups, and date-night plans that are easy to miss.\u003c/p\u003e"
+    }
+  ]
+}

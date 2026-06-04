@@ -1,0 +1,129 @@
+{
+  "id": "card_89b222",
+  "slug": "keplers-egg-shaped-orbits-and-the-equant",
+  "type": "paper",
+  "title": "The Egg-Shaped Orbits Kepler Tried Before the Ellipse",
+  "hook": "Before landing on the ellipse, Kepler fought Mars with egg-shaped orbits. Physicists rebuilt that detour: orbits obeying his second law and Ptolemy's ancient equant at once.",
+  "key_points": [
+    "Kepler's second law: a planet sweeps equal areas in equal times — angular momentum is conserved.",
+    "Ptolemy's equant was a point around which a planet's angular speed looks constant.",
+    "The authors found a family of orbits satisfying both rules simultaneously.",
+    "For special angular momentum values the orbits are written with Legendre polynomials.",
+    "They resemble the 'ovoid' egg-shaped orbits Kepler considered on his way to the ellipse."
+  ],
+  "content_html": "\u003cp\u003eKepler's route to elliptical orbits ran through years of struggle with the orbit of Mars, including detours through egg-shaped curves. In an arXiv preprint, Cristopher Moore, Malcolm Smith and Stephan Mertens revisit that history with a mathematical question: can an orbit obey Kepler's second law — conserving angular momentum around a central mass — and also honor Ptolemy's equant, a point around which the angular speed stays constant?\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe answer is yes: they present a whole family of such orbits. For specific values of angular momentum these can be written using Legendre polynomials, and they are smooth everywhere except at perihelion. The shapes look strikingly like the \u0026quot;ovoid\u0026quot; (egg-shaped) and \u0026quot;metopoid\u0026quot; (face-shaped) orbits Kepler considered before the ellipse won out — a neat reconstruction of the paths not taken.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Cristopher Moore",
+      "Malcolm Smith",
+      "Stephan Mertens"
+    ],
+    "url": "https://arxiv.org/abs/2610.05358",
+    "published_at": "2026-10-04",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "gravity-orbits"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-08",
+  "date": "2026-10-04",
+  "related": [
+    {
+      "id": "card_e376f9",
+      "slug": "geometric-proof-of-keplers-first-law",
+      "type": "paper",
+      "title": "Why Orbits Are Ellipses, Geometrically",
+      "hook": "Newton's inverse-square law implies planets trace conic sections. Most proofs are a calculus slog — this one finds a constant ratio hiding in the velocity and lets geometry finish the job.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_e49be0",
+      "slug": "how-orbits-work",
+      "type": "concept",
+      "title": "How Orbits Work: Falling and Missing the Ground",
+      "hook": "A satellite in orbit is falling the whole time — it just moves sideways so fast that the Earth keeps curving away beneath it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_421603",
+      "slug": "angular-momentum",
+      "type": "concept",
+      "title": "Angular Momentum: Why a Skater Speeds Up",
+      "hook": "A spinning figure skater pulls her arms in and whirls faster — without pushing off anything. That's angular momentum being conserved.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e49be0",
+      "slug": "how-orbits-work",
+      "type": "concept",
+      "title": "How Orbits Work: Falling and Missing the Ground",
+      "hook": "A satellite in orbit is falling the whole time — it just moves sideways so fast that the Earth keeps curving away beneath it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_89b222#0",
+      "format": "flip",
+      "prompt": "What physical principle does Kepler's second law express?",
+      "back_html": "\u003cp\u003eConservation of angular momentum around the central mass — a planet sweeps out equal areas in equal times.\u003c/p\u003e"
+    },
+    {
+      "id": "card_89b222#1",
+      "format": "quiz",
+      "prompt": "What is Ptolemy's equant?",
+      "choices": [
+        {
+          "text": "A point around which a planet's angular speed is constant",
+          "correct": true
+        },
+        {
+          "text": "The point where a planet is closest to the Sun",
+          "correct": false
+        },
+        {
+          "text": "The center of a perfect circular orbit",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe equant was Ptolemy's device for uniform angular motion as seen from an off-center point.\u003c/p\u003e"
+    },
+    {
+      "id": "card_89b222#2",
+      "format": "quiz",
+      "prompt": "What shapes do the new orbit family resemble?",
+      "choices": [
+        {
+          "text": "The egg-shaped 'ovoid' orbits Kepler tried before the ellipse",
+          "correct": true
+        },
+        {
+          "text": "Perfect circles, as in Copernicus's model",
+          "correct": false
+        },
+        {
+          "text": "Hyperbolas that escape the Sun",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe orbits look like the ovoid and face-shaped curves Kepler explored on his long battle with Mars.\u003c/p\u003e"
+    }
+  ]
+}

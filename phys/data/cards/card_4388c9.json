@@ -1,0 +1,120 @@
+{
+  "id": "card_4388c9",
+  "slug": "gallium-anomaly-survives-nuclear-check",
+  "type": "paper",
+  "title": "A Proposed Fix for the Gallium Anomaly Fails a Nuclear Check",
+  "hook": "Gallium detectors see 20% fewer neutrinos than predicted. A recent paper blamed a shortcut in the theory. Realistic nuclear calculations say that's not it, so the mystery stands.",
+  "key_points": [
+    "The gallium anomaly: neutrino captures on gallium-71 come in about 20% below the predicted rate.",
+    "A recent proposal blamed the factorization of lepton and nuclear wavefunctions, using ad hoc nuclear transition densities.",
+    "This study computes those densities with the nuclear shell model, calibrated to germanium-71's measured half-life.",
+    "With and without factorization, the predicted rate stays about 20% above what experiments measure.",
+    "Closing the gap would need fine-tuned densities, orders of magnitude larger than the calculated ones."
+  ],
+  "content_html": "\u003cp\u003eWhen intense artificial neutrino sources are placed inside gallium detectors, about 20% fewer\nneutrinos get captured on gallium-71 than theory predicts. This \u0026quot;gallium anomaly\u0026quot; has resisted\nexplanation. A recent Physical Review Letters paper proposed a fix inside the theory: the usual\ncross-section calculation treats lepton and nuclear wavefunctions as separable, and dropping that\napproximation, with suitably chosen nuclear inputs, could explain the gap. In a paper posted to arXiv\non 6 November 2026, D. Castillo, D. Frycz and J. Menéndez put that idea to a test.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eInstead of ad hoc inputs, they calculated the nuclear transition densities with the nuclear shell\nmodel. They tuned them to the measured electron-capture half-life of germanium-71 and paired them\nwith realistic electron wavefunctions. Across several model interactions and setups the densities\ncame out remarkably consistent. The factorized and non-factorized cross sections agree, and both stay\nabout 20% above the measurement.\u003c/p\u003e\n\u003cp\u003eThe authors then asked what densities would make the anomaly vanish. The answer requires fine-tuning:\npercent-level cancellations and an overall scale orders of magnitude larger than the calculated\nvalues. Their conclusion is that realistic nuclear physics doesn't solve the gallium anomaly. Together\nwith a recent solar-neutrino check that cleared the detectors themselves, the explanation still has\nto lie elsewhere.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "D. Castillo",
+      "D. Frycz",
+      "J. Menéndez"
+    ],
+    "url": "https://arxiv.org/abs/2611.09788",
+    "published_at": "2026-11-06",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-09",
+  "date": "2026-11-06",
+  "related": [
+    {
+      "id": "card_6e7a21",
+      "slug": "gallium-anomaly-passes-solar-test",
+      "type": "paper",
+      "title": "The Sun Clears Gallium Detectors in a Neutrino Mystery",
+      "hook": "Gallium detectors catch fewer neutrinos than expected from lab sources. Using the Sun as a calibrated source, they come out right on target — so the anomaly must lie elsewhere.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-15"
+    },
+    {
+      "id": "card_8f88da",
+      "slug": "icecube-unstable-sterile-neutrino",
+      "type": "paper",
+      "title": "Closing the Escape Hatch for Sterile Neutrinos",
+      "hook": "The simple sterile neutrino is in trouble, so theorists made it decay to dodge the constraints. Ten years of IceCube data just excluded most of that escape route too.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-11"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_6e7a21",
+      "slug": "gallium-anomaly-passes-solar-test",
+      "type": "paper",
+      "title": "The Sun Clears Gallium Detectors in a Neutrino Mystery",
+      "hook": "Gallium detectors catch fewer neutrinos than expected from lab sources. Using the Sun as a calibrated source, they come out right on target — so the anomaly must lie elsewhere.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-15"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_4388c9#0",
+      "format": "flip",
+      "prompt": "Why does this study conclude the proposed fix doesn't explain the gallium anomaly?",
+      "back_html": "\u003cp\u003eWith realistic shell-model densities, factorized and non-factorized predictions agree and stay ~20%\nabove the data. Only fine-tuned densities, orders of magnitude too large, would close the gap.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4388c9#1",
+      "format": "quiz",
+      "prompt": "What did the proposed solution blame for the gallium neutrino deficit?",
+      "choices": [
+        {
+          "text": "Treating lepton and nuclear wavefunctions as separable (factorized) in the cross-section calculation",
+          "correct": true
+        },
+        {
+          "text": "Detectors failing to extract and count germanium atoms efficiently",
+          "correct": false
+        },
+        {
+          "text": "Neutrinos oscillating into a sterile flavor before reaching the detector",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe proposal said the factorization behind the predicted cross section breaks down, combined with\nad hoc nuclear transition densities. This paper tests exactly that.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4388c9#2",
+      "format": "quiz",
+      "prompt": "How did the authors anchor their nuclear calculations to experiment?",
+      "choices": [
+        {
+          "text": "They normalized the transition densities to the measured germanium-71 electron-capture half-life",
+          "correct": true
+        },
+        {
+          "text": "They fitted the densities to the measured gallium capture rate",
+          "correct": false
+        },
+        {
+          "text": "They took the densities from solar neutrino data",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eGe-71 decays back to Ga-71 by electron capture, the reverse of the detection reaction, so its\nhalf-life calibrates the same nuclear transition.\u003c/p\u003e"
+    }
+  ]
+}

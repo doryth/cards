@@ -1,0 +1,110 @@
+{
+  "id": "card_341228",
+  "slug": "synthid-detector-global",
+  "type": "news",
+  "title": "Google's AI Detector Now Checks More Than Google's Own AI",
+  "hook": "Google's improved SynthID checker is now available worldwide, and it can flag AI content from OpenAI and others, not just Google's own tools.",
+  "key_points": [
+    "Google rolled out an improved SynthID detector, now available globally, per Ars Technica.",
+    "A new SynthID website lets you check whether content was AI-generated.",
+    "It can now identify AI content from Google, OpenAI, and other companies.",
+    "SynthID works by reading invisible watermarks that AI tools embed when they create content.",
+    "It can only catch content that carries a watermark it knows. Unmarked AI content slips through."
+  ],
+  "content_html": "\u003cp\u003eOn October 7, 2026, Ars Technica reported that Google rolled out an improved version of SynthID, its AI content detector, and made it available globally. A new SynthID website can now identify AI content from Google, OpenAI, and other companies, not just material made with Google's own tools.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eSynthID is built on watermarking. When an AI tool generates content, it hides a signal that people can't see but software can detect. A checker that only recognized Google's marks was of limited use. One that reads several companies' marks starts to look like a general tool, the kind a journalist or a suspicious relative could actually use.\u003c/p\u003e\n\u003cp\u003eKeep its limits in mind. A detector like this only finds watermarks it knows about. Content from a tool that doesn't watermark, or that has been heavily edited, can come back clean. Treat a positive result as strong evidence and a negative result as \u0026quot;unknown.\u0026quot;\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Ryan Whitwam"
+    ],
+    "url": "https://arstechnica.com/ai/2026/10/google-rolls-out-improved-synthid-ai-content-detector-now-available-globally",
+    "published_at": "2026-10-07",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "spotting-ai",
+    "deepfakes",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "generative"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-08",
+  "date": "2026-10-07",
+  "related": [
+    {
+      "id": "card_66f140",
+      "slug": "openai-text-watermark-eu",
+      "type": "news",
+      "title": "ChatGPT Text Now Carries a Hidden Watermark — in Europe",
+      "hook": "OpenAI is hiding an invisible signature in ChatGPT and Codex text, on by default — but only for EU users, and reporters note it's easy to get around.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-10-05"
+    },
+    {
+      "id": "card_52688d",
+      "slug": "gemini-watermark-toggle",
+      "type": "news",
+      "title": "Google Will Let You Switch Off Gemini's Watermark",
+      "hook": "The little sparkle in the corner was the easiest way to tell a Google AI image from a real one. Now you can turn it off — so stop relying on visible marks.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_798d26",
+      "slug": "spotting-ai-content",
+      "type": "concept",
+      "title": "Spotting AI-Made Content",
+      "hook": "There are real tells for AI text and images — but they're fading fast, and 'AI detector' tools are unreliable. The durable skill is judging the source, not squinting at the pixels.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_03fe8f",
+      "slug": "ai-detectors-distrust",
+      "type": "news",
+      "title": "AI Detectors Are Making Everyone Suspicious of Everyone",
+      "hook": "Tools that claim to spot AI writing are unreliable enough to flag honest work — and the damage isn't just false accusations. It's that nobody trusts anything anymore.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-09"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_341228#0",
+      "format": "flip",
+      "prompt": "What changed about Google's SynthID detector?",
+      "back_html": "\u003cp\u003eIt's now available globally through a new website, and it can flag AI content\nfrom OpenAI and others, not only Google's own tools.\u003c/p\u003e"
+    },
+    {
+      "id": "card_341228#1",
+      "format": "quiz",
+      "prompt": "SynthID says an image has no watermark. What can you safely conclude?",
+      "choices": [
+        {
+          "text": "Not much: AI content without a watermark it recognizes can slip through",
+          "correct": true
+        },
+        {
+          "text": "The image was definitely made by a human",
+          "correct": false
+        },
+        {
+          "text": "The image was made by a company other than Google",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWatermark checkers only find the marks they know how to read. A negative\nresult isn't proof something is human-made.\u003c/p\u003e"
+    }
+  ]
+}

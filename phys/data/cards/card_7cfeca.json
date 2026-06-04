@@ -1,0 +1,108 @@
+{
+  "id": "card_7cfeca",
+  "slug": "accreting-black-holes-equilibrium-spin",
+  "type": "paper",
+  "title": "How Fast Can Feeding Spin Up a Black Hole?",
+  "hook": "Gas falling in spins a black hole up; magnetic jets spin it down. Five hundred simulations find where the tug-of-war settles — and it's not quite maximal.",
+  "key_points": [
+    "Accreting gas adds angular momentum, while magnetic fields threading the horizon drive jets that remove it.",
+    "The team ran 500 high-resolution GRMHD simulations of magnetized disks around black holes with spin 0 to 0.99.",
+    "The equilibrium spin is ~0.88 in the fiducial model and up to ~0.98 for weak magnetic flux.",
+    "More net magnetic flux means stronger jet torques and lower equilibrium spin.",
+    "For Sgr A*, spin evolution by accretion would take over 10¹³ years, hinting at an earlier growth or merger history."
+  ],
+  "content_html": "\u003cp\u003eA black hole that swallows gas from a disk also swallows its angular momentum, so you might expect steady feeding to spin it up to the theoretical maximum. But magnetic fields carried in with the gas thread the horizon and launch jets that tap the hole's rotation, pulling spin back out. Where does that tug-of-war settle?\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eChen Yuan and Vitor Cardoso ran 500 high-resolution general-relativistic magnetohydrodynamic simulations with the BHAC code, covering spins from 0 to 0.99 and varying the magnetic loop structure, the torus position, the field strength and its radial modulation. From the flows of mass and angular momentum through the horizon, they compute how fast spin changes once each system settles. The equilibrium spin ranges from about 0.88 in the fiducial model to about 0.98 for weak-flux setups, consistent with the picture that more horizon-threading flux strengthens jet torques and lowers the final spin. Applied to the Milky Way's central black hole, Sgr A*, even an optimistic estimate gives a spin-evolution timescale longer than 10¹³ years — so its spin likely reflects an earlier growth or merger history rather than today's trickle of gas.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Chen Yuan",
+      "Vitor Cardoso"
+    ],
+    "url": "https://arxiv.org/abs/2611.04361",
+    "published_at": "2026-11-03",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-05",
+  "date": "2026-11-03",
+  "related": [
+    {
+      "id": "card_be32cb",
+      "slug": "a-decade-of-black-hole-spins",
+      "type": "paper",
+      "title": "Ten Years of Listening to Black Holes Spin",
+      "hook": "A decade after the first gravitational-wave detection, 100+ events let astronomers read black holes' spins — and spin turns out to reveal how the pairs were born.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_2fb01d",
+      "slug": "boson-clouds-explain-black-hole-spins",
+      "type": "paper",
+      "title": "Do Black Hole Spins Hint at a New Particle?",
+      "hook": "Heavy merging black holes spin slower than light ones. One explanation: a featherweight boson grows a cloud around fast spinners and drains their rotation away.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "card_1779d5",
+      "slug": "black-hole-jets-follow-one-rule",
+      "type": "news",
+      "title": "Big or Small, Black Holes Switch On Jets the Same Way",
+      "hook": "A black hole a few times the Sun's mass and one millions of times heavier seem to fire jets by the same rule — triggered when their feeding slows to about 2% of the maximum.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-21"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_7cfeca#0",
+      "format": "flip",
+      "prompt": "Why doesn't accretion simply spin a black hole up to the maximum?",
+      "back_html": "\u003cp\u003eMagnetic flux threading the horizon powers jets that torque the hole and remove angular momentum,\nso spin-up and spin-down balance at an equilibrium below maximal.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7cfeca#1",
+      "format": "quiz",
+      "prompt": "In these simulations, how does stronger net magnetic flux affect the equilibrium spin?",
+      "choices": [
+        {
+          "text": "It lowers it, because jet torques get stronger",
+          "correct": true
+        },
+        {
+          "text": "It raises it toward the maximum",
+          "correct": false
+        },
+        {
+          "text": "It has no effect",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWeak-flux models settle near spin 0.98, while the fiducial magnetized model settles near 0.88.\u003c/p\u003e"
+    }
+  ]
+}

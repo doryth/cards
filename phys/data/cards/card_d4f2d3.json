@@ -1,0 +1,98 @@
+{
+  "id": "card_d4f2d3",
+  "slug": "logical-qubit-teleportation-by-lattice-surgery",
+  "type": "paper",
+  "title": "Teleporting a Protected Qubit With Lattice Surgery",
+  "hook": "Fault-tolerant quantum computers will move information between error-corrected qubits by stitching code patches together. A 41-qubit chip just teleported a logical state that way.",
+  "key_points": [
+    "Lattice surgery merges and splits surface-code patches to act between logical qubits without breaking protection.",
+    "The team teleported logical states between two distance-3 logical qubits on a 41-qubit superconducting chip.",
+    "They tracked logical observables step by step as information moved from source to target.",
+    "Repeating stabilizer measurements after merging restored fault tolerance and raised teleported-state fidelity.",
+    "Trimming gate count and sequence duration improved fidelity further."
+  ],
+  "content_html": "\u003cp\u003eError-corrected quantum computers store each \u0026quot;logical\u0026quot; qubit across many physical ones. To compute, you need operations between logical qubits — and in the surface code, the leading approach is lattice surgery: merging two code patches, measuring their joint stabilizers, then splitting them again. A team including Andreas Wallraff's group has now tested this primitive experimentally.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOn a superconducting circuit with 41 physical qubits, they teleported logical states between two distance-three logical qubits and followed the transfer step by step through the time evolution of logical observables. Running extra rounds of stabilizer measurements after merging the patches restored fault tolerance and increased the fidelity of the teleported state; optimising gate count and sequence length improved it further. The authors also publish a detailed description of the device and gate sequences — useful groundwork for building longer logical circuits.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Luca Hofele",
+      "Yongxin Song",
+      "Andreas Wallraff"
+    ],
+    "url": "https://arxiv.org/abs/2611.23165",
+    "published_at": "2026-11-17",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-19",
+  "date": "2026-11-17",
+  "related": [
+    {
+      "id": "card_2ad55b",
+      "slug": "entangled-logical-qubits-ibm-phoenix",
+      "type": "paper",
+      "title": "Entangling Error-Corrected Qubits on a 120-Qubit IBM Chip",
+      "hook": "Two surface-code logical qubits, entangled by lattice surgery, then used to teleport states and gates — a full logical toolkit running on superconducting hardware.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "card_90cbf9",
+      "slug": "what-counts-as-a-scalable-logical-qubit",
+      "type": "paper",
+      "title": "What Should Count as a Logical Qubit?",
+      "hook": "Every quantum company now announces 'logical qubits'. Troyer, Nayak and Martinis argue the term has become useless without four specific requirements attached.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_08aa81",
+      "slug": "teleportation-over-hollow-core-fibre",
+      "type": "paper",
+      "title": "Quantum Teleportation Down a Fibre That's Mostly Empty Space",
+      "hook": "A quantum state was teleported across a deployed city fibre network while ordinary data traffic blasted through the same strands — because the fibre's core is hollow.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-28"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_d4f2d3#0",
+      "format": "flip",
+      "prompt": "What is lattice surgery for?",
+      "back_html": "\u003cp\u003ePerforming operations \u003cstrong\u003ebetween\u003c/strong\u003e surface-code logical qubits by merging and splitting their\ncode patches, keeping them error-corrected throughout.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d4f2d3#1",
+      "format": "quiz",
+      "prompt": "What restored fault tolerance after the two surface-code patches were merged?",
+      "choices": [
+        {
+          "text": "Repeated rounds of stabilizer measurements",
+          "correct": true
+        },
+        {
+          "text": "Cooling the chip further between steps",
+          "correct": false
+        },
+        {
+          "text": "Switching to unencoded physical qubits for the transfer",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRepeating stabilizer measurements after the merge restored fault tolerance and increased the\nfidelity of the teleported logical state.\u003c/p\u003e"
+    }
+  ]
+}

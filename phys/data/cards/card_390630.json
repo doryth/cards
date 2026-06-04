@@ -1,0 +1,109 @@
+{
+  "id": "card_390630",
+  "slug": "higgs-oscillations-cavity-simulator",
+  "type": "paper",
+  "title": "A Cavity of Atoms Mimics a Superconductor's 'Higgs' Ringing",
+  "hook": "Kick a superconductor and its pairing strength rings like a bell. Atoms in an optical cavity reproduced that ringing, and how fast it fades reveals how tightly pairs are bound.",
+  "key_points": [
+    "In s-wave superfluids, pairing runs from loose overlapping BCS pairs to tightly bound BEC molecules.",
+    "JILA researchers emulated this with Rb-87 atoms in an optical cavity, mapping the physics onto Anderson pseudospins.",
+    "After a sudden quench, the pairing order parameter oscillates: a collective amplitude (Higgs) mode.",
+    "Weak pairing gives slow power-law decay (exponent about 0.65); strong pairing decays much faster (exponent above 1).",
+    "The oscillation frequency is set by the minimum quasiparticle excitation energy."
+  ],
+  "content_html": "\u003cp\u003eWhen a superconductor is jolted, the strength of its electron pairing doesn't just settle. It oscillates, a collective \u0026quot;amplitude\u0026quot; or Higgs mode, named for its kinship to the Higgs field's amplitude excitation. How that ringing behaves depends on where the system sits between two limits: the BCS regime of loose, overlapping Cooper pairs and the BEC regime of tightly bound molecules. James Thompson, Ana Maria Rey and colleagues at JILA watched the ringing directly across both regimes, without a superconductor.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eInstead, they used cold, non-degenerate rubidium-87 atoms coupled to an optical cavity with Floquet dressing. The pairing problem maps onto a model of Anderson pseudospins, and optical and microwave controls tune the balance between interactions and single-particle energies. That makes the setup a flexible complement to ultracold Feshbach-resonance gases and ultrafast solid-state experiments.\u003c/p\u003e\n\u003cp\u003eAfter a quench, the team saw persistent pairing with transient oscillations of the order parameter. The decay rate turned out to be the clearest fingerprint of the regime: in weak pairing the oscillations fade as a power law with exponent |α| = 0.65(8), while in strong pairing they decay substantially faster, with |α| \u0026gt; 1. The oscillation frequency matches the minimum quasiparticle excitation energy, tying what happens out of equilibrium back to the system's underlying spectrum.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Chitose Maruko",
+      "Haoqing Zhang",
+      "Eliot A. Bohr",
+      "Victor Gurarie",
+      "Ana Maria Rey",
+      "James K. Thompson"
+    ],
+    "url": "https://arxiv.org/abs/2610.14171",
+    "published_at": "2026-10-09",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-15",
+  "date": "2026-10-09",
+  "related": [
+    {
+      "id": "card_5f57f5",
+      "slug": "superconductivity",
+      "type": "concept",
+      "title": "Superconductivity: Electricity with Zero Resistance",
+      "hook": "Cool certain materials cold enough and their electrical resistance vanishes completely. A current set flowing in a loop would, in principle, circle forever without fading.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_bcc47c",
+      "slug": "ghost-of-superconductivity-pair-density-waves",
+      "type": "news",
+      "title": "The 'Ghost' of Superconductivity in Uranium Ditelluride",
+      "hook": "In uranium ditelluride, the electron pairs behind superconductivity seem to form rippling patterns that outlive superconductivity itself — pairing may begin before the material ever superconducts.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-07"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_5f57f5",
+      "slug": "superconductivity",
+      "type": "concept",
+      "title": "Superconductivity: Electricity with Zero Resistance",
+      "hook": "Cool certain materials cold enough and their electrical resistance vanishes completely. A current set flowing in a loop would, in principle, circle forever without fading.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_390630#0",
+      "format": "flip",
+      "prompt": "What is the 'Higgs mode' in a superconductor or superfluid?",
+      "back_html": "\u003cp\u003eA collective oscillation in the amplitude of the pairing order parameter, the size of the\npair condensate, which can ring after the system is suddenly disturbed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_390630#1",
+      "format": "quiz",
+      "prompt": "In this experiment, what distinguished weak pairing from strong pairing?",
+      "choices": [
+        {
+          "text": "How fast the Higgs oscillations decayed after the quench",
+          "correct": true
+        },
+        {
+          "text": "Whether any pairing survived the quench",
+          "correct": false
+        },
+        {
+          "text": "The color of light leaking from the cavity",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eWeak (BCS-like) pairing gave a slow power-law decay with exponent around 0.65, while\nstrong (BEC-like) pairing decayed substantially faster, with exponent above 1.\u003c/p\u003e"
+    },
+    {
+      "id": "card_390630#2",
+      "format": "flip",
+      "prompt": "How can non-degenerate rubidium atoms emulate a fermionic superfluid?",
+      "back_html": "\u003cp\u003eThe pairing problem maps onto Anderson pseudospins. Cavity coupling plus optical and\nmicrowave control reproduce that spin model and tune interactions against single-particle energies.\u003c/p\u003e"
+    }
+  ]
+}

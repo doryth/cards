@@ -1,0 +1,98 @@
+{
+  "id": "card_96de15",
+  "slug": "ai-data-center-e-waste",
+  "type": "news",
+  "title": "AI's Other Footprint: Mountains of Discarded Hardware",
+  "hook": "Data centers get blamed for power and water. A new report says the bigger surprise is trash — AI e-waste that by 2050 could fill 23 million shipping containers.",
+  "key_points": [
+    "A new report warns e-waste from the AI boom has been vastly underestimated.",
+    "By 2050 it could amount to enough trash to fill 23 million shipping containers.",
+    "Lined up, those 40-foot containers would circle the world roughly six times.",
+    "The estimate is significantly higher than previous studies of AI's e-waste.",
+    "The driver is replacement pace: AI chips and servers are retired long before they break."
+  ],
+  "content_html": "\u003cp\u003eThe argument about AI's environmental cost has mostly been about inputs — how much electricity a data center pulls off the grid, how much water it drinks to stay cool. A new report covered by The Verge points at the other end of the pipe. E-waste from the AI boom, it warns, has been vastly underestimated: by 2050 it could reach enough discarded hardware to fill 23 million shipping containers, which, lined up as 40-foot containers, would circle the world about six times.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWhat makes AI hardware unusually wasteful isn't that it breaks. It's that it gets \u003cem\u003ebeaten\u003c/em\u003e. In a race where a competitor's newer chips train models faster and cheaper, perfectly functional accelerators and servers become uneconomic to keep running, so they're retired on a cycle measured in a few years rather than a decade. That machinery carries metals and materials that are genuinely difficult to recycle, and the report's estimate lands well above earlier studies. It's worth holding alongside the power-and-water numbers rather than instead of them: the full cost of a data center includes what eventually leaves it on a truck.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Justine Calma"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/996470/ai-data-center-e-waste-ban",
+    "published_at": "2026-09-16",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-energy",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "efficiency"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-09-17",
+  "date": "2026-09-16",
+  "related": [
+    {
+      "id": "card_969523",
+      "slug": "ai-energy-and-water",
+      "type": "concept",
+      "title": "AI's Energy \u0026 Water",
+      "hook": "Every chatbot reply runs in a warehouse of power-hungry computers somewhere. AI's convenience has a real physical footprint — in electricity, water for cooling, and carbon.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_199fae",
+      "slug": "data-center-backlash",
+      "type": "news",
+      "title": "Communities Are Pushing Back on AI Data Centers",
+      "hook": "The warehouses that power AI need land, power, and water — and neighbors are starting to say no. New York just signed the nation's first statewide data center ban into law.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-05"
+    },
+    {
+      "id": "card_9f2984",
+      "slug": "nvidia-data-center-cooling",
+      "type": "news",
+      "title": "Can AI Data Centers Cut Their Water Use?",
+      "hook": "Data centers are notorious water hogs. Nvidia says its newest design runs hotter on purpose — using liquid cooling to cut power and 'pretty much all' water use. A real fix, or a talking point?",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-22"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_96de15#0",
+      "format": "quiz",
+      "prompt": "Which part of AI's environmental footprint does this report say has been underestimated?",
+      "choices": [
+        {
+          "text": "Electronic waste from retired chips and servers",
+          "correct": true
+        },
+        {
+          "text": "Electricity drawn from the grid",
+          "correct": false
+        },
+        {
+          "text": "Water used for cooling",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePower and water dominate the debate. The report argues discarded hardware\nis the larger blind spot, reaching 23 million shipping containers by 2050.\u003c/p\u003e"
+    },
+    {
+      "id": "card_96de15#1",
+      "format": "flip",
+      "prompt": "Why does AI hardware generate so much waste even when it still works?",
+      "back_html": "\u003cp\u003eCompetition rewards speed. Chips and servers get replaced by faster ones\nlong before they fail, so working hardware is retired on a short cycle.\u003c/p\u003e"
+    }
+  ]
+}

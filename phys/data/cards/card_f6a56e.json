@@ -1,0 +1,115 @@
+{
+  "id": "card_f6a56e",
+  "slug": "cheaper-quantum-rsa-2048-factoring",
+  "type": "paper",
+  "title": "Shaving the Gate Cost of Quantum RSA-2048 Factoring",
+  "hook": "Breaking RSA-2048 on a quantum computer keeps getting cheaper on paper. Two circuit tricks cut the costliest gate count by up to 46% at the same logical-qubit budget.",
+  "key_points": [
+    "The work builds on Gidney's 2025 low-qubit construction for factoring RSA-2048.",
+    "Most of its Toffoli gates go to discrete-log table lookups and to uncomputing residues.",
+    "Shared lookups fetch entries for several primes at once, since they share the same address.",
+    "Keeping intermediate residues avoids recomputation and allows one final modular reduction.",
+    "Result: 15% fewer Toffolis at 1,461 logical qubits, 46% fewer at 1,806.",
+    "How much becomes real runtime savings depends on the hardware architecture."
+  ],
+  "content_html": "\u003cp\u003eHow hard is it to break RSA-2048 with a quantum computer? Each new construction lowers the estimate. Monit Sharma and Hoong Chuin Lau, on arXiv, trim Craig Gidney's 2025 low-qubit design by attacking its two biggest gate costs.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn Gidney's approach most Toffoli gates — the expensive non-Clifford operations — go to table lookups for discrete logarithms and to uncomputing intermediate residues. The authors share lookups across several primes of the residue number system (they sit at the same address), and keep intermediate residues around, which removes recomputation during cleanup and allows lazy arithmetic with a single final modular reduction. They prove the outputs are unchanged and benchmark with an open simulator: 15% fewer Toffolis at 1,461 logical qubits (about 5.1 billion per factoring) and 46% fewer at 1,806 (about 2.6 billion). The caveat is theirs too: actual runtime savings depend on the hardware.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Monit Sharma",
+      "Hoong Chuin Lau"
+    ],
+    "url": "https://arxiv.org/abs/2611.08907",
+    "published_at": "2026-11-06",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-09",
+  "date": "2026-11-06",
+  "related": [
+    {
+      "id": "card_cdd348",
+      "slug": "quantum-resource-estimates-need-error-bars",
+      "type": "paper",
+      "title": "How Many Qubits to Break RSA? Probably Not One Number",
+      "hook": "Headline qubit counts for breaking encryption assume error rates real hardware hasn't hit. Feed in measured rates and the estimates grow — and spread out — dramatically.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-07"
+    },
+    {
+      "id": "card_e07362",
+      "slug": "shor-noise-threshold",
+      "type": "paper",
+      "title": "Shor's Algorithm Has a Knife-Edge Noise Threshold",
+      "hook": "Shor's algorithm could break today's encryption — if the hardware is precise enough. A new proof finds a sharp line: below a tiny noise level it works, above it, it provably fails.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-21"
+    },
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_f6a56e#0",
+      "format": "quiz",
+      "prompt": "Where does the low-qubit RSA-2048 construction spend most of its Toffoli gates?",
+      "choices": [
+        {
+          "text": "Discrete-log table lookups and residue uncomputation",
+          "correct": true
+        },
+        {
+          "text": "Quantum error-correction syndrome measurements",
+          "correct": false
+        },
+        {
+          "text": "The final quantum Fourier transform",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe paper targets exactly those two costs: lookups and the cleanup of intermediate residues.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f6a56e#1",
+      "format": "flip",
+      "prompt": "Why can one lookup serve several primes in the residue number system?",
+      "back_html": "\u003cp\u003eThe table entries for those primes share the same address, so a single shared lookup can return\nall of them at once instead of repeating the lookup per prime.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f6a56e#2",
+      "format": "flip",
+      "prompt": "Why don't fewer Toffoli gates automatically mean faster factoring?",
+      "back_html": "\u003cp\u003eGate counts are a resource estimate; how much becomes a runtime saving depends on\narchitecture-specific timing.\u003c/p\u003e"
+    }
+  ]
+}

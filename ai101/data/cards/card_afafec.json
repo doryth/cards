@@ -1,0 +1,98 @@
+{
+  "id": "card_afafec",
+  "slug": "android-ai-scam-detection",
+  "type": "news",
+  "title": "Google Messages Will Use AI to Spot Slow-Burn Scams",
+  "hook": "Many text scams start with a friendly chat and turn later. Android's new opt-in mode has AI read conversations with unknown senders to catch the turn before you lose money.",
+  "key_points": [
+    "A new opt-in 'enhanced protection' setting in Google Messages uses cloud Gemini AI on chats with unknown senders.",
+    "It targets slow-burn scams, where the con only appears after a long, friendly exchange.",
+    "Google says messages are encrypted and analyzed in a secure space even it can't access.",
+    "On-device AI also checks unfamiliar links before you open them.",
+    "Apps will also be blocked from turning on call forwarding, a common trick to hijack calls."
+  ],
+  "content_html": "\u003cp\u003eAndroid is adding new defenses against text scams, The Verge's Jess Weatherbed reported on October 14, 2026. The headline feature is an opt-in \u0026quot;enhanced protection\u0026quot; mode in Google Messages that uses cloud-based Gemini AI to judge what an unrecognized sender is really after.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003e\u0026quot;Scammers often disguise their true motives behind slow-burn conversations,\u0026quot; Google said. Its existing on-device scam detection catches the obvious stuff; the cloud analysis is meant to spot newer, subtler cons. Google says messages are encrypted and \u0026quot;processed in a secure dedicated space\u0026quot; that no one but the user can access, though that's Google's assurance, which is why the feature is opt-in. A small on-device model also checks unfamiliar links before you open them.\u003c/p\u003e\n\u003cp\u003eOther changes: apps can no longer quietly turn on call forwarding, Chrome hides sensitive info while you share your screen, and scam alerts for chat notifications are spreading beyond Pixel phones to brands like Motorola, OnePlus, and Xiaomi. Still, no filter catches everything, so the old habit holds: be wary when a friendly stranger eventually brings up money.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jess Weatherbed"
+    ],
+    "url": "https://theverge.com/tech/1010928/android-scam-protection-enhanced-protection-google-messages",
+    "published_at": "2026-10-14",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-scams",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-15",
+  "date": "2026-10-14",
+  "related": [
+    {
+      "id": "card_4830ed",
+      "slug": "ai-scams",
+      "type": "concept",
+      "title": "AI Scams \u0026 Staying Safe",
+      "hook": "AI didn't invent scams — it just made them cheaper, faster, and far more convincing. The good news: the habits that beat them haven't changed.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_fa7ea4",
+      "slug": "protecting-older-relatives",
+      "type": "concept",
+      "title": "Protecting Older Relatives from AI Scams",
+      "hook": "AI voice-cloning has supercharged the 'grandparent scam' — a panicked call in a loved one's voice. The best protection is a five-minute conversation before it ever happens.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_2bacca",
+      "slug": "ai-dating-app-scams",
+      "type": "news",
+      "title": "Romance Scams Now Come With an AI Partner Who Calls You",
+      "hook": "The old romance scam needed a human typing on the other end. The new version ships as an app, with an AI-generated partner who has a bio, a face, and time for you.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-16"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_afafec#0",
+      "format": "flip",
+      "prompt": "What's a 'slow-burn' scam, and why is it hard to catch?",
+      "back_html": "\u003cp\u003eThe scammer builds a friendly conversation first and reveals the con later, so no\nsingle early message looks suspicious on its own.\u003c/p\u003e"
+    },
+    {
+      "id": "card_afafec#1",
+      "format": "quiz",
+      "prompt": "What's the trade-off in turning on Google's enhanced scam protection?",
+      "choices": [
+        {
+          "text": "Chats with unknown senders get analyzed by cloud AI, which Google says is encrypted",
+          "correct": true
+        },
+        {
+          "text": "All your messages get posted publicly for review",
+          "correct": false
+        },
+        {
+          "text": "It blocks every message from numbers not in your contacts",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIt's opt-in because it sends conversations to cloud Gemini for analysis. Google says\nthe data is encrypted and processed where even it can't see it.\u003c/p\u003e"
+    }
+  ]
+}

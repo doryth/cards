@@ -1,0 +1,114 @@
+{
+  "id": "card_d0f71b",
+  "slug": "super-k-hint-of-supernova-neutrino-background",
+  "type": "paper",
+  "title": "A First Hint of the Universe's Supernova Neutrino Glow",
+  "hook": "Every supernova that ever happened left neutrinos streaming through space. After 5,000 days of data, Super-Kamiokande sees a 2.6-sigma hint of that faint background.",
+  "key_points": [
+    "The diffuse supernova neutrino background (DSNB) is the summed neutrino output of all past core-collapse supernovae.",
+    "Super-Kamiokande looked for its electron antineutrinos above 13.3 MeV in 5,003 days of data.",
+    "The best fit is about 3.6 per square centimetre per second, a 2.6-sigma tension with no signal at all.",
+    "Better rejection of atmospheric neutrino backgrounds was the key improvement over earlier searches.",
+    "It is an indication, not a discovery — the usual bar for a discovery is 5 sigma."
+  ],
+  "content_html": "\u003cp\u003eMassive stars that end as core-collapse supernovae release most of their energy as neutrinos. Added up over cosmic history, those neutrinos should form a faint background everywhere. The Super-Kamiokande collaboration reports the first hint of it in their giant water detector in Japan.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe search used 5,003 days of data and targeted electron antineutrinos above 13.3 MeV, where the background from atmospheric neutrinos is easier to manage. With improved background rejection, updated systematics and a refined spectral fit, a representative model gives a best-fit flux of about 3.6 per square centimetre per second. That is a 2.6-sigma tension with zero signal, and other spectral shapes gave similar results. It is a hint, not a discovery. If confirmed, it would measure how often stars have collapsed over the universe's history.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "The Super-Kamiokande Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2610.35619",
+    "published_at": "2026-10-26",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper",
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-29",
+  "date": "2026-10-26",
+  "related": [
+    {
+      "id": "card_de1e09",
+      "slug": "super-k-sees-reactor-antineutrinos",
+      "type": "paper",
+      "title": "Super-Kamiokande Finally Hears the Reactors",
+      "hook": "A pinch of gadolinium in 50,000 tonnes of water let Super-Kamiokande catch antineutrinos from distant nuclear reactors for the first time, at about 6 sigma.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "card_8869c9",
+      "slug": "supernovae-and-neutron-stars",
+      "type": "concept",
+      "title": "Supernovae \u0026 Neutron Stars",
+      "hook": "When a giant star dies, its core collapses and its outer layers blast away in a supernova that can briefly outshine an entire galaxy — leaving behind something extraordinary.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "card_0656e4",
+      "slug": "life-cycle-of-stars",
+      "type": "concept",
+      "title": "The Life Cycle of Stars",
+      "hook": "Stars are born in collapsing gas clouds, spend their lives fusing hydrogen into helium, then die in ways that depend entirely on how heavy they are.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_d0f71b#0",
+      "format": "flip",
+      "prompt": "What is the diffuse supernova neutrino background?",
+      "back_html": "\u003cp\u003eThe combined neutrinos from every core-collapse supernova in cosmic history, filling space as a faint, steady background rather than coming from one explosion.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d0f71b#1",
+      "format": "quiz",
+      "prompt": "Why does Super-K call its result an 'indication' rather than a detection?",
+      "choices": [
+        {
+          "text": "Its 2.6-sigma significance is well below the 5-sigma discovery standard",
+          "correct": true
+        },
+        {
+          "text": "The signal came from a single supernova",
+          "correct": false
+        },
+        {
+          "text": "The flux was larger than any model allows",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe data prefer a nonzero flux, but 2.6 sigma means a no-signal explanation is disfavored, not excluded. A discovery claim needs about 5 sigma.\u003c/p\u003e"
+    },
+    {
+      "id": "card_d0f71b#2",
+      "format": "flip",
+      "prompt": "What was the main analysis improvement over earlier DSNB searches?",
+      "back_html": "\u003cp\u003eBetter rejection of atmospheric neutrino backgrounds, plus updated systematic uncertainties and a refined spectral fit.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "card_faa895",
+  "slug": "gw231123-eccentric-hierarchical-merger",
+  "type": "paper",
+  "title": "The Heaviest Black Hole Merger May Have Been on an Oval Orbit",
+  "hook": "GW231123's black holes looked impossibly heavy and fast-spinning. Let the orbit be slightly oval and the story becomes coherent: a black hole that was itself born in an earlier merger.",
+  "key_points": [
+    "GW231123 is the most massive binary black hole merger seen so far, with a member in the pair-instability mass gap.",
+    "Refitting with a waveform that allows eccentric, precessing orbits favors an oval orbit with a Bayes factor of about 10.",
+    "Starting the analysis at 20 Hz, as earlier studies did, can hide this eccentricity; this one starts at 11 Hz.",
+    "With eccentricity included, the second black hole's spin drops from near-maximal to about 0.7.",
+    "A spin near 0.7 is what a merger remnant typically has — pointing to a 'hierarchical' second-generation black hole."
+  ],
+  "content_html": "\u003cp\u003eGW231123 is the heaviest binary black hole merger detected to date, and its inferred spins were so extreme that it has invited exotic explanations — including that it was gravitationally lensed (see \u003cem\u003eWas GW231123 a monster black hole, or just a lensed ordinary one?\u003c/em\u003e). Baoxiang Wang, Rong-Gen Cai and colleagues argue for a different fix: the binary's orbit was not quite circular.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eUsing the eccentric, spin-precessing waveform model TEOBResumS-Dalí on data from 11 to 448 Hz, and accounting for detector calibration uncertainty, they measure an eccentricity of about 0.34 at 5.5 Hz and a Bayes factor of 10.2 in favor of the eccentric model over a circular one. Simulated signals show that starting at 20 Hz, as earlier analyses did, can mask this. Crucially, eccentricity changes the spins: the near-maximal secondary spin softens to around 0.7, the value expected for a black hole formed in a previous merger. The authors read this as a coherent picture — residual eccentricity, a mass-gap black hole and a remnant-like spin — of a hierarchical merger.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Baoxiang Wang",
+      "Tao Yang",
+      "Zhoujian Cao",
+      "Bin Hu",
+      "Xikai Shan",
+      "Rong-Gen Cai"
+    ],
+    "url": "https://arxiv.org/abs/2610.12205",
+    "published_at": "2026-10-08",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-12",
+  "date": "2026-10-08",
+  "related": [
+    {
+      "id": "card_d09bfb",
+      "slug": "was-gw231123-lensed",
+      "type": "paper",
+      "title": "Was GW231123 a monster black hole, or just a lensed ordinary one?",
+      "hook": "The signal looked like an impossibly heavy, fast-spinning pair of black holes. It fits even better as a modest merger warped by a gravitational lens — but the lens would be just as improbable.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_be32cb",
+      "slug": "a-decade-of-black-hole-spins",
+      "type": "paper",
+      "title": "Ten Years of Listening to Black Holes Spin",
+      "hook": "A decade after the first gravitational-wave detection, 100+ events let astronomers read black holes' spins — and spin turns out to reveal how the pairs were born.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_faa895#0",
+      "format": "flip",
+      "prompt": "What is a 'hierarchical' black hole merger?",
+      "back_html": "\u003cp\u003eA merger in which at least one black hole is itself the \u003cstrong\u003eremnant of an earlier merger\u003c/strong\u003e —\na second-generation black hole, which can be heavier than stars alone can make.\u003c/p\u003e"
+    },
+    {
+      "id": "card_faa895#1",
+      "format": "quiz",
+      "prompt": "Why might earlier analyses of GW231123 have missed its eccentricity?",
+      "choices": [
+        {
+          "text": "They started the analysis at 20 Hz, which can obscure eccentricity in a signal this short",
+          "correct": true
+        },
+        {
+          "text": "Eccentric orbits produce no gravitational waves below 100 Hz",
+          "correct": false
+        },
+        {
+          "text": "The detectors were offline during the inspiral",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eInjection–recovery tests show that analyses starting at 20 Hz can hide GW231123-like\neccentricity; this study used data down to 11 Hz.\u003c/p\u003e"
+    },
+    {
+      "id": "card_faa895#2",
+      "format": "flip",
+      "prompt": "How does adding eccentricity change the inferred spin of GW231123's second black hole?",
+      "back_html": "\u003cp\u003eIt weakens the preference for a near-extremal spin and lowers the median to about \u003cstrong\u003e0.7\u003c/strong\u003e —\nclose to the typical spin of a merger remnant.\u003c/p\u003e"
+    }
+  ]
+}

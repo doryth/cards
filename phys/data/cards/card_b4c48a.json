@@ -1,0 +1,103 @@
+{
+  "id": "card_b4c48a",
+  "slug": "thorium-europium-star-ages",
+  "type": "paper",
+  "title": "Dating the Galaxy's Oldest Stars With Radioactive Thorium",
+  "hook": "Thorium decays over billions of years; europium doesn't. Measure their ratio in an old star and you have a clock — provided both were forged in a fixed ratio. New data says they were.",
+  "key_points": [
+    "Nucleocosmochronology dates stars from the decay of long-lived radioactive elements like thorium.",
+    "Stable europium, made in the same r-process, serves as the reference for thorium's decline.",
+    "New VLT/UVES measurements plus literature samples test whether Th and Eu were co-produced uniformly.",
+    "At low metallicity, Th/Eu shows no trend with metallicity once actinide-anomalous stars are excluded.",
+    "Ages fit an old halo population, but individual errors are big; better spectra and star groups help."
+  ],
+  "content_html": "\u003cp\u003eThe oldest stars in the Milky Way carry a built-in radioactive clock. Thorium decays over billions of years, while europium — made alongside it in the rapid neutron-capture (r-) process — is stable. If both started in a known ratio, today's thorium-to-europium ratio tells you how long ago the star's material was made. A team led by L. Magrini tests whether that assumption holds.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe researchers measured thorium and europium in eight reference stars with the UVES spectrograph on ESO's Very Large Telescope and combined them with homogeneous literature samples. Among metal-poor stars, after excluding those with anomalous actinide abundances, the Th/Eu ratio shows no significant dependence on metallicity — supporting broadly uniform co-production in the early Galaxy. Ages derived from a theoretical initial production ratio are consistent with an old, metal-poor halo population, though individual uncertainties remain substantial. The authors argue higher spectral resolution and combining coeval stars can sharpen this independent way to date the Galaxy's first generations.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "L. Magrini",
+      "R. E. Giribaldi",
+      "M. Palla",
+      "S. Randich",
+      "L. Pasquini",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2611.07697",
+    "published_at": "2026-11-05",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-09",
+  "date": "2026-11-05",
+  "related": [
+    {
+      "id": "card_2b3958",
+      "slug": "ai-model-neutron-star-nucleosynthesis",
+      "type": "news",
+      "title": "An AI Shortcut for How Star Mergers Forge Heavy Elements",
+      "hook": "Simulating how neutron star collisions forge gold and other heavy elements normally needs a huge nuclear calculation at every step. A neural network now approximates it almost for free.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-08"
+    },
+    {
+      "id": "card_f06014",
+      "slug": "metal-poor-massive-star-winds",
+      "type": "news",
+      "title": "Weak Winds From Metal-Poor Stars May Explain Webb's Odd Galaxies",
+      "hook": "Massive stars in metal-poor galaxies blow much weaker winds, so they keep more of their mass — a clue to why the early universe JWST sees looks so strange.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-24"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_a1831a",
+      "slug": "radioactivity",
+      "type": "concept",
+      "title": "Radioactivity and Half-Life",
+      "hook": "You can't predict when a single unstable atom will decay, yet a huge sample decays on a clock so precise we use it to date rocks billions of years old.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_b4c48a#0",
+      "format": "flip",
+      "prompt": "How does the thorium-to-europium ratio act as a stellar clock?",
+      "back_html": "\u003cp\u003eThorium decays radioactively over billions of years while europium is stable, so their ratio\ndrops with age from its initial production value.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b4c48a#1",
+      "format": "quiz",
+      "prompt": "What must be true for Th/Eu ages to be reliable?",
+      "choices": [
+        {
+          "text": "Thorium and europium were produced in a roughly constant initial ratio",
+          "correct": true
+        },
+        {
+          "text": "Europium must decay at the same rate as thorium",
+          "correct": false
+        },
+        {
+          "text": "The star must have high metallicity like the Sun",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAge comes from comparing today's ratio to the initial production ratio, so co-production must be\nuniform — which the flat Th/Eu trend at low metallicity supports.\u003c/p\u003e"
+    }
+  ]
+}

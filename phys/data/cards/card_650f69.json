@@ -1,0 +1,126 @@
+{
+  "id": "card_650f69",
+  "slug": "the-optical-magnus-effect",
+  "type": "news",
+  "title": "Light Throws a Curveball",
+  "hook": "A spinning ping-pong ball curves through the air. Physicists have now shown a tightly focused laser does something analogous — it grips an atom hardest slightly off the beam's centre.",
+  "key_points": [
+    "The Magnus effect makes a spinning ball swerve because it drags air unevenly around itself.",
+    "The optical version had been predicted but never observed experimentally until now.",
+    "In a tightly focused beam, the strongest interaction with an atom sits offset from the geometric centre.",
+    "Lasers steer and read qubits, so an unmodelled offset is a systematic error source in quantum computers.",
+    "The same offset could instead be exploited as a new way to couple two qubits together."
+  ],
+  "content_html": "\u003cp\u003eThrow a table-tennis ball with topspin and it dives; throw it with sidespin and it bends. The Magnus effect — a spinning object dragging the air around it unevenly and getting a sideways shove in return — is one of those pieces of physics everyone has watched without naming. Researchers now report the first experimental demonstration of an optical version, in which a tightly focused laser turns out to interact most strongly with an atom that sits a little to the side of the beam's centre.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe offset is small, and it had been anticipated in theory, but never pinned down in an experiment. Its practical bite comes from where focused lasers get used. Trapped-ion and neutral-atom quantum computers steer, rotate, and read out individual qubits by pointing a tight beam at them, and the whole scheme assumes you know where the beam's influence is centred. If the true point of strongest coupling sits off-axis, every operation carries a small systematic bias — the kind of error that is invisible until you calibrate for it, and then obvious. The researchers point out the flip side: a controllable, position-dependent coupling is also an opportunity, a way to make one beam talk to two nearby atoms at once and entangle them. Neither use is demonstrated here; the result is the measurement of the effect itself. See the release for the experiment.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260912220025.htm",
+    "published_at": "2026-09-13",
+    "license": "ScienceDaily (press summary)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "materials-tech"
+  ],
+  "tags": [
+    "news",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-14",
+  "date": "2026-09-13",
+  "related": [
+    {
+      "id": "card_65937b",
+      "slug": "how-lasers-work",
+      "type": "concept",
+      "title": "How Lasers Work",
+      "hook": "A flashlight sprays a jumble of colors every which way. A laser does the opposite: one pure color, marching in perfect step, in a beam so tight it can reach the Moon.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b295fe",
+      "slug": "twisted-light-tells-molecules-apart",
+      "type": "news",
+      "title": "Twisted Laser Beams Can Tell Left-Handed Molecules From Right",
+      "hook": "Many molecules come in mirror-image pairs that are chemically near-identical — and notoriously hard to tell apart. Corkscrewed light does it by breaking them.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-28"
+    },
+    {
+      "id": "card_065911",
+      "slug": "poisson-spot-optical-skyrmions",
+      "type": "news",
+      "title": "A 200-Year-Old Shadow Trick Makes Tiny Swirls of Light",
+      "hook": "Physicists used the Poisson spot — the bright dot that proved light is a wave two centuries ago — to create swirling light patterns called optical skyrmions, no exotic materials required.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-13"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_65937b",
+      "slug": "how-lasers-work",
+      "type": "concept",
+      "title": "How Lasers Work",
+      "hook": "A flashlight sprays a jumble of colors every which way. A laser does the opposite: one pure color, marching in perfect step, in a beam so tight it can reach the Moon.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_650f69#0",
+      "format": "flip",
+      "prompt": "What is the optical Magnus effect, in one line?",
+      "back_html": "\u003cp\u003eA tightly focused beam interacts most strongly with an atom \u003cstrong\u003eslightly off\u003c/strong\u003e the beam's\ncentre — a sideways shift analogous to the swerve of a spinning ball.\u003c/p\u003e"
+    },
+    {
+      "id": "card_650f69#1",
+      "format": "quiz",
+      "prompt": "Why does this matter for quantum computing?",
+      "choices": [
+        {
+          "text": "Lasers address qubits, so an unaccounted-for offset becomes a systematic gate error",
+          "correct": true
+        },
+        {
+          "text": "It means lasers can no longer be focused below a micron",
+          "correct": false
+        },
+        {
+          "text": "It makes qubits decay faster by heating them",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIf the real point of strongest interaction is not where you aimed, every laser-driven\noperation inherits a bias — though the same offset could be turned into a coupling tool.\u003c/p\u003e"
+    },
+    {
+      "id": "card_650f69#2",
+      "format": "quiz",
+      "prompt": "What makes a spinning ball curve in flight?",
+      "choices": [
+        {
+          "text": "Its spin drags air asymmetrically, producing a sideways force",
+          "correct": true
+        },
+        {
+          "text": "Gravity acts more strongly on the spinning side",
+          "correct": false
+        },
+        {
+          "text": "The ball's spin changes its mass distribution mid-flight",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThat asymmetric drag is the Magnus effect, and the optical analogue is what the\nexperiment reports for a focused laser interacting with an atom.\u003c/p\u003e"
+    }
+  ]
+}

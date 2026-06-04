@@ -1,0 +1,127 @@
+{
+  "id": "card_548b2f",
+  "slug": "neutrino-mixing-angle-relation",
+  "type": "paper",
+  "title": "One Formula Tying Together Neutrinos' Three Mixing Angles",
+  "hook": "A leading neutrino theorist proposes a simple rule linking all three neutrino mixing angles. It predicts the last loosely known angle, which upcoming experiments can check.",
+  "key_points": [
+    "Neutrino flavor mixing is described by three angles: θ12, θ13 and θ23.",
+    "The conjecture says θ23 = (θ12 + θ13)/2 + π/8, so one angle follows from the other two.",
+    "Fed with the latest JUNO and Daya Bay data, it predicts θ23 ≈ 43.5°, give or take about half a degree.",
+    "That is a sharp, falsifiable prediction: future precision measurements of θ23 will confirm or kill it.",
+    "The author derives it from a simple ansatz and gets a new one-parameter expansion of the mixing matrix as a bonus."
+  ],
+  "content_html": "\u003cp\u003eAs neutrinos travel, they morph between three flavors. How strongly each pair of flavors mixes\nis set by three \u0026quot;mixing angles,\u0026quot; θ12, θ13 and θ23, all measured from experiment. In a short\npaper posted to arXiv on 6 November 2026, theorist Zhi-zhong Xing conjectures that the three\nangles are not independent: θ23 equals the average of the other two plus π/8 (22.5°).\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe appeal is in the numbers. Reactor experiments like JUNO and Daya Bay have measured θ12 and\nθ13 precisely. Plugged into the formula, they predict θ23 ≈ 43.46°, with an uncertainty of\nroughly half a degree. That is a narrow target for future measurements of θ23 to hit or miss.\nXing also proposes a simple ansatz that produces the relation, and as a by-product gets a new\nway to expand the lepton mixing matrix in powers of a single small parameter.\u003c/p\u003e\n\u003cp\u003eKeep the label in mind: this is a conjecture, not a measurement. Relations like this are\ninteresting because they hint at an underlying flavor symmetry, but they only matter if the\ndata agree. The good news is that the test is coming.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Zhi-zhong Xing"
+    ],
+    "url": "https://arxiv.org/abs/2611.09478",
+    "published_at": "2026-11-06",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-09",
+  "date": "2026-11-06",
+  "related": [
+    {
+      "id": "card_28ad49",
+      "slug": "juno-neutrino-first-results",
+      "type": "news",
+      "title": "JUNO's First Look at Shape-Shifting Neutrinos",
+      "hook": "A giant detector buried under China caught neutrinos changing identity mid-flight — and in just 59 days made one of the sharpest measurements yet of the ghost particle's habits.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-12"
+    },
+    {
+      "id": "card_706bda",
+      "slug": "juno-hints-normal-neutrino-mass-ordering",
+      "type": "paper",
+      "title": "JUNO Leans Toward the 'Normal' Neutrino Mass Order",
+      "hook": "Which neutrino is heaviest is one of particle physics' big unknowns. JUNO's sharpest measurements yet now tilt the odds toward the 'normal' ordering.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-29"
+    },
+    {
+      "id": "card_b98f68",
+      "slug": "atmospheric-neutrinos-favor-normal-ordering",
+      "type": "paper",
+      "title": "Three Neutrino Telescopes Together Lean Hard Toward 'Normal' Ordering",
+      "hook": "Pool the atmospheric-neutrino data from Super-Kamiokande, IceCube-DeepCore and KM3NeT/ORCA, and the 'inverted' neutrino mass order is disfavored at 3.3 sigma.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-10-08"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_28ad49",
+      "slug": "juno-neutrino-first-results",
+      "type": "news",
+      "title": "JUNO's First Look at Shape-Shifting Neutrinos",
+      "hook": "A giant detector buried under China caught neutrinos changing identity mid-flight — and in just 59 days made one of the sharpest measurements yet of the ghost particle's habits.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-12"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_548b2f#0",
+      "format": "flip",
+      "prompt": "What makes Xing's neutrino angle relation a testable claim rather than just a pretty formula?",
+      "back_html": "\u003cp\u003eIt turns two well-measured angles (θ12, θ13) into a sharp prediction for the third,\nθ23 ≈ 43.5° within about half a degree, which future precision measurements can confirm or rule out.\u003c/p\u003e"
+    },
+    {
+      "id": "card_548b2f#1",
+      "format": "quiz",
+      "prompt": "In the conjectured relation, which mixing angle is predicted from the other two?",
+      "choices": [
+        {
+          "text": "θ23",
+          "correct": true
+        },
+        {
+          "text": "θ12",
+          "correct": false
+        },
+        {
+          "text": "θ13",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe rule is θ23 = (θ12 + θ13)/2 + π/8. JUNO and Daya Bay pin down θ12 and θ13 precisely,\nso the formula outputs a prediction for θ23.\u003c/p\u003e"
+    },
+    {
+      "id": "card_548b2f#2",
+      "format": "quiz",
+      "prompt": "How should a learner treat this result?",
+      "choices": [
+        {
+          "text": "As a conjecture, derived from an ansatz and awaiting experimental test",
+          "correct": true
+        },
+        {
+          "text": "As a new measurement of θ23 made by JUNO",
+          "correct": false
+        },
+        {
+          "text": "As a relation already proven from the Standard Model",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe author calls it a conjecture, motivated by a simple ansatz. JUNO and Daya Bay only\nsupply the inputs. The prediction for θ23 still has to be tested.\u003c/p\u003e"
+    }
+  ]
+}

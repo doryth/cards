@@ -1,0 +1,114 @@
+{
+  "id": "card_602a8a",
+  "slug": "pbr-theorem-quantum-state-is-real",
+  "type": "news",
+  "title": "The Theorem That Says the Wave Function Is Real",
+  "hook": "Einstein hoped the wave function was just our incomplete knowledge of a deeper reality. The 2012 PBR theorem says no: if anything is real, the quantum state is.",
+  "key_points": [
+    "The PBR theorem (Pusey, Barrett, Rudolph, 2012) targets the idea that the wave function is only a state of knowledge.",
+    "It assumes systems have real states, and independently prepared systems don't affect each other's real states.",
+    "Under those assumptions, distinct quantum states must correspond to distinct physical realities.",
+    "It leaves open views like Copenhagen and QBism, which deny the quantum state describes the world itself.",
+    "Experiments, including a five-card version on an IBM quantum computer, match the theorem's quantum predictions."
+  ],
+  "content_html": "\u003cp\u003eEinstein wanted quantum mechanics to sit on top of an ordinary, objective reality, with the wave function just summarizing what we don't know — a forecast rather than the weather itself. In 2012 Matthew Pusey, Jonathan Barrett and Terry Rudolph proved a theorem that closes that door: if physical systems have real states at all, the quantum state has to be one of them.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAs Charlie Wood recounts in Quanta Magazine, the PBR theorem rests on two assumptions: systems have real physical states, and independently prepared systems don't influence each other's real states (a premise the article stresses is different from locality). From those, PBR shows a knowledge-only reading of the wave function — the kind Robert Spekkens's 2004 toy theory made surprisingly convincing — conflicts with quantum predictions. In Pusey's words, \u0026quot;if anything is real, the quantum state is real.\u0026quot; The theorem doesn't decide whether anything is real; Copenhagen-style and QBist views simply reject its first assumption. Experiments, from a 2012 test to a five-card version run on an IBM quantum computer by Crispin Barnes's group, behave exactly as quantum mechanics predicts.\u003c/p\u003e",
+  "source": {
+    "name": "Quanta Magazine",
+    "authors": [
+      "Charlie Wood"
+    ],
+    "url": "https://quantamagazine.org/a-strange-quantum-theorem-has-killed-einsteins-reality-20261106",
+    "published_at": "2026-11-06",
+    "license": "Quanta Magazine (link only)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "foundational",
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-11-09",
+  "date": "2026-11-06",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_50048a",
+      "slug": "pilot-wave-theory",
+      "type": "paper",
+      "title": "The Quantum Theory Where Particles Have Positions",
+      "hook": "Pilot-wave theory takes the radical step of saying particles always have definite positions, guided by the wave function. It reproduces all of quantum mechanics — at a price.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_509d4f",
+      "slug": "hilbert-space-explained",
+      "type": "news",
+      "title": "Why Quantum Physics Lives in Hilbert Space",
+      "hook": "Quantum states don't live in the space you walk around in, but in an abstract arena where every possible outcome is its own direction. That change of setting is the real leap.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-26"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_602a8a#0",
+      "format": "flip",
+      "prompt": "Which view of the wave function does the PBR theorem rule out?",
+      "back_html": "\u003cp\u003eThat it is merely our incomplete knowledge of an underlying objective reality — like a weather\nforecast about a definite state.\u003c/p\u003e"
+    },
+    {
+      "id": "card_602a8a#1",
+      "format": "quiz",
+      "prompt": "Which interpretation does PBR leave untouched?",
+      "choices": [
+        {
+          "text": "QBism, which says the quantum state describes our relationship to the world",
+          "correct": true
+        },
+        {
+          "text": "Realist models where the quantum state is only knowledge about hidden real states",
+          "correct": false
+        },
+        {
+          "text": "Spekkens-style toy theories with objective properties and epistemic states",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePBR assumes systems have real states. Views like QBism and Copenhagen reject that premise, so the\ntheorem doesn't bind them.\u003c/p\u003e"
+    },
+    {
+      "id": "card_602a8a#2",
+      "format": "flip",
+      "prompt": "What is PBR's second assumption, and how does it differ from locality?",
+      "back_html": "\u003cp\u003eIndependently prepared systems have independent real states. It concerns preparation, not\nwhether distant measurements can influence each other, so it is a distinct assumption.\u003c/p\u003e"
+    }
+  ]
+}

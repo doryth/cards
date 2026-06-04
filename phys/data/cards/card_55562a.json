@@ -1,0 +1,120 @@
+{
+  "id": "card_55562a",
+  "slug": "quantum-machine-beats-thermodynamic-uncertainty",
+  "type": "paper",
+  "title": "A Quantum Machine Beats a Classical Precision Limit",
+  "hook": "In classical physics, steadier output always costs more wasted heat. A superconducting quantum thermal machine has now run steadier than that rule allows.",
+  "key_points": [
+    "Thermodynamic uncertainty relations (TURs) say suppressing fluctuations in a current costs extra dissipation (entropy production).",
+    "The canonical TUR is a cornerstone of classical non-equilibrium thermodynamics, constraining molecular machines.",
+    "Researchers built a superconducting thermal machine between a microwave cold bath and a noise-source hot bath.",
+    "They measured a TUR ratio of about 1.71, below the classical bound of 2 — a clear violation.",
+    "It shows quantum devices can reach better precision per unit of energy wasted than any classical machine."
+  ],
+  "content_html": "\u003cp\u003eEvery machine that runs away from equilibrium, from a molecular motor to a heat engine, has noisy\noutput. Thermodynamic uncertainty relations make a sharp claim about that noise: to make a current\nsteadier, you must dissipate more energy. For classical stochastic systems this trade-off has held\nup as a cornerstone result for about a decade. Whether quantum devices must obey it too was an open\nexperimental question.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn an arXiv preprint, Sundelin, Gasparinetti and colleagues report that they don't. Their\nsuperconducting quantum thermal machine sits between a microwave waveguide acting as a cold bath\nand a classical noise source acting as an effectively infinite-temperature hot bath. Measuring the\ntiny steady current through it and its fluctuations, they found a TUR ratio of 1.71 ± 0.17, below\nthe classical floor of 2. The authors frame this as a fundamental distinction between classical\nand quantum thermodynamics, and a path toward thermal devices that get more precision for less\nenergy. Read the paper at the source link.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Simon Sundelin",
+      "Ludvig Nordqvist",
+      "Khalak Mahadeviya",
+      "Vyom Kulkarni",
+      "Mohammed Ali Aamir",
+      "Mark T. Mitchison",
+      "Simone Gasparinetti"
+    ],
+    "url": "https://arxiv.org/abs/2609.37149",
+    "published_at": "2026-09-29",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "heat-thermo",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-01",
+  "date": "2026-09-29",
+  "related": [
+    {
+      "id": "card_6ca0c3",
+      "slug": "superconducting-quantum-heat-engine",
+      "type": "news",
+      "title": "A Heat Engine That Runs Near Absolute Zero",
+      "hook": "The first cyclic superconducting quantum heat engine turns a whisper of heat a hair above absolute zero into useful work — and could one day power quantum computers from inside the fridge.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_7150b9",
+      "slug": "heat-engines-and-efficiency",
+      "type": "concept",
+      "title": "Heat Engines and Why None Are Perfect",
+      "hook": "Every car engine and power plant turns heat into motion — but physics forbids turning all of it. Some heat must always be thrown away, which is why perpetual motion is impossible.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_55562a#0",
+      "format": "flip",
+      "prompt": "What trade-off does the thermodynamic uncertainty relation (TUR) describe?",
+      "back_html": "\u003cp\u003eMaking a current \u003cstrong\u003emore precise\u003c/strong\u003e (less fluctuating) requires \u003cstrong\u003emore dissipation\u003c/strong\u003e —\nmore entropy produced. Precision has a thermodynamic cost.\u003c/p\u003e"
+    },
+    {
+      "id": "card_55562a#1",
+      "format": "quiz",
+      "prompt": "What did the experiment show about the classical TUR bound?",
+      "choices": [
+        {
+          "text": "A quantum machine achieved a ratio of about 1.71, below the classical minimum of 2",
+          "correct": true
+        },
+        {
+          "text": "The machine exactly matched the classical bound of 2",
+          "correct": false
+        },
+        {
+          "text": "Quantum effects made fluctuations larger than classical physics allows",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eClassical dynamics requires the TUR ratio Q ≥ 2. Measuring Q ≈ 1.71 means the quantum\ndevice was more precise for its dissipation than any classical machine could be.\u003c/p\u003e"
+    },
+    {
+      "id": "card_55562a#2",
+      "format": "flip",
+      "prompt": "Why was this violation hard to observe experimentally?",
+      "back_html": "\u003cp\u003eIt requires resolving \u003cstrong\u003eextremely small steady-state currents\u003c/strong\u003e and their fluctuations\nin a controlled quantum device.\u003c/p\u003e"
+    }
+  ]
+}

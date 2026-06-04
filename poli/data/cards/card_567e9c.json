@@ -1,0 +1,140 @@
+{
+  "id": "card_567e9c",
+  "slug": "when-a-local-camera-joins-a-national-network",
+  "type": "news",
+  "title": "When a Local Camera Joins a National Network",
+  "hook": "A town buys license plate cameras for its own police. The network they plug into lets agencies the town never dealt with search them too. That's a design problem, not a few bad users.",
+  "key_points": [
+    "Criminologist Henry Fradella argues Flock's problems come from how the system is built, not just from officers who misuse it.",
+    "Cameras bought by one town feed a shared network, so agencies that never bought them can search them.",
+    "He cites reports of federal agencies searching local and campus cameras without the owners knowing.",
+    "Audit logs only catch misuse after it happens, and some departments didn't check them until reporters flagged problems.",
+    "Carpenter v. United States (2018) required a warrant for cellphone location history; how that applies to plate databases is unresolved.",
+    "His proposed fixes: warrants for wide searches, short retention, opt-in sharing across states, and independent audits."
+  ],
+  "content_html": "\u003cp\u003eWriting in The Conversation, Arizona State criminologist Henry F. Fradella argues that the debate over Flock license plate cameras is aimed at the wrong target. Coverage tends to focus on individual officers who run improper searches. His argument is that the bigger problem is how the system is built. Each town's cameras feed a shared, searchable network, so agencies that never bought a single device can query them.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eFradella points to reports of federal agencies searching local and campus cameras without the owners knowing. He also cites a sheriff who ran tens of thousands of camera searches to follow one person across state lines. Internal controls mostly work after the fact: audit logs record misuse once it has happened, and some departments, he notes, didn't review them until journalists flagged problem queries. On the legal side, he invokes \u003cem\u003eCarpenter v. United States\u003c/em\u003e (2018), where the Supreme Court required a warrant for a week of cellphone location records because they reconstruct a person's movements. Whether a database of plate photos does the same thing, he writes, is still unresolved.\u003c/p\u003e\n\u003cp\u003eHis proposed fixes treat this as a design problem. Require a warrant based on probable cause for wide, after-the-fact searches. Block certain kinds of queries technically. Delete data automatically after a short period. Make sharing across states opt-in. Have independent auditors check the search logs. His core point is that a vendor's privacy settings can't stand in for laws. This is one scholar's argument, and the reforms are proposals, not settled policy. The examples are from the U.S.\u003c/p\u003e",
+  "source": {
+    "name": "The Conversation",
+    "authors": [
+      "Henry F. Fradella"
+    ],
+    "url": "https://theconversation.com/the-trouble-with-flock-cameras-is-the-surveillance-systems-architecture-not-just-some-of-its-users-291621",
+    "published_at": "2026-10-01",
+    "license": "© The Conversation (CC BY-ND)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "rights-civil-liberties"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-01",
+  "date": "2026-10-01",
+  "related": [
+    {
+      "id": "card_66612e",
+      "slug": "automated-license-plate-readers",
+      "type": "news",
+      "title": "The Camera Coalition That Crosses Party Lines",
+      "hook": "Networked cameras that log every passing license plate have produced something rare in American politics: candidates on both sides campaigning against the same technology.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-05"
+    },
+    {
+      "id": "card_cbef24",
+      "slug": "surveillance-and-privacy",
+      "type": "concept",
+      "title": "Surveillance \u0026 Privacy",
+      "hook": "Technology lets states and companies watch people at a scale once unimaginable — putting the old right to be left alone on a collision course with security and profit.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_140ab1",
+      "slug": "geofence-warrants-and-the-fourth-amendment",
+      "type": "news",
+      "title": "Geofence Warrants \u0026 the Fourth Amendment",
+      "hook": "Police can ask a tech company which phones were near a crime scene at a given hour — sweeping up everyone's location, not just a suspect's. In 2026 the Court said that's a 'search.'",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-29"
+    },
+    {
+      "id": "card_253e60",
+      "slug": "buying-data-the-law-restricts",
+      "type": "news",
+      "title": "A Strict Privacy Law Is Only as Strong as Its Enforcer",
+      "hook": "A state can write the toughest data privacy law in the country and still see the data sold. Rights on paper need someone whose job is to notice when they're ignored.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-20"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_66612e",
+      "slug": "automated-license-plate-readers",
+      "type": "news",
+      "title": "The Camera Coalition That Crosses Party Lines",
+      "hook": "Networked cameras that log every passing license plate have produced something rare in American politics: candidates on both sides campaigning against the same technology.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-05"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_567e9c#0",
+      "format": "flip",
+      "prompt": "Why does Fradella blame the system's architecture, not just individual misusers?",
+      "back_html": "\u003cp\u003eLocal cameras feed a shared, searchable network. Agencies that never\nbought them can query them, so a town's own rules can't control who looks.\u003c/p\u003e"
+    },
+    {
+      "id": "card_567e9c#1",
+      "format": "quiz",
+      "prompt": "Why are audit logs a weak safeguard on their own?",
+      "choices": [
+        {
+          "text": "They record misuse only after it happens, and someone has to actually review them",
+          "correct": true
+        },
+        {
+          "text": "They are illegal to keep under the Fourth Amendment",
+          "correct": false
+        },
+        {
+          "text": "They stop every search that lacks a warrant",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLogs catch abuse after the fact. The article notes some departments\ndidn't review them until reporters flagged problem searches.\u003c/p\u003e"
+    },
+    {
+      "id": "card_567e9c#2",
+      "format": "quiz",
+      "prompt": "Which reform targets the network problem most directly?",
+      "choices": [
+        {
+          "text": "Making sharing across states opt-in instead of on by default",
+          "correct": true
+        },
+        {
+          "text": "Training individual officers better",
+          "correct": false
+        },
+        {
+          "text": "Adding more cameras so coverage is even",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eIf sharing is on by default, distant agencies can search a town's cameras.\nOpt-in sharing returns that choice to the camera's owner.\u003c/p\u003e"
+    }
+  ]
+}

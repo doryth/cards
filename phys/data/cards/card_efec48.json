@@ -1,0 +1,118 @@
+{
+  "id": "card_efec48",
+  "slug": "little-red-dot-radio-test",
+  "type": "paper",
+  "title": "Radio Waves From a Nearby Little Red Dot Test What These Objects Are",
+  "hook": "Radio waves slip through dust and neutral gas but get absorbed by thick clouds of free electrons. That makes them a clean test of what hides inside a 'little red dot'.",
+  "key_points": [
+    "Little red dots are compact red sources first found by JWST; explanations include buried black holes and ionized-gas cocoons.",
+    "Radio light passes through dust and neutral gas, but a dense free-electron cloud would absorb it.",
+    "The nearby little red dot J1047 does emit radio, and the authors find it must come from an active black hole.",
+    "Its radio output matches a normal radio-quiet AGN hidden behind dense neutral gas; pure super-Eddington feeding falls ~30 times short.",
+    "An electron cocoon thick enough to shape its light would block the radio entirely, so that reading looks unlikely here."
+  ],
+  "content_html": "\u003cp\u003eJWST's \u0026quot;little red dots\u0026quot; — compact, red objects that seem to host growing black holes — have no agreed explanation. Proposals include a black hole buried in dense neutral gas, one feeding faster than the Eddington limit, or one wrapped in an ionized gas cocoon whose free electrons scatter its light. In a new paper, Giovanni Mazzolari, Hannah Übler and colleagues use radio data on a nearby example, J1047, to test them.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eRadio waves are the right lever: dust and neutral gas barely touch them, but a thick blanket of free electrons absorbs them. Combining J1047's radio emission with its broad hydrogen-alpha line, the team finds the radio must come from an active black hole, and it is consistent with an ordinary radio-quiet AGN behind dense neutral gas. Super-Eddington accretion on its own falls short by a factor of about 30, though a mix of fast feeding and obscuration still works.\u003c/p\u003e\n\u003cp\u003eThe twist is that J1047's hydrogen line is best fit by an exponential shape, often read as a sign of electron scattering. The electron column needed for that would make the source opaque to radio, contradicting the detection. The authors suggest the shape instead reflects a layered broad-line region — which, if true, also affects how black hole masses are estimated for the distant little red dots.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Giovanni Mazzolari",
+      "Hannah Übler",
+      "Roberto Maiolino",
+      "Reinhard Genzel",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2611.24387",
+    "published_at": "2026-11-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-18",
+  "related": [
+    {
+      "id": "card_e004ba",
+      "slug": "black-hole-star-debate",
+      "type": "news",
+      "title": "Black Holes, or Black Hole Stars? The Fight Over Webb's Red Dots",
+      "hook": "Webb's 'little red dots' split astronomers in two: are they dust-shrouded black holes, or a wholly new kind of object — a black hole wearing a star-sized coat of hydrogen?",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-14"
+    },
+    {
+      "id": "card_dcf81e",
+      "slug": "jwst-black-hole-star",
+      "type": "news",
+      "title": "A 'Black Hole Star' in the Early Universe",
+      "hook": "JWST found something from the universe's first few hundred million years that looks like a giant star but shines a hundred billion times too brightly to be one.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-13"
+    },
+    {
+      "id": "card_44e83e",
+      "slug": "little-red-dots-blue-companions-merging",
+      "type": "paper",
+      "title": "Two Little Red Dots Caught Dancing With Blue Starburst Companions",
+      "hook": "Spectra of two Little Red Dots and their blue neighbors show young, pristine starbursts bound to young black holes and due to merge. That pairing is what 'heavy seed' black-hole birth predicts.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-13"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_efec48#0",
+      "format": "quiz",
+      "prompt": "Why are radio observations useful for telling little-red-dot models apart?",
+      "choices": [
+        {
+          "text": "Radio passes through dust and neutral gas but is absorbed by dense free electrons",
+          "correct": true
+        },
+        {
+          "text": "Radio is emitted only by stars, so it measures star formation directly",
+          "correct": false
+        },
+        {
+          "text": "Radio reveals the redshift more precisely than optical spectra",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eObscuration by neutral gas leaves radio untouched, while an ionized cocoon would absorb it via\nfree-free absorption — so seeing radio or not discriminates the scenarios.\u003c/p\u003e"
+    },
+    {
+      "id": "card_efec48#1",
+      "format": "flip",
+      "prompt": "Why does J1047's radio detection argue against the electron-scattering cocoon?",
+      "back_html": "\u003cp\u003eA cocoon dense enough to produce its exponential-looking light profile would absorb the radio\nalmost completely — yet radio is detected.\u003c/p\u003e"
+    },
+    {
+      "id": "card_efec48#2",
+      "format": "flip",
+      "prompt": "Which picture fits J1047's radio output best?",
+      "back_html": "\u003cp\u003eA standard radio-quiet active black hole hidden behind dense \u003cstrong\u003eneutral\u003c/strong\u003e gas. Pure super-Eddington\naccretion underpredicts the radio by about 30 times.\u003c/p\u003e"
+    }
+  ]
+}

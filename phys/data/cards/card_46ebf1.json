@@ -1,0 +1,100 @@
+{
+  "id": "card_46ebf1",
+  "slug": "bennu-boulders-cracked-inside",
+  "type": "news",
+  "title": "Why Bennu's Boulders Shed Heat Like Sand",
+  "hook": "Asteroid Bennu is covered in giant boulders, yet its surface heats and cools as fast as loose gravel. Returned samples revealed why: the rocks are riddled with hidden cracks.",
+  "key_points": [
+    "Thermal inertia measures how slowly a surface heats and cools; solid rock normally holds heat like concrete.",
+    "Telescopes had shown Bennu with low thermal inertia, so scientists expected fine regolith — OSIRIS-REx found huge boulders instead.",
+    "Samples returned to Earth were porous, but porosity alone couldn't explain how fast the boulders lose heat.",
+    "X-ray CT scans showed dense internal crack networks; heat simulations scaled to boulder size reproduced the spacecraft's readings.",
+    "Lesson: remote thermal data on asteroids must account for fractures, not just porosity, before inferring what the surface is like."
+  ],
+  "content_html": "\u003cp\u003eThermal inertia is how stubbornly a material resists changing temperature: solid rock soaks up the day's heat and releases it slowly, while sand and gravel swing hot and cold fast. Before NASA's OSIRIS-REx arrived in 2018, telescope data showed asteroid Bennu had low thermal inertia — so scientists expected a smooth, fine-grained surface. Instead they found a field of giant boulders, which should have held heat far better.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eSamples brought back to Earth settled it. The particles were highly porous, but porosity alone didn't match the numbers, and lab measurements of individual grains showed much higher thermal inertia than the spacecraft saw, echoing findings from JAXA's Hayabusa-2 team. X-ray CT scans at NASA Johnson, done without exposing the samples to Earth's air, revealed extensive networks of internal cracks. When Andrew Ryan's team at the University of Arizona fed those structures into heat-transfer simulations scaled up to whole boulders, they reproduced the low thermal inertia measured from orbit. \u0026quot;It turns out that they're really cracked too, and that was the missing piece of the puzzle,\u0026quot; Ryan said. The study appears in \u003cem\u003eNature Communications\u003c/em\u003e (2026).\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/10/261018205101.htm",
+    "published_at": "2026-10-19",
+    "license": "© ScienceDaily"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "heat-thermo"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-22",
+  "date": "2026-10-19",
+  "related": [
+    {
+      "id": "card_52d8f2",
+      "slug": "heat-transfer",
+      "type": "concept",
+      "title": "Three Ways Heat Moves",
+      "hook": "Heat travels three ways: conduction through contact, convection by circulating fluid, and radiation across empty space. Most warming you feel mixes all three.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_eff6e4",
+      "slug": "heat-vs-temperature",
+      "type": "concept",
+      "title": "Heat vs. Temperature",
+      "hook": "A sparkler can hit thousands of degrees yet barely burn you — because temperature and heat are not the same thing.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_024cfd",
+      "slug": "lucy-asteroid-donaldjohanson",
+      "type": "news",
+      "title": "A Wobbling, Peanut-Shaped Asteroid Reshaped by Sunlight",
+      "hook": "NASA's Lucy found that asteroid Donaldjohanson is a peanut-shaped relic of an ancient collision — slowly reshaped by sunlight, and still carrying traces of old water.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-25"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_46ebf1#0",
+      "format": "flip",
+      "prompt": "What does low thermal inertia mean for a surface?",
+      "back_html": "\u003cp\u003eIt \u003cstrong\u003eheats and cools quickly\u003c/strong\u003e as conditions change — like loose gravel — rather than\nstoring heat the way solid rock or concrete does.\u003c/p\u003e"
+    },
+    {
+      "id": "card_46ebf1#1",
+      "format": "quiz",
+      "prompt": "What finally explained why Bennu's boulders lose heat so fast?",
+      "choices": [
+        {
+          "text": "Extensive internal crack networks that block heat flow through the rock",
+          "correct": true
+        },
+        {
+          "text": "A thin layer of fine dust coating every boulder",
+          "correct": false
+        },
+        {
+          "text": "Ice inside the rocks absorbing and releasing heat",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePorosity alone fell short. X-ray CT scans showed dense cracks, and heat simulations\nincluding them reproduced the low thermal inertia the spacecraft measured.\u003c/p\u003e"
+    },
+    {
+      "id": "card_46ebf1#2",
+      "format": "flip",
+      "prompt": "Why does this matter for studying other asteroids from afar?",
+      "back_html": "\u003cp\u003eAstronomers infer surface properties from how asteroids absorb and release heat.\nBennu shows that \u003cstrong\u003efractures\u003c/strong\u003e, not just porosity, must be factored in.\u003c/p\u003e"
+    }
+  ]
+}

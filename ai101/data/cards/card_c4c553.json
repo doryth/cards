@@ -1,0 +1,105 @@
+{
+  "id": "card_c4c553",
+  "slug": "copilot-rarely-reproduces-articles",
+  "type": "news",
+  "title": "Microsoft's Defense: Almost Nobody Was Pulling Articles Out of Copilot",
+  "hook": "Facing publishers in court, Microsoft turned over 8.2 million Copilot conversations to argue the chatbot barely reproduces the news it was accused of stealing.",
+  "key_points": [
+    "Microsoft told courts Copilot rarely reproduces even full sentences from articles and books, per The Verge.",
+    "It says it almost never emits chunks substantive enough to substitute for the original.",
+    "Microsoft provided 8.2 million Copilot conversations as part of discovery in the case.",
+    "It's fighting copyright claims from publishers including The New York Times, plus book authors.",
+    "The argument shifts the question from 'what was trained on' to 'what does it actually output.'",
+    "This is a legal filing by a defendant — a claim under contest, not a finding of fact."
+  ],
+  "content_html": "\u003cp\u003eIn new legal filings, Microsoft argues that its Copilot chatbot rarely reproduces even full sentences from news articles and books — and almost never enough of one to serve as a substitute for the original. To support it, The Verge reports the company handed over 8.2 million Copilot conversations in discovery, as it fights copyright claims brought by publishers including The New York Times and by book authors.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe interesting part is which question Microsoft wants the case to turn on. Publishers frame the harm at the input: our journalism was copied to build your model, without permission or payment. Microsoft answers at the output: look at what users actually get — and, it says, they don't get your article back.\u003c/p\u003e\n\u003cp\u003eBoth framings are legally live, and this filing is a defendant's argument, not a verdict. It's also worth registering the strange shape of the evidence: to prove its chatbot is harmless, Microsoft produced millions of real user conversations to opposing lawyers. Anything you type into an AI assistant is a record that can end up somewhere you didn't picture.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Lauren Feiner"
+    ],
+    "url": "https://theverge.com/policy/990267/microsoft-openai-new-york-times-authors-lawsuit",
+    "published_at": "2026-09-04",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-ownership",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "dataset"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-07",
+  "date": "2026-09-04",
+  "related": [
+    {
+      "id": "card_9882eb",
+      "slug": "openai-nyt-copyright-logs",
+      "type": "news",
+      "title": "OpenAI's Copyright Fight Takes a Turn Over Missing Logs",
+      "hook": "In its copyright fight with news organizations, OpenAI reportedly claimed it couldn't search its training data — while allegedly hiding and deleting billions of ChatGPT logs. That gap could cost it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "card_efe310",
+      "slug": "who-owns-ai-output",
+      "type": "concept",
+      "title": "Who Owns AI's Output?",
+      "hook": "You typed the prompt, the AI made the image — so who owns it? The law is genuinely unsettled, and the answer depends on where you are and how much was really you.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_985bd2",
+      "slug": "anthropic-authors-settlement-approved",
+      "type": "news",
+      "title": "A Judge Approves Anthropic's $1.5B Payout to Authors",
+      "hook": "A court signed off on Anthropic paying authors $1.5 billion — about $3,000 a book — for training its AI on their work. The rare case where the copyright fight ended in a check.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-21"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_c4c553#0",
+      "format": "quiz",
+      "prompt": "What is Microsoft's core argument against the publishers' copyright claims?",
+      "choices": [
+        {
+          "text": "That Copilot rarely outputs enough of an article to substitute for the original",
+          "correct": true
+        },
+        {
+          "text": "That it never used any news articles in training",
+          "correct": false
+        },
+        {
+          "text": "That copyright law doesn't apply to software companies",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMicrosoft is arguing about outputs, not inputs: it says the chatbot seldom\nreproduces even full sentences, let alone a replacement for the real article.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c4c553#1",
+      "format": "flip",
+      "prompt": "Why does the input-versus-output distinction matter in AI copyright fights?",
+      "back_html": "\u003cp\u003ePublishers focus on their work being used as training data; AI companies argue what\nmatters legally is whether the product actually hands users a copy of it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c4c553#2",
+      "format": "flip",
+      "prompt": "How much weight should you give a claim like this one?",
+      "back_html": "\u003cp\u003eIt's a defendant's filing in an active case — an argument backed by data Microsoft\nselected and produced, not an independent finding. The court hasn't ruled.\u003c/p\u003e"
+    }
+  ]
+}

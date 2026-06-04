@@ -1,0 +1,106 @@
+{
+  "id": "card_6d1403",
+  "slug": "quantization-unlocks-mpemba-effect",
+  "type": "paper",
+  "title": "Quantum Jumps Let the Hotter System Win the Cooling Race",
+  "hook": "In a simple well, classical physics forbids a hotter system from relaxing first. Quantum mechanics lifts the ban — because energy can jump levels instead of creeping through them.",
+  "key_points": [
+    "The Mpemba effect: a system that starts hotter relaxes to equilibrium faster than a colder one.",
+    "Classically, energy diffuses locally, step by step — which forbids the effect in single and symmetric double wells.",
+    "Quantum dynamics allows direct transitions between non-adjacent energy levels, opening shortcut pathways.",
+    "Those shortcuts make the Mpemba effect possible in the very potentials where it is classically banned.",
+    "As ħ → 0 the shortcuts fade and the classical prohibition returns."
+  ],
+  "content_html": "\u003cp\u003eThe Mpemba effect — hot water sometimes freezing faster than cold — has become a playground for statistical physics, with versions found in both classical and quantum systems. But a nagging question remains: when a quantum system shows the effect, is that genuinely \u003cem\u003equantum\u003c/em\u003e, or would a classical system have done the same?\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eYue Liu, Tan Van Vu, Frédéric van Wijland and Hisao Hayakawa answer it by building a careful quantum–classical correspondence for thermal relaxation, starting from the Caldeira–Leggett model of a particle coupled to a heat bath. Classically, energy diffuses locally: to cool down, a hot particle must pass through every intermediate energy. In a single well or a symmetric double well, that locality outright forbids the hotter system from overtaking the colder one.\u003c/p\u003e\n\u003cp\u003eQuantum mechanics changes the rules. The bath can drive direct transitions between non-adjacent energy levels, letting the system skip rungs on the ladder. Those shortcuts make the Mpemba effect possible precisely where the classical version cannot have it. Turn ħ down toward zero and the shortcuts are suppressed, restoring the classical ban. The authors' conclusion: quantization doesn't just tweak relaxation rates — it opens relaxation pathways that weren't there before.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yue Liu",
+      "Tan Van Vu",
+      "Frédéric van Wijland",
+      "Hisao Hayakawa"
+    ],
+    "url": "https://arxiv.org/abs/2611.15349",
+    "published_at": "2026-11-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "heat-thermo",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-11-16",
+  "date": "2026-11-11",
+  "related": [
+    {
+      "id": "card_1213e3",
+      "slug": "quantum-mpemba-effect",
+      "type": "paper",
+      "title": "The Quantum Mpemba Effect: Starting Further Away, Arriving Sooner",
+      "hook": "Hot water sometimes freezes faster than cold. A quantum version shows up in spin chains: states that begin further from equilibrium can relax to it first.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_52d8f2",
+      "slug": "heat-transfer",
+      "type": "concept",
+      "title": "Three Ways Heat Moves",
+      "hook": "Heat travels three ways: conduction through contact, convection by circulating fluid, and radiation across empty space. Most warming you feel mixes all three.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_6d1403#0",
+      "format": "quiz",
+      "prompt": "Why does classical relaxation forbid the Mpemba effect in a single potential well?",
+      "choices": [
+        {
+          "text": "Energy diffuses locally, so a hotter system must pass through the colder one's states",
+          "correct": true
+        },
+        {
+          "text": "Classical systems cannot exchange energy with a heat bath",
+          "correct": false
+        },
+        {
+          "text": "A single well has only one energy level",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLocal energy diffusion means the hot system has to creep down through every\nintermediate energy — it can't overtake the colder one.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6d1403#1",
+      "format": "flip",
+      "prompt": "What quantum feature unlocks the Mpemba effect in these potentials?",
+      "back_html": "\u003cp\u003e\u003cstrong\u003eDirect transitions between non-adjacent energy levels\u003c/strong\u003e — the system can jump\nacross the energy ladder instead of diffusing rung by rung.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6d1403#2",
+      "format": "flip",
+      "prompt": "What happens to the effect in the semiclassical limit ħ → 0?",
+      "back_html": "\u003cp\u003eThe non-local transitions are suppressed, so the classical constraint returns and\nthe Mpemba effect disappears again.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "card_1a6a52",
+  "slug": "apple-ambient-listening-privacy",
+  "type": "news",
+  "title": "Your Phone Is Always Listening — Apple Explains Its Rules",
+  "hook": "New Siri features like Recap and Live Rewind mean the iPhone listens continuously. Apple published a document on how it plans to do that without shipping your audio anywhere.",
+  "key_points": [
+    "Apple announced Siri AI Audio Intelligence features: Siri Recap, Live Rewind, Sound Recognition, Music Recognition.",
+    "These involve 'ambient listening' — the device processing sound around you continuously.",
+    "Apple released a document laying out how it balances the listening against privacy.",
+    "Its central claim is that raw audio from the new features stays on the device.",
+    "The commitment is a published policy, not something a user can independently verify."
+  ],
+  "content_html": "\u003cp\u003eAt its iPhone launch event, Apple announced a set of Siri AI Audio Intelligence features — Siri Recap, Live Rewind, Sound Recognition, Music Recognition — that depend on the phone listening to what's around it more or less all the time. Alongside them, Apple published a document explaining how it intends to reconcile that \u0026quot;ambient listening\u0026quot; with privacy, and its headline claim is that raw audio from the new features stays on the device.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat distinction is the one to hold onto. There's a real difference between a microphone that's on and a recording that leaves your pocket. Processing sound locally — recognizing a song, keeping a rolling buffer you can rewind — means the audio never becomes a file on somebody's server, which removes the failure mode people actually fear: a leak, a subpoena, a contractor listening to clips.\u003c/p\u003e\n\u003cp\u003eIt also isn't verifiable from the outside. You're being offered a written commitment from a company with a strong commercial interest in your trust, and the honest position is that on-device handling is meaningfully better than the alternative \u003cem\u003eand\u003c/em\u003e that you're taking Apple's word for it. The Verge has the document; it's worth skimming before you turn the features on.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Stevie Bonifield"
+    ],
+    "url": "https://theverge.com/tech/992919/apple-siri-ai-audio-intelligence-privacy",
+    "published_at": "2026-09-09",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "voice-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "speech",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-10",
+  "date": "2026-09-09",
+  "related": [
+    {
+      "id": "card_ba06cb",
+      "slug": "apple-private-cloud-ai",
+      "type": "news",
+      "title": "Can Cloud AI Be Private? Apple's Bet",
+      "hook": "Apple's pitch for its AI is privacy: small models run on your device, and bigger ones run in the cloud — even on Google's servers — in a way Apple says gives the host no access to your data.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-09"
+    },
+    {
+      "id": "card_3f3416",
+      "slug": "siri-ai-arrives",
+      "type": "news",
+      "title": "Siri Gets Rebuilt as a Real Assistant",
+      "hook": "After years of promises, Apple unveiled 'Siri AI' — an 'entirely new version' that's more conversational and can handle messy tasks, like turning a flyer into calendar events. It's now in public beta.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-08"
+    },
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ef50ad",
+      "slug": "meta-glasses-recording-limit",
+      "type": "news",
+      "title": "Cover the Light, and the Glasses Stop Recording",
+      "hook": "Meta's AI glasses will no longer record when the little privacy LED is blocked — closing the loophole that let a wearer film you with no visible sign at all.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-28"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_1a6a52#0",
+      "format": "flip",
+      "prompt": "What changes about a phone's microphone with features like Siri Recap and Live Rewind?",
+      "back_html": "\u003cp\u003eThey rely on ambient listening — the device processing surrounding sound\ncontinuously, rather than only after a wake word or a button press.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1a6a52#1",
+      "format": "quiz",
+      "prompt": "What is Apple's core privacy claim about these features?",
+      "choices": [
+        {
+          "text": "The raw audio stays on the device rather than being sent away",
+          "correct": true
+        },
+        {
+          "text": "The microphone is disabled unless you are on a call",
+          "correct": false
+        },
+        {
+          "text": "All audio is deleted from Apple's servers after 24 hours",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eApple's published document says raw audio from the new listening features\nis handled on-device — the recording itself isn't the thing being shipped.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1a6a52#2",
+      "format": "quiz",
+      "prompt": "What should you keep in mind about that assurance?",
+      "choices": [
+        {
+          "text": "It is a stated policy you have to trust, not something you can check yourself",
+          "correct": true
+        },
+        {
+          "text": "It is legally binding in every country",
+          "correct": false
+        },
+        {
+          "text": "It has been independently audited and confirmed",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOn-device processing is genuinely stronger than uploading audio, but from\noutside the company the guarantee rests on Apple's word.\u003c/p\u003e"
+    }
+  ]
+}

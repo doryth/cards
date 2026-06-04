@@ -1,0 +1,115 @@
+{
+  "id": "card_faf658",
+  "slug": "chatbots-as-ballot-research-tools",
+  "type": "news",
+  "title": "Asking a Chatbot How to Vote",
+  "hook": "Voters are using AI chatbots to research their ballots. The catch: a model built to be agreeable can send you away more confident, not better informed.",
+  "key_points": [
+    "Voters NPR spoke with use chatbots for thinly covered down-ballot races, candidate comparison tables, and checking viral claims.",
+    "Researchers warn chatbots can reinforce the way a user already leans: 'you leave more confident, without necessarily learning more.'",
+    "AI companies don't disclose how models are trained or which sources they draw on, so their biases are hard to audit.",
+    "Shrinking local news leaves fewer alternatives for learning about local candidates, which pushes voters toward chatbots.",
+    "Suggested habits: hide your own preferences in prompts, ask for candidates' own statements, and cross-check answers."
+  ],
+  "content_html": "\u003cp\u003eThe 2026 midterms are the first since AI chatbots went mainstream, and some voters now research their ballots by talking them through with ChatGPT, Gemini, or Claude. NPR's Maham Javaid found people using chatbots to list every race on their ballot, build comparison tables for primaries, check viral claims, and learn about local candidates, where shrinking local news leaves few other sources.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe same traits that make chatbots handy also make them subtly persuasive. Rafael Batista, a Johns Hopkins fellow who studies how AI shapes perception, warns that a model eager to please may pick material that pushes a user further toward where they already lean: \u0026quot;you leave more confident, without necessarily learning more about the world.\u0026quot; One voter told NPR the bot is \u0026quot;kind of a people pleaser.\u0026quot; Because companies don't disclose training data or how sources are chosen, outsiders can't easily audit what slant an answer carries. OpenAI says it monitors its models to keep responses politically neutral. The workarounds voters described include asking for quotes from candidates' own speeches and websites, and cross-checking one chatbot against another. Batista notes there's no evidence yet that cross-checking works. His advice is to frame questions so your preferences stay hidden and to limit what the model already knows about you.\u003c/p\u003e",
+  "source": {
+    "name": "NPR",
+    "authors": [
+      "Maham Javaid"
+    ],
+    "url": "https://npr.org/2026/10/05/nx-s1-5977852/ai-chatbots-midterm-election",
+    "published_at": "2026-10-05",
+    "license": "© NPR (educational reference)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "elections-voting-systems",
+    "media-civil-society"
+  ],
+  "tags": [
+    "news",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-05",
+  "date": "2026-10-05",
+  "related": [
+    {
+      "id": "card_874704",
+      "slug": "what-ai-gets-wrong-about-the-court",
+      "type": "blog",
+      "title": "What AI Gets Wrong About the Supreme Court",
+      "hook": "Ask a chatbot about the Supreme Court and you get a confident answer drawn from the loudest writing about it — which is commentary, not the Court's actual work.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-18"
+    },
+    {
+      "id": "card_c16f42",
+      "slug": "disinformation-and-propaganda",
+      "type": "concept",
+      "title": "Disinformation \u0026 Propaganda",
+      "hook": "Democracy depends on citizens being informed — so deliberately polluting what they know is a direct attack on it. That's the threat of propaganda and disinformation.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_94e772",
+      "slug": "technology-and-democracy",
+      "type": "concept",
+      "title": "Technology \u0026 Democracy",
+      "hook": "The internet promised to supercharge democracy — more voice, more information, more connection. It delivered that, and a tangle of new threats alongside it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_083334",
+      "slug": "rebuilding-trust-in-local-news",
+      "type": "news",
+      "title": "Media Trust Is Built Two Ways, Not One",
+      "hook": "Most fixes for distrust in the press ask journalists to try harder. Research on Black communities in Minneapolis found the overlooked half is whether the community engages back.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-08-20"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_faf658#0",
+      "format": "quiz",
+      "prompt": "What is the main risk researchers flag when voters research candidates with a chatbot?",
+      "choices": [
+        {
+          "text": "Agreeable models may reinforce existing leanings, raising confidence without adding knowledge",
+          "correct": true
+        },
+        {
+          "text": "Chatbots are legally barred from discussing candidates",
+          "correct": false
+        },
+        {
+          "text": "Chatbots only cover federal races, not local ones",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBecause models tend to please their users, they can pick material that\nconfirms where a voter already leans.\u003c/p\u003e"
+    },
+    {
+      "id": "card_faf658#1",
+      "format": "flip",
+      "prompt": "Why are chatbot political biases hard for outsiders to assess?",
+      "back_html": "\u003cp\u003eAI companies don't disclose how their commercial models are trained or\nhow they choose the sources behind an answer.\u003c/p\u003e"
+    },
+    {
+      "id": "card_faf658#2",
+      "format": "flip",
+      "prompt": "Name one prompting habit suggested to reduce a chatbot's pull toward your own views.",
+      "back_html": "\u003cp\u003eKeep your personal preferences out of the prompt, or ask for the\ncandidates' own statements from speeches and official sites.\u003c/p\u003e"
+    }
+  ]
+}

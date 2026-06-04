@@ -1,0 +1,105 @@
+{
+  "id": "card_399645",
+  "slug": "grover-oracle-minecraft-seed-cost",
+  "type": "paper",
+  "title": "What a Real Grover Search Costs: Cracking a Minecraft Seed",
+  "hook": "Grover's algorithm promises a quadratic speedup for search, but the oracle — the part that checks an answer — sets the real bill. A Minecraft world seed shows how big that bill is.",
+  "key_points": [
+    "Grover search needs an oracle: a reversible circuit that marks the correct answers.",
+    "The team built one that recovers a Minecraft 1.13.1 world seed from where structures generate.",
+    "Specializing the arithmetic for known constants cut CX gates from about 2 million to about 49,000.",
+    "Qubit count dropped from 467 to 275, and circuit depth by roughly 40x.",
+    "Reduced versions ran on IBM and Quantinuum hardware, and routing strongly affected the results."
+  ],
+  "content_html": "\u003cp\u003eGrover's algorithm finds a marked item among N possibilities in about the square root of N steps. Every step calls an 'oracle' circuit that recognizes the answer, and building that oracle is where the real cost sits. Evan Reeves, Elias Sopkin and Thomas Searles work out that cost for a concrete, playful case: recovering a Minecraft world seed.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir oracle checks whether a candidate seed would place game structures where they are observed, and runs an inverse of the game's linear congruential random-number generator reversibly. Swapping general arithmetic for Fourier-basis arithmetic specialized to known constants cuts the representative circuit from 467 qubits, about 2 million CX gates and depth 186,328 to 275 qubits, about 49,000 CX gates and depth 4,482. Reduced-width versions ran inside full Grover loops on IBM processors and Quantinuum's H2-1. The specialized design boosted the marked-state probability more than the baseline, but routing on IBM hardware had a large effect. The lesson is general: talk of quadratic speedups hides an oracle bill that clever compilation can shrink by orders of magnitude.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Evan M. Reeves",
+      "Elias Sopkin",
+      "Thomas A. Searles"
+    ],
+    "url": "https://arxiv.org/abs/2610.33139",
+    "published_at": "2026-10-23",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-29",
+  "date": "2026-10-23",
+  "related": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_9ababf",
+      "slug": "quantum-speedups-need-structure-or-depth",
+      "type": "paper",
+      "title": "Why Quantum Speedups Need Structure",
+      "hook": "A long-standing conjecture says quantum computers can't beat classical ones on unstructured problems. It's now settled for parallel algorithms — and depth is the deciding resource.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-19"
+    },
+    {
+      "id": "card_e07362",
+      "slug": "shor-noise-threshold",
+      "type": "paper",
+      "title": "Shor's Algorithm Has a Knife-Edge Noise Threshold",
+      "hook": "Shor's algorithm could break today's encryption — if the hardware is precise enough. A new proof finds a sharp line: below a tiny noise level it works, above it, it provably fails.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-21"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_399645#0",
+      "format": "flip",
+      "prompt": "Why does the oracle dominate the practical cost of Grover search?",
+      "back_html": "\u003cp\u003eEvery Grover iteration runs the oracle, which must check a candidate reversibly in a quantum circuit. Its qubit count and gate depth set most of the resources needed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_399645#1",
+      "format": "quiz",
+      "prompt": "What produced the large drop in two-qubit gate count?",
+      "choices": [
+        {
+          "text": "Specializing arithmetic for known constants instead of general register-to-register arithmetic",
+          "correct": true
+        },
+        {
+          "text": "Running on a larger quantum computer",
+          "correct": false
+        },
+        {
+          "text": "Skipping uncomputation entirely",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eFourier-basis arithmetic with known constants reduced the CX count from about 2,038,804 to about 48,896 and narrowed the circuit, while still verifying uncomputation.\u003c/p\u003e"
+    },
+    {
+      "id": "card_399645#2",
+      "format": "flip",
+      "prompt": "What did the hardware runs show besides the speedup?",
+      "back_html": "\u003cp\u003eOn IBM devices the results depended heavily on routing, meaning how the circuit is mapped onto the chip's connectivity changes how it performs.\u003c/p\u003e"
+    }
+  ]
+}

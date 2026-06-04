@@ -1,0 +1,130 @@
+{
+  "id": "card_bbcba7",
+  "slug": "quantum-telescopes-beat-diffraction",
+  "type": "paper",
+  "title": "Quantum Telescopes: Seeing Past the Diffraction Limit",
+  "hook": "Telescope sharpness has always been capped by the diffraction limit. Quantum measurement theory says that cap is a property of how we look, not of the light itself.",
+  "key_points": [
+    "The classical diffraction limit sets resolution as observing wavelength divided by aperture diameter.",
+    "Quantum information theory found measurement schemes that extract more than direct imaging does.",
+    "A decade of lab demonstrations has now been followed by a first on-sky quantum-enhanced image.",
+    "The review surveys the theory, the experiments, and the astronomy that would benefit.",
+    "The authors sketch a path to resolutions orders of magnitude beyond current observatories.",
+    "Hardware, not theory, is the bottleneck — detectors, phase stability, and photon losses."
+  ],
+  "content_html": "\u003cp\u003eEvery telescope you have ever used is limited by the same thing: diffraction. Spread light through an opening and it fans out, and the finest detail you can resolve ends up set by the ratio of the wavelength to the aperture. That is why the answer to \u0026quot;see more detail\u0026quot; has always been \u0026quot;build it bigger.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eDavid Gozzard, Fiona Panther and Andrew White review a decade of work suggesting that the diffraction limit is a statement about a particular way of measuring light, not a hard wall in nature. Treat starlight as a quantum state and ask what measurement extracts the most information about, say, the separation of two nearby stars, and the answer turns out not to be \u0026quot;point a camera at it.\u0026quot; Direct intensity imaging discards phase information that a cleverly chosen measurement can keep — and the theoretically optimal schemes have no diffraction cap.\u003c/p\u003e\n\u003cp\u003eLaboratory demonstrations have been accumulating since the idea appeared, and the review takes stock now that a first on-sky demonstration of quantum-enhanced astronomical imaging has been performed. The authors lay out the science cases that would justify the effort — exoplanet surfaces, stellar structure, the environments of black holes — and are direct about what remains hard: single-photon detectors good enough, phase stability across long baselines, and losses that quantum schemes punish more than classical ones do. Their closing vision is of instruments with imaging resolution orders of magnitude better than today's observatories, built not from bigger glass but from better measurement.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "David R. Gozzard",
+      "Fiona H. Panther",
+      "Andrew G. White"
+    ],
+    "url": "https://arxiv.org/abs/2609.18079",
+    "published_at": "2026-09-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-17",
+  "date": "2026-09-16",
+  "related": [
+    {
+      "id": "card_0b484e",
+      "slug": "fiber-interferometer-beats-diffraction-limit",
+      "type": "paper",
+      "title": "A 170km Fiber Link Just Beat the Diffraction Limit by 4x",
+      "hook": "Borrowing phase-stabilization tricks from quantum communications, physicists turned a 170km optical fiber into an interferometer sharp enough to beat the diffraction limit by 4x.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-13"
+    },
+    {
+      "id": "card_2707eb",
+      "slug": "imaging-with-undetected-photons",
+      "type": "paper",
+      "title": "Seeing in Infrared Without Detecting Any Infrared Light",
+      "hook": "Infrared cameras are expensive and noisy. A quantum trick lets you probe an object with infrared photons you never detect, reading the result off a cheap silicon camera in visible light.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "card_3d6a44",
+      "slug": "is-light-a-wave-or-particle",
+      "type": "concept",
+      "title": "Is Light a Wave or a Particle?",
+      "hook": "Light behaves like a wave in some experiments and like a stream of particles in others — and the surprising answer is that it's both.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_090b25",
+      "slug": "lenses-and-mirrors",
+      "type": "concept",
+      "title": "How Lenses and Mirrors Make Images",
+      "hook": "A magnifying glass, your eye, a camera, and a telescope all do one trick: steer light rays to a single focus so they form an image.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_bbcba7#0",
+      "format": "quiz",
+      "prompt": "What sets the classical resolution limit of a telescope?",
+      "choices": [
+        {
+          "text": "The ratio of the observing wavelength to the telescope's diameter",
+          "correct": true
+        },
+        {
+          "text": "The total number of photons collected per second",
+          "correct": false
+        },
+        {
+          "text": "The temperature of the detector",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThat ratio is the diffraction limit. It is why astronomers keep building bigger\nmirrors and longer interferometric baselines.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bbcba7#1",
+      "format": "flip",
+      "prompt": "Why isn't the diffraction limit the last word on resolution?",
+      "back_html": "\u003cp\u003eIt describes what direct intensity imaging can recover. Quantum-optimal measurement\nschemes extract information direct imaging throws away, beating that limit.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bbcba7#2",
+      "format": "quiz",
+      "prompt": "According to the review, what mainly stands between quantum telescopes and routine use?",
+      "choices": [
+        {
+          "text": "Practical technology — detectors, phase stability, losses",
+          "correct": true
+        },
+        {
+          "text": "A missing theoretical proof that super-resolution is possible",
+          "correct": false
+        },
+        {
+          "text": "A lack of astronomical targets worth the resolution",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe theory is settled and lab demonstrations exist, including a first on-sky result.\nThe authors frame the remaining gap as engineering.\u003c/p\u003e"
+    }
+  ]
+}

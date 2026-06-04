@@ -1,0 +1,110 @@
+{
+  "id": "card_ac020e",
+  "slug": "atomic-superleak-filters-superfluid",
+  "type": "paper",
+  "title": "An Atomic 'Superleak' That Lets Only the Superfluid Through",
+  "hook": "A superfluid is part frictionless fluid, part ordinary fluid. Physicists built a filter for ultracold atoms that passes the frictionless part 500 times faster than the normal part.",
+  "key_points": [
+    "Below a critical temperature, a fluid behaves like two mixed parts: a frictionless superfluid and a normal component.",
+    "A superleak lets the superfluid pass while blocking normal flow — long sought in ultracold atomic gases.",
+    "The team used an optical superlattice: the superfluid tunnels through coherently (Josephson transport).",
+    "The normal part responds slowly, giving a measured flow-rate contrast of about 500.",
+    "Repeated filtering purified the superfluid, with driven oscillations sustained for up to 100 cycles."
+  ],
+  "content_html": "\u003cp\u003eCool certain fluids far enough and they behave like two fluids at once: a frictionless superfluid\nand an ordinary \u0026quot;normal\u0026quot; component mixed through it. A superleak is a filter that lets only the\nsuperfluid squeeze through. It's a classic tool for liquid helium, but building one for ultracold\natomic gases had stayed out of reach.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn a preprint, Wan-Ling Yang, Bing Yang and colleagues report doing it with an optical\nsuperlattice — a landscape of light that the atoms must cross. The superfluid tunnels through\ncoherently (Josephson transport), while the normal component responds slowly, giving a flow-rate\ncontrast of about 500. The authors use that selectivity to repeatedly strip out the normal part\nand purify the superfluid, sustaining driven oscillations for up to 100 cycles, and pitch it as\na controllable tool for steering transport and thermodynamics in quantum fluids.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Wan-Ling Yang",
+      "Shao-Bo Liu",
+      "Xiang Luo",
+      "Chao Yang",
+      "Hai-Lin Li",
+      "Yu-Zhou Yang",
+      "Yong-Kui Wang",
+      "Bing Yang"
+    ],
+    "url": "https://arxiv.org/abs/2610.31185",
+    "published_at": "2026-10-22",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "fluids-pressure",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-26",
+  "date": "2026-10-22",
+  "related": [
+    {
+      "id": "card_778211",
+      "slug": "turbulence-in-quantum-gases",
+      "type": "paper",
+      "title": "Turbulence, but every whirlpool is the same size",
+      "hook": "Stir a superfluid and it can't swirl however it likes — circulation comes in fixed, indivisible units. That makes ultracold gases the cleanest lab for physics' oldest unsolved problem.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "card_d18019",
+      "slug": "bose-einstein-condensate",
+      "type": "news",
+      "title": "The Fifth State of Matter, Made in Space",
+      "hook": "Chill a gas to a hair above absolute zero and its atoms stop acting like a crowd and merge into one quantum entity. In orbit, weightlessness lets that strange state last even longer.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-23"
+    },
+    {
+      "id": "card_02ca0c",
+      "slug": "absolute-zero",
+      "type": "concept",
+      "title": "Absolute Zero: The Coldest Possible Temperature",
+      "hook": "There's no limit to how hot things can get, but cold has a floor. At absolute zero, −273°C, particle motion bottoms out — and you can get achingly close but never quite reach it.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_ac020e#0",
+      "format": "flip",
+      "prompt": "What does a superleak do?",
+      "back_html": "\u003cp\u003eIt lets the \u003cstrong\u003esuperfluid\u003c/strong\u003e component of a fluid flow through while suppressing the \u003cstrong\u003enormal\u003c/strong\u003e\ncomponent — a filter that separates the two.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ac020e#1",
+      "format": "quiz",
+      "prompt": "Why does the superfluid pass through the optical superlattice so much faster?",
+      "choices": [
+        {
+          "text": "It moves by coherent Josephson tunneling, while the normal part responds slowly",
+          "correct": true
+        },
+        {
+          "text": "Its atoms are lighter than those in the normal component",
+          "correct": false
+        },
+        {
+          "text": "The lattice heats the normal component until it evaporates",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe superfluid undergoes coherent Josephson transport; the normal component's response is\nslow and thermodynamically limited, yielding a ~500× flow-rate contrast.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ac020e#2",
+      "format": "flip",
+      "prompt": "What could the team do with the 500× flow contrast?",
+      "back_html": "\u003cp\u003eRepeatedly \u003cstrong\u003efilter out the normal component\u003c/strong\u003e and dynamically purify the superfluid, while\nkeeping driven oscillations going for up to 100 cycles.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "card_64aea4",
+  "slug": "atom-mediated-quantum-interconnect",
+  "type": "paper",
+  "title": "One Atom Fixes the Quantum Networking Bottleneck",
+  "hook": "Linking two quantum processors normally needs both to emit a photon at the same instant. Park a single atom in the middle and they can take turns instead.",
+  "key_points": [
+    "Scaling past one processor requires distributing entanglement between modules over optical photons.",
+    "Standard linear-optics fusion gates need two photons to arrive simultaneously and be indistinguishable.",
+    "That makes the entanglement rate scale with the square of a typically small photon-delivery probability.",
+    "Here a single atom in a high-finesse cavity performs a near-deterministic photon-atom controlled-Z gate.",
+    "The atom holds entanglement with processor one while waiting for a photon from processor two — asynchronously.",
+    "Rate then scales linearly, not quadratically, and the photons need not be indistinguishable."
+  ],
+  "content_html": "\u003cp\u003eQuantum computers will eventually have to be networked: one processing unit only gets you so far, and past that point you need to distribute entanglement between modules. Optical photons are the obvious messenger. The usual way to consume them is a linear-optics type-II fusion gate, which performs a Bell-state measurement on one photon from each processor — and that is where the trouble starts.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eFusion gates demand that both photons show up at the detector simultaneously and be genuinely indistinguishable. Since each processor only delivers a photon with some modest probability, requiring two at once means the entanglement rate scales with the square of that small number. Photon distinguishability then eats into the fidelity of whatever survives.\u003c/p\u003e\n\u003cp\u003eRaskop and colleagues analyse an alternative that uses memory instead of coincidence. A single atom trapped in a high-finesse cavity performs a near-deterministic photon-atom controlled-Z gate. Detect and measure a photon from the first processor and you have heralded entanglement between that processor and the atom; the atom simply holds it while the same procedure runs with the second processor. Reading out the atomic qubit at the end completes the link between the two processors. Because the atom mediates everything, the photons never have to be indistinguishable, and because nothing has to happen simultaneously, the rate scales linearly rather than quadratically with photon-arrival probability across a wide parameter range. The authors work out rates under realistic conditions, accounting for decay of the first link and decoherence from unheralded photon interactions, and argue the nanosecond-scale gate and readout buy orders of magnitude over linear optics.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jérémy Raskop",
+      "Nadav Kandel",
+      "Yaniv Amichy",
+      "Yaron Jarach",
+      "Tal Kanonich",
+      "Andrei Militaru",
+      "Johannes Fink",
+      "Barak Dayan"
+    ],
+    "url": "https://arxiv.org/abs/2609.21961",
+    "published_at": "2026-09-18",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech"
+  ],
+  "tags": [
+    "paper",
+    "efficiency"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_80bcaa",
+      "slug": "scale-up-or-scale-out-quantum",
+      "type": "paper",
+      "title": "Quantum Computers Face the Scale-Up vs Scale-Out Choice",
+      "hook": "Datacentres learned to scale out by networking many machines. For quantum processors that choice costs dearly — a stress test finds distributed designs pay up to an exponential space-time penalty.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-20"
+    },
+    {
+      "id": "card_4c996d",
+      "slug": "distributed-quantum-error-correction",
+      "type": "paper",
+      "title": "Error Correction Across Two Separate Machines",
+      "hook": "A useful quantum computer will be too big to fit in one box. Oxford physicists have now run error correction across two trapped-ion processors linked only by photons.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-11"
+    },
+    {
+      "id": "card_bc3515",
+      "slug": "entanglement-swapping-shares-a-live-fibre",
+      "type": "paper",
+      "title": "Entanglement Swapping Down a Fibre Already Carrying 10 Gbps",
+      "hook": "The quantum internet won't get its own cables. This five-node relay swapped entanglement over 40km of fibre while ordinary 10 Gbps data ran through the very same strands.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_08aa81",
+      "slug": "teleportation-over-hollow-core-fibre",
+      "type": "paper",
+      "title": "Quantum Teleportation Down a Fibre That's Mostly Empty Space",
+      "hook": "A quantum state was teleported across a deployed city fibre network while ordinary data traffic blasted through the same strands — because the fibre's core is hollow.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-28"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_64aea4#0",
+      "format": "quiz",
+      "prompt": "Why does a linear-optics Bell-state measurement give a quadratic entanglement rate?",
+      "choices": [
+        {
+          "text": "Both photons must arrive and be detected together, so the small delivery probability enters twice",
+          "correct": true
+        },
+        {
+          "text": "Each photon must be measured twice",
+          "correct": false
+        },
+        {
+          "text": "Linear optics doubles the loss in the fibre",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe scheme heralds only when both photons show up at once. Multiply one small probability\nby another and the rate falls off as its square.\u003c/p\u003e"
+    },
+    {
+      "id": "card_64aea4#1",
+      "format": "flip",
+      "prompt": "How does a single trapped atom make the interconnect asynchronous?",
+      "back_html": "\u003cp\u003eDetecting a photon from the first processor heralds entanglement with the atom. The atom\n\u003cstrong\u003estores\u003c/strong\u003e it while the process repeats with the second processor.\u003c/p\u003e"
+    },
+    {
+      "id": "card_64aea4#2",
+      "format": "flip",
+      "prompt": "Why does atom-mediated entanglement remove the indistinguishability requirement?",
+      "back_html": "\u003cp\u003eThe atom, not photon interference, mediates the link — so the two processors' photons never\nhave to be identical, killing a major source of infidelity.\u003c/p\u003e"
+    }
+  ]
+}

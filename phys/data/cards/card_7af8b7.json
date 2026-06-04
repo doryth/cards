@@ -1,0 +1,87 @@
+{
+  "id": "card_7af8b7",
+  "slug": "time-crystal-from-negative-moment-of-inertia",
+  "type": "paper",
+  "title": "A Time Crystal That Spins Because Its Inertia Is Negative",
+  "hook": "Frank Wilczek, who proposed time crystals, returns with a model where quantum fluctuations give a system negative moment of inertia — so its lowest-energy state is one that spontaneously rotates.",
+  "key_points": [
+    "In an idealized model, quantum field fluctuations produce a negative moment of inertia.",
+    "With negative inertia, rotating lowers the energy — so the ground state spins on its own.",
+    "That ground state breaks continuous time-translation symmetry without any external drive: a time crystal.",
+    "It sidesteps known no-go theorems because quantum energy density need not be positive locally."
+  ],
+  "content_html": "\u003cp\u003eA time crystal repeats in time the way an ordinary crystal repeats in space. Frank Wilczek proposed the\nidea, but no-go theorems seemed to rule out the purest version — a system whose ground state breaks\ntime-translation symmetry on its own. Most time crystals realized since are driven: kicked periodically\nfrom outside.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMaxim Chernodub and Wilczek now describe an idealized model in which quantum field fluctuations give a\nsystem a negative moment of inertia. With negative inertia, spinning lowers the energy, so the\nthermodynamic ground state is a spontaneously rotating phase that breaks continuous time-translation\nsymmetry without external driving. The authors discuss briefly how the model evades the no-go theorems,\nwith the key enabler being that quantum energy density need not be positive everywhere. It's a\ntheoretical model, not an experiment.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Maxim Chernodub",
+      "Frank Wilczek"
+    ],
+    "url": "https://arxiv.org/abs/2612.13670",
+    "published_at": "2026-12-08",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "rotational-motion"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-10",
+  "date": "2026-12-08",
+  "related": [
+    {
+      "id": "card_e40e72",
+      "slug": "time-crystals-synchronize",
+      "type": "news",
+      "title": "Separate Time Crystals Fall Into Step",
+      "hook": "Like pendulum clocks on a shared wall drifting into the same beat, time crystals inside a semiconductor lock their rhythms — even when 40 micrometers apart.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-24"
+    },
+    {
+      "id": "card_8c8155",
+      "slug": "rydberg-time-crystal-ultralong-lifetime",
+      "type": "paper",
+      "title": "A Time Crystal That Kept Ticking for Nearly 17 Hours",
+      "hook": "Time crystals oscillate forever without needing energy input to keep going — in theory. A new Rydberg-atom version kept its rhythm for almost 17 hours, orders of magnitude longer than any before it.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_7af8b7#0",
+      "format": "flip",
+      "prompt": "Why would a negative moment of inertia make a system spin in its ground state?",
+      "back_html": "\u003cp\u003eWith negative inertia, rotating lowers the energy instead of raising it, so the lowest-energy\nstate is a spontaneously rotating one.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7af8b7#1",
+      "format": "quiz",
+      "prompt": "What enables this model to evade the no-go theorems against equilibrium time crystals?",
+      "choices": [
+        {
+          "text": "In quantum theory, energy density need not be positive locally",
+          "correct": true
+        },
+        {
+          "text": "The system is driven by an external periodic laser",
+          "correct": false
+        },
+        {
+          "text": "It operates far above room temperature",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe authors identify locally negative quantum energy density as the key mechanism; the time crystal\nforms without external driving.\u003c/p\u003e"
+    }
+  ]
+}

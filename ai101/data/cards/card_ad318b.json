@@ -1,0 +1,98 @@
+{
+  "id": "card_ad318b",
+  "slug": "watermarked-ai-proteins",
+  "type": "news",
+  "title": "Google Finds a Way to Watermark AI-Designed Proteins",
+  "hook": "Watermarks aren't just for AI images and text. Google has found a way to tag proteins designed by AI — a tool aimed at biosecurity.",
+  "key_points": [
+    "Google developed a way to watermark proteins designed by AI, per Ars Technica.",
+    "The goal is biosecurity: helping trace where an AI-designed protein came from.",
+    "It works with a popular AI protein design tool.",
+    "It extends the watermark idea from AI text and images into biology."
+  ],
+  "content_html": "\u003cp\u003eGoogle has figured out how to watermark proteins designed by AI, Ars Technica's John Timmer reports. It's intended to help with biosecurity, and it works with a popular AI protein design tool.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eYou've probably heard of watermarks on AI images and text: hidden signals that let someone check whether an AI made something. This carries the idea into biology. AI tools now make it much easier to design new proteins, which is great for medicine and research but raises worries about misuse. A watermark could help trace a designed protein back to the tool that made it. Ars has the details on how it works and its limits.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "John Timmer"
+    ],
+    "url": "https://arstechnica.com/science/2026/09/google-figures-out-how-to-watermark-ai-designed-proteins",
+    "published_at": "2026-09-30",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "spotting-ai",
+    "ai-news",
+    "ai-healthcare"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-01",
+  "date": "2026-09-30",
+  "related": [
+    {
+      "id": "card_578ae3",
+      "slug": "ai-bioweapon-safeguards",
+      "type": "news",
+      "title": "AI Rivals Unite to Guard Against AI-Aided Bioweapons",
+      "hook": "Fierce competitors in AI set their rivalries aside to ask Congress for tougher rules — so their own tools can't be used to help build biological weapons.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d7d1dd",
+      "slug": "genome-models-design-viruses",
+      "type": "news",
+      "title": "AI Designed Viruses That Don't Exist in Nature",
+      "hook": "Researchers used genome models — a chatbot's idea, trained on DNA instead of text — to design bacteria-killing viruses unlike anything in nature. Promising medicine, and an obvious dual-use problem.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-06"
+    },
+    {
+      "id": "card_68958b",
+      "slug": "meta-content-seal-watermark",
+      "type": "news",
+      "title": "Meta Built Its Own AI Watermark Instead of Using the Shared One",
+      "hook": "Meta's new 'Content Seal' stamps an invisible mark on its AI images so they can be traced. The catch: Google already had a tool for that — and one shared standard works better than many.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-22"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_ad318b#0",
+      "format": "quiz",
+      "prompt": "What is Google's protein watermark mainly meant to help with?",
+      "choices": [
+        {
+          "text": "Biosecurity — tracing proteins designed with AI",
+          "correct": true
+        },
+        {
+          "text": "Making proteins taste better in food",
+          "correct": false
+        },
+        {
+          "text": "Copyright protection for drug companies",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eArs Technica reports the watermark is intended to help with biosecurity, as AI makes\ndesigning new proteins easier.\u003c/p\u003e"
+    },
+    {
+      "id": "card_ad318b#1",
+      "format": "flip",
+      "prompt": "How does this protein watermark relate to watermarks on AI images or text?",
+      "back_html": "\u003cp\u003eSame idea, different medium: a hidden mark that shows something came from an AI\ntool, applied here to designed proteins instead of pictures or words.\u003c/p\u003e"
+    }
+  ]
+}

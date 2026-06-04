@@ -1,0 +1,110 @@
+{
+  "id": "card_80b0d1",
+  "slug": "gw250114-quadratic-ringdown-mode",
+  "type": "paper",
+  "title": "Measuring Gravity's Echo of Itself",
+  "hook": "A merged black hole rings like a bell — and general relativity predicts some tones come from the others interacting. A first measurement of that coupling from GW250114 matches Einstein.",
+  "key_points": [
+    "A newborn black hole 'rings down', emitting gravitational waves at characteristic frequencies called quasi-normal modes.",
+    "Quadratic modes arise from gravity's nonlinearity: linear modes interacting with each other.",
+    "Theory predicts a quadratic mode's amplitude scales with its parents' amplitudes times a spin-dependent coefficient.",
+    "The team inferred that coefficient for the 220×220 mode from the GW250114 ringdown.",
+    "Result agrees with relativity predictions (no deviation beyond 1.3 sigma), but can't yet pin down the spin dependence."
+  ],
+  "content_html": "\u003cp\u003eWhen two black holes merge, the new black hole settles down by \u0026quot;ringing\u0026quot; — shedding gravitational waves at a set of characteristic frequencies called quasi-normal modes. Most of that ringing is linear, but because gravity is nonlinear, the modes can also interact and create quadratic modes. Yuxin Yang, Changfu Shi and Yi-Ming Hu report on arXiv a first direct measurement of how strongly those interactions couple.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eSecond-order black hole perturbation theory predicts that a quadratic mode's amplitude equals the product of its parent modes' amplitudes times a coupling coefficient that depends on the remnant's spin. The authors modeled the ringdown of the loud event GW250114 with the 220 and 221 linear modes plus the 220×220 quadratic mode, and used Bayesian inference to extract that coefficient. It agrees with both numerical-relativity fits and perturbation theory, with no comparison off by more than 1.3 sigma. The data aren't yet sharp enough to tell the competing spin-dependent predictions apart, but the measurement sets a baseline for testing gravity's nonlinear behavior in future detections.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yuxin Yang",
+      "Changfu Shi",
+      "Yi-Ming Hu"
+    ],
+    "url": "https://arxiv.org/abs/2609.28953",
+    "published_at": "2026-09-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-28",
+  "date": "2026-09-24",
+  "related": [
+    {
+      "id": "card_b01732",
+      "slug": "ringdown-test-of-black-hole-no-hair",
+      "type": "paper",
+      "title": "Precision Ringdown Measurements of Binary Black Hole Remnants",
+      "hook": "After two black holes merge, the remnant 'rings' like a struck bell — general relativity says that tone depends only on its mass and spin. A sharper measurement says: still true.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_921259",
+      "slug": "black-holes",
+      "type": "concept",
+      "title": "Black Holes",
+      "hook": "A black hole is a place where gravity wins so completely that nothing — not even light — can escape once it crosses the edge called the event horizon.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_78e07c",
+      "slug": "gravitational-waves",
+      "type": "concept",
+      "title": "Gravitational Waves: Ripples in Spacetime",
+      "hook": "When black holes collide, they shake the fabric of spacetime itself, sending out ripples that stretch and squeeze everything they pass — by less than the width of a proton.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_80b0d1#0",
+      "format": "flip",
+      "prompt": "What is a quadratic quasi-normal mode in a black hole ringdown?",
+      "back_html": "\u003cp\u003eA tone produced by gravity's nonlinearity — linear ringdown modes interacting — so its\namplitude scales with the product of its parent modes' amplitudes.\u003c/p\u003e"
+    },
+    {
+      "id": "card_80b0d1#1",
+      "format": "quiz",
+      "prompt": "What did the GW250114 analysis find about the 220×220 coupling coefficient?",
+      "choices": [
+        {
+          "text": "It is consistent with general relativity's predictions",
+          "correct": true
+        },
+        {
+          "text": "It deviates from general relativity by more than 5 sigma",
+          "correct": false
+        },
+        {
+          "text": "It precisely fixes the remnant black hole's spin dependence",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNo comparison deviated by more than 1.3 sigma, but the data can't yet distinguish among the\nspin-dependent predictions — a baseline for sharper future tests.\u003c/p\u003e"
+    }
+  ]
+}

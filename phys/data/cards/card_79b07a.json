@@ -1,0 +1,107 @@
+{
+  "id": "card_79b07a",
+  "slug": "untargeted-low-frequency-frb",
+  "type": "paper",
+  "title": "The First Fast Radio Burst Nobody Was Looking For Below 300 MHz",
+  "hook": "Every previous sub-300 MHz burst came from staring at a source already known to flash. A wide-field survey just caught one blind — and the rate matches high frequencies.",
+  "key_points": [
+    "Thousands of fast radio bursts are known above 400 MHz; confirmed detections below 300 MHz were essentially one, and that one was a targeted follow-up of FRB 20180916B.",
+    "Low frequencies are hard: dispersive delay stretches to tens of seconds and scattering smears the pulse, making standard searches computationally prohibitive.",
+    "The Murchison Widefield Array found this burst in a wide-field, imaging-based survey — not by pointing at a known repeater.",
+    "The implied burst rate is consistent with the rate measured at higher frequencies.",
+    "That undercuts models where severe scattering or absorption explains the previous low-frequency drought.",
+    "Low-frequency surveys therefore look like a viable, unbiased probe of FRB populations and their local environments."
+  ],
+  "content_html": "\u003cp\u003eFast radio bursts are millisecond flashes of radio light from outside our galaxy, and nobody yet knows what makes them. Several thousand are on the books above 400 MHz. Below 300 MHz there was, until now, exactly one confirmed — and it was found by a LOFAR campaign deliberately pointed at FRB 20180916B, a source already known to flash at higher frequencies. That is a bad way to learn about a population: you only ever see the objects you already knew about.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eA team led by Cristian Di Pietrantonio reports the first non-targeted detection below 300 MHz, made with the Murchison Widefield Array in a wide-field, imaging-based survey. The reason low frequencies had resisted is physical and computational at once: dispersion stretches the pulse arrival across tens of seconds and scattering smears it, which blows up the cost of conventional searching. Imaging the whole field sidesteps that.\u003c/p\u003e\n\u003cp\u003eThe payoff is the rate. The burst implies an FRB rate consistent with what is measured at higher frequencies — so the old shortage was a search problem, not evidence that bursts get scattered or absorbed away down there. The authors argue this opens low-frequency surveys as an unbiased route to large FRB samples, and one particularly sensitive to what surrounds the sources, since it is exactly that local environment that does the scattering. Preprint on arXiv.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Cristian Di Pietrantonio",
+      "Marcin Sokolowski",
+      "Clancy W. James",
+      "N. D. Ramesh Bhat",
+      "Randall Wayth"
+    ],
+    "url": "https://arxiv.org/abs/2609.17275",
+    "published_at": "2026-09-15",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "astrophysics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-17",
+  "date": "2026-09-15",
+  "related": [
+    {
+      "id": "card_9d6f94",
+      "slug": "fast-radio-bursts-track-star-formation",
+      "type": "paper",
+      "title": "Fast Radio Bursts Follow Star Formation Almost Instantly",
+      "hook": "Mysterious millisecond flashes from across the universe closely track where new stars are being born — with almost no time lag, ruling out one of the leading theories of what causes them.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-10"
+    },
+    {
+      "id": "card_3070ad",
+      "slug": "frb-121102-white-dwarf-merger",
+      "type": "paper",
+      "title": "The Famous Repeating Radio Burst May Not Be a Magnetar After All",
+      "hook": "FRB 121102's engine is only about 60 years old and far too powerful for magnetic decay. The gas around it looks nothing like supernova debris — pointing instead at a white dwarf merger.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "card_bc9454",
+      "slug": "long-period-radio-transients",
+      "type": "news",
+      "title": "Cracking the Long-Period Radio Transient Mystery",
+      "hook": "Some cosmic signals pulse every hour or so — far too slow for the usual suspects. Astronomers traced one to a white dwarf feeding off its companion star.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-02"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_79b07a#0",
+      "format": "flip",
+      "prompt": "Why are fast radio bursts so hard to find at low radio frequencies?",
+      "back_html": "\u003cp\u003eDispersive delay grows to \u003cstrong\u003etens of seconds\u003c/strong\u003e and scattering smears the pulse, so\nconventional search techniques become computationally prohibitive at those\nfrequencies.\u003c/p\u003e"
+    },
+    {
+      "id": "card_79b07a#1",
+      "format": "quiz",
+      "prompt": "What makes this Murchison Widefield Array detection different from the earlier sub-300 MHz one?",
+      "choices": [
+        {
+          "text": "It came from a non-targeted wide-field survey, not a campaign aimed at a known repeater",
+          "correct": true
+        },
+        {
+          "text": "It was the first FRB ever detected at any frequency",
+          "correct": false
+        },
+        {
+          "text": "It was found with a targeted follow-up of FRB 20180916B",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe only prior confirmed detection below 300 MHz was a LOFAR campaign pointed at\nFRB 20180916B — a source already known to burst. This one was found blind.\u003c/p\u003e"
+    },
+    {
+      "id": "card_79b07a#2",
+      "format": "flip",
+      "prompt": "What does the measured burst rate imply about earlier low-frequency non-detections?",
+      "back_html": "\u003cp\u003eThe rate matches what is seen above 400 MHz, which argues \u003cstrong\u003eagainst\u003c/strong\u003e models blaming\nsevere scattering or absorption for the drought — the bursts were there; the searches\nwere the bottleneck.\u003c/p\u003e"
+    }
+  ]
+}

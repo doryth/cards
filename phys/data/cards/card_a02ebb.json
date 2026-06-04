@@ -1,0 +1,110 @@
+{
+  "id": "card_a02ebb",
+  "slug": "frbs-alone-measure-dark-energy",
+  "type": "paper",
+  "title": "Fast Radio Bursts Weigh In on Dark Energy — On Their Own",
+  "hook": "Fast radio bursts have long been pitched as a dark energy probe. Using 125 localized bursts, a team now pins matter density and dark energy's equation of state from FRBs alone.",
+  "key_points": [
+    "First simultaneous measurement of matter density and dark energy's equation of state (w) using only FRB data.",
+    "Method models each burst's dispersion measure — how much intervening electrons delay the signal — as a function of cosmology.",
+    "From 125 localized FRBs (redshift 0.1 to 2.1): matter density about 0.33 and w about -0.80, with wide error bars.",
+    "FRBs show a positive matter-density/w degeneracy, opposite to the anticorrelation from Type Ia supernovae.",
+    "That opposite tilt makes FRBs a complementary check on dark energy as samples grow."
+  ],
+  "content_html": "\u003cp\u003eFast radio bursts — millisecond flashes of radio waves from distant galaxies — are slowed by every free electron they pass on the way to Earth, so their delays encode how much stuff lies between us and them, and how the universe has expanded. They are often advertised as a dark energy probe, but until now no valid constraint on dark energy had come from FRB data alone. Yi-Ying Wang, Yi-Zhong Fan and colleagues report the first.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eUsing a fast-growing sample of 125 bursts localized to host galaxies between redshifts 0.1 and 2.1, the team built a model in which both the average and the scatter of the cosmic dispersion measure respond self-consistently to cosmology, combining an emulator for the nonlinear matter power spectrum with a physical prescription for where electrons sit. Under a flat wCDM model they find matter density around 0.33 and w around -0.80 — loose, but obtained without outside priors on either parameter. The more interesting finding is the shape of the uncertainty: FRBs tie the two parameters together in the opposite direction from Type Ia supernovae, so the two probes can sharpen each other as FRB samples grow.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Yi-Ying Wang",
+      "Shi-Jie Gao",
+      "Chi Zhang",
+      "Yi-Zhong Fan"
+    ],
+    "url": "https://arxiv.org/abs/2611.25312",
+    "published_at": "2026-11-19",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-23",
+  "date": "2026-11-19",
+  "related": [
+    {
+      "id": "card_327064",
+      "slug": "frb-bao-hubble-and-baryons",
+      "type": "paper",
+      "title": "Fast Radio Bursts Plus BAO Weigh the Universe's Baryons and Expansion Rate",
+      "hook": "Radio bursts count the electrons along their path; BAO maps the geometry. Together they measure H0 and the baryon density without leaning on the CMB.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-11"
+    },
+    {
+      "id": "card_1d07ca",
+      "slug": "is-dark-energy-evolving",
+      "type": "paper",
+      "title": "Is Dark Energy Changing Over Time?",
+      "hook": "For decades dark energy looked like a constant. New galaxy-survey data hints it may evolve — and that would shift even our measured value of the cosmic expansion rate.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-03"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_a02ebb#0",
+      "format": "flip",
+      "prompt": "How can fast radio bursts measure cosmology?",
+      "back_html": "\u003cp\u003eTheir dispersion measure — the delay caused by electrons along the path — depends on cosmic\nexpansion and structure, so modeling it across many localized bursts constrains cosmological\nparameters.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a02ebb#1",
+      "format": "quiz",
+      "prompt": "Why are FRB constraints complementary to Type Ia supernova constraints?",
+      "choices": [
+        {
+          "text": "FRBs show a positive matter-density/w degeneracy, opposite to supernovae's anticorrelation",
+          "correct": true
+        },
+        {
+          "text": "FRBs measure w with much smaller error bars than supernovae",
+          "correct": false
+        },
+        {
+          "text": "FRBs and supernovae have identical degeneracies, so they double the data",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBecause the degeneracy directions differ, combining the two can break parameter\ndegeneracies — the paper highlights this as FRBs' key value.\u003c/p\u003e"
+    }
+  ]
+}

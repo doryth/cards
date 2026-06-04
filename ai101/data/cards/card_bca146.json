@@ -1,0 +1,107 @@
+{
+  "id": "card_bca146",
+  "slug": "doom-loop-unsealed-emails",
+  "type": "news",
+  "title": "'The Largest Theft of Labor in Human History' — In Their Own Emails",
+  "hook": "Unsealed documents in the New York Times case show Microsoft and OpenAI staff describing AI scraping as mass theft and warning of a 'doom loop' that starves the web that feeds them.",
+  "key_points": [
+    "Court documents unsealed in the NYT's suit against OpenAI and Microsoft quote the companies' own internal messages.",
+    "A Microsoft executive called AI scraping the 'largest theft of labor in human history.'",
+    "Internal documents warned of a 'doom loop': AI answers cut traffic to the sites the models learned from.",
+    "The 'doom loop' idea is the training-data version of 'Google Zero' — no clicks, no publisher, no new data.",
+    "Internal candour is legally potent: it's hard to argue nobody foresaw the harm."
+  ],
+  "content_html": "\u003cp\u003eCourt documents unsealed in the New York Times' lawsuit against OpenAI and Microsoft contain the companies' own words about what they were building. One Microsoft executive characterised AI scraping as the \u0026quot;largest theft of labor in human history.\u0026quot; Other internal material warned that the products would start a \u0026quot;doom loop\u0026quot; damaging the web itself.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe doom loop is a straightforward piece of arithmetic. AI assistants answer questions directly, so fewer people click through to the article the answer came from. Fewer clicks means less revenue for the publisher, which means fewer articles — and those articles were the training material. The industry shorthand for the traffic half of this is \u0026quot;Google Zero\u0026quot;; the internal documents extend it to the supply of information itself.\u003c/p\u003e\n\u003cp\u003eWhat makes the unsealing significant isn't that the argument is new — publishers have made it publicly for years. It's that the defendants made it privately, before the lawsuits. Legal fights over training data hinge partly on what the companies knew and when. An executive writing \u0026quot;theft\u0026quot; in an email is not a legal finding, and these are quotes selected in an adversarial process, but they narrow the space for arguing that the consequences were unforeseeable.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Terrence O’Brien",
+      "Ashley Belanger"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/997633/openai-microsoft-chatgpt-ai-new-york-times-doom-loop-theft-google-zero",
+    "published_at": "2026-09-18",
+    "license": "© The Verge (linked, not reproduced); see also Ars Technica coverage"
+  },
+  "topic_ids": [
+    "ai-ownership",
+    "ai-and-news",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "open-source",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_9882eb",
+      "slug": "openai-nyt-copyright-logs",
+      "type": "news",
+      "title": "OpenAI's Copyright Fight Takes a Turn Over Missing Logs",
+      "hook": "In its copyright fight with news organizations, OpenAI reportedly claimed it couldn't search its training data — while allegedly hiding and deleting billions of ChatGPT logs. That gap could cost it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "card_82f0f6",
+      "slug": "ai-and-the-news",
+      "type": "concept",
+      "title": "AI \u0026 the News",
+      "hook": "AI now writes news, fakes whole 'outlets,' and powers the feed deciding what you see. Staying informed increasingly means knowing how the sausage is made — and who made it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_efe310",
+      "slug": "who-owns-ai-output",
+      "type": "concept",
+      "title": "Who Owns AI's Output?",
+      "hook": "You typed the prompt, the AI made the image — so who owns it? The law is genuinely unsettled, and the answer depends on where you are and how much was really you.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_bca146#0",
+      "format": "flip",
+      "prompt": "What is the 'doom loop' described in these internal documents?",
+      "back_html": "\u003cp\u003eAI answers keep readers from clicking through to publishers; publishers lose revenue\nand shrink; the web that trained the models stops producing new material.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bca146#1",
+      "format": "quiz",
+      "prompt": "Why do internal emails matter so much in a case like this?",
+      "choices": [
+        {
+          "text": "They make it hard to argue the companies didn't foresee the harm",
+          "correct": true
+        },
+        {
+          "text": "They automatically prove copyright infringement occurred",
+          "correct": false
+        },
+        {
+          "text": "They replace the need for a judge to rule on the law",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eForeseeability and intent are contested in court. A company's own staff describing\nthe harm in plain language undercuts a claim that nobody saw it coming.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bca146#2",
+      "format": "flip",
+      "prompt": "Who described AI scraping as the 'largest theft of labor in human history'?",
+      "back_html": "\u003cp\u003eA Microsoft executive, in an internal message unsealed as part of the New York Times'\nlawsuit against OpenAI and Microsoft.\u003c/p\u003e"
+    }
+  ]
+}

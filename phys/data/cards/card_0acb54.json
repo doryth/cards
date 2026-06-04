@@ -1,0 +1,127 @@
+{
+  "id": "card_0acb54",
+  "slug": "babar-two-pion-muon-g-2",
+  "type": "paper",
+  "title": "BaBar Remeasures the Pion Pairs Behind the Muon g−2 Puzzle",
+  "hook": "The muon's magnetism can only be predicted if you know how often electrons and positrons make pion pairs. BaBar's new measurement of that number lands on the high side.",
+  "key_points": [
+    "The biggest uncertainty in the muon g−2 prediction is hadronic vacuum polarization, dominated by e+e- → π+π-.",
+    "BaBar remeasured that cross section from threshold to 1.4 GeV with its full 460 fb⁻¹ dataset.",
+    "Pions and muons were separated by their angular distributions, not particle ID as in the 2009 analysis.",
+    "Using the π+π-/μ+μ- ratio cancels many systematic uncertainties.",
+    "New result: 525.9 ± 3.5 (stat) ± 3.8 (syst) × 10⁻¹⁰ for the two-pion contribution in 0.3–1.4 GeV."
+  ],
+  "content_html": "\u003cp\u003eThe muon's magnetic moment is one of the sharpest tests of the Standard Model, but its prediction hinges on a messy ingredient: how virtual quarks and gluons briefly dress the muon, called hadronic vacuum polarization. In practice that piece is taken from data on how often electron–positron collisions produce hadrons, and the largest single contribution is e+e- → π+π-. Different experiments have disagreed on that number, which is a big reason the g−2 puzzle has been hard to settle.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe BaBar Collaboration now reports on arXiv a new measurement of the two-pion cross section from threshold to 1.4 GeV, using its full 460 fb⁻¹ dataset and the \u0026quot;initial-state radiation\u0026quot; trick: the collision radiates a photon first, scanning a range of lower energies. The cross section comes from the ratio of pion pairs to muon pairs, so many systematic errors cancel, and unlike BaBar's 2009 analysis, pions and muons are separated by their angular distributions rather than by particle identification. The resulting two-pion contribution to the muon anomaly is 525.9 ± 3.5 (stat) ± 3.8 (syst) × 10⁻¹⁰ (0.3–1.4 GeV); combining with the 2009 result gives 517.8 ± 2.4 ± 3.3 × 10⁻¹⁰. The collaboration compares both with other two-pion measurements and discusses how the old and new analyses correlate. (A companion arXiv paper, 2611.04596, presents the same result.)\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "BaBar Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2611.04621",
+    "published_at": "2026-11-03",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-11-05",
+  "date": "2026-11-03",
+  "related": [
+    {
+      "id": "card_bbad10",
+      "slug": "tau-lepton-magnetic-moment",
+      "type": "paper",
+      "title": "The Sharpest Look Yet at the Tau's Tiny Magnet",
+      "hook": "Every charged particle is a tiny magnet, and quantum jitters nudge its strength. Measuring that nudge tests the Standard Model — and CMS just made the best check yet for the tau lepton.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-22"
+    },
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_8608fa",
+      "slug": "muon-electric-dipole-moment-limit",
+      "type": "paper",
+      "title": "Is the Muon Lopsided? Still No Sign of It",
+      "hook": "A particle with a permanent electric dipole moment would violate time-reversal symmetry and point straight at new physics. Muon g-2 just squeezed the muon's limit tighter — and it stays at zero.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-11"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_305a5e",
+      "slug": "the-standard-model",
+      "type": "concept",
+      "title": "The Standard Model",
+      "hook": "Almost everything around you is built from a handful of particles obeying three forces — and one theory predicts it all with jaw-dropping precision, yet still can't explain gravity.",
+      "importance": 5,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_0acb54#0",
+      "format": "flip",
+      "prompt": "Why does a measurement of e+e- → π+π- matter for the muon's magnetic moment?",
+      "back_html": "\u003cp\u003eThe muon g−2 prediction includes hadronic vacuum polarization, which can't be computed simply\nand is taken from e+e- → hadrons data — dominated by the two-pion channel.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0acb54#1",
+      "format": "quiz",
+      "prompt": "What is the main methodological change in BaBar's 2026 two-pion analysis?",
+      "choices": [
+        {
+          "text": "Pions and muons are separated statistically by their angular distributions",
+          "correct": true
+        },
+        {
+          "text": "It uses a brand-new detector at higher energy",
+          "correct": false
+        },
+        {
+          "text": "It drops the muon reference channel entirely",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe 2009 analysis relied on particle identification; the new one uses the known, different angular\ndistributions, while still normalizing to μ+μ- so shared systematics cancel.\u003c/p\u003e"
+    },
+    {
+      "id": "card_0acb54#2",
+      "format": "quiz",
+      "prompt": "Why measure the π+π- rate as a ratio to μ+μ- events?",
+      "choices": [
+        {
+          "text": "Many systematic uncertainties are common to both and cancel",
+          "correct": true
+        },
+        {
+          "text": "Muons are needed to trigger the detector",
+          "correct": false
+        },
+        {
+          "text": "The ratio is directly the muon's g-factor",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBoth channels come from the same initial-state-radiation events, so effects like luminosity and\nradiation corrections largely cancel in the ratio.\u003c/p\u003e"
+    }
+  ]
+}

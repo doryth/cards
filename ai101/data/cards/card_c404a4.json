@@ -1,0 +1,96 @@
+{
+  "id": "card_c404a4",
+  "slug": "claude-plaid-personal-finance",
+  "type": "news",
+  "title": "Claude Can Now Read Your Bank Account (But Not Touch Your Money)",
+  "hook": "Anthropic's new Personal Finance feature links Claude to your bank and card accounts so it can answer 'where did my money go?' It can see two years of transactions, but it can't move a cent.",
+  "key_points": [
+    "Claude connects to bank and card accounts through Plaid, so it never sees your banking passwords.",
+    "Access is read-only: Claude can't move, manage, or invest money, and isn't designed to give investment advice.",
+    "It can see balances, credit limits, account names, and up to two years of transaction history.",
+    "Ask 'can I afford this trip?' or 'what bills are left before payday?' and it builds a category breakdown.",
+    "It's in beta for US Pro, Max, and Ultra subscribers; OpenAI launched a similar Plaid feature for ChatGPT in May."
+  ],
+  "content_html": "\u003cp\u003eAnthropic wants Claude to be your money explainer. A new Personal Finance feature, reported by The Verge's Jess Weatherbed, links Claude to your bank and card accounts through the Plaid platform. You can then ask questions like \u0026quot;where did my money go this month\u0026quot; or whether you can afford a big trip.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe guardrails are the interesting part. Access is read-only: Anthropic says Claude can't move, manage, or invest money, and it \u0026quot;isn't designed to give investment advice.\u0026quot; Plaid handles the connection, so Claude never sees your banking password. It can still see a lot, though: balances, credit limits, and up to two years of transactions. It's rolling out in beta to US Pro, Max, and Ultra subscribers, following a similar ChatGPT feature from OpenAI in May.\u003c/p\u003e\n\u003cp\u003eThat split matches the sensible rule for AI and money: it's useful for understanding your finances and risky for making decisions. Anthropic calls this \u0026quot;a first step\u0026quot; and says that for bigger money decisions, people are best served by Claude working alongside licensed professionals. Before connecting, decide whether the insight is worth sharing that much of your financial history.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jess Weatherbed"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance",
+    "published_at": "2026-11-05",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-money",
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-09",
+  "date": "2026-11-05",
+  "related": [
+    {
+      "id": "card_db84a0",
+      "slug": "ai-and-your-money",
+      "type": "concept",
+      "title": "AI \u0026 Your Money",
+      "hook": "AI is a great explainer of money and a decent budgeting helper — but a risky advisor. Use it to understand your finances, not to make the calls or to hand over your account details.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_db84a0",
+      "slug": "ai-and-your-money",
+      "type": "concept",
+      "title": "AI \u0026 Your Money",
+      "hook": "AI is a great explainer of money and a decent budgeting helper — but a risky advisor. Use it to understand your finances, not to make the calls or to hand over your account details.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_c404a4#0",
+      "format": "quiz",
+      "prompt": "What can Claude's Personal Finance feature NOT do?",
+      "choices": [
+        {
+          "text": "Move or invest your money",
+          "correct": true
+        },
+        {
+          "text": "See up to two years of your transactions",
+          "correct": false
+        },
+        {
+          "text": "Break down your spending by category",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAccess is read-only. Claude can see balances and transactions, but Anthropic says it can't\nmove, manage, or invest money.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c404a4#1",
+      "format": "flip",
+      "prompt": "Why does connecting through Plaid matter for your security?",
+      "back_html": "\u003cp\u003ePlaid handles the bank connection, so Claude never sees your banking passwords and your bank\ndoesn't have unvetted AI bots crawling your accounts.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c404a4#2",
+      "format": "flip",
+      "prompt": "Even with read-only access, what do you hand over by connecting your accounts?",
+      "back_html": "\u003cp\u003eA detailed financial picture: balances, credit limits, account names, and up to two years of\ntransaction history.\u003c/p\u003e"
+    }
+  ]
+}

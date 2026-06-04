@@ -1,0 +1,118 @@
+{
+  "id": "card_074583",
+  "slug": "tdcosmo-2026-eleven-lenses",
+  "type": "paper",
+  "title": "Eleven Lensed Quasars Put the Hubble Constant at 71, With 3% Error",
+  "hook": "The lensed-quasar route to the expansion rate grew from three systems to eleven. Its answer, 71.1 km/s/Mpc, needs no distance ladder at all.",
+  "key_points": [
+    "TDCOSMO-2026 uses time delays in 11 strongly lensed quasars, analyzed blind, to measure H0 directly.",
+    "Flat ΛCDM result: H0 = 71.1 (+2.4/−2.3) km/s/Mpc, about 3% precision including the mass-sheet degeneracy.",
+    "JWST spectroscopy now gives spatially resolved stellar motions for most lenses, tightening the galaxy mass models.",
+    "Swapping the supernova matter-density prior for DESI DR2 BAO gives a fully consistent answer.",
+    "The authors say the tension with Planck holds even after dropping any single late-universe method from the mix."
+  ],
+  "content_html": "\u003cp\u003eWhen a massive galaxy lines up in front of a distant quasar, it splits the quasar into several images. Light along each path arrives at a slightly different time. Measure those delays, model how the lens galaxy's mass is distributed, and you have the Hubble constant in one step. The TDCOSMO collaboration's 2026 analysis applies that recipe to 11 lenses and gets \u003cstrong\u003eH0 = 71.1 (+2.4/−2.3) km/s/Mpc\u003c/strong\u003e, a 3.3% measurement. Adding the older SLACS and SL2S lens samples tightens it to 3.0%.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe step up from earlier work, including the three-lens JWST analysis, is mostly about mass modeling. Nine systems now have spatially resolved stellar kinematics, six of them from JWST-NIRSpec. Dynamical models are fit directly to those data instead of applying a correction factor to spherical models, and line-of-sight effects come from the Euclid Flagship simulations. The analysis was blind, and its quoted error explicitly includes the mass-sheet degeneracy, the field's best-known systematic.\u003c/p\u003e\n\u003cp\u003eA companion paper (\u003ca href=\"https://arxiv.org/abs/2610.14881\"\u003earXiv:2610.14881\u003c/a\u003e) sets this in the context of the Hubble tension. The authors note that only the traditional distance ladder is more precise among individual late-universe probes. They also report that combinations of independent late-time probes keep their disagreement with the Planck CMB prediction even with any one method removed.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "TDCOSMO Collaboration",
+      "Simon Birrer",
+      "Michele Cappellari",
+      "Frédéric Courbin",
+      "Christopher D. Fassnacht"
+    ],
+    "url": "https://arxiv.org/abs/2610.14781",
+    "published_at": "2026-10-10",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper",
+    "benchmark"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-15",
+  "date": "2026-10-10",
+  "related": [
+    {
+      "id": "card_7d45d8",
+      "slug": "tdcosmo-jwst-hubble-constant",
+      "type": "paper",
+      "title": "JWST Sharpens the Hubble Constant From Lensed Quasars",
+      "hook": "Three quasars, each split into four images by a galaxy in front. Re-modeled with JWST optics, they pin the expansion rate at 73.5 — on the high side of the Hubble tension.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "card_0ac579",
+      "slug": "hubble-tension",
+      "type": "paper",
+      "title": "The Hubble Tension: Cosmology's Stubborn Crisis",
+      "hook": "Two trustworthy ways of measuring how fast the universe expands keep disagreeing — and a decade of cross-checks has only hardened the gap into a genuine crisis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    },
+    {
+      "id": "card_327064",
+      "slug": "frb-bao-hubble-and-baryons",
+      "type": "paper",
+      "title": "Fast Radio Bursts Plus BAO Weigh the Universe's Baryons and Expansion Rate",
+      "hook": "Radio bursts count the electrons along their path; BAO maps the geometry. Together they measure H0 and the baryon density without leaning on the CMB.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-10-11"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_0ac579",
+      "slug": "hubble-tension",
+      "type": "paper",
+      "title": "The Hubble Tension: Cosmology's Stubborn Crisis",
+      "hook": "Two trustworthy ways of measuring how fast the universe expands keep disagreeing — and a decade of cross-checks has only hardened the gap into a genuine crisis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_074583#0",
+      "format": "flip",
+      "prompt": "Why does a lensed-quasar measurement of H0 matter for the Hubble tension?",
+      "back_html": "\u003cp\u003eIt is a one-step measurement from time delays and lens mass models, with no Cepheids or\nsupernova distance ladder involved, so it checks the late-universe value with independent\nsystematics.\u003c/p\u003e"
+    },
+    {
+      "id": "card_074583#1",
+      "format": "quiz",
+      "prompt": "What did TDCOSMO-2026 change most to sharpen its lens mass models?",
+      "choices": [
+        {
+          "text": "Spatially resolved stellar motions, largely from JWST spectroscopy",
+          "correct": true
+        },
+        {
+          "text": "Calibrating each lens galaxy with Cepheid variables",
+          "correct": false
+        },
+        {
+          "text": "Replacing time delays with supernova brightness",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eResolved kinematics, now available for nine of the eleven systems, constrain how mass is\nspread through each lens galaxy, which is the main limit on time-delay cosmography.\u003c/p\u003e"
+    },
+    {
+      "id": "card_074583#2",
+      "format": "flip",
+      "prompt": "What does the companion paper conclude about the tension with Planck?",
+      "back_html": "\u003cp\u003eCombining independent late-universe probes, the authors find that the tension with the\nPlanck CMB prediction survives even when any single method (supernovae, Cepheids, or the\ntip of the red giant branch) is left out.\u003c/p\u003e"
+    }
+  ]
+}

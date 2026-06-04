@@ -1,0 +1,120 @@
+{
+  "id": "card_aa849b",
+  "slug": "kerr-cat-qubits-minutes-long-bit-flips",
+  "type": "paper",
+  "title": "Cat Qubits That Don't Flip for Minutes",
+  "hook": "A superconducting 'cat' qubit held its bit for 450 seconds — over five orders of magnitude beyond earlier demos — by turning the qubit's own nonlinearity into a refrigerator.",
+  "key_points": [
+    "Cat qubits store a bit in two opposite coherent states of an oscillator, so bit flips are exponentially suppressed.",
+    "That strong noise bias makes quantum error correction more hardware-efficient.",
+    "In Kerr-cat qubits, stray excitations used to cause well-to-well switching, capping bit-flip times at milliseconds.",
+    "Making an intra-well transition resonant with a lossy readout mode dumps those excitations — autonomous cooling.",
+    "Bit-flip times reached 450 s, with fast Z gates and readout errors below 10⁻⁶ per shot."
+  ],
+  "content_html": "\u003cp\u003eQuantum error correction gets much cheaper if a qubit's errors are lopsided. Cat qubits are built for that: they encode 0 and 1 as two opposite coherent states of a superconducting oscillator, so bit flips are exponentially suppressed as the photon number grows while phase flips rise only linearly. Kerr-cat qubits confine those states in a driven double-well potential that allows fast control — but stray excitations could hop the state between wells, capping bit-flip times at milliseconds.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eSergey Hazanov and colleagues report on arXiv that the same nonlinear interaction that builds the double well can also cool those excitations. Tuning an intra-well transition into resonance with a lossy readout mode transfers excitations out of the qubit, where they are dissipated — confirmed with spectroscopy and relaxation measurements. With that leak in place, they observe the predicted exponential scaling of bit-flip time with photon number up to 450 seconds, more than five orders of magnitude beyond previous demonstrations. Phase-flip rates stay consistent with ordinary photon loss at operating points with seconds-long bit-flip times, fast Z gates leave the protection intact, and single-shot readout has a bit-flip probability below 10⁻⁶. It's a strong case that biased-noise qubits can deliver the asymmetry error-correcting architectures want.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Sergey Hazanov",
+      "Mikhail Svintsov",
+      "Uri Goldblatt",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2611.04868",
+    "published_at": "2026-11-03",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-11-05",
+  "date": "2026-11-03",
+  "related": [
+    {
+      "id": "card_a4b53c",
+      "slug": "schrodinger-cat-from-quantum-parts",
+      "type": "news",
+      "title": "A Schrödinger's Cat Built From Quantum Parts",
+      "hook": "Cat states usually superpose two near-classical blobs of motion. Oxford built one from purely quantum ingredients — and could sculpt the superposition into almost any shape.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-15"
+    },
+    {
+      "id": "card_327d2c",
+      "slug": "silicon-spin-qubit-five-nines",
+      "type": "paper",
+      "title": "A Silicon Qubit Gate That Misfires Once in a Million Tries",
+      "hook": "Spin qubits in silicon just crossed 99.999% single-gate fidelity — and getting there meant discovering that some of the field's benchmark numbers were partly artefacts.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-11"
+    },
+    {
+      "id": "card_062748",
+      "slug": "error-correction-extends-time-crystal",
+      "type": "paper",
+      "title": "Error Correction Keeps a Time Crystal Ticking Longer",
+      "hook": "Time crystals on quantum processors fade because the hardware leaks. Running a simple repetition code alongside one doubled how long its memory lasted.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_aa849b#0",
+      "format": "flip",
+      "prompt": "Why is a qubit with strongly biased noise useful for error correction?",
+      "back_html": "\u003cp\u003eIf one error type (bit flips) is almost eliminated, the code only needs to fight the other\n(phase flips), which takes far less hardware overhead.\u003c/p\u003e"
+    },
+    {
+      "id": "card_aa849b#1",
+      "format": "quiz",
+      "prompt": "What limited Kerr-cat bit-flip times to milliseconds before this work?",
+      "choices": [
+        {
+          "text": "Excitations inside the double-well potential caused switching between wells",
+          "correct": true
+        },
+        {
+          "text": "Phase-flip errors grew exponentially with photon number",
+          "correct": false
+        },
+        {
+          "text": "The readout destroyed the qubit every time",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eStray excitations could kick the state over the barrier; the new scheme cools them away through\na lossy readout mode, restoring exponential protection.\u003c/p\u003e"
+    },
+    {
+      "id": "card_aa849b#2",
+      "format": "quiz",
+      "prompt": "How does a cat qubit's bit-flip rate change as you add photons?",
+      "choices": [
+        {
+          "text": "It falls exponentially, while phase flips grow only linearly",
+          "correct": true
+        },
+        {
+          "text": "It grows linearly, while phase flips fall exponentially",
+          "correct": false
+        },
+        {
+          "text": "Both rates stay constant",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eLarger cats push the two coherent states further apart, exponentially suppressing bit flips at a\nmodest, linear cost in phase flips.\u003c/p\u003e"
+    }
+  ]
+}

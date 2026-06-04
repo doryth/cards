@@ -1,0 +1,111 @@
+{
+  "id": "card_cf888b",
+  "slug": "heat-flows-temperatures-dont-equalize",
+  "type": "paper",
+  "title": "Heat Flows Hot to Cold, but Temperatures May Never Match",
+  "hook": "Touch a hot thing to a cold thing and they end at the same temperature. In two tiny quantum cavities, heat still flows the right way, yet the temperatures can stay different.",
+  "key_points": [
+    "Two everyday rules: heat flows from hot to cold (Clausius), and it keeps flowing until temperatures equalize.",
+    "The test system: two quantum cavities in contact, each holding a single particle.",
+    "Heat always flowed hot to cold, but temperatures often did not equalize, even with strong entanglement.",
+    "This held in chaotic and orderly (integrable) cavities alike.",
+    "Heat moves in quanta between pairs of energy levels. Equalizing needs matched 'resonant' pairs, which detuning breaks."
+  ],
+  "content_html": "\u003cp\u003eThermodynamics textbooks bundle two statements together. Heat flows from hot to cold, and it keeps flowing until the two bodies reach the same temperature. Alejandro Rivas and colleagues tested both, in a paper on arXiv, using the smallest possible setup: two quantum cavities in contact, each with a single particle inside.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eFor both thermal and coherent starting states, heat flowed from the hotter cavity to the colder one, as Clausius requires. But the temperatures did not have to end up equal. This happened in chaotic and integrable cavities alike, and even when the two cavities became strongly entangled. The authors' analytical model explains why. Heat moves between the cavities in quanta, between pairs of energy levels. Full equalization needs \u0026quot;resonant\u0026quot; level pairs, forming Bell pairs across the cavities. The symmetry between the two cavities guarantees those pairs on its own, without relying on the usual eigenstate-thermalization picture. Detuning the cavities or creating dark states breaks the pairs, and a contact through only a few modes cannot restore them. In this small quantum system, the direction of heat flow is robust, while reaching a common temperature is not guaranteed.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Alejandro M. F. Rivas",
+      "Eduardo G. Vergini",
+      "Leonardo Ermann",
+      "Gabriel G. Carlo"
+    ],
+    "url": "https://arxiv.org/abs/2611.41332",
+    "published_at": "2026-11-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "heat-thermo",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-04",
+  "date": "2026-11-30",
+  "related": [
+    {
+      "id": "card_eff6e4",
+      "slug": "heat-vs-temperature",
+      "type": "concept",
+      "title": "Heat vs. Temperature",
+      "hook": "A sparkler can hit thousands of degrees yet barely burn you — because temperature and heat are not the same thing.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1bac61",
+      "slug": "deep-thermalization-review",
+      "type": "paper",
+      "title": "Thermalization, Only Deeper",
+      "hook": "Quantum simulators revealed that chaotic systems don't just reach thermal averages — the individual quantum states left behind become maximally random too. A review maps this new universality.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-24"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_eff6e4",
+      "slug": "heat-vs-temperature",
+      "type": "concept",
+      "title": "Heat vs. Temperature",
+      "hook": "A sparkler can hit thousands of degrees yet barely burn you — because temperature and heat are not the same thing.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_cf888b#0",
+      "format": "flip",
+      "prompt": "Which part of everyday thermodynamics survives in the coupled quantum cavities, and which fails?",
+      "back_html": "\u003cp\u003eHeat still flows from hot to cold (the Clausius second law). But the flow can stop before the\ntwo temperatures become equal.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cf888b#1",
+      "format": "quiz",
+      "prompt": "According to the authors' model, what does temperature equalization require?",
+      "choices": [
+        {
+          "text": "Resonant pairs of energy levels across the two cavities",
+          "correct": true
+        },
+        {
+          "text": "Chaotic dynamics inside each cavity",
+          "correct": false
+        },
+        {
+          "text": "Weak entanglement between the cavities",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eHeat moves in quanta between level pairs. Equalizing needs resonant pairs; detuning breaks\nthem. Chaos didn't help, and the cavities stayed apart despite strong entanglement.\u003c/p\u003e"
+    }
+  ]
+}

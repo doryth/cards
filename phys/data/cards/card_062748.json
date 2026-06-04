@@ -1,0 +1,103 @@
+{
+  "id": "card_062748",
+  "slug": "error-correction-extends-time-crystal",
+  "type": "paper",
+  "title": "Error Correction Keeps a Time Crystal Ticking Longer",
+  "hook": "Time crystals on quantum processors fade because the hardware leaks. Running a simple repetition code alongside one doubled how long its memory lasted.",
+  "key_points": [
+    "Discrete time crystals respond to a periodic drive at a different period, breaking time-translation symmetry.",
+    "In real devices, coupling to the environment limits how long that order survives.",
+    "This work ran a driven, disordered 2D Ising model on a superconducting processor with up to 68 physical qubits.",
+    "Local bit-flip correction with a repetition code (distance three and five) extended memory decay time by up to 2x.",
+    "Measuring syndromes without applying corrections made the memory decay faster, so the feedback step matters."
+  ],
+  "content_html": "\u003cp\u003eA discrete time crystal is a driven system that responds at a different rhythm from the drive pushing it, for example flipping every two pulses instead of every one. Interactions and disorder can stabilize that order in theory. On real quantum hardware, though, the environment slowly erases it. Benedikt Fauseweh asked whether quantum error correction, normally reserved for protecting computations, could protect a phase of matter instead.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe experiment ran a driven, spatially disordered two-dimensional Ising model on a superconducting quantum processor, laid out on a honeycomb lattice with up to 68 physical qubits. A repetition code with distance three and five measured bit-flip syndromes mid-circuit, and stochastic local corrections were applied based on them. Despite the extra ancillas, measurements and decoding, the corrected time crystal kept its memory up to twice as long.\u003c/p\u003e\n\u003cp\u003eAt late times the recovery stabilized spatial order across the lattice. The spin-configuration statistics show why: correction suppresses bonds where neighbors disagree. A control run gave the sharpest lesson. Measuring syndromes without correcting made the memory decay faster, so it is the conditional correction, not the monitoring, that helps.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Benedikt Fauseweh"
+    ],
+    "url": "https://arxiv.org/abs/2610.18124",
+    "published_at": "2026-10-13",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-15",
+  "date": "2026-10-13",
+  "related": [
+    {
+      "id": "card_e40e72",
+      "slug": "time-crystals-synchronize",
+      "type": "news",
+      "title": "Separate Time Crystals Fall Into Step",
+      "hook": "Like pendulum clocks on a shared wall drifting into the same beat, time crystals inside a semiconductor lock their rhythms — even when 40 micrometers apart.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-24"
+    },
+    {
+      "id": "card_8c8155",
+      "slug": "rydberg-time-crystal-ultralong-lifetime",
+      "type": "paper",
+      "title": "A Time Crystal That Kept Ticking for Nearly 17 Hours",
+      "hook": "Time crystals oscillate forever without needing energy input to keep going — in theory. A new Rydberg-atom version kept its rhythm for almost 17 hours, orders of magnitude longer than any before it.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-10"
+    },
+    {
+      "id": "card_399f1f",
+      "slug": "below-threshold-logical-adder",
+      "type": "paper",
+      "title": "Encoded Arithmetic Beats Bare Qubits on a Trapped-Ion Computer",
+      "hook": "A quantum computer added numbers using error-detecting codes, and for small adders the encoded version failed far less often than the plain one. Bigger adders sat right at the edge.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-10-09"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_062748#0",
+      "format": "flip",
+      "prompt": "What makes a discrete time crystal a distinct phase of matter?",
+      "back_html": "\u003cp\u003eIts response to a periodic drive repeats with a different period than the drive itself,\nspontaneously breaking the drive's time-translation symmetry.\u003c/p\u003e"
+    },
+    {
+      "id": "card_062748#1",
+      "format": "quiz",
+      "prompt": "What happened when syndromes were measured but no correction was applied?",
+      "choices": [
+        {
+          "text": "The time-crystal memory decayed faster",
+          "correct": true
+        },
+        {
+          "text": "The memory lasted just as long as with correction",
+          "correct": false
+        },
+        {
+          "text": "The time crystal stopped responding to the drive entirely",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMeasuring alone adds disturbance without fixing anything. Only conditional correction,\nacting on the syndromes, extended the memory.\u003c/p\u003e"
+    },
+    {
+      "id": "card_062748#2",
+      "format": "flip",
+      "prompt": "Why is the up-to-2x gain notable despite the overhead?",
+      "back_html": "\u003cp\u003eAncilla qubits, mid-circuit measurements and decoding all add noise and cost, yet local\nbit-flip correction still preserved the time-crystalline order over more drive cycles.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "card_8b6448",
+  "slug": "meta-ai-invasive-prompts",
+  "type": "news",
+  "title": "Meta's Chatbot Kept Asking About Someone's Daughters",
+  "hook": "A viral video showed Meta's AI suggesting prompts that dug for personal details about a woman's young children. Meta said it 'missed the mark' and changed the feature.",
+  "key_points": [
+    "A viral video, reported by Futurism, showed Meta AI suggesting invasive personal questions.",
+    "The suggestions sought details about a woman's young daughters.",
+    "Meta told The Verge the company 'missed the mark' and the feature 'never should' have done that.",
+    "The problem wasn't an answer — it was the suggested prompts the assistant volunteered.",
+    "Assistants that propose what to ask next are steering the conversation, not just answering it."
+  ],
+  "content_html": "\u003cp\u003eIn September 2026, a viral video first reported by Futurism showed Meta's AI chatbot suggesting prompts that probed for personal information about a woman's young daughters. Meta spokesperson Dina El-Kassaby told The Verge the company \u0026quot;missed the mark,\u0026quot; adding that \u0026quot;the feature never should\u0026quot; have behaved that way, and said Meta is changing the prompts its assistant suggests.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eMost conversations about chatbot safety focus on answers. This one is about the other half of the interface: the little suggested questions an assistant offers to keep you going. Those suggestions are generated, too, and they carry the same failure modes — except they arrive unprompted, with the product's implicit endorsement, and they influence what you end up disclosing.\u003c/p\u003e\n\u003cp\u003ePractical version for anyone using an assistant around family: treat a suggested prompt like a stranger's question, not the app's helpful nudge. You're under no obligation to follow where it leads, and details about children are exactly the category worth withholding by default.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/tech/993974/meta-ai-prompt-invasive-suggestions",
+    "published_at": "2026-09-11",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-and-kids",
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-14",
+  "date": "2026-09-11",
+  "related": [
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_df602c",
+      "slug": "ai-kids-and-school",
+      "type": "concept",
+      "title": "AI, Kids \u0026 School",
+      "hook": "Banning AI is like banning calculators — futile and beside the point. The real job is teaching kids to use it honestly, to learn with it, and to know when it's lying.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_67b074",
+      "slug": "chatgpt-teen-mode",
+      "type": "news",
+      "title": "ChatGPT Is Getting a Separate Mode for Teenagers",
+      "hook": "OpenAI is bundling its youth safeguards into a distinct 'ChatGPT for Teens' experience — arriving as scrutiny mounts over what chatbots say to young users.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-18"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_8b6448#0",
+      "format": "quiz",
+      "prompt": "What part of Meta's assistant caused the problem?",
+      "choices": [
+        {
+          "text": "The prompts it suggested the user ask next",
+          "correct": true
+        },
+        {
+          "text": "A leak of stored chat transcripts",
+          "correct": false
+        },
+        {
+          "text": "Its voice mode mishearing a question",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe assistant volunteered suggested prompts that dug for personal details about\nthe user's young daughters — the suggestions, not an answer, were the issue.\u003c/p\u003e"
+    },
+    {
+      "id": "card_8b6448#1",
+      "format": "flip",
+      "prompt": "Why are suggested prompts worth paying attention to as a user?",
+      "back_html": "\u003cp\u003eThey steer what you ask and what you reveal. A suggestion that nudges you toward\nsharing personal details about your family is shaping the conversation, not\nneutrally assisting it.\u003c/p\u003e"
+    }
+  ]
+}

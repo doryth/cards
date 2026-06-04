@@ -1,0 +1,104 @@
+{
+  "id": "card_44bf76",
+  "slug": "fusion-turbulence-threshold-theory",
+  "type": "news",
+  "title": "Why Hot Fusion Plasma Suddenly Calms Down",
+  "hook": "Heat a fusion plasma past a certain point and its turbulence abruptly drops, trapping heat inside. Physicists have known this for 40 years — a new theory finally tries to predict when it happens.",
+  "key_points": [
+    "Fusion reactors must keep plasma hot enough for nuclei to fuse — turbulence leaks that heat away.",
+    "Above a critical heating threshold, plasma turbulence drops sharply and heat stops escaping as fast.",
+    "This switch has been seen for over four decades, but predicting the threshold has stayed hard.",
+    "A new EPFL theory links plasma flows, magnetic fields and particle interactions to explain the trigger.",
+    "Predicting the threshold could help design reactors that reach good confinement more reliably."
+  ],
+  "content_html": "\u003cp\u003eThe core engineering problem of fusion is keeping a plasma extremely hot while\nit constantly tries to cool itself off. Turbulence is the main culprit: swirling eddies carry heat\nfrom the hot core to the walls. For more than 40 years researchers have known about a lucky escape\nhatch. Heat the plasma beyond a critical threshold and the turbulence collapses, the plasma suddenly\nholds its heat much better, and performance jumps.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe trouble is that nobody could reliably predict \u003cem\u003ewhere\u003c/em\u003e that threshold sits, which makes it hard\nto design machines around it. Scientists at EPFL have now proposed a theory that explains the\ntransition as the joint work of plasma flows, magnetic fields and particle interactions. If it holds\nup against experiments, it gives reactor designers a way to plan for good confinement instead of\ndiscovering it empirically. This summary is based on a press release; see the source for details.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/12/261202080914.htm",
+    "published_at": "2026-12-05",
+    "license": "Press release summary"
+  },
+  "topic_ids": [
+    "atomic-nuclear"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-12-07",
+  "date": "2026-12-05",
+  "related": [
+    {
+      "id": "card_d1ba32",
+      "slug": "nuclear-fusion",
+      "type": "concept",
+      "title": "Nuclear Fusion",
+      "hook": "The same reaction that powers every star — squeezing light nuclei together — could one day give Earth nearly limitless clean energy, if we can hold a sun in a box.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_343964",
+      "slug": "ai-controls-fusion-plasma",
+      "type": "news",
+      "title": "An AI Referee for Fusion Plasma",
+      "hook": "A fusion plasma can tear itself off course faster than a human can blink. An AI in the control loop saw one instability coming 200 milliseconds early.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-06"
+    },
+    {
+      "id": "card_4f7c17",
+      "slug": "fusion-heat-first-then-densify",
+      "type": "news",
+      "title": "A Shortcut to Fusion: Heat the Plasma First, Then Pack It",
+      "hook": "Fusion reactors usually build density and temperature together. Princeton calculations suggest flipping the order — heat first, then densify — could reach ignition with far less energy.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-10"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_d1ba32",
+      "slug": "nuclear-fusion",
+      "type": "concept",
+      "title": "Nuclear Fusion",
+      "hook": "The same reaction that powers every star — squeezing light nuclei together — could one day give Earth nearly limitless clean energy, if we can hold a sun in a box.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_44bf76#0",
+      "format": "quiz",
+      "prompt": "What happens when fusion plasma is heated past the critical threshold?",
+      "choices": [
+        {
+          "text": "Turbulence drops sharply and heat escapes much more slowly",
+          "correct": true
+        },
+        {
+          "text": "The plasma becomes more turbulent and cools down",
+          "correct": false
+        },
+        {
+          "text": "Fusion stops because the nuclei move too fast",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBeyond the threshold the plasma switches into a calmer state with much less turbulence, so it\nholds its heat better — exactly what a reactor wants.\u003c/p\u003e"
+    },
+    {
+      "id": "card_44bf76#1",
+      "format": "flip",
+      "prompt": "What was the open problem the new EPFL theory addresses?",
+      "back_html": "\u003cp\u003eThe calming transition itself has been known for decades; what's been hard is \u003cem\u003epredicting\u003c/em\u003e the\nheating threshold. The theory explains how flows, magnetic fields and particle interactions combine to trigger it.\u003c/p\u003e"
+    }
+  ]
+}

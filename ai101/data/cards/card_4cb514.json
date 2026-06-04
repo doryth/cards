@@ -1,0 +1,89 @@
+{
+  "id": "card_4cb514",
+  "slug": "niantic-vega-world-model",
+  "type": "news",
+  "title": "Pokémon Go's Makers Built an AI That Maps the Real World in 3D",
+  "hook": "Niantic Spatial's Vega turns ordinary photos and sensor data into accurate 3D maps much faster than before, with the aim of helping machines find their way around.",
+  "key_points": [
+    "Niantic Spatial, a spinout from Pokémon Go creator Niantic, unveiled an AI model called Vega.",
+    "Vega turns photos and sensor data into an accurate 3D map of the real world.",
+    "The company says it does this much faster than was previously possible.",
+    "The goal is to help machines like robots navigate physical spaces.",
+    "Chatbots learn from text; robots need a working picture of the physical world, too."
+  ],
+  "content_html": "\u003cp\u003eNiantic Spatial, a spinout from Niantic, the company behind the hit game Pokémon Go, has unveiled Vega, an AI model that turns photos and sensor data into an accurate 3D map of the real world much faster than was previously possible, MIT Technology Review's Amit Katwala reports. The company says the model will help machines navigate the real world.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eChatbots are trained on text, which tells them a lot about language and very little about where the doorway is. Robots, delivery bots and self-driving systems need a reliable sense of physical space. Models like Vega aim to fill that gap. The speed claims are the company's own; the broader trend of AI leaving the screen is what's worth watching.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Amit Katwala"
+    ],
+    "url": "https://technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+    "published_at": "2026-12-08",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "robots",
+    "multimodal",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "vision"
+  ],
+  "importance": 2,
+  "difficulty": "intro",
+  "created_at": "2026-12-10",
+  "date": "2026-12-08",
+  "related": [
+    {
+      "id": "card_66e39d",
+      "slug": "robots-and-self-driving",
+      "type": "concept",
+      "title": "Robots \u0026 Self-Driving Cars",
+      "hook": "When AI leaves the screen and gets a body, the rules change. The physical world is messy and unforgiving — which is why self-driving cars and helpful robots arrived slower than promised.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_af4e40",
+      "slug": "general-purpose-robot-workers",
+      "type": "news",
+      "title": "The Push for Robots That Can Do Any Job, Not Just One",
+      "hook": "Factory robots have always been narrow specialists — great at one welded joint, useless at anything else. AI is what's driving the push toward robots general enough to work almost anywhere.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-07"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_4cb514#0",
+      "format": "flip",
+      "prompt": "What does Niantic Spatial's Vega model produce from photos and sensor data?",
+      "back_html": "\u003cp\u003eAn accurate 3D map of the real world, built much faster than earlier methods, according\nto the company.\u003c/p\u003e"
+    },
+    {
+      "id": "card_4cb514#1",
+      "format": "quiz",
+      "prompt": "Why would a 3D map of the world matter for robots?",
+      "choices": [
+        {
+          "text": "Machines need to understand physical spaces to move through them",
+          "correct": true
+        },
+        {
+          "text": "It lets robots read and write text better",
+          "correct": false
+        },
+        {
+          "text": "It replaces the need for cameras on robots",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNiantic Spatial says Vega is meant to help machines navigate the real world, which takes a\nworking model of physical space, not just language.\u003c/p\u003e"
+    }
+  ]
+}

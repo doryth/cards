@@ -1,0 +1,74 @@
+{
+  "id": "card_b5b10f",
+  "slug": "metasurface-steers-light-in-74-femtoseconds",
+  "type": "news",
+  "title": "A Chip That Bends a Light Beam in 74 Femtoseconds",
+  "hook": "Mirrors and mechanical scanners move light in microseconds. A Caltech silicon metasurface redirects a beam with another beam — in 74 quadrillionths of a second.",
+  "key_points": [
+    "A metasurface is a flat sheet patterned with nanoscale structures that steer light by shaping its phase, not by curving glass.",
+    "The Caltech device is all-optical: one light beam changes the surface so it deflects a second beam.",
+    "Switching takes about 74 femtoseconds — 74 quadrillionths of a second, roughly the time light crosses a human hair.",
+    "No moving parts and no electronics in the loop, so the speed is set by the material's optical response.",
+    "The target applications are faster photonic communications, optical computing and sensing."
+  ],
+  "content_html": "\u003cp\u003eSteering a beam of light is usually a mechanical problem: you tilt a mirror, rotate a prism, or drive a liquid-crystal array, and you wait microseconds or milliseconds for it to settle. A team at Caltech has demonstrated a device that does it in 74 femtoseconds — 74 quadrillionths of a second — by using light itself as the actuator.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe device is a nanoscale silicon metasurface: a flat sheet covered in structures much smaller than the wavelength of the light passing through it. Because each structure imposes its own phase delay, the sheet as a whole can bend, focus or split a beam the way a shaped piece of glass would, but with no curvature and essentially no thickness. The Caltech twist, reported via ScienceDaily, is that a second \u0026quot;control\u0026quot; beam alters the metasurface's optical response, so one beam redirects another.\u003c/p\u003e\n\u003cp\u003eThat removes every slow element from the loop. There are no moving parts, and no detour through electronics — the switching time is bounded only by how quickly the silicon's response changes, which lands in the femtosecond range. The researchers frame the payoff as faster photonic links, optical computing elements and sensing, all of which are currently throttled by how slowly light can be routed rather than by how fast it travels.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260918024823.htm",
+    "published_at": "2026-09-18",
+    "license": "ScienceDaily (link only)"
+  },
+  "topic_ids": [
+    "light-optics",
+    "materials-tech"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-21",
+  "date": "2026-09-18",
+  "related": [
+    {
+      "id": "card_85a233",
+      "slug": "photon-polariton-quantum-interference",
+      "type": "paper",
+      "title": "A Quantum Handshake Between Light and a Metal Ripple",
+      "hook": "Turn a single photon into a wave of jiggling electrons on a metal surface and it stays quantum-mechanically identical to the photon it came from — proof the conversion loses nothing.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-02"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b5b10f#0",
+      "format": "quiz",
+      "prompt": "What makes a metasurface steer light without lenses or mirrors?",
+      "choices": [
+        {
+          "text": "Nanoscale patterning that reshapes the light's phase across the surface",
+          "correct": true
+        },
+        {
+          "text": "A curved substrate that refracts the beam like thick glass",
+          "correct": false
+        },
+        {
+          "text": "Tiny motors that physically tilt each element",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eMetasurfaces control the phase of the wave point by point using sub-wavelength structures,\nso a flat sheet can do the job of a shaped optic.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b5b10f#1",
+      "format": "flip",
+      "prompt": "Why is an all-optical switch faster than an electronic or mechanical one?",
+      "back_html": "\u003cp\u003eNothing has to move and no charge has to be shuttled — the switching time is set by how\nfast the material's optical response changes, here about \u003cstrong\u003e74 femtoseconds\u003c/strong\u003e.\u003c/p\u003e"
+    }
+  ]
+}

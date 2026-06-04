@@ -1,0 +1,131 @@
+{
+  "id": "card_c45709",
+  "slug": "bell-test-when-the-photon-is-lost",
+  "type": "paper",
+  "title": "What Should You Say When the Photon Never Arrives?",
+  "hook": "In a Bell test, detectors miss photons — and what you report on those runs decides whether the experiment counts. It turns out the best fallback answer depends on how lossy your detectors are.",
+  "key_points": [
+    "The detection loophole: if you only analyse runs where both photons were detected, a local model can fake a Bell violation.",
+    "Closing it means outputting something on every run, including the ones where the photon was lost.",
+    "The natural fallback is a deterministic strategy — each party outputs a fixed function of its own input.",
+    "For the CHSH inequality, the authors prove one fallback strategy is optimal at every detection efficiency η.",
+    "In general the optimal fallback can change with η — one inequality's best fallback near threshold is not optimal in the lossless case.",
+    "Better fallbacks lower the detector efficiency needed, which matters for device-independent QKD and quantum networks."
+  ],
+  "content_html": "\u003cp\u003eA Bell test only proves something if you cannot explain the results with a local hidden-variable model, and the easiest way to hand such a model an opening is to throw away data. Detectors miss photons; if you analyse only the runs where both sides detected something, a conspiratorial local model can arrange \u003cem\u003ewhich\u003c/em\u003e runs get detected and reproduce a \u0026quot;violation\u0026quot; with no entanglement at all. That is the detection loophole, and closing it means every run has to produce an output, even the ones where nothing arrived.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eWhich raises a small, practical, surprisingly rich question: what should a party output when its photon is gone? The obvious answer is a fallback strategy — a deterministic rule mapping the party's local measurement setting to an output, fixed in advance. Xu, Li, Xu and Ding study how to pick that rule so as to maximise the surviving violation, as a function of the detection efficiency η.\u003c/p\u003e\n\u003cp\u003eFor CHSH, the familiar workhorse inequality, they prove the situation is as clean as one hopes: a single fallback strategy is optimal for all η. Beyond CHSH it is not. The optimal fallback can vary with efficiency, and they exhibit a Bell inequality where the best strategy near the threshold efficiency is not an optimal deterministic strategy in the lossless setting at all — a reminder that intuitions calibrated on the ideal case can mislead exactly where the experiment is hardest. Practically, a smarter fallback lowers the detector efficiency you need to close the loophole, which is real leverage for photonic quantum networks, device-independent key distribution, and any protocol that must survive photons being absorbed on the way.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Xinyu Xu",
+      "Yuqing Li",
+      "Mingze Xu",
+      "Dawei Ding"
+    ],
+    "url": "https://arxiv.org/abs/2609.12604",
+    "published_at": "2026-09-11",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-14",
+  "date": "2026-09-11",
+  "related": [
+    {
+      "id": "card_d97533",
+      "slug": "loophole-free-bell-test-time-bin",
+      "type": "paper",
+      "title": "Closing the Last Loophole in a Fiber-Based Bell Test",
+      "hook": "Time-bin entanglement is how quantum signals travel down real optical fiber — but the standard measurement quietly throws away photons. This test finally plugs that hole.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_e228f0",
+      "slug": "bell-test-with-matter-waves",
+      "type": "paper",
+      "title": "A Bell Test on Where Atoms Are Going",
+      "hook": "Bell's inequality has fallen for photons and atomic spins. Now for motion itself — entangled helium atoms that defy local realism about their own momentum.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-02"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_251b1c",
+      "slug": "unclonable-encryption",
+      "type": "paper",
+      "title": "Encryption a Thief Can't Even Copy",
+      "hook": "Classical ciphertext can be stolen now and cracked later. Quantum ciphertext can't be duplicated at all — and this construction gets that guarantee with no unproven assumptions.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_c45709#0",
+      "format": "quiz",
+      "prompt": "What is the detection loophole in a Bell test?",
+      "choices": [
+        {
+          "text": "Discarding runs where a photon was not detected lets a local model fake a violation",
+          "correct": true
+        },
+        {
+          "text": "Detectors sometimes fire when no photon is present, adding noise",
+          "correct": false
+        },
+        {
+          "text": "The two parties can secretly communicate through the detectors",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePost-selecting on successful detections biases the sample, so the experiment must output\nsomething on every run — which raises the question of \u003cem\u003ewhat\u003c/em\u003e to output.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c45709#1",
+      "format": "flip",
+      "prompt": "What is a 'fallback strategy'?",
+      "back_html": "\u003cp\u003eWhat a party outputs when its quantum system is lost: a \u003cstrong\u003edeterministic function of its own\nlocal input\u003c/strong\u003e, chosen in advance to preserve as much Bell violation as possible.\u003c/p\u003e"
+    },
+    {
+      "id": "card_c45709#2",
+      "format": "quiz",
+      "prompt": "How does the CHSH result differ from the general case?",
+      "choices": [
+        {
+          "text": "For CHSH one fallback is optimal at all efficiencies; in general the best fallback can shift with η",
+          "correct": true
+        },
+        {
+          "text": "CHSH has no fallback strategy that works at any efficiency",
+          "correct": false
+        },
+        {
+          "text": "For CHSH the fallback must be randomised rather than deterministic",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe paper proves a single CHSH-optimal fallback for every η, but finds inequalities where\nthe best choice near threshold efficiency is not the lossless-optimal one.\u003c/p\u003e"
+    }
+  ]
+}

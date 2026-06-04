@@ -1,0 +1,116 @@
+{
+  "id": "card_bbc93a",
+  "slug": "trained-immunity-lung-inflammation",
+  "type": "paper",
+  "title": "Innate Immune Cells Can 'Remember' — and Spread the Alarm",
+  "hook": "Trained immunity gives fast-acting immune cells a kind of memory. New lab work shows trained macrophages can push nearby lung cells into stronger inflammation too.",
+  "key_points": [
+    "Trained immunity is innate immune memory: after a first exposure, myeloid cells mount stronger pro-inflammatory responses.",
+    "Fluids from trained macrophages made lung epithelial cells and fibroblasts release more inflammatory signals.",
+    "The cytokine IL-1β was a key driver, and it worked synergistically with TNF.",
+    "Trained-macrophage signals also drove clotting-related factors in lung cells, linking inflammation to thrombosis.",
+    "Blocking glycolysis (with 2-deoxyglucose) shut down the IL-1β/TNF synergy, pointing to metabolism as a drug target."
+  ],
+  "content_html": "\u003cp\u003eImmune memory is usually credited to the adaptive immune system — antibodies and T cells. But innate cells such as macrophages can be \u0026quot;trained\u0026quot; too: after one exposure, they respond more aggressively the next time. A team led by Basdeo (The FASEB Journal, December 2026) asked what that heightened response does to the lung tissue around them.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn lab experiments, the researchers exposed human lung epithelial cells and fibroblasts to fluid from trained macrophages that had been stimulated with \u003cem\u003eMycobacterium tuberculosis\u003c/em\u003e. The lung cells ramped up inflammatory signals, and IL-1β, working together with TNF, was a key driver. The same signals also pushed the cells toward clot-promoting activity. Crucially, the synergy disappeared when glycolysis — the cells' fast sugar-burning pathway — was blocked. The authors suggest this macrophage-to-structural-cell loop, and its reliance on metabolism, could be a target for therapies that calm harmful lung inflammation. These are cell-culture results, not yet tested in patients.\u003c/p\u003e",
+  "source": {
+    "name": "The FASEB Journal",
+    "authors": [
+      "Connolly SA",
+      "Cox DJ",
+      "Basdeo SA"
+    ],
+    "url": "https://doi.org/10.1096/fj.202602838r",
+    "published_at": "2026-12-01",
+    "license": "© the authors"
+  },
+  "topic_ids": [
+    "immune-system"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-04",
+  "date": "2026-12-01",
+  "related": [
+    {
+      "id": "card_b56025",
+      "slug": "how-immunity-works",
+      "type": "concept",
+      "title": "How Immunity Works",
+      "hook": "Your body fights invaders on two fronts: a fast, general first response that hits anything foreign, and a slower, custom-built defense that learns and remembers each specific enemy.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_a052f0",
+      "slug": "inflammation",
+      "type": "concept",
+      "title": "Inflammation",
+      "hook": "Redness, heat, swelling, and pain aren't the problem — they're the immune system rushing to the scene, the visible signs of defense in action.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_2e3e5a",
+      "slug": "antibodies-and-immune-memory",
+      "type": "concept",
+      "title": "Antibodies and Immune Memory",
+      "hook": "The first time a germ infects you, your body fights from scratch. The second time, it remembers — and crushes the invader before you ever feel sick.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_bbc93a#0",
+      "format": "flip",
+      "prompt": "What is 'trained immunity'?",
+      "back_html": "\u003cp\u003eA form of \u003cstrong\u003einnate\u003c/strong\u003e immune memory: after an earlier stimulus, myeloid cells\nlike macrophages respond more strongly (more pro-inflammatory) the next time.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bbc93a#1",
+      "format": "quiz",
+      "prompt": "Which signals were key to trained macrophages amplifying inflammation in lung cells?",
+      "choices": [
+        {
+          "text": "IL-1β, acting synergistically with TNF",
+          "correct": true
+        },
+        {
+          "text": "Antibodies made by B cells",
+          "correct": false
+        },
+        {
+          "text": "Insulin released by the pancreas",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBlocking IL-1β reduced the response, and adding IL-1β plus TNF together\nreproduced a synergistic inflammatory boost.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bbc93a#2",
+      "format": "quiz",
+      "prompt": "What happened when researchers blocked glycolysis with 2-deoxyglucose?",
+      "choices": [
+        {
+          "text": "The synergistic IL-1β/TNF inflammation was abolished",
+          "correct": true
+        },
+        {
+          "text": "Inflammation became even stronger",
+          "correct": false
+        },
+        {
+          "text": "Macrophages lost their memory permanently",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe inflammatory crosstalk depends on glycolysis, which is why the authors\npoint to immunometabolism as a therapeutic target.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "card_f331c8",
+  "slug": "ion-quantum-repeater-city-fiber",
+  "type": "paper",
+  "title": "A Quantum Repeater Node Goes Across a City",
+  "hook": "Quantum networks can't amplify signals, so they need repeaters that relay entanglement. A trapped-ion node just did it over 17 km of ordinary fiber running under a city.",
+  "key_points": [
+    "Chaining quantum repeater nodes is the proposed way to spread entanglement across long-distance networks.",
+    "The node uses two trapped atomic ions coupled to an optical cavity that emits entangled photons.",
+    "It linked a local photon with a remote one over a 17 km metropolitan fiber, at about 82% Bell-state fidelity.",
+    "It shows trapped-ion repeater technology can run on existing city-scale fiber, beyond lab-only prototypes."
+  ],
+  "content_html": "\u003cp\u003eClassical networks fight signal loss by amplifying, but quantum states can't be copied, so a quantum internet needs repeaters that pass along entanglement instead. A new preprint reports a trapped-ion repeater node working over 17 km of fiber that crosses a city.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe node holds two atomic ions inside an optical cavity, each able to emit a photon entangled with the ion. After characterizing the long fiber and the ion-photon entanglement sent through it, the team ran a repeater-node protocol that left a local photon and a remote photon entangled with each other, at a Bell-state fidelity of about 82%. The fidelity is far from perfect, but the point is the setting: deployed metropolitan fiber rather than a lab bench. The authors see it as a step toward chaining such nodes into distributed quantum repeater networks.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "K. Fabitha",
+      "T. Runggaldier",
+      "A. Winkler",
+      "F. Bernecker",
+      "J. Bate",
+      "M. Canteri",
+      "J. Helgert",
+      "T. E. Northup",
+      "V. Krutyanskiy",
+      "B. P. Lanyon"
+    ],
+    "url": "https://arxiv.org/abs/2610.27854",
+    "published_at": "2026-10-20",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-22",
+  "date": "2026-10-20",
+  "related": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_bc3515",
+      "slug": "entanglement-swapping-shares-a-live-fibre",
+      "type": "paper",
+      "title": "Entanglement Swapping Down a Fibre Already Carrying 10 Gbps",
+      "hook": "The quantum internet won't get its own cables. This five-node relay swapped entanglement over 40km of fibre while ordinary 10 Gbps data ran through the very same strands.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_77ee02",
+      "slug": "qkd-over-entanglement-swapped-photons",
+      "type": "paper",
+      "title": "Secret Keys From Photons That Never Met",
+      "hook": "Quantum repeaters work by entanglement swapping, but nobody had used swapped photons to make a secret key. This quantum-dot experiment checks whether they can.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-02"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_f331c8#0",
+      "format": "flip",
+      "prompt": "What is a quantum repeater node for?",
+      "back_html": "\u003cp\u003eRelaying \u003cstrong\u003eentanglement\u003c/strong\u003e along a network; chaining repeater nodes is the proposed way\nto distribute entanglement over long distances.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f331c8#1",
+      "format": "quiz",
+      "prompt": "What makes this demonstration a step beyond earlier repeater prototypes?",
+      "choices": [
+        {
+          "text": "It ran over 17 km of existing fiber laid across a city, not just in the lab",
+          "correct": true
+        },
+        {
+          "text": "It achieved perfect, 100% Bell-state fidelity",
+          "correct": false
+        },
+        {
+          "text": "It replaced ions with superconducting qubits",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe node established entanglement between a local and a remote photon over a\nmetropolitan fiber, at about 82% fidelity — showing it works on real infrastructure.\u003c/p\u003e"
+    }
+  ]
+}

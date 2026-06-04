@@ -1,0 +1,109 @@
+{
+  "id": "card_b82a05",
+  "slug": "websites-block-ai-agents",
+  "type": "news",
+  "title": "Websites Are Starting to Shut Out AI Agents",
+  "hook": "AI agents are supposed to browse, book, and shop for you. A growing number of websites don't want them there, and that could limit what your agent can actually do.",
+  "key_points": [
+    "OpenAI, Meta, Google, and others pitch agents that act on the web for you: booking tables, clearing inboxes, buying shoes.",
+    "The Verge reports that in recent weeks more websites have been closing their doors to these agents.",
+    "An agent that can use a site isn't the same as one the site will let in. Permission, not skill, is the bottleneck.",
+    "Expect agents to work well on some sites and hit walls on others while those rules get sorted out."
+  ],
+  "content_html": "\u003cp\u003eThe big AI companies (OpenAI, Meta, Google, and others) are promising agents that roam the internet for you, doing everything from booking a dinner reservation and cleaning out your inbox to buying new shoes. But The Verge's Emma Roth reports a growing problem: in recent weeks, more websites have started closing their doors to those agents.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAn \u0026quot;agent\u0026quot; is AI that takes actions, not just one that answers questions, and to act on the web it has to visit sites that someone else owns. This story continues a pattern from Amazon blocking Meta's Muse shopping agent: being able to complete a task doesn't mean a website will allow it. For everyday users, that means agent features will probably work unevenly for now, smooth on some sites and blocked on others, while companies argue over whether, when, and on what terms an AI may act for a person. The Verge has the full reporting on who is blocking and why.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
+    "published_at": "2026-10-17",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-shopping",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-19",
+  "date": "2026-10-17",
+  "related": [
+    {
+      "id": "card_6a1fc9",
+      "slug": "amazon-blocks-meta-muse",
+      "type": "news",
+      "title": "Amazon Blocks Meta's Shopping Agent",
+      "hook": "You told an AI to buy something for you. The store decided it wasn't allowed to. Amazon just cut off Meta's Muse agent — and surfaced the question nobody had answered yet.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-21"
+    },
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_b0383c",
+      "slug": "shopify-any-ai-agent",
+      "type": "news",
+      "title": "Shopify Lets Any AI Agent Shop for You, With Your Approval",
+      "hook": "You can now connect an AI assistant to Shopify's catalog of over a billion products and let it shop on your behalf. You set the budget, and you still approve every purchase.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-13"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_b82a05#0",
+      "format": "flip",
+      "prompt": "What's the main obstacle facing AI agents that browse the web for you, per this story?",
+      "back_html": "\u003cp\u003ePermission, not ability. More websites are choosing to block agents, so an\nagent that could do the task may not be allowed to.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b82a05#1",
+      "format": "quiz",
+      "prompt": "What should you expect when you send an AI agent to do tasks across the web right now?",
+      "choices": [
+        {
+          "text": "It may work on some sites and be blocked on others",
+          "correct": true
+        },
+        {
+          "text": "Every site must accept agents once you've given permission",
+          "correct": false
+        },
+        {
+          "text": "Agents are only blocked if they make a mistake",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eSites are setting their own rules for agents, so what an agent can do\ndepends on where it's going, not only on how capable it is.\u003c/p\u003e"
+    }
+  ]
+}

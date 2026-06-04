@@ -1,0 +1,131 @@
+{
+  "id": "card_a8a95b",
+  "slug": "gvin1-traps-bacteria",
+  "type": "paper",
+  "title": "GVIN1: A Human Protein That Shrink-Wraps Bacteria to Stop Them Moving",
+  "hook": "Some bacteria hijack our cells' actin to rocket around inside them. A giant human protein, GVIN1, coats the invader and takes away its engine.",
+  "key_points": [
+    "Some pathogens hijack the host cell's actin polymerization to build 'comet tails' that propel them through the cell.",
+    "The cytokine interferon-gamma switches on GVIN1, a giant GTPase that coats cytosolic Burkholderia bacteria.",
+    "The GVIN1 coat displaces BimA, the bacterial protein that starts actin tails, so the bacteria can't move.",
+    "A second protein, GBP1, forms a separate but similar coat — two parallel defenses against the same trick.",
+    "This is cell-autonomous immunity: an individual cell defending itself, not just immune cells."
+  ],
+  "content_html": "\u003cp\u003eSeveral bacterial pathogens move around inside our cells by hijacking the cell's own actin machinery, building \u0026quot;comet tails\u0026quot; of polymerizing actin that push them along. Guo, Coers and colleagues, writing in eLife, identify a human protein that shuts this down: GVIN1, a giant GTPase switched on by the immune signal interferon-gamma.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eGVIN1 forms a coat around cytosolic Burkholderia thailandensis bacteria and keeps them from forming force-generating actin tails. The coat displaces BimA, a bacterial outer-membrane protein that nucleates actin and is essential for tail formation. A second interferon-inducible protein, GBP1, forms its own coat that works independently of GVIN1 but in a related way; both need additional interferon-inducible co-factors to dislodge BimA. The authors argue these are two parallel defense modules that evolved to target a virulence trait shared by many bacterial pathogens.\u003c/p\u003e",
+  "source": {
+    "name": "eLife",
+    "authors": [
+      "Guo W",
+      "Apte SS",
+      "Dickinson MS",
+      "Kim SY",
+      "Kutsch M",
+      "Coers J"
+    ],
+    "url": "https://doi.org/10.7554/elife.106896",
+    "published_at": "2026-12-03",
+    "license": "© the authors"
+  },
+  "topic_ids": [
+    "immune-system",
+    "microbiology"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-12-10",
+  "date": "2026-12-03",
+  "related": [
+    {
+      "id": "card_b56025",
+      "slug": "how-immunity-works",
+      "type": "concept",
+      "title": "How Immunity Works",
+      "hook": "Your body fights invaders on two fronts: a fast, general first response that hits anything foreign, and a slower, custom-built defense that learns and remembers each specific enemy.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_90eb50",
+      "slug": "what-are-bacteria",
+      "type": "concept",
+      "title": "What Are Bacteria?",
+      "hook": "Single-celled and everywhere — in soil, oceans, and your gut — bacteria run much of the planet's chemistry, and most of them never make you sick.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_574828",
+      "slug": "cell-organelles",
+      "type": "concept",
+      "title": "The Cell's Tiny Organs",
+      "hook": "Inside a single cell sits a whole working city — a control room, power plants, factories, and shipping lanes, each a structure called an organelle.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_b56025",
+      "slug": "how-immunity-works",
+      "type": "concept",
+      "title": "How Immunity Works",
+      "hook": "Your body fights invaders on two fronts: a fast, general first response that hits anything foreign, and a slower, custom-built defense that learns and remembers each specific enemy.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_a8a95b#0",
+      "format": "flip",
+      "prompt": "How does GVIN1 stop Burkholderia from moving inside human cells?",
+      "back_html": "\u003cp\u003eIt forms a \u003cstrong\u003ecoat around the bacterium\u003c/strong\u003e that displaces \u003cstrong\u003eBimA\u003c/strong\u003e, the bacterial protein\nneeded to start actin comet tails — so the bacterium loses its means of propulsion.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a8a95b#1",
+      "format": "quiz",
+      "prompt": "What turns on GVIN1 in human cells?",
+      "choices": [
+        {
+          "text": "The immune signaling molecule interferon-gamma",
+          "correct": true
+        },
+        {
+          "text": "Antibodies binding the bacterium outside the cell",
+          "correct": false
+        },
+        {
+          "text": "High blood sugar after a meal",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eGVIN1 is interferon-gamma–inducible: the cytokine signal primes cells to make it,\narming them against intracellular bacteria.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a8a95b#2",
+      "format": "quiz",
+      "prompt": "What is the relationship between the GVIN1 and GBP1 coats?",
+      "choices": [
+        {
+          "text": "Two independent defenses that work in similar ways against actin-based motility",
+          "correct": true
+        },
+        {
+          "text": "GBP1 is just a fragment of GVIN1",
+          "correct": false
+        },
+        {
+          "text": "GBP1 helps the bacteria escape GVIN1",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eGBP1 coats work without GVIN1 but by a related mechanism — both displace BimA — so\ncells have parallel modules targeting the same virulence trait.\u003c/p\u003e"
+    }
+  ]
+}

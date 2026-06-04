@@ -1,0 +1,141 @@
+{
+  "id": "card_858271",
+  "slug": "neutrino-mass-tension-varying-neutrinos",
+  "type": "paper",
+  "title": "Could Neutrinos Have Been Lighter in the Past?",
+  "hook": "Cosmology says neutrinos weigh less than particle physics allows. If neutrino mass changes over time, both could be right — and the same effect mimics 'phantom' dark energy.",
+  "key_points": [
+    "Some cosmological bounds on the summed neutrino mass now dip below the floor oscillation experiments require.",
+    "The authors try mass-varying neutrinos: a dark-energy scalar field that also sets neutrino masses.",
+    "With CMB, BAO and supernova data, the inferred effective mass can sit below the floor while today's mass obeys it.",
+    "96% of their fitted histories show the expansion apparently crossing w = -1, around redshift 0.9.",
+    "The scalar field itself never goes phantom — the crossing is an artefact of the neutrino coupling."
+  ],
+  "content_html": "\u003cp\u003eNeutrino oscillation experiments set a hard floor on how much neutrinos can weigh in total. Cosmology weighs them a different way — through how their mass slows the growth of cosmic structure — and some recent analyses land at or even below that floor. Gabriel Rodrigues, Jamerson Rodrigues, Simony Santos da Costa and Jailson Alcaniz ask whether both measurements could be right if neutrino mass isn't constant.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir model ties neutrinos to dark energy: a well-behaved scalar field drives the late-time acceleration of the universe and, through an exponential coupling, also sets how heavy the neutrinos are. Fitting it to cosmic microwave background, baryon acoustic oscillation and type Ia supernova data, they reconstruct how the neutrino mass evolved and find that the \u003cem\u003eeffective\u003c/em\u003e mass cosmology infers can fall below today's normal-ordering floor while the present-day mass still satisfies oscillation constraints.\u003c/p\u003e\n\u003cp\u003eThe same coupling leaves a fingerprint on the expansion. In 96% of their posterior histories, the apparent dark-energy equation of state crosses the \u0026quot;phantom divide\u0026quot; w = -1, around redshift 0.9 — the kind of crossing recent DESI-era fits seem to favour. Yet the scalar field itself never goes phantom; the crossing is an illusion produced by energy flowing between the field and the neutrinos. It's a proposal, not a detection, but it shows two of cosmology's current puzzles might share one cause.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Gabriel Rodrigues",
+      "Jamerson Rodrigues",
+      "Simony Santos da Costa",
+      "Jailson Alcaniz"
+    ],
+    "url": "https://arxiv.org/abs/2610.10195",
+    "published_at": "2026-10-07",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology",
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-10-08",
+  "date": "2026-10-07",
+  "related": [
+    {
+      "id": "card_1d07ca",
+      "slug": "is-dark-energy-evolving",
+      "type": "paper",
+      "title": "Is Dark Energy Changing Over Time?",
+      "hook": "For decades dark energy looked like a constant. New galaxy-survey data hints it may evolve — and that would shift even our measured value of the cosmic expansion rate.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-03"
+    },
+    {
+      "id": "card_706bda",
+      "slug": "juno-hints-normal-neutrino-mass-ordering",
+      "type": "paper",
+      "title": "JUNO Leans Toward the 'Normal' Neutrino Mass Order",
+      "hook": "Which neutrino is heaviest is one of particle physics' big unknowns. JUNO's sharpest measurements yet now tilt the odds toward the 'normal' ordering.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-29"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_37dae0",
+      "slug": "tracking-the-elusive-neutrino",
+      "type": "news",
+      "title": "Catching the Ghost Particle",
+      "hook": "Trillions of neutrinos stream through your body every second, yet they almost never touch anything. To catch even a few, physicists build some of the most audacious detectors ever conceived.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-24"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_858271#0",
+      "format": "flip",
+      "prompt": "What is the 'neutrino mass tension' this paper addresses?",
+      "back_html": "\u003cp\u003eSome cosmological fits put the summed neutrino mass at or below the minimum that\noscillation experiments imply for the normal mass ordering.\u003c/p\u003e"
+    },
+    {
+      "id": "card_858271#1",
+      "format": "quiz",
+      "prompt": "How does a mass-varying-neutrino model ease that tension?",
+      "choices": [
+        {
+          "text": "Neutrino masses evolve, so cosmology sees a lower effective mass than today's value",
+          "correct": true
+        },
+        {
+          "text": "It adds a fourth, sterile neutrino that absorbs the missing mass",
+          "correct": false
+        },
+        {
+          "text": "It argues oscillation experiments have overestimated the mass floor",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA dark-energy scalar field controls neutrino masses, so the mass cosmology infers can\nsit below the present-day floor while today's mass stays consistent with oscillations.\u003c/p\u003e"
+    },
+    {
+      "id": "card_858271#2",
+      "format": "quiz",
+      "prompt": "In this model, why does the expansion appear to cross the phantom divide w = -1?",
+      "choices": [
+        {
+          "text": "The neutrino–scalar coupling makes the apparent equation of state cross, while the field stays w ≥ -1",
+          "correct": true
+        },
+        {
+          "text": "The scalar field itself becomes a phantom field with w \u003c -1",
+          "correct": false
+        },
+        {
+          "text": "The null energy condition is violated at redshift around 0.9",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe crossing is apparent: the underlying field stays canonical with w ≥ -1, so no\nphantom field or energy-condition violation is needed.\u003c/p\u003e"
+    }
+  ]
+}

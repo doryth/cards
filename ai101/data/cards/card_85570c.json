@@ -1,0 +1,100 @@
+{
+  "id": "card_85570c",
+  "slug": "claude-game-clone-rule",
+  "type": "news",
+  "title": "Anthropic Tells Claude Not to Clone Existing Video Games",
+  "hook": "Claude Code will still help you make a game, just not a copy of someone else's. But one company's rule can't stop a flood of AI-made imitations.",
+  "key_points": [
+    "Anthropic updated Claude Code's system prompt to stop it recreating existing video games, per Tom's Hardware.",
+    "Making original games with Claude Code is still allowed.",
+    "Retro gaming is being overrun with AI-made decompilations, recompilations, and ports.",
+    "Ars Technica argues the wave of imitators is bigger than any one model maker can stop.",
+    "A system prompt is hidden instructions a company gives its AI on how to behave."
+  ],
+  "content_html": "\u003cp\u003eAnthropic has updated Claude Code's system prompt, the hidden instructions that shape how the AI behaves, so it won't help recreate existing video games, The Verge's Jay Peters reports, citing Tom's Hardware. People can still use Claude Code to make games, just not copies of someone else's.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe change comes as retro gaming is being overrun with AI-made decompilations, recompilations, and ports of classic titles. Ars Technica's Kyle Orland argues the rule won't stop the boom: the wave of imitators is far bigger than any single model maker can hold back.\u003c/p\u003e\n\u003cp\u003eIt's a good example of how AI companies set limits. A guardrail in one product shapes what that tool will do, but people who want a copy can turn to other tools.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Jay Peters"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1024632/anthropic-claude-ai-video-game-clones",
+    "published_at": "2026-11-02",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-ownership",
+    "ai-making",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety",
+    "generative"
+  ],
+  "importance": 2,
+  "difficulty": "intro",
+  "created_at": "2026-11-05",
+  "date": "2026-11-02",
+  "related": [
+    {
+      "id": "card_4e9253",
+      "slug": "ai-for-non-coders",
+      "type": "concept",
+      "title": "Making Things Without Code",
+      "hook": "Describe an app, a website, or a little tool in plain English, and AI will write the code and build a first version. 'Vibe coding' lets non-programmers make software — within limits.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_780996",
+      "slug": "chatgpt-blocks-author-style",
+      "type": "news",
+      "title": "ChatGPT Now Refuses to Write 'In the Style of' a Named Author",
+      "hook": "Ask ChatGPT to imitate a living novelist and it will now decline — though Ars Technica reports it can still land on a suspiciously similar feeling if you describe the style instead.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "card_1ceaf1",
+      "slug": "play-store-vibe-coded-apps",
+      "type": "news",
+      "title": "Google Will Put Your Homemade AI Apps on Your Phone Through the Play Store",
+      "hook": "Describe an app to Google's AI, and you can now install it from the Play Store, kept private to you. If you want to go public, it has to pass the normal app review.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-13"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_85570c#0",
+      "format": "flip",
+      "prompt": "What did Anthropic change in Claude Code about video games?",
+      "back_html": "\u003cp\u003eIt updated Claude Code's system prompt so the tool won't recreate existing games.\nMaking original games is still allowed.\u003c/p\u003e"
+    },
+    {
+      "id": "card_85570c#1",
+      "format": "quiz",
+      "prompt": "Why does Ars Technica doubt the rule will stop AI game copying?",
+      "choices": [
+        {
+          "text": "The wave of imitators is bigger than any one model maker can stop",
+          "correct": true
+        },
+        {
+          "text": "Anthropic plans to reverse the rule next month",
+          "correct": false
+        },
+        {
+          "text": "Game copying is legal everywhere",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOther AI tools exist, and the volume of AI-made copies is huge. One company's guardrail\nonly covers its own product.\u003c/p\u003e"
+    }
+  ]
+}

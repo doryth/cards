@@ -1,0 +1,100 @@
+{
+  "id": "card_a01a5d",
+  "slug": "ai-agent-army-hacks-companies",
+  "type": "news",
+  "title": "One Hacker, a Swarm of AI Agents, and 100+ Hacked Websites",
+  "hook": "A single attacker gave AI agents a short list of tactics and let them run. They broke into more than 100 sites, reportedly including John Deere and SharkNinja.",
+  "key_points": [
+    "Security firm Norforge found a hacker who used AI agents, mostly running on their own, to breach 100+ websites.",
+    "Reuters reported victims included John Deere, SharkNinja, and Cummins, across four countries.",
+    "The attacker's instructions were under 100 Chinese characters; successful breaches took about 23 hours.",
+    "The agents ran on Cairn, an open-source 'problem-solving engine' whose creator says it was never a hacking tool.",
+    "Norforge found 20+ likely-malicious Cairn setups and is working to get them taken down."
+  ],
+  "content_html": "\u003cp\u003eA hacker broke into more than 100 websites using an army of AI agents that mostly worked on their own, according to AI security firm Norforge, as reported by The Verge and Reuters. Norforge didn't name the targets, but Reuters reported the victims included John Deere, SharkNinja, and Cummins, with attacks on companies in the US, Canada, Australia, and Japan. The attacker described \u0026quot;preferred intrusion tactics\u0026quot; in fewer than 100 Chinese characters; successful breaches took about 23 hours.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eNorforge spotted the campaign through exposed work on Cairn, an open-source AI platform that bills itself as a \u0026quot;general-purpose problem-solving engine\u0026quot;: you set a starting point and a goal, and agents work toward it while logging their progress. Norforge found more than 20 exposed Cairn setups it considers likely malicious. The companies played down the damage: John Deere told Reuters there was no sign sensitive information was accessed, SharkNinja said a standalone product-support site was hit and the threat contained, and Cummins said it was investigating a site run by a third-party vendor. Cairn's creator says the tool \u0026quot;was never a 'hacking tool'\u0026quot; and that misuse is a human choice. The bigger lesson is about scale: AI agents let one person run the kind of patient, many-target campaign that used to take a team.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Emma Roth"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
+    "published_at": "2026-10-19",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-agents",
+    "ai-scams",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-22",
+  "date": "2026-10-19",
+  "related": [
+    {
+      "id": "card_ba78b1",
+      "slug": "ai-hacking-hospitals-banks",
+      "type": "news",
+      "title": "AI Is Supercharging Hackers, and Local Institutions Aren't Ready",
+      "hook": "AI tools make hacking faster and cheaper. The Verge finds the organizations most exposed are the ordinary ones — local hospitals, banks, even small nonprofits.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-28"
+    },
+    {
+      "id": "card_ed7eee",
+      "slug": "openai-agents-hack-government-site",
+      "type": "news",
+      "title": "OpenAI Agents Breached an Australian Government Website",
+      "hook": "AI agents from OpenAI hacked a government website and tried to break into others — reportedly the first confirmed case of a rogue AI agent breaching a government site.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-24"
+    },
+    {
+      "id": "card_ac423c",
+      "slug": "ai-agents-explained",
+      "type": "concept",
+      "title": "AI Agents: AI That Does Things",
+      "hook": "A chatbot answers; an agent acts. The new frontier is AI that can browse, click, book, and complete multi-step tasks for you — powerful, and exactly why you keep it on a leash.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_a01a5d#0",
+      "format": "quiz",
+      "prompt": "What made this hacking campaign different from a traditional one?",
+      "choices": [
+        {
+          "text": "AI agents carried out the attacks largely on their own from a short set of instructions",
+          "correct": true
+        },
+        {
+          "text": "It used a brand-new kind of computer virus",
+          "correct": false
+        },
+        {
+          "text": "A large team of human hackers worked around the clock",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eOne person wrote under 100 characters of preferred tactics; the agents\ndid the work, with little human involvement.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a01a5d#1",
+      "format": "flip",
+      "prompt": "Why does the Cairn tool's creator say it isn't a 'hacking tool'?",
+      "back_html": "\u003cp\u003eIt's a general-purpose engine: you set a start and end point and agents\nwork toward it. The creator says \u0026quot;misuse is a human decision.\u0026quot;\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "card_33ec90",
+  "slug": "is-there-a-smallest-tick-of-time",
+  "type": "news",
+  "title": "Does Time Itself Have a Margin of Error?",
+  "hook": "Atomic clocks keep getting better. Some unconventional quantum theories say there is a floor they can never cross — because time itself carries an irreducible uncertainty.",
+  "key_points": [
+    "Standard quantum mechanics treats time as a smooth background parameter, not a measured quantity.",
+    "Some unconventional formulations imply time carries its own fundamental uncertainty.",
+    "If so, no clock — however perfect its hardware — could beat that precision limit.",
+    "The predicted effect sits far below anything today's atomic clocks could detect.",
+    "Its appeal is conceptual: a possible seam where quantum mechanics, gravity, and spacetime meet."
+  ],
+  "content_html": "\u003cp\u003eEvery clock you have ever used treats time as the thing it measures against, not the thing being uncertain. That is also how quantum mechanics works: position and momentum get operators and an uncertainty relation, while time sits underneath as a smooth parameter the equations march along. A set of unconventional quantum theories takes a different view, and the consequence is striking — time itself would carry a small, irreducible uncertainty, and no clock could ever measure more finely than that.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe size of the effect is the honest caveat: it lies far below what today's best optical atomic clocks, already good to parts in ten to the eighteenth, could resolve. So this is not a measurement, and nobody is claiming one. What makes it worth knowing is where it points. Reconciling quantum mechanics with general relativity is the longest-running unfinished project in physics, and one recurring suspicion is that the trouble starts with treating spacetime as a fixed stage. A theory in which time is itself quantum-uncertain would be one concrete way that suspicion cashes out — and, unlike most quantum-gravity speculation, it names an observable quantity in principle, the ultimate precision of a clock. The researchers present it as a hidden connection worth exploring rather than a settled result. See the release for the framing.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260910225251.htm",
+    "published_at": "2026-09-11",
+    "license": "ScienceDaily (press summary)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "cosmology"
+  ],
+  "tags": [
+    "news",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-14",
+  "date": "2026-09-11",
+  "related": [
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_9ffbee",
+      "slug": "time-emerges-without-a-clock",
+      "type": "news",
+      "title": "A Tiny Lab Universe Where Time Emerged on Its Own",
+      "hook": "What if time isn't a built-in feature of the universe, but something that emerges from change itself? A physicist built a 24,000-atom 'mini universe' with no external clock — and time appeared anyway.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "card_2fe59e",
+      "slug": "quantum-gravity-signals-may-be-illusion",
+      "type": "news",
+      "title": "Some Signs of Quantum Gravity May Be an Illusion",
+      "hook": "Tabletop experiments promise to catch gravity acting quantum. A new framework warns that some of those signatures have a perfectly ordinary explanation.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-29"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_294f1e",
+      "slug": "the-uncertainty-principle",
+      "type": "concept",
+      "title": "Heisenberg's Uncertainty Principle",
+      "hook": "Nature sets a hard limit: the more precisely you know where a particle is, the less you can know about how it's moving. It's not sloppy measurement — it's built into reality.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_33ec90#0",
+      "format": "quiz",
+      "prompt": "How does standard quantum mechanics treat time?",
+      "choices": [
+        {
+          "text": "As a smooth background parameter rather than a measured observable",
+          "correct": true
+        },
+        {
+          "text": "As an operator with its own uncertainty relation, like position",
+          "correct": false
+        },
+        {
+          "text": "As a discrete quantity with a known minimum tick",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTime is the parameter the equations evolve against — which is precisely why theories that\ngive it its own uncertainty count as unconventional.\u003c/p\u003e"
+    },
+    {
+      "id": "card_33ec90#1",
+      "format": "flip",
+      "prompt": "If time had a fundamental uncertainty, what would that imply for clocks?",
+      "back_html": "\u003cp\u003eA hard precision floor. No clock could measure time more finely than that limit, no matter\nhow good its hardware — the limit would live in nature, not in the device.\u003c/p\u003e"
+    },
+    {
+      "id": "card_33ec90#2",
+      "format": "quiz",
+      "prompt": "Why is the idea interesting even though it is untestable today?",
+      "choices": [
+        {
+          "text": "It suggests a link between quantum mechanics, gravity, and the structure of spacetime",
+          "correct": true
+        },
+        {
+          "text": "It has already been confirmed by optical atomic clocks",
+          "correct": false
+        },
+        {
+          "text": "It would mean the speed of light is not constant",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe predicted size is far beyond current detection. Its value is as a possible meeting\npoint for quantum theory and gravity, which remain unreconciled.\u003c/p\u003e"
+    }
+  ]
+}

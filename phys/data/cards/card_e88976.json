@@ -1,0 +1,102 @@
+{
+  "id": "card_e88976",
+  "slug": "navier-stokes-blowup-found",
+  "type": "news",
+  "title": "A Millennium Prize Problem Falls — With an AI's Help",
+  "hook": "The Navier-Stokes equations describe every fluid you have ever stirred. Mathematicians at OpenAI say they can sometimes blow up — and the result is as contested as it is big.",
+  "key_points": [
+    "The Navier-Stokes equations are the standard mathematical model of how fluids flow.",
+    "One of the seven $1M Millennium Prize Problems asks whether their solutions always stay smooth and finite.",
+    "Mathematicians at OpenAI report that solutions can 'blow up' — a quantity racing to infinity in finite time.",
+    "A blow-up means the equations lose their predictive power at that instant, not that fluids do anything infinite.",
+    "The result arrived with AI assistance, and Quanta reports it is not without controversy."
+  ],
+  "content_html": "\u003cp\u003eThe Navier-Stokes equations are physics' workhorse description of moving fluids: write down how momentum and mass are conserved in a viscous liquid or gas, and out they come. They are used to design aircraft and forecast weather. What nobody could prove is whether they always \u003cem\u003ebehave\u003c/em\u003e — whether, starting from a perfectly smooth flow, the mathematics is guaranteed to stay smooth and finite forever. That question is one of the seven Millennium Prize Problems, each carrying a $1 million bounty.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eQuanta Magazine reports that mathematicians at OpenAI have shown solutions can sometimes \u0026quot;blow up\u0026quot;: some quantity in the solution runs off to infinity in finite time, at which point the equations simply stop predicting anything. That is a statement about the model, not about real water — but it matters enormously, because it marks the exact boundary where our best description of fluids gives out, and it is intimately tied to how turbulence is understood. As Quanta's Konstantin Kakaes notes, the result is not without controversy; claims on problems this famous get picked over hard before the community calls them settled.\u003c/p\u003e",
+  "source": {
+    "name": "Quanta Magazine",
+    "authors": [
+      "Konstantin Kakaes"
+    ],
+    "url": "https://quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908",
+    "published_at": "2026-09-08",
+    "license": "© Quanta Magazine"
+  },
+  "topic_ids": [
+    "fluids-pressure"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 5,
+  "difficulty": "core",
+  "created_at": "2026-09-10",
+  "date": "2026-09-08",
+  "related": [
+    {
+      "id": "card_6df5e7",
+      "slug": "fluids-rebuilt-from-symmetry",
+      "type": "news",
+      "title": "Fluid Dynamics Gets a Rewrite",
+      "hook": "For two centuries physicists described fluids with essentially one theory. A modern idea — start from what symmetries a fluid breaks — has now rebuilt the definition from scratch.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-17"
+    },
+    {
+      "id": "card_778211",
+      "slug": "turbulence-in-quantum-gases",
+      "type": "paper",
+      "title": "Turbulence, but every whirlpool is the same size",
+      "hook": "Stir a superfluid and it can't swirl however it likes — circulation comes in fixed, indivisible units. That makes ultracold gases the cleanest lab for physics' oldest unsolved problem.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-24"
+    },
+    {
+      "id": "card_7de888",
+      "slug": "what-is-pressure",
+      "type": "concept",
+      "title": "What Is Pressure?",
+      "hook": "Pressure is force spread over an area. Concentrate the same push on a tiny spot and it skyrockets — which is why a sharp knife cuts and a thumbtack pierces.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_e88976#0",
+      "format": "flip",
+      "prompt": "What do the Navier-Stokes equations describe?",
+      "back_html": "\u003cp\u003eHow fluids flow — the standard mathematical model of moving liquids and gases,\nfrom water in a pipe to air over a wing.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e88976#1",
+      "format": "quiz",
+      "prompt": "What does it mean for a solution to the Navier-Stokes equations to 'blow up'?",
+      "choices": [
+        {
+          "text": "A quantity in the solution races to infinity in finite time, so the equations stop predicting anything",
+          "correct": true
+        },
+        {
+          "text": "The fluid itself physically explodes",
+          "correct": false
+        },
+        {
+          "text": "The equations become impossible to write down",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eBlow-up is a failure of the \u003cem\u003emodel\u003c/em\u003e, not the fluid: past that instant the\nequations no longer give a well-defined answer. Whether it can happen at all\nis exactly what the Millennium Prize problem asked.\u003c/p\u003e"
+    },
+    {
+      "id": "card_e88976#2",
+      "format": "flip",
+      "prompt": "Why is this result being treated cautiously rather than as settled?",
+      "back_html": "\u003cp\u003eQuanta reports the claim is contested. Millennium Prize results face heavy\nscrutiny before the community accepts them — especially one produced with AI assistance.\u003c/p\u003e"
+    }
+  ]
+}

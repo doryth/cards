@@ -1,0 +1,109 @@
+{
+  "id": "card_9eb44f",
+  "slug": "axion-decays-light-up-hydrogen",
+  "type": "paper",
+  "title": "Hunting Axion Dark Matter by the Glow of Interstellar Hydrogen",
+  "hook": "If axion dark matter decays, it could knock hydrogen atoms into glowing — always at the same red wavelength. A small dwarf galaxy turns that into a powerful new search.",
+  "key_points": [
+    "Axions are a leading dark matter candidate that could decay into photons or electrons.",
+    "Those decay products can excite or ionize neutral hydrogen, which then emits H-alpha light at a fixed wavelength.",
+    "So the search looks at one known atomic line, whatever the axion's mass — unlike most searches.",
+    "Using telescope data on the dwarf galaxy Leo T, Leane and Sundaresan set strong limits on eV–GeV axions.",
+    "The method reaches poorly tested territory below hydrogen's ionization energy."
+  ],
+  "content_html": "\u003cp\u003eAxions are hypothetical light particles that could make up the universe's dark matter. Most searches for decaying axions look for a photon at an energy set by the axion's mass, which means scanning many wavelengths. A new paper by Rebecca Leane and Gowri Sundaresan flips that around: if axions decay into photons or electrons, those products can excite or ionize the neutral hydrogen around them, and hydrogen answers at a single fixed wavelength — the red H-alpha line.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe authors develop the theory for this signal and apply it to Leo T, a small, gas-rich, dark-matter-dominated dwarf galaxy, using Very Large Telescope observations. The absence of extra H-alpha glow yields strong constraints for axions between roughly an electronvolt and a GeV in mass, covering new ground for both the axion-photon and axion-electron couplings.\u003c/p\u003e\n\u003cp\u003eThe approach is especially useful below hydrogen's ionization threshold, a range other methods probe poorly. The authors also use it to constrain proposals that axions explain some of JWST's surprisingly early supermassive black holes. They pitch optical lines as a new discovery channel; like any single-target result, it rests on the modelling of Leo T's gas and dark matter.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Rebecca K. Leane",
+      "Gowri Sundaresan"
+    ],
+    "url": "https://arxiv.org/abs/2611.23385",
+    "published_at": "2026-11-17",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics",
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-19",
+  "date": "2026-11-17",
+  "related": [
+    {
+      "id": "card_6f4da8",
+      "slug": "status-of-the-strong-cp-problem",
+      "type": "paper",
+      "title": "Where the Strong CP Problem Stands",
+      "hook": "The strong force is allowed to violate CP symmetry and simply doesn't. A pedagogical review takes stock of the leading fix — the axion — and of the alternatives now getting a second look.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_427b36",
+      "slug": "axions-brighten-rr-lyrae-stars",
+      "type": "paper",
+      "title": "Axions Could Make Pulsating Stars Look Brighter",
+      "hook": "If axions exist, they would quietly cool the cores of aging stars — and shift the brightness of RR Lyrae, one of astronomy's classic distance yardsticks.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-22"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_9eb44f#0",
+      "format": "quiz",
+      "prompt": "What makes this axion search different from most decay searches?",
+      "choices": [
+        {
+          "text": "It looks for hydrogen's fixed H-alpha line, not a wavelength set by the axion mass",
+          "correct": true
+        },
+        {
+          "text": "It detects axions directly in an underground lab",
+          "correct": false
+        },
+        {
+          "text": "It measures the axion's mass from the width of a radio line",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDecay products excite or ionize hydrogen, which glows at a set atomic wavelength — so one line\ncovers a wide range of axion masses.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9eb44f#1",
+      "format": "flip",
+      "prompt": "How could decaying axions make interstellar hydrogen glow?",
+      "back_html": "\u003cp\u003eTheir decay photons or electrons can excite or ionize neutral hydrogen atoms, which then emit\n\u003cstrong\u003eH-alpha\u003c/strong\u003e light.\u003c/p\u003e"
+    }
+  ]
+}

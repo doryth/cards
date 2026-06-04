@@ -1,0 +1,113 @@
+{
+  "id": "card_051b2a",
+  "slug": "who-pays-for-the-grid-upgrade",
+  "type": "news",
+  "title": "Who Pays When a Data Center Needs More Power?",
+  "hook": "New grid upgrades for AI data centers often land on everyone's electric bill. How much depends on a regulatory question with no clean answer: who does the infrastructure serve?",
+  "key_points": [
+    "Utilities recover infrastructure costs from customers, with rates reviewed by state regulators like Virginia's State Corporation Commission.",
+    "PJM's market monitor estimates data centers cost its 67 million ratepayers about $29 billion over roughly two years.",
+    "Splitting the bill is hard: a new line or substation may serve a data center alone or also benefit other customers.",
+    "NDAs on data center deals hide what individual facilities pay, so no single national number exists.",
+    "In Congress, a GOP bill asks states to consider charging 'large-load' customers; Democrats back a rival they say has more teeth."
+  ],
+  "content_html": "\u003cp\u003eAs AI data centers multiply, voters want to know whether they're paying for them. NPR's Scott Neuman reports the honest answer is \u0026quot;it depends.\u0026quot; Utilities recover the cost of transmission and distribution from all customers, subject to approval by state regulators. Virginia's Dominion Energy, which serves about 250 data centers in Loudoun County, says every cost it recovers is reviewed by the State Corporation Commission. So who pays comes down to regulatory decisions about cost allocation.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eSome estimates exist. PJM, the regional grid operator for 13 states and D.C., has an independent market monitor that puts data centers' cost to its 67 million ratepayers at about $29 billion over roughly two years, spread \u0026quot;to every business and resident that has an electricity meter,\u0026quot; says Harvard's Ari Peskoe. University of Maryland's Lucy Qiu explains the difficulty: new demand raises wholesale prices, and a new substation may serve only a data center or the whole area. Non-disclosure agreements also hide what individual facilities pay.\u003c/p\u003e\n\u003cp\u003eThe issue has reached Congress before the midterms. Sen. Jon Husted's Ratepayer Protection Act, which passed the House, would have state utilities consider making \u0026quot;large-load\u0026quot; customers pay for added costs. Senate Minority Leader Chuck Schumer calls that voluntary and backs Sen. Martin Heinrich's GRID Savings Act instead. Qiu notes there are benefits too: some upgrades were needed anyway, and data centers' robust infrastructure can make nearby grids more reliable.\u003c/p\u003e",
+  "source": {
+    "name": "NPR",
+    "authors": [
+      "Scott Neuman"
+    ],
+    "url": "https://npr.org/2026/10/01/nx-s1-5984949/data-centers-ai-ratepayers-congress",
+    "published_at": "2026-10-01",
+    "license": "© NPR (educational reference)"
+  },
+  "topic_ids": [
+    "technology-and-politics",
+    "public-policy-economy"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-05",
+  "date": "2026-10-01",
+  "related": [
+    {
+      "id": "card_9c4496",
+      "slug": "data-centers-as-a-campaign-issue",
+      "type": "news",
+      "title": "When a Zoning Fight Becomes a Campaign Ad",
+      "hook": "Data centers started as a local land-use argument. By 2026 both parties were spending millions attacking them — a case study in how a neighborhood grievance scales up.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-09-05"
+    },
+    {
+      "id": "card_3b0a4b",
+      "slug": "local-democracy-and-data-centers",
+      "type": "blog",
+      "title": "Who Decides Where the Data Center Goes?",
+      "hook": "A data center brings jobs and tax revenue — and noise, pollution, and higher power bills. Deciding whether to host one is a stress test for local democracy.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    },
+    {
+      "id": "card_5e6be0",
+      "slug": "ndas-in-public-negotiations",
+      "type": "news",
+      "title": "When Officials Sign an NDA",
+      "hook": "A nondisclosure agreement is a private contract. When public officials sign one, the public loses its normal claim on what its own government is negotiating.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "card_89ecd5",
+      "slug": "regulatory-capture",
+      "type": "news",
+      "title": "Regulatory Capture",
+      "hook": "Who protects a city's drinking water when the industry that put it at risk is also the one the regulator was built to serve? That's the problem political scientists call regulatory capture.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-30"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_051b2a#0",
+      "format": "flip",
+      "prompt": "Why is it hard to say how much data centers raise household electric bills?",
+      "back_html": "\u003cp\u003eCost-sharing depends on each utility's contracts and regulators' decisions,\nshared infrastructure is hard to apportion, and NDAs hide what data centers pay.\u003c/p\u003e"
+    },
+    {
+      "id": "card_051b2a#1",
+      "format": "quiz",
+      "prompt": "Who typically approves the costs a utility passes on to its customers?",
+      "choices": [
+        {
+          "text": "A state utility regulator, such as Virginia's State Corporation Commission",
+          "correct": true
+        },
+        {
+          "text": "The data center operators themselves",
+          "correct": false
+        },
+        {
+          "text": "Congress, through annual appropriations",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDominion Energy noted that all costs it recovers from customers are reviewed\nand approved by Virginia's independent utility regulator.\u003c/p\u003e"
+    },
+    {
+      "id": "card_051b2a#2",
+      "format": "flip",
+      "prompt": "Why do large customers' lower per-kilowatt-hour rates create a political problem?",
+      "back_html": "\u003cp\u003eBig users get a volume discount, so a data center can pay less per unit than\na household — hard to defend when most Americans fear higher bills.\u003c/p\u003e"
+    }
+  ]
+}

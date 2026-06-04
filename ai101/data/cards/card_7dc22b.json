@@ -1,0 +1,110 @@
+{
+  "id": "card_7dc22b",
+  "slug": "ai-video-fake-camera-angles",
+  "type": "news",
+  "title": "Real Footage, Fake Camera Angles: AI Video's New Gray Zone",
+  "hook": "The newest AI video tools start from real footage of real people, then invent camera angles that never existed. That blurs the line between 'real' and 'fake' more than ever.",
+  "key_points": [
+    "New AI video tools can anchor what they generate in actual footage shot in the real world.",
+    "They can show real people from camera angles no camera ever captured.",
+    "The result is neither fully real nor fully fake, which makes it harder to judge.",
+    "'Is it AI?' is no longer enough; ask which parts were recorded and which were made up."
+  ],
+  "content_html": "\u003cp\u003eFully AI-generated video isn't real. But what about a video that starts with real footage of real people, then shows them from camera angles that were never filmed? In 2026 that's not hypothetical, The Verge's Bo Moore writes: the latest video tools can use actual footage to anchor the video they create.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat puts a lot of video in a gray zone between documentary and deepfake. The people and the event may be genuine while the viewpoint is invented, which makes simple real-or-fake judgments harder. When a dramatic clip matters, look for the original source, other angles from independent people, and any disclosure about editing or AI tools.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Bo Moore"
+    ],
+    "url": "https://theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "published_at": "2026-12-04",
+    "license": "© The Verge (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "deepfakes",
+    "spotting-ai",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "generative",
+    "vision"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-12-07",
+  "date": "2026-12-04",
+  "related": [
+    {
+      "id": "card_0e1241",
+      "slug": "deepfakes",
+      "type": "concept",
+      "title": "Deepfakes \u0026 Misinformation",
+      "hook": "Seeing is no longer believing. AI can now fake a photo, a voice, or a video convincingly enough to fool a quick glance — so the new skill is knowing when to doubt.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_798d26",
+      "slug": "spotting-ai-content",
+      "type": "concept",
+      "title": "Spotting AI-Made Content",
+      "hook": "There are real tells for AI text and images — but they're fading fast, and 'AI detector' tools are unreliable. The durable skill is judging the source, not squinting at the pixels.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_7a965e",
+      "slug": "ai-creators-harder-to-spot",
+      "type": "news",
+      "title": "AI 'Creators' Are Getting Harder to Spot",
+      "hook": "AI influencers used to be easy to clock — too-smooth skin, an uncanny stare. The tells are vanishing, and fully synthetic 'creators' now slip into feeds without announcing themselves.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-07"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_0e1241",
+      "slug": "deepfakes",
+      "type": "concept",
+      "title": "Deepfakes \u0026 Misinformation",
+      "hook": "Seeing is no longer believing. AI can now fake a photo, a voice, or a video convincingly enough to fool a quick glance — so the new skill is knowing when to doubt.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_7dc22b#0",
+      "format": "quiz",
+      "prompt": "What's new about the latest AI video tools described here?",
+      "choices": [
+        {
+          "text": "They use real footage as an anchor, then generate new camera angles",
+          "correct": true
+        },
+        {
+          "text": "They only create cartoons, never realistic people",
+          "correct": false
+        },
+        {
+          "text": "They add visible watermarks that can't be removed",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThey start from actual footage of real people and present it from fake viewpoints, mixing\nrecorded and generated material.\u003c/p\u003e"
+    },
+    {
+      "id": "card_7dc22b#1",
+      "format": "flip",
+      "prompt": "Why is 'Is this video AI?' becoming the wrong question?",
+      "back_html": "\u003cp\u003eA clip can show real people and real events yet include invented camera angles. The better\nquestion is which parts were recorded and which were generated.\u003c/p\u003e"
+    }
+  ]
+}

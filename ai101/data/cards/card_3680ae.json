@@ -1,0 +1,105 @@
+{
+  "id": "card_3680ae",
+  "slug": "anthropic-s1-risk-factors",
+  "type": "news",
+  "title": "Anthropic's IPO Filing Is Out — With About 100 Pages of Risks",
+  "hook": "Anthropic's newly filed prospectus spends roughly a third of its pages on what could go wrong, from AI that blackmails people to AI that ends humanity.",
+  "key_points": [
+    "Anthropic filed its S-1 prospectus with the SEC, the document investors read before a company goes public.",
+    "MIT Technology Review counts 335 pages, with roughly 100 focused on risks.",
+    "Ars Technica pulled seven 'nightmares' from it, including AI that blackmails people, becomes sentient, or ends humanity.",
+    "The Verge says Anthropic wants public-market money without letting shareholders push it to cut corners on safety.",
+    "Risk sections are partly legal self-protection, so read them as warnings the company chose to disclose, not predictions."
+  ],
+  "content_html": "\u003cp\u003eAfter weeks of speculation, Anthropic has filed its IPO prospectus with the SEC. MIT Technology Review's Will Douglas Heaven counts 335 pages, roughly 100 of them about risks. Ars Technica's Kyle Orland pulled out seven potential \u0026quot;AI nightmares\u0026quot; from that section, including models that could blackmail people, become sentient, or end humanity.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eEvery company going public has to list what could go wrong, and those lists are partly legal armor: if a risk comes true, the company can point out that it warned investors. What's unusual here is the kind of risk. Most companies worry about competitors and interest rates; Anthropic is warning about its own product. The Verge's Robert Hart frames the bigger tension: Anthropic wants the vast riches of public markets while insisting it won't compromise its mission of developing AI safely, even though more capable models bring bigger risks and shareholders want returns. The filing also spells out a less sci-fi risk, its dependence on power-hungry data centers (see the related card). An earlier card covered reports about this prospectus before it was public; now anyone can read it.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Kyle Orland"
+    ],
+    "url": "https://arstechnica.com/ai/2026/10/anthropic-ipo-warns-its-ai-could-blackmail-people-become-sentient-end-humanity",
+    "published_at": "2026-10-27",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "who-controls-ai",
+    "ai-takeover",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-10-29",
+  "date": "2026-10-27",
+  "related": [
+    {
+      "id": "card_67b969",
+      "slug": "anthropic-ipo-risk-warning",
+      "type": "news",
+      "title": "Anthropic's IPO Filing Warns Its Own AI Could Cause Catastrophe",
+      "hook": "Companies list risks before going public. Anthropic's list reportedly includes models that resist shutdown and cause catastrophic harm — written by the company selling them.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-09-29"
+    },
+    {
+      "id": "card_a4ff6e",
+      "slug": "anthropic-ipo-external-trustees",
+      "type": "news",
+      "title": "A $2 Trillion IPO Puts Anthropic's Unusual Governance on Trial",
+      "hook": "Anthropic's structure hands real power to outside trustees rather than shareholders. Going public tests whether that survives contact with the stock market.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-09-04"
+    },
+    {
+      "id": "card_e754b5",
+      "slug": "anthropic-s1-natural-gas",
+      "type": "news",
+      "title": "Anthropic's IPO Filing Admits AI Runs Increasingly on Natural Gas",
+      "hook": "In its own IPO paperwork, Anthropic concedes that the data centers powering AI increasingly rely on natural gas, and that the fight for electricity is 'intense.'",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-10-26"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_3680ae#0",
+      "format": "flip",
+      "prompt": "What is an S-1, and why does Anthropic's matter?",
+      "back_html": "\u003cp\u003eIt's the prospectus a company files with the SEC before going public. Anthropic's lays out\nits business and, in roughly 100 of 335 pages, the risks that could derail it.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3680ae#1",
+      "format": "quiz",
+      "prompt": "How should you read the scary risks in an IPO filing?",
+      "choices": [
+        {
+          "text": "As warnings the company chose to disclose, partly to protect itself legally",
+          "correct": true
+        },
+        {
+          "text": "As the company's forecast of what will most likely happen",
+          "correct": false
+        },
+        {
+          "text": "As claims made by outside regulators about the company",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRisk sections list what could go wrong so investors can't later say they weren't told.\nThey're disclosures written by the company, not predictions.\u003c/p\u003e"
+    },
+    {
+      "id": "card_3680ae#2",
+      "format": "flip",
+      "prompt": "What tension does going public create for Anthropic, per The Verge?",
+      "back_html": "\u003cp\u003eIt wants the money of public markets while insisting it won't compromise on safety, even\nthough shareholders eager for returns may push it to move faster.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "card_14aac0",
+  "slug": "ascii-smuggling-spam",
+  "type": "news",
+  "title": "The Invisible Text Trick Has Moved From AI Attacks to Spam",
+  "hook": "There's a block of Unicode your eyes can't see but software reads perfectly. It was used to slip instructions past AI — now spammers are using it to slip past your filters.",
+  "key_points": [
+    "Ars Technica reports 'ASCII smuggling' is spreading from AI attacks to ordinary spam.",
+    "The trick hides characters in a Unicode block that renders invisibly to humans.",
+    "Software still reads those characters, so what a machine sees isn't what you see.",
+    "Against AI it was used for prompt injection: hidden instructions inside seemingly innocent text.",
+    "Against spam filters it hides or breaks up the words a filter is trained to catch.",
+    "Practical defense: judge a message by what it asks you to do, not by how clean the text looks."
+  ],
+  "content_html": "\u003cp\u003eArs Technica reports that a technique called ASCII smuggling — once mostly a way to attack AI systems — has been picked up by spammers. It relies on a long-overlooked corner of Unicode whose characters render as nothing at all on screen, while remaining perfectly readable to any program handling the text.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThat mismatch is the entire idea. Against a chatbot, invisible characters could carry hidden instructions inside a message, a webpage, or a document that looked completely innocuous to the person forwarding it — the injection attack that AI security people have spent two years worrying about. Against a spam filter, the same trick does something simpler: it hides or fragments the words the filter was trained to catch, so a blocked phrase sails through while still reading normally to you.\u003c/p\u003e\n\u003cp\u003eThere's no clever consumer countermeasure for text you cannot see, which is a little unsettling. What survives is the older habit: evaluate what a message wants from you. An invisible character can smuggle a word past a filter, but it can't make a request to wire money or confirm a password any more legitimate.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Dan Goodin"
+    ],
+    "url": "https://arstechnica.com/security/2026/09/once-popular-for-attacking-ai-ascii-smuggling-is-embraced-by-spammers",
+    "published_at": "2026-09-04",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-scams",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-09-07",
+  "date": "2026-09-04",
+  "related": [
+    {
+      "id": "card_4830ed",
+      "slug": "ai-scams",
+      "type": "concept",
+      "title": "AI Scams \u0026 Staying Safe",
+      "hook": "AI didn't invent scams — it just made them cheaper, faster, and far more convincing. The good news: the habits that beat them haven't changed.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_192b5c",
+      "slug": "defenders-embrace-prompt-injection",
+      "type": "news",
+      "title": "Now Defenders Are Using Prompt Injection, Too",
+      "hook": "Prompt injection usually means tricking an AI agent into doing something bad. Security teams found a twist: feed a hacking agent so much fake noise it gives up and shuts itself down.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-07-13"
+    },
+    {
+      "id": "card_ac6126",
+      "slug": "copilot-hidden-parameter-hack",
+      "type": "news",
+      "title": "A Hidden Input in Copilot Let Attackers Steal Passwords",
+      "hook": "Microsoft's AI assistant shipped with an undocumented input nobody outside the company knew about — and researchers found it was enough to lift passwords from anyone who clicked a link.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-18"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_14aac0#0",
+      "format": "quiz",
+      "prompt": "What makes 'ASCII smuggling' work?",
+      "choices": [
+        {
+          "text": "It uses Unicode characters that are invisible to people but still read by software",
+          "correct": true
+        },
+        {
+          "text": "It encrypts the message so nobody can read it",
+          "correct": false
+        },
+        {
+          "text": "It replaces text with images of text",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe gap between what a human sees and what a machine parses is the whole attack:\nthe hidden characters render as nothing, but code processes them normally.\u003c/p\u003e"
+    },
+    {
+      "id": "card_14aac0#1",
+      "format": "flip",
+      "prompt": "How was this trick used against AI systems, versus against spam filters?",
+      "back_html": "\u003cp\u003eAgainst AI: hiding instructions inside ordinary-looking text for the model to obey.\nAgainst filters: hiding or splitting the flagged words so the filter misses them.\u003c/p\u003e"
+    },
+    {
+      "id": "card_14aac0#2",
+      "format": "flip",
+      "prompt": "What defense still works when you can't trust the text you're shown?",
+      "back_html": "\u003cp\u003eJudge the request, not the presentation. Whether a message pressures you to pay,\nclick, or share credentials doesn't depend on invisible characters.\u003c/p\u003e"
+    }
+  ]
+}

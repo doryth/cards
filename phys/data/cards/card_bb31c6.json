@@ -1,0 +1,124 @@
+{
+  "id": "card_bb31c6",
+  "slug": "blinded-supernova-hubble-constant",
+  "type": "paper",
+  "title": "A Blinded Supernova Measurement Shrinks the Hubble Tension",
+  "hook": "Measure the universe's expansion rate with supernovae and red giants — without peeking at the answer — and you get 68.65, in line with the early universe. The fight over H0 continues.",
+  "key_points": [
+    "H0, the expansion rate today, differs between some local measurements and the early-universe value.",
+    "This team calibrated 153 Type Ia supernovae using 27 with red-giant-branch-tip (TRGB) host distances.",
+    "The analysis was blinded, so choices were fixed before anyone saw the resulting H0.",
+    "Result: H0 = 68.65 km/s/Mpc, within 0.6σ of the early-universe inference.",
+    "Systematic errors from analysis choices are comparable to the statistical error."
+  ],
+  "content_html": "\u003cp\u003eThe Hubble tension is the mismatch between the expansion rate of the universe measured nearby and the\nvalue inferred from the early universe assuming the standard ΛCDM model. One key local method is a\ndistance ladder: calibrate the brightness of Type Ia supernovae using galaxies whose distances are\nknown another way, then use supernovae farther out to measure expansion. Suhail Dhawan, Wendy Freedman\nand colleagues did this with the tip of the red giant branch (TRGB) as the anchor: 27 supernovae in\n23 hosts with TRGB distances calibrate 153 supernovae in the Hubble flow.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eCrucially, the analysis was blinded at the TRGB and cosmology level, and the team systematically\nvaried model frameworks, photometric calibrations, dust maps and peculiar-velocity models. Their\nfiducial result is H0 = 68.65 ± 0.98 (stat) ± 1.21 (supernova systematics) ± 1.2 (TRGB systematics)\nkm/s/Mpc — within 0.6σ of the early-universe inference. The biggest shifts, around 1.5–2 km/s/Mpc,\ncame from small subsamples split by lightcurve properties or survey. It doesn't end the debate, but it\nadds a careful voice to the side that says the tension may be smaller than it looks.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Suhail Dhawan",
+      "Tomás Müller-Bravo",
+      "Lluis Galbany",
+      "Ariel Goobar",
+      "Wendy L. Freedman",
+      "In Sung Jang",
+      "Alice Townsend",
+      "Joel Johansson",
+      "Barry F. Madore",
+      "Brodie Popovic",
+      "Mickael Rigault",
+      "Matthew Grayling"
+    ],
+    "url": "https://arxiv.org/abs/2612.05932",
+    "published_at": "2026-12-03",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-07",
+  "date": "2026-12-03",
+  "related": [
+    {
+      "id": "card_0ac579",
+      "slug": "hubble-tension",
+      "type": "paper",
+      "title": "The Hubble Tension: Cosmology's Stubborn Crisis",
+      "hook": "Two trustworthy ways of measuring how fast the universe expands keep disagreeing — and a decade of cross-checks has only hardened the gap into a genuine crisis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    },
+    {
+      "id": "card_c0d516",
+      "slug": "trgb-analysis-choices-shift-hubble-constant",
+      "type": "paper",
+      "title": "Same Data, Different Choices, Different Hubble Constant",
+      "hook": "Hand 22 analysts the same public star catalogs and one shared pipeline, and their Hubble-constant results scatter far wider than the error bars in published measurements.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "card_ec7256",
+      "slug": "hubble-tension-world-cup",
+      "type": "paper",
+      "title": "The H₀ World Cup II: A Comprehensive Competition Between Proposed Hubble Tension Solutions",
+      "hook": "Fourteen rival theories all claim to fix cosmology's biggest headache — the Hubble tension. A new 'World Cup' pits them head-to-head on the same data to see which ones actually survive.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-07-14"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_0ac579",
+      "slug": "hubble-tension",
+      "type": "paper",
+      "title": "The Hubble Tension: Cosmology's Stubborn Crisis",
+      "hook": "Two trustworthy ways of measuring how fast the universe expands keep disagreeing — and a decade of cross-checks has only hardened the gap into a genuine crisis.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-18"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_bb31c6#0",
+      "format": "quiz",
+      "prompt": "What H0 did this blinded supernova + TRGB analysis find?",
+      "choices": [
+        {
+          "text": "About 68.65 km/s/Mpc — consistent with the early-universe value",
+          "correct": true
+        },
+        {
+          "text": "About 73 km/s/Mpc — deepening the Hubble tension",
+          "correct": false
+        },
+        {
+          "text": "About 60 km/s/Mpc — lower than every previous measurement",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eTheir fiducial result is 68.65 km/s/Mpc, within 0.6σ of the value inferred from the early universe assuming ΛCDM.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bb31c6#1",
+      "format": "flip",
+      "prompt": "Why does 'blinding' matter in a measurement like H0?",
+      "back_html": "\u003cp\u003eAnalysis choices are fixed before the answer is revealed, so researchers can't — even\nunconsciously — steer toward a value they expect.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bb31c6#2",
+      "format": "flip",
+      "prompt": "What role do the 27 TRGB-anchored supernovae play?",
+      "back_html": "\u003cp\u003eTheir host galaxies have independent red-giant distances, which calibrate supernova brightness;\nthat calibration then turns 153 more distant supernovae into an expansion rate.\u003c/p\u003e"
+    }
+  ]
+}

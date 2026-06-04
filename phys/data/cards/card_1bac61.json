@@ -1,0 +1,113 @@
+{
+  "id": "card_1bac61",
+  "slug": "deep-thermalization-review",
+  "type": "paper",
+  "title": "Thermalization, Only Deeper",
+  "hook": "Quantum simulators revealed that chaotic systems don't just reach thermal averages — the individual quantum states left behind become maximally random too. A review maps this new universality.",
+  "key_points": [
+    "Ordinary thermalization is about averages: small parts of a system end up looking thermal.",
+    "Deep thermalization goes further: the distribution of states left after measuring the rest becomes maximally random.",
+    "Hilbert space ergodicity is a related idea: the dynamics explore the space of quantum states in a maximally random way.",
+    "Both were uncovered with quantum simulators and hint at how irreversibility emerges from reversible quantum laws.",
+    "A maximum-entropy framework from quantum information explains which kind of randomness appears under which constraints."
+  ],
+  "content_html": "\u003cp\u003eDrop an isolated quantum system into chaos and small pieces of it soon look thermal — that's the standard story of quantum thermalization, and it's about averages. Experiments on quantum simulators have revealed something stronger. In a review on arXiv, Daniel Mark, Manuel Endres, Matteo Ippoliti, Wen Wei Ho and Soonwon Choi survey two newly discovered phenomena, deep thermalization and Hilbert space ergodicity, in which whole distributions of quantum states become \u0026quot;maximally random\u0026quot; in a precise sense.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn deep thermalization, you measure most of a system and look at the collection of pure states left on the rest; that ensemble — not just its average — approaches maximal randomness. Hilbert space ergodicity is the dynamical cousin: the evolving state explores its space of possibilities as uniformly as the constraints allow. The authors present a unifying framework built on quantum information and maximum-entropy principles that predicts which form of ergodicity appears under which physical constraints. They argue this offers a fresh angle on an old question — how irreversible statistical mechanics emerges from reversible quantum dynamics — and point to open problems including phase transitions in deep thermalization and uses in benchmarking and tomography.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Daniel K. Mark",
+      "Manuel Endres",
+      "Matteo Ippoliti",
+      "Wen Wei Ho",
+      "Soonwon Choi"
+    ],
+    "url": "https://arxiv.org/abs/2609.30248",
+    "published_at": "2026-09-24",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "heat-thermo",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-28",
+  "date": "2026-09-24",
+  "related": [
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4de1cb",
+      "slug": "random-circuits-as-chaos-models",
+      "type": "resource",
+      "title": "Lecture Notes: Random Circuits as Models of Quantum Chaos",
+      "hook": "Why do isolated quantum systems come to thermal equilibrium at all? These free summer-school notes build the answer out of random quantum circuits — the Ising model of many-body chaos.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-21"
+    },
+    {
+      "id": "card_509d4f",
+      "slug": "hilbert-space-explained",
+      "type": "news",
+      "title": "Why Quantum Physics Lives in Hilbert Space",
+      "hook": "Quantum states don't live in the space you walk around in, but in an abstract arena where every possible outcome is its own direction. That change of setting is the real leap.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-26"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_4a073a",
+      "slug": "what-is-entropy",
+      "type": "concept",
+      "title": "Entropy \u0026 the Arrow of Time",
+      "hook": "Why does a smashed cup never reassemble itself? The second law of thermodynamics says disorder almost always wins.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_1bac61#0",
+      "format": "flip",
+      "prompt": "How does deep thermalization go beyond ordinary thermalization?",
+      "back_html": "\u003cp\u003eOrdinary thermalization concerns averages of a subsystem. Deep thermalization says the whole\ndistribution of pure states left behind becomes maximally random, not just their average.\u003c/p\u003e"
+    },
+    {
+      "id": "card_1bac61#1",
+      "format": "quiz",
+      "prompt": "Which deep puzzle do deep thermalization and Hilbert space ergodicity shed light on?",
+      "choices": [
+        {
+          "text": "How irreversible statistical mechanics arises from reversible quantum dynamics",
+          "correct": true
+        },
+        {
+          "text": "Why the speed of light is constant in every frame",
+          "correct": false
+        },
+        {
+          "text": "How quarks are confined inside protons",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eQuantum evolution is reversible, yet systems settle toward equilibrium. These phenomena offer\na new, finer-grained view of how that happens.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "card_eda053",
+  "slug": "clocks-agree-across-europe",
+  "type": "paper",
+  "title": "Two Optical Clocks 2,220 km Apart Agree to 5 Parts in 10^18",
+  "hook": "A clock in the UK and one in Germany, linked by 2,220 km of fibre, ticked in step to below five parts in a quintillion — a milestone toward redefining the second.",
+  "key_points": [
+    "Two independently built single-ion ytterbium-171 clocks, one in the UK and one in Germany, were compared over a 2,220 km fibre link.",
+    "Over a million seconds of data, their frequencies agreed within an uncertainty below 5 x 10^-18 — a first for an international comparison.",
+    "Both clocks tick on the same ultra-narrow electric octupole transition of the Yb+ ion.",
+    "The biggest error source is gravity: the relativistic redshift between the two sites, including time-varying gravity differences.",
+    "The long baseline doubled as a test of special relativity, tightening one Lorentz-violation parameter by about a factor of five."
+  ],
+  "content_html": "\u003cp\u003eOptical clocks have become so precise that the hard part is no longer building one — it is proving that two of them, built by different teams in different places, actually agree. A UK–German team (A. Tofful, M. Filzinger and colleagues, arXiv, October 2026) did exactly that: two single-ion ytterbium clocks, compared via a 2,220 km optical fibre link, agreed with a fractional uncertainty below 5 x 10^-18.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eBoth clocks run on the same transition in the ytterbium-171 ion, an electric octupole line that is extraordinarily narrow. After more than a million seconds of data, the measured frequency difference was consistent with zero. The authors describe this as the first international clock comparison to break the 5 x 10^-18 barrier — an important step toward an anticipated redefinition of the SI second in terms of an optical transition rather than caesium's microwave one.\u003c/p\u003e\n\u003cp\u003eThe striking detail is what limits the result: not the clocks or the fibre, but gravity. General relativity says clocks at lower gravitational potential tick slower, so the comparison needs the gravity difference between the two sites — and that difference varies over time. At this level of precision, clock comparisons are effectively gravity measurements. The team also used the long baseline to look for violations of Lorentz invariance; finding none, they tightened the Robertson-Mansouri-Sexl parameter alpha by roughly a factor of five.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "A. Tofful",
+      "M. Filzinger",
+      "T. Schmidt",
+      "R. M. Godun",
+      "N. Huntemann",
+      "et al."
+    ],
+    "url": "https://arxiv.org/abs/2610.29980",
+    "published_at": "2026-10-21",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "atomic-nuclear",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-10-22",
+  "date": "2026-10-21",
+  "related": [
+    {
+      "id": "card_302533",
+      "slug": "nuclear-clock-thorium-229",
+      "type": "paper",
+      "title": "The First Clock That Ticks With a Nucleus",
+      "hook": "Atomic clocks keep time with jumps in an atom's electrons. Physicists just ran a clock that ticks on a jump inside the atom's nucleus instead — a far more shielded, stabler reference.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-06-07"
+    },
+    {
+      "id": "card_bfae6a",
+      "slug": "gravitational-redshift-on-a-single-atom",
+      "type": "news",
+      "title": "Einstein's Gravity, Measured Inside a Single Atom's Wavefunction",
+      "hook": "Physicists split one atom's quantum wave in two — held one half still, let the other fall — then recombined them to read off the tiny difference gravity had written into each.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-09-08"
+    },
+    {
+      "id": "card_987298",
+      "slug": "special-relativity-basics",
+      "type": "concept",
+      "title": "Special Relativity, Gently",
+      "hook": "Einstein started with one strange fact — light's speed is the same for everyone — and out fell that time itself can stretch.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_eda053#0",
+      "format": "flip",
+      "prompt": "Why does comparing two clocks in different countries matter for the SI second?",
+      "back_html": "\u003cp\u003eAn optical redefinition of the second needs independently built clocks that \u003cstrong\u003eagree\u003c/strong\u003e\nwhen compared remotely. Reaching below 5 x 10^-18 internationally is a key milestone.\u003c/p\u003e"
+    },
+    {
+      "id": "card_eda053#1",
+      "format": "quiz",
+      "prompt": "What dominated the uncertainty of the UK–Germany clock comparison?",
+      "choices": [
+        {
+          "text": "The relativistic redshift correction between the sites, including time-varying gravity",
+          "correct": true
+        },
+        {
+          "text": "Noise added by the 2,220 km optical fibre link",
+          "correct": false
+        },
+        {
+          "text": "Differences in how the two ytterbium ions were trapped",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eClocks at different gravitational potentials tick at different rates, so knowing the gravity\ndifference between the sites — which changes over time — became the limiting factor.\u003c/p\u003e"
+    },
+    {
+      "id": "card_eda053#2",
+      "format": "flip",
+      "prompt": "How did the clock comparison double as a test of relativity?",
+      "back_html": "\u003cp\u003eWith a long baseline, any Lorentz violation could show up as a modulation in the frequency\ndifference. None was seen, tightening one such parameter by about \u003cstrong\u003e5x\u003c/strong\u003e.\u003c/p\u003e"
+    }
+  ]
+}

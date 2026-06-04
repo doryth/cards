@@ -1,0 +1,129 @@
+{
+  "id": "card_474e7b",
+  "slug": "tsirelson-problem-explicit-counterexample",
+  "type": "paper",
+  "title": "A Game You Can Write Down That Breaks Tsirelson's Problem",
+  "hook": "We knew infinite-dimensional quantum strategies can beat finite ones. Now there's an explicit game proving it — 1.4 million equations, checked line by line in Lean.",
+  "key_points": [
+    "Tsirelson's problem asks whether two models of quantum correlations — tensor-product and commuting-operator — coincide.",
+    "The authors build a concrete binary linear system game that tells the two apart.",
+    "Commuting-operator players win it with certainty; every finite-dimensional strategy, even in the limit, falls short of 1.",
+    "The game has 1,417,152 equations in 1,889,684 variables, each with exactly three nonzero coefficients.",
+    "The separation and the game's exact classical value are formally verified in Lean 4 with Mathlib."
+  ],
+  "content_html": "\u003cp\u003eWhen two players share entanglement and answer questions without talking, quantum mechanics offers two ways to model what they can do. In one, each player owns a separate finite-dimensional system and the joint system is a tensor product. In the other, both act on one shared space, and all that's required is that their measurements commute. Tsirelson asked whether the two always produce the same correlations, at least in the limit. Minbo Gao, Tianshi Yu and Lihong Zhi now give a counterexample you can actually write down.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir object is a binary linear system game: a referee sends each player pieces of a big system of mod-2 equations, and the players win if their answers are consistent. The authors construct one in which commuting-operator players can win every time, while every strategy in the closure of finite-dimensional ones succeeds with probability strictly below 1. That's a concrete separation of the two correlation sets, answering the approximation form of Tsirelson's problem in the negative.\u003c/p\u003e\n\u003cp\u003eThe game is enormous — 1,417,152 equations in 1,889,684 variables, each equation with exactly three nonzero coefficients and only one nonzero right-hand side — so nobody checks it by hand. The authors specify the whole system in the Lean 4 proof assistant and formally verify, with Mathlib, both the separation and the game's exact classical value. It pairs well with the recent result showing the quantum correlation set has no finite polynomial description: the boundary of \u0026quot;what entanglement can do\u0026quot; keeps turning out stranger than it looks.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Minbo Gao",
+      "Tianshi Yu",
+      "Lihong Zhi"
+    ],
+    "url": "https://arxiv.org/abs/2610.10248",
+    "published_at": "2026-10-07",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-08",
+  "date": "2026-10-07",
+  "related": [
+    {
+      "id": "card_597c3a",
+      "slug": "quantum-correlations-are-not-semialgebraic",
+      "type": "paper",
+      "title": "The Set of Quantum Correlations Has No Finite Description",
+      "hook": "Tsirelson asked in 1993 whether the correlations quantum mechanics allows can be pinned down by finitely many polynomial inequalities. The answer, at last, is no.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-16"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_d97533",
+      "slug": "loophole-free-bell-test-time-bin",
+      "type": "paper",
+      "title": "Closing the Last Loophole in a Fiber-Based Bell Test",
+      "hook": "Time-bin entanglement is how quantum signals travel down real optical fiber — but the standard measurement quietly throws away photons. This test finally plugs that hole.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-28"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_474e7b#0",
+      "format": "flip",
+      "prompt": "What two models of quantum correlations does Tsirelson's problem compare?",
+      "back_html": "\u003cp\u003eFinite-dimensional (tensor-product) strategies, taken in the limit, versus\ncommuting-operator strategies, where the two parties' measurements merely commute.\u003c/p\u003e"
+    },
+    {
+      "id": "card_474e7b#1",
+      "format": "quiz",
+      "prompt": "How does the new game separate the two models?",
+      "choices": [
+        {
+          "text": "Commuting-operator players win with certainty; finite-dimensional ones never reach 1",
+          "correct": true
+        },
+        {
+          "text": "Finite-dimensional players win with certainty; commuting-operator ones cannot",
+          "correct": false
+        },
+        {
+          "text": "Both win with certainty, but with different numbers of qubits",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eA perfect commuting-operator strategy exists, while every correlation in the closure of\nfinite-dimensional ones has success probability strictly below 1.\u003c/p\u003e"
+    },
+    {
+      "id": "card_474e7b#2",
+      "format": "quiz",
+      "prompt": "What makes this counterexample different from simply knowing one exists?",
+      "choices": [
+        {
+          "text": "The game is written out explicitly and the proof is machine-checked",
+          "correct": true
+        },
+        {
+          "text": "It was confirmed experimentally in a Bell test",
+          "correct": false
+        },
+        {
+          "text": "It uses only a handful of equations a person can solve by hand",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe full 1.4-million-equation system is specified in Lean 4, and the separation is\nformally verified with Mathlib.\u003c/p\u003e"
+    }
+  ]
+}

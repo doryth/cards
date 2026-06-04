@@ -1,0 +1,128 @@
+{
+  "id": "card_dd6392",
+  "slug": "the-no-conjugating-theorem",
+  "type": "paper",
+  "title": "Another Thing Quantum Mechanics Won't Let You Do",
+  "hook": "You can't copy an unknown quantum state, delete it, hide it, or flip it. A new proposal adds one more to the family: you can't conjugate it either.",
+  "key_points": [
+    "Quantum theory is full of 'no-go' theorems that fence off operations classical data allows.",
+    "The known family includes no-cloning, no-deleting, no-hiding, no-flipping, and no-broadcasting.",
+    "The author proposes a no-conjugating theorem for complex conjugation of an unknown state.",
+    "No universal physical device or linear/unitary operation can conjugate an arbitrary unknown state.",
+    "The catch in every such theorem is the same: 'unknown' and 'arbitrary' are doing the work."
+  ],
+  "content_html": "\u003cp\u003eQuantum mechanics is unusually generous with prohibitions. You cannot copy an unknown state (no-cloning), cannot delete one copy of a pair (no-deleting), cannot hide information so it vanishes from the universe (no-hiding), cannot universally flip a qubit to its orthogonal partner (no-flipping), cannot broadcast a state to two parties (no-broadcasting). Dafa Li proposes adding one more: you cannot conjugate an unknown state either.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eComplex conjugation sounds like a bookkeeping operation — flip the sign on the imaginary parts of the amplitudes — and for a state you already know, it is; just prepare the conjugate directly. The theorem concerns the universal case: a single device, fed an arbitrary state it has no description of, that returns the conjugate. The author argues no linear or unitary operation can do it. That structure is shared by the whole family, and it is the reason these results are useful rather than merely curious. No-cloning is not a philosophical observation; it is the load-bearing assumption under quantum key distribution and unclonable encryption, because a prohibition nature enforces is stronger than one a cipher merely hopes for. Each new no-go maps another edge of what quantum protocols can assume. This is a short preprint proposing the result; see it for the argument.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Dafa Li"
+    ],
+    "url": "https://arxiv.org/abs/2609.11536",
+    "published_at": "2026-09-10",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics"
+  ],
+  "tags": [
+    "paper",
+    "foundational"
+  ],
+  "importance": 3,
+  "difficulty": "deep",
+  "created_at": "2026-09-14",
+  "date": "2026-09-10",
+  "related": [
+    {
+      "id": "card_251b1c",
+      "slug": "unclonable-encryption",
+      "type": "paper",
+      "title": "Encryption a Thief Can't Even Copy",
+      "hook": "Classical ciphertext can be stolen now and cracked later. Quantum ciphertext can't be duplicated at all — and this construction gets that guarantee with no unproven assumptions.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-23"
+    },
+    {
+      "id": "card_b1b124",
+      "slug": "quantum-telecloning-on-chips",
+      "type": "paper",
+      "title": "You Can't Copy a Qubit — But You Can Make Two Blurry Ones",
+      "hook": "Quantum mechanics forbids perfect copies. The best you can do for two recipients is 5/6 fidelity each — and a six-photon experiment across two silicon chips just beat the classical limit.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-08-12"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_b8a69a",
+      "slug": "quantum-weirdness",
+      "type": "concept",
+      "title": "What Makes Quantum Physics Weird",
+      "hook": "In the quantum world energy comes in lumps, particles act like waves, and you can't pin down everything at once — and yet it's our best-tested theory.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_dd6392#0",
+      "format": "flip",
+      "prompt": "What does the proposed no-conjugating theorem claim?",
+      "back_html": "\u003cp\u003eNo universal physical device — no linear or unitary operation — can produce the complex\nconjugate of an arbitrary \u003cstrong\u003eunknown\u003c/strong\u003e quantum state.\u003c/p\u003e"
+    },
+    {
+      "id": "card_dd6392#1",
+      "format": "quiz",
+      "prompt": "What do no-cloning, no-deleting, and no-conjugating have in common?",
+      "choices": [
+        {
+          "text": "They forbid a universal operation on an arbitrary unknown state",
+          "correct": true
+        },
+        {
+          "text": "They forbid measuring a quantum state at all",
+          "correct": false
+        },
+        {
+          "text": "They apply only to entangled states of three or more qubits",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eEach rules out a device that works for \u003cem\u003eany\u003c/em\u003e unknown input. If you already know the state,\nyou can prepare whatever you like — the restriction lives in the word \u0026quot;unknown\u0026quot;.\u003c/p\u003e"
+    },
+    {
+      "id": "card_dd6392#2",
+      "format": "quiz",
+      "prompt": "Why do no-go theorems matter practically rather than just philosophically?",
+      "choices": [
+        {
+          "text": "They set hard limits that quantum protocols and security proofs can be built on",
+          "correct": true
+        },
+        {
+          "text": "They prove quantum computers can never outperform classical ones",
+          "correct": false
+        },
+        {
+          "text": "They show quantum mechanics is an incomplete theory",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eNo-cloning, for instance, is what makes quantum key distribution and unclonable encryption\nsecure. A prohibition you can rely on is a resource.\u003c/p\u003e"
+    }
+  ]
+}

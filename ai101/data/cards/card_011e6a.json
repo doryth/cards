@@ -1,0 +1,105 @@
+{
+  "id": "card_011e6a",
+  "slug": "appeals-court-backs-anthropic-blacklist",
+  "type": "news",
+  "title": "An Appeals Court Says the Pentagon Can Blacklist Anthropic",
+  "hook": "An AI lab refused to let the military use every feature of its models. A federal appeals court says the government was allowed to cut it off for that — even with no bad intent.",
+  "key_points": [
+    "In a 2-1 ruling, the DC Circuit upheld the Defense Department's blacklisting of Anthropic's technology.",
+    "The judges said the government may blacklist a supplier that withholds AI features from the military, even without malice.",
+    "The court weighed AI 'shutting down unexpectedly' mid-mission against AI 'hallucinating inappropriate targets.'",
+    "It left that trade-off to the President and Defense Secretary, finding no breach of the law or the Constitution.",
+    "It cuts against an August district-court ruling that called the blacklisting unconstitutional; the fight continues."
+  ],
+  "content_html": "\u003cp\u003eA federal appeals court has approved the Defense Department's blacklisting of Anthropic's technology, Ars Technica's Jon Brodkin reports. In a 2-1 decision, a panel of the US Court of Appeals for the DC Circuit ruled that the Trump administration had the authority to blacklist Anthropic for withholding certain AI features from the military, even if the company had no malicious intent.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe judges described the choice in unusually stark terms. The government \u0026quot;raises the deeply sobering prospect of overly constrained AI models shutting down unexpectedly,\u0026quot; causing military operations to fail. Anthropic \u0026quot;raises the deeply sobering prospect of unconstrained AI models hallucinating inappropriate targets for lethal military force.\u0026quot; The court said it was up to the President and Defense Secretary Pete Hegseth to balance those risks, and that neither the Supply Chain Security Act nor the Constitution had been violated.\u003c/p\u003e\n\u003cp\u003eThis points the opposite way from the August district-court ruling that called the blacklisting unconstitutional, so the legal picture is now genuinely split. The underlying question is one every AI user benefits from understanding: when a company builds limits into its AI, who gets to decide whether those limits stay? This court's answer, at least for military buyers, is the government.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Jon Brodkin"
+    ],
+    "url": "https://arstechnica.com/tech-policy/2026/09/court-rules-trump-can-blacklist-anthropic-for-refusing-to-enable-claude-features",
+    "published_at": "2026-09-25",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-regulation",
+    "ai-news",
+    "who-controls-ai"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-28",
+  "date": "2026-09-25",
+  "related": [
+    {
+      "id": "card_9006b6",
+      "slug": "anthropic-blacklist-ruled-illegal",
+      "type": "news",
+      "title": "A Court Says the Government Can't Blacklist an AI Lab for Saying No",
+      "hook": "A federal judge ruled the Pentagon's blacklisting of Anthropic unconstitutional — the lab had refused to support autonomous weapons and mass surveillance, and was punished for it.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_ea22be",
+      "slug": "autonomous-drone-targeting",
+      "type": "news",
+      "title": "Small Models Are Putting Target Selection on the Drone Itself",
+      "hook": "A NATO-backed startup is shrinking AI small enough to run on a drone — so it can identify and attack battlefield targets without a live link to a human.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-17"
+    },
+    {
+      "id": "card_18caec",
+      "slug": "ai-rules-and-regulation",
+      "type": "concept",
+      "title": "Rules \u0026 Regulation",
+      "hook": "AI raced ahead of the law, and governments are now scrambling to catch up. The big debate: how to curb real harms without strangling a genuinely useful technology.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_011e6a#0",
+      "format": "flip",
+      "prompt": "What did the appeals court decide about the Pentagon's blacklisting of Anthropic?",
+      "back_html": "\u003cp\u003eIn a 2-1 ruling, it said the government had the authority to blacklist Anthropic for\nwithholding certain AI features from the military, even without any malicious intent.\u003c/p\u003e"
+    },
+    {
+      "id": "card_011e6a#1",
+      "format": "quiz",
+      "prompt": "Which two risks did the court say were set against each other?",
+      "choices": [
+        {
+          "text": "Restricted AI shutting down mid-mission vs. unrestricted AI picking wrong targets",
+          "correct": true
+        },
+        {
+          "text": "High AI prices vs. slow AI development",
+          "correct": false
+        },
+        {
+          "text": "Foreign competition vs. domestic job losses",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe government warned of \u0026quot;overly constrained\u0026quot; models failing during operations.\nAnthropic warned of unconstrained models \u0026quot;hallucinating inappropriate targets.\u0026quot;\u003c/p\u003e"
+    },
+    {
+      "id": "card_011e6a#2",
+      "format": "flip",
+      "prompt": "Why does this ruling matter for AI safety in practice?",
+      "back_html": "\u003cp\u003eA company's refusal to allow certain uses only works if refusing is survivable. This\nruling says the government can cut a supplier off for drawing those lines.\u003c/p\u003e"
+    }
+  ]
+}

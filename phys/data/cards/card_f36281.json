@@ -1,0 +1,93 @@
+{
+  "id": "card_f36281",
+  "slug": "wasp-17b-lopsided-atmosphere",
+  "type": "news",
+  "title": "Webb Maps a Hot Jupiter's Lopsided Atmosphere",
+  "hook": "Instead of averaging a planet's backlit atmosphere into one spectrum, a new trick maps it region by region — and shows WASP-17b's evening side puffing out farther than its morning side.",
+  "key_points": [
+    "During a transit, starlight filters through the thin ring of atmosphere at the planet's edge (the limb).",
+    "Usual methods average that light into one spectrum; 'transmission strings' separates it by location on the limb.",
+    "On hot Jupiter WASP-17b, about 1,300 light-years away, the atmosphere bulges on the evening side near the equator.",
+    "Strong winds carry dayside heat toward the nightside, heating and expanding the gas on the evening edge.",
+    "The shape matches earlier theoretical predictions for how heat and winds sculpt hot gas giants."
+  ],
+  "content_html": "\u003cp\u003eWhen an exoplanet crosses its star, a sliver of starlight passes through the ring of atmosphere at the planet's edge, imprinting the gas's fingerprints. Normally astronomers average that light into a single spectrum — one number for a whole world's rim. A team led by Lili Alderson (Cornell University) and Hannah Wakeford (University of Bristol) used JWST and a technique called \u0026quot;transmission strings,\u0026quot; developed by David Grant and Wakeford, to pull the limb apart region by region.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir target, the scorching gas giant WASP-17b about 1,300 light-years away, turned out to be noticeably lopsided. Its outline is roughly circular, but near the equator on the \u0026quot;evening\u0026quot; side the atmosphere extends farther out than on the cooler \u0026quot;morning\u0026quot; side. The likely cause: powerful winds carry heat from the permanently sunlit dayside around toward the nightside, warming and inflating the gas at the evening edge — just as models of hot Jupiters had predicted. Published in \u003cem\u003eNature Astronomy\u003c/em\u003e, the map is pitched as a reference for reading the atmospheres of the more than 6,000 known exoplanets.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/10/261015073205.htm",
+    "published_at": "2026-10-16",
+    "license": "© ScienceDaily / source institution"
+  },
+  "topic_ids": [
+    "astrophysics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-10-19",
+  "date": "2026-10-16",
+  "related": [
+    {
+      "id": "card_9eaa6c",
+      "slug": "wasp-121b-two-twilights",
+      "type": "news",
+      "title": "An Alien World With Two Different Twilights",
+      "hook": "On a scorching giant planet that never turns away from its star, the James Webb telescope found that dawn and dusk look nothing alike — winds smear the heat from one side to the other.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-11"
+    },
+    {
+      "id": "card_0a9075",
+      "slug": "tidally-locked-planet-heat-loop",
+      "type": "news",
+      "title": "A Tidally Locked Planet's Hidden Heat-Recycling Loop",
+      "hook": "One side permanently roasting, the other frozen in endless dark — a lab model suggests this exoplanet's interior still evens things out with a steady loop of molten rock.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "card_7ebb9d",
+      "slug": "super-puff-planets",
+      "type": "news",
+      "title": "Two Planets Lighter Than Cotton Candy",
+      "hook": "TOI-791 b and c are roughly Jupiter-sized but so bloated and gassy they'd float on water — and their unusually neat orbital rhythm is a rare clue to how puffed-up planets like this ever form.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-06-26"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_f36281#0",
+      "format": "quiz",
+      "prompt": "Why is WASP-17b's atmosphere puffed out more on its evening side?",
+      "choices": [
+        {
+          "text": "Winds carry dayside heat toward the nightside, heating and expanding gas at the evening edge",
+          "correct": true
+        },
+        {
+          "text": "The star's gravity pulls harder on the evening side",
+          "correct": false
+        },
+        {
+          "text": "Thick clouds on the evening side block starlight",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eHot gas expands. Powerful winds sweep heat from the permanently sunlit dayside, warming the\nevening limb so it extends farther outward than the cooler morning limb.\u003c/p\u003e"
+    },
+    {
+      "id": "card_f36281#1",
+      "format": "flip",
+      "prompt": "What does the 'transmission strings' technique do differently from standard transit spectroscopy?",
+      "back_html": "\u003cp\u003eStandard methods average all the starlight passing through the planet's limb into one spectrum.\nTransmission strings separates light from different regions of the limb, revealing how far\nthe atmosphere extends at each location.\u003c/p\u003e"
+    }
+  ]
+}

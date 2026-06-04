@@ -1,0 +1,150 @@
+{
+  "id": "card_bc3515",
+  "slug": "entanglement-swapping-shares-a-live-fibre",
+  "type": "paper",
+  "title": "Entanglement Swapping Down a Fibre Already Carrying 10 Gbps",
+  "hook": "The quantum internet won't get its own cables. This five-node relay swapped entanglement over 40km of fibre while ordinary 10 Gbps data ran through the very same strands.",
+  "key_points": [
+    "Entanglement swapping teleports entanglement between photons that never met, the core trick of a quantum repeater.",
+    "Repeaters exist to beat the rate-loss limit that caps direct photon transmission over long fibre.",
+    "The team swapped entanglement across a five-node relay linked by four 10km fibres.",
+    "Time-bin entangled C-band photons shared each fibre with C-band classical data via dense wavelength division multiplexing.",
+    "High-power classical light generates Raman noise photons that directly degrade quantum fidelity.",
+    "The authors map that fidelity-versus-noise trade-off, the number any real deployment has to budget for."
+  ],
+  "content_html": "\u003cp\u003eA quantum network's hard problem is distance. Photons get lost in fibre, and no amplifier can copy a quantum state to make up for it. The workaround is a quantum repeater, and its central move is entanglement swapping: measure two photons jointly at a middle node and their distant partners — which never met — come out entangled. Chain that and you can stretch entanglement further than any single link would allow.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eAndrew Cameron, Cristian Pena and colleagues at Fermilab, Caltech and Northwestern take that idea out of the clean-room assumption that quantum photons get their own dedicated fibre. They report what they describe as the first demonstration of entanglement swapping running over the same fibres as conventional communications. Entanglement is swapped across a five-node relay topology connected by four long-distance fibres, up to 40km total, with time-bin entangled photons in the telecom C-band multiplexed alongside C-band classical signals using dense wavelength division multiplexing — and 10 Gbps of classical data flowing through every fibre at once.\u003c/p\u003e\n\u003cp\u003eThe interesting physics is the interference. Pushing high-power classical light through a fibre makes it scatter, and Raman scattering dumps stray photons straight into the band the quantum channel is using. The authors characterise that trade-off between entanglement fidelity and Raman noise both experimentally and theoretically, which is the part a network engineer actually needs: how much classical traffic a link can carry before the quantum service underneath it stops working. It is a step up in demonstrated complexity for coexisting quantum and classical networks, and the authors frame it as a roadmap rather than a finished product.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Andrew R. Cameron",
+      "Jordan M. Thomas",
+      "Alexandru Macridin",
+      "Si Xie",
+      "Raju Valivarthi",
+      "Soumya S. Ghosh",
+      "Yerko Munoz Barros",
+      "Neil Sinclair",
+      "Panagiotis Spentzouris",
+      "Maria Spiropulu",
+      "Prem Kumar",
+      "Cristian Pena"
+    ],
+    "url": "https://arxiv.org/abs/2609.18899",
+    "published_at": "2026-09-16",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "modern-physics",
+    "materials-tech"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-17",
+  "date": "2026-09-16",
+  "related": [
+    {
+      "id": "card_08aa81",
+      "slug": "teleportation-over-hollow-core-fibre",
+      "type": "paper",
+      "title": "Quantum Teleportation Down a Fibre That's Mostly Empty Space",
+      "hook": "A quantum state was teleported across a deployed city fibre network while ordinary data traffic blasted through the same strands — because the fibre's core is hollow.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-28"
+    },
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_8d492c",
+      "slug": "quantum-secure-time-transfer-satellites",
+      "type": "paper",
+      "title": "Syncing Clocks in Orbit Without Trusting GPS",
+      "hook": "Everything from power grids to finance runs on GPS time, and GPS can be spoofed. An entanglement-based link now synchronises clocks and distributes keys at 30 times the Micius rate.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-08-25"
+    },
+    {
+      "id": "card_3d4d4f",
+      "slug": "entanglement-in-a-fist-sized-crystal",
+      "type": "news",
+      "title": "Quantum Entanglement, Found in a Crystal You Can Hold",
+      "hook": "Entanglement is usually a fragile, microscopic effect. Physicists just found clear signs of it acting across groups of particles inside a crystal big enough to fit in your palm.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-07-07"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_e5d963",
+      "slug": "quantum-entanglement",
+      "type": "concept",
+      "title": "Quantum Entanglement",
+      "hook": "Two particles can share one quantum state so tightly that measuring one instantly fixes the other's matching property — even light-years apart. Einstein called it spooky.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_bc3515#0",
+      "format": "flip",
+      "prompt": "What does entanglement swapping accomplish?",
+      "back_html": "\u003cp\u003eIt leaves two photons entangled that never interacted, by performing a joint\nmeasurement on their partners. It is the mechanism behind quantum repeaters.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bc3515#1",
+      "format": "quiz",
+      "prompt": "Why does sharing a fibre with classical data hurt the quantum channel?",
+      "choices": [
+        {
+          "text": "High-power classical light scatters in the fibre and generates Raman noise photons",
+          "correct": true
+        },
+        {
+          "text": "The classical light heats the fibre until entanglement breaks",
+          "correct": false
+        },
+        {
+          "text": "Classical and quantum signals cannot use the same wavelength band at all",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eRaman scattering from the strong classical beam produces stray photons in the\nquantum channel's band, and those directly eat into fidelity.\u003c/p\u003e"
+    },
+    {
+      "id": "card_bc3515#2",
+      "format": "quiz",
+      "prompt": "Why bother multiplexing quantum signals into fibres that already carry Internet traffic?",
+      "choices": [
+        {
+          "text": "Real deployments will reuse existing infrastructure rather than lay dedicated quantum fibre",
+          "correct": true
+        },
+        {
+          "text": "Classical light is needed to amplify the entangled photons",
+          "correct": false
+        },
+        {
+          "text": "Entanglement swapping only works when a timing signal shares the fibre",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDedicated dark fibre everywhere is not realistic. Coexistence with data and control\nsignals is what makes a quantum network deployable.\u003c/p\u003e"
+    }
+  ]
+}

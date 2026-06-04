@@ -1,0 +1,90 @@
+{
+  "id": "card_b15f45",
+  "slug": "reionization-ended-late",
+  "type": "paper",
+  "title": "The Universe's Hydrogen Fog Lifted Later Than We Thought",
+  "hook": "Higher-order hydrogen absorption in the light of 100 distant quasars fits best if cosmic reionization wrapped up around redshift 5.3 — roughly a billion years after the Big Bang.",
+  "key_points": [
+    "Reionization is when the first stars and galaxies ionized the neutral hydrogen filling the early universe.",
+    "The Lyman-alpha forest saturates near the end of reionization, hiding the details; Lyman-beta and higher lines stay sensitive to denser gas.",
+    "A composite of 100 quasar spectra is best matched by a patchy simulation where reionization finishes at z ≈ 5.3.",
+    "The same model also reproduces independent mean-free-path measurements, supporting a late end.",
+    "A companion JWST study of 279 galaxy sightlines finds similar late-reionization behaviour, plus extra absorption from gas in the galaxies themselves."
+  ],
+  "content_html": "\u003cp\u003eFor its first few hundred million years the universe was filled with neutral hydrogen, opaque to ultraviolet light. Radiation from the first stars and galaxies gradually ionized it — the epoch of reionization. When exactly it finished is still debated, because the main tool, the Lyman-alpha forest in quasar spectra, saturates to near-total darkness just when things get interesting.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eIn a November 2026 arXiv paper, Seyedazim Hashemi, George Becker and colleagues turn to higher-order Lyman-series lines (Lyman-beta, gamma and beyond), which absorb more weakly and so stay sensitive to denser hydrogen. Stacking spectra of 100 quasars at redshifts 5.1–5.9 from Keck, Gemini and the VLT, they compare the result to simulations. An early, uniform reionization doesn't fit; a patchy model in which reionization completes at z ≈ 5.3 does, and it also matches independent mean-free-path measurements.\u003c/p\u003e\n\u003cp\u003eA companion paper by Yongda Zhu and collaborators (arXiv:2611.37790) applies the same idea to 279 galaxies imaged by JWST's NIRCam, measuring Lyman-series transmission that drops steeply from z ≈ 5.5 to 6.5. A late-reionization simulation again fits better than a fully ionized universe — though it still needs about 8% extra opacity, which the authors attribute to dense hydrogen clouds in the galaxies themselves.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Seyedazim Hashemi",
+      "George D. Becker",
+      "Yongda Zhu",
+      "James S. Bolton",
+      "Hui Hong"
+    ],
+    "url": "https://arxiv.org/abs/2611.37928",
+    "published_at": "2026-11-27",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-11-30",
+  "date": "2026-11-27",
+  "related": [
+    {
+      "id": "card_7eb384",
+      "slug": "galactic-winds-block-reionization-light",
+      "type": "news",
+      "title": "Supernova Winds May Have Trapped, Not Freed, the First Light",
+      "hook": "A favorite explanation for how the early universe cleared its hydrogen fog says exploding-star winds blew escape routes for radiation. Hubble found those winds block it instead.",
+      "importance": 3,
+      "difficulty": "core",
+      "date": "2026-10-30"
+    },
+    {
+      "id": "card_4b14d2",
+      "slug": "ionized-superstructure-at-cosmic-dawn",
+      "type": "paper",
+      "title": "A Giant Cleared-Out Bubble in the Early Universe",
+      "hook": "When most of the early universe was still foggy with neutral hydrogen, one vast stretch of space was almost perfectly clear — and no crowd of galaxies explains it.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-09-29"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_b15f45#0",
+      "format": "flip",
+      "prompt": "Why use Lyman-beta and higher lines instead of just Lyman-alpha to study the end of reionization?",
+      "back_html": "\u003cp\u003eLyman-alpha absorption saturates quickly, so it goes dark before reionization ends. Higher\nlines absorb more weakly and stay sensitive to progressively denser hydrogen.\u003c/p\u003e"
+    },
+    {
+      "id": "card_b15f45#1",
+      "format": "quiz",
+      "prompt": "Which simulation best matched the observed quasar composites?",
+      "choices": [
+        {
+          "text": "A patchy reionization model finishing around redshift 5.3",
+          "correct": true
+        },
+        {
+          "text": "An early, spatially uniform reionization model",
+          "correct": false
+        },
+        {
+          "text": "A model with no residual neutral hydrogen at any redshift",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe early, homogeneous Sherwood model underpredicts the absorption; the Sherwood-Relics run\nthat completes reionization at z ≈ 5.3 reproduces both these spectra and mean-free-path data.\u003c/p\u003e"
+    }
+  ]
+}

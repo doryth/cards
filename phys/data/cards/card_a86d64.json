@@ -1,0 +1,103 @@
+{
+  "id": "card_a86d64",
+  "slug": "higgs-decays-to-muons-evidence",
+  "type": "paper",
+  "title": "ATLAS Gets Strong Evidence the Higgs Decays to Muons",
+  "hook": "The Higgs gives mass to the heavy particles — but does it touch the lighter second generation too? ATLAS now sees Higgs-to-muon-pair decays at 4.3 sigma.",
+  "key_points": [
+    "ATLAS combined its full Run 3 dataset (307 fb⁻¹ at 13.6 TeV) with Run 2 (140 fb⁻¹ at 13 TeV).",
+    "It sees an excess of H → μ⁺μ⁻ events with 4.3σ significance, versus 3.0σ expected.",
+    "Measured rate: 1.45 ± 0.33 (stat.) times the Standard Model prediction — consistent within errors.",
+    "It's the most precise measurement of this rare decay to date.",
+    "It directly tests the Higgs coupling to a second-generation fermion, not just the heavy third generation."
+  ],
+  "content_html": "\u003cp\u003eThe Higgs boson gives mass to fundamental particles, and the strength of its coupling to each one should\nscale with that particle's mass. Couplings to heavy third-generation particles (top, bottom, tau) are\nwell established; the second generation is much harder, because decays like Higgs → two muons are rare.\nThe ATLAS Collaboration has now combined its full Run 3 dataset with Run 2 and sees an excess of\nH → μ⁺μ⁻ events at 4.3σ — more than the 3.0σ the Standard Model alone would have led them to expect.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe best-fit signal strength is μ = 1.45 ± 0.33 (stat.) +0.15/−0.12 (syst.) relative to the Standard Model,\nso the rate is consistent with prediction within uncertainties. ATLAS calls it the most precise\nmeasurement of this process to date and \u0026quot;strong evidence\u0026quot; for the decay — still short of the 5σ\nconvention for a discovery. Its main value is as a direct test of Yukawa couplings to a second-generation\nfermion.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "ATLAS Collaboration"
+    ],
+    "url": "https://arxiv.org/abs/2612.11444",
+    "published_at": "2026-12-07",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "particle-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-12-10",
+  "date": "2026-12-07",
+  "related": [
+    {
+      "id": "card_2cd96d",
+      "slug": "the-long-hunt-for-the-higgs",
+      "type": "paper",
+      "title": "Before the Discovery: Twenty Years of Hunting the Higgs",
+      "hook": "The Higgs boson was found in 2012, but the hunt started decades earlier. John Ellis, who helped write the search playbook, recounts how LEP and the Tevatron cornered it.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-02"
+    },
+    {
+      "id": "card_90e165",
+      "slug": "z-boson-entanglement-in-higgs-decays",
+      "type": "news",
+      "title": "Spooky Action Between Two Z Bosons",
+      "hook": "Entanglement is usually demonstrated with photons or atoms that live forever by particle-physics standards. At the LHC it has now shown up between Z bosons that exist for a fraction of a yoctosecond.",
+      "importance": 4,
+      "difficulty": "core",
+      "date": "2026-09-20"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_ab5171",
+      "slug": "the-higgs-boson",
+      "type": "concept",
+      "title": "The Higgs Boson",
+      "hook": "An invisible field fills all of space, and the harder a particle drags through it, the more mass it has. Finding the ripple that proved it took 50 years and the world's biggest machine.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_a86d64#0",
+      "format": "flip",
+      "prompt": "Why does seeing the Higgs decay to muons matter?",
+      "back_html": "\u003cp\u003eMuons are second-generation particles. The decay directly tests whether the Higgs couples to\nlighter generations the way the Standard Model predicts, not just to heavy third-generation ones.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a86d64#1",
+      "format": "quiz",
+      "prompt": "ATLAS saw H → μμ at 4.3σ with a rate 1.45 times the prediction. How should you read that?",
+      "choices": [
+        {
+          "text": "Strong evidence for the decay, with a rate consistent with the Standard Model within uncertainties",
+          "correct": true
+        },
+        {
+          "text": "A 5σ discovery of physics beyond the Standard Model",
+          "correct": false
+        },
+        {
+          "text": "Proof the Higgs couples 45% more strongly to muons than expected",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003e4.3σ is \u0026quot;strong evidence,\u0026quot; short of the 5σ discovery bar, and the ±0.33 statistical error on the\nsignal strength keeps 1.45 compatible with the Standard Model's 1.\u003c/p\u003e"
+    },
+    {
+      "id": "card_a86d64#2",
+      "format": "flip",
+      "prompt": "Why did ATLAS combine Run 2 and Run 3 data?",
+      "back_html": "\u003cp\u003eH → μμ is very rare, so more collisions mean more signal; pooling 140 fb⁻¹ and 307 fb⁻¹ boosted\nthe sensitivity enough to reach 4.3σ.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "card_9fd05a",
+  "slug": "noisy-circuits-sampled-classically",
+  "type": "paper",
+  "title": "Noise Caps Quantum Advantage at Constant Depth",
+  "hook": "Noisy quantum circuits were thought to stay hard to simulate until noise scrambled the whole chip. A new proof says local noise at a fixed depth is already enough for a classical laptop to catch up.",
+  "key_points": [
+    "Earlier classical samplers needed depth to grow with system size, until noise wiped the global state.",
+    "This proof needs only depth ~(1/p)·log(1/p) for noise strength p, independent of the qubit count.",
+    "It covers geometrically local circuits of unital gates with single-qubit depolarizing noise.",
+    "Beyond that depth, a polynomial-time classical algorithm can approximately sample the output.",
+    "The trick maps the circuit's output to a polymer model from statistical mechanics."
+  ],
+  "content_html": "\u003cp\u003eEvery quantum computer today is noisy, and a central question is how much noise it takes before\na classical computer can fake its output. Earlier classical algorithms only worked once circuits\nwere deep enough, growing with the number of qubits, for noise to drive the entire state toward\nsomething trivial. Jon Nelson, Joel Rajakumar, Chao Yin, Yifan Zhang and Michael Gullans show\nthat noise piling up locally is enough.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir theorem covers geometrically local circuits of unital operations with single-qubit\ndepolarizing noise of strength p. Once the depth passes roughly (1/p)·log(1/p), the output can\nbe approximately sampled in polynomial time on a classical computer. That threshold does not\ndepend on how many qubits there are. The proof maps the circuit's output state onto a polymer\nmodel from statistical mechanics, then combines a convergent cluster expansion with the\nhypercontractivity of the depolarizing channel. The practical message for advantage experiments\nwithout error correction: in local architectures, noise sets a fixed depth budget. Beyond it,\na classical machine can approximately sample the output.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Jon Nelson",
+      "Joel Rajakumar",
+      "Chao Yin",
+      "Yifan F. Zhang",
+      "Michael J. Gullans"
+    ],
+    "url": "https://arxiv.org/abs/2610.00548",
+    "published_at": "2026-09-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "materials-tech",
+    "modern-physics"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-05",
+  "date": "2026-09-30",
+  "related": [
+    {
+      "id": "card_363e98",
+      "slug": "shallow-circuit-quantum-advantage",
+      "type": "paper",
+      "title": "Quantum Advantage From an Extremely Shallow Circuit",
+      "hook": "A proof of quantumness you can check on a laptop, run by a quantum circuit only log-log-deep — no mid-circuit measurements, no feed-forward, just run the circuit and sample.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-09-01"
+    },
+    {
+      "id": "card_259dad",
+      "slug": "certified-fidelity-for-hard-quantum-circuits",
+      "type": "paper",
+      "title": "Proving You Really Ran the Hard Quantum Circuit",
+      "hook": "Quantum advantage demos have a credibility gap: the circuits are hard to check. This one carries its own error-detecting certificate.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-28"
+    },
+    {
+      "id": "card_9ababf",
+      "slug": "quantum-speedups-need-structure-or-depth",
+      "type": "paper",
+      "title": "Why Quantum Speedups Need Structure",
+      "hook": "A long-standing conjecture says quantum computers can't beat classical ones on unstructured problems. It's now settled for parallel algorithms — and depth is the deciding resource.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-08-19"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_cd5a4b",
+      "slug": "qubits-and-quantum-computing",
+      "type": "concept",
+      "title": "Qubits and Quantum Computing",
+      "hook": "A normal bit is a 0 or a 1. A qubit can be both at once — and linking many of them lets a quantum computer explore a staggering number of possibilities together.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_9fd05a#0",
+      "format": "quiz",
+      "prompt": "What's new about the depth at which noisy local circuits become classically samplable?",
+      "choices": [
+        {
+          "text": "It depends only on the noise strength, not on the number of qubits",
+          "correct": true
+        },
+        {
+          "text": "It grows logarithmically with the number of qubits",
+          "correct": false
+        },
+        {
+          "text": "It is zero: all noisy circuits are easy from the start",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003ePrevious methods needed depth growing with system size. Here depth ~(1/p)·log(1/p)\nsuffices, where p is the noise strength, regardless of how many qubits there are.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9fd05a#1",
+      "format": "flip",
+      "prompt": "Why does this matter for quantum advantage experiments without error correction?",
+      "back_html": "\u003cp\u003eFor local noisy circuits, it puts a ceiling on useful depth. Run past ~(1/p)·log(1/p)\nlayers and a classical computer can approximately reproduce the output samples.\u003c/p\u003e"
+    },
+    {
+      "id": "card_9fd05a#2",
+      "format": "flip",
+      "prompt": "What idea from another field powers the proof?",
+      "back_html": "\u003cp\u003eStatistical mechanics: the circuit's output state is mapped to a polymer model, analysed\nwith a convergent cluster expansion plus hypercontractivity of depolarizing noise.\u003c/p\u003e"
+    }
+  ]
+}

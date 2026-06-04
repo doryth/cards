@@ -1,0 +1,91 @@
+{
+  "id": "card_6a9c4c",
+  "slug": "ai-scribes-at-the-doctor",
+  "type": "blog",
+  "title": "Your Doctor's AI Notetaker: What to Know",
+  "hook": "More doctors are asking to record your visit with an AI scribe. A family physician explains how it works, where it goes wrong, and that you can say no.",
+  "key_points": [
+    "An app records the visit, transcribes it, and a medical AI model drafts the note for your record.",
+    "The upside is attention: the doctor can look at you instead of typing.",
+    "Recordings go to HIPAA-compliant cloud services and are usually deleted after a set period.",
+    "Scribes make errors, like confusing 'I do' with 'I do not.' The doctor stays liable and must review the note.",
+    "You can opt out of the scribe, though avoiding AI across health care entirely is nearly impossible."
+  ],
+  "content_html": "\u003cp\u003eAI scribes are spreading fast through medicine, from primary care to the emergency room. In her\nNPR column, family physician Mara Gordon explains how they work. With your permission, the doctor\nrecords the visit, usually on a phone app. Speech recognition transcribes the conversation, and\na medical AI model turns the transcript into a draft note. Gordon likes hers mainly because she\ncan make eye contact instead of staring at a screen.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eOn privacy, Gordon says recordings go to HIPAA-compliant cloud services rather than staying on\nthe phone. Most systems delete the recording and note after a set period, and the companies are\nliable for leaks. For now, routine visit recordings aren't used for research unless you're\nenrolled in a study.\u003c/p\u003e\n\u003cp\u003eAccuracy is the bigger worry. Gordon catches mistakes about patients' age or gender, and scribes\nare known to turn \u0026quot;I do\u0026quot; into \u0026quot;I do not.\u0026quot; Informatics doctor Eileen Kim warns that overloaded\ndoctors may not review AI notes closely, letting errors spread through the chart. Many scribes\nalso work only in English, which raises equity concerns.\u003c/p\u003e\n\u003cp\u003eIf you're uncomfortable, say no. Gordon says it's \u0026quot;no problem\u0026quot; and she just types. Opting out of\nAI in health care more broadly is harder, since it already runs risk calculators, billing, and\nsepsis early-warning systems.\u003c/p\u003e",
+  "source": {
+    "name": "NPR",
+    "authors": [
+      "Mara Gordon"
+    ],
+    "url": "https://npr.org/2026/11/17/nx-s1-6037556/medicine-ai-doctor-notetaker-scribe",
+    "published_at": "2026-11-17",
+    "license": "© NPR (educational use)"
+  },
+  "topic_ids": [
+    "preventive-care",
+    "health-news"
+  ],
+  "tags": [],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-11-19",
+  "date": "2026-11-17",
+  "related": [
+    {
+      "id": "card_34951c",
+      "slug": "why-regular-checkups-matter",
+      "type": "concept",
+      "title": "Why Regular Checkups Matter",
+      "hook": "The whole point of a checkup is to catch trouble while it's still quiet — before symptoms show up and while it's easiest to treat.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_14abd3",
+      "slug": "ai-clinical-second-opinion-trial",
+      "type": "news",
+      "title": "AI Gave Doctors a 'Second Pair of Eyes.' Did Patients Benefit?",
+      "hook": "A 10,000-visit trial in Kenyan clinics gave clinicians an AI 'second opinion.' It cut their documented errors — but didn't clearly improve how patients actually fared.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-07-23"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_6a9c4c#0",
+      "format": "quiz",
+      "prompt": "Who is responsible for the content of a note an AI scribe drafts?",
+      "choices": [
+        {
+          "text": "The doctor, who must review and sign it",
+          "correct": true
+        },
+        {
+          "text": "The AI scribe company",
+          "correct": false
+        },
+        {
+          "text": "The patient who agreed to the recording",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eScribe user agreements typically make doctors liable for everything in the record, so\ncareful doctors read each AI note before signing.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6a9c4c#1",
+      "format": "flip",
+      "prompt": "Why is an 'I do' vs. 'I do not' mix-up such a serious AI scribe error?",
+      "back_html": "\u003cp\u003eIt can flip the meaning of a symptom. \u0026quot;I do have chest pain\u0026quot; versus \u0026quot;I do not\u0026quot; can be\nlife or death, and an unreviewed error can spread through the chart.\u003c/p\u003e"
+    },
+    {
+      "id": "card_6a9c4c#2",
+      "format": "flip",
+      "prompt": "What happens if you decline the AI scribe?",
+      "back_html": "\u003cp\u003eNothing bad. The doctor takes notes on the computer as they did before scribes existed.\u003c/p\u003e"
+    }
+  ]
+}

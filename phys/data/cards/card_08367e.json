@@ -1,0 +1,125 @@
+{
+  "id": "card_08367e",
+  "slug": "desi-cosmic-glitch-in-gravity",
+  "type": "paper",
+  "title": "Evolving Dark Energy — or Slightly Weaker Gravity?",
+  "hook": "DESI's hint that dark energy is changing may have a simpler reading: on cosmic scales, gravity could be about 1% weaker than Newton's constant says.",
+  "key_points": [
+    "Combined galaxy-survey (BAO) and CMB data mildly favor departures from standard ΛCDM cosmology.",
+    "The usual explanation is evolving dark energy, which adds two new free parameters.",
+    "A one-parameter 'cosmic glitch' instead lets gravity's cosmological strength differ from Newton's G.",
+    "CMB data plus DESI DR2 give G_cosmo/G_N = 0.9920 ± 0.0025, a 3.3σ preference for weaker gravity.",
+    "Fit to the CMB alone, the glitch model predicts DESI's distances; the evolving-dark-energy model does not."
+  ],
+  "content_html": "\u003cp\u003eWhen the Dark Energy Spectroscopic Instrument's galaxy maps were combined with cosmic microwave\nbackground data, they began to mildly disagree with ΛCDM, the standard model of cosmology.\nThe usual explanation is that dark energy isn't constant after all. Robin Wen, Lukas Hergt,\nNiayesh Afshordi and Douglas Scott offer a different explanation: maybe gravity itself is a little\nweaker on the scale of the whole universe.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eTheir \u0026quot;cosmic glitch\u0026quot; model has a single extra parameter: the gravitational coupling that governs\ncosmic expansion, G_cosmo, is allowed to differ from Newton's constant G_N measured in the lab.\nHořava gravity, a proposed modification of general relativity, predicts exactly this kind of\nsplit. Fitting CMB data from Planck, ACT and SPT together with DESI's second data release gives\nG_cosmo/G_N = 0.9920 ± 0.0025. That is a 3.3σ preference for gravity about 1% weaker on cosmic\nscales, and it holds up when CMB lensing and supernova data are added. The glitch fits at least\nas well as the standard evolving-dark-energy model (w₀w_a), which needs two parameters. It also\npasses a sharper test: fit to the CMB alone, it predicts the distances DESI measures, and the\nevolving-dark-energy model does not. This is still a preprint, and 3.3σ is a hint, not a\ndiscovery. But it shows that \u0026quot;dark energy is evolving\u0026quot; is not the only way to read the DESI result.\u003c/p\u003e",
+  "source": {
+    "name": "arXiv",
+    "authors": [
+      "Robin Y. Wen",
+      "Lukas Tobias Hergt",
+      "Niayesh Afshordi",
+      "Douglas Scott"
+    ],
+    "url": "https://arxiv.org/abs/2609.40176",
+    "published_at": "2026-09-30",
+    "license": "arXiv (open access)"
+  },
+  "topic_ids": [
+    "cosmology"
+  ],
+  "tags": [
+    "paper"
+  ],
+  "importance": 4,
+  "difficulty": "deep",
+  "created_at": "2026-10-01",
+  "date": "2026-09-30",
+  "related": [
+    {
+      "id": "card_1d07ca",
+      "slug": "is-dark-energy-evolving",
+      "type": "paper",
+      "title": "Is Dark Energy Changing Over Time?",
+      "hook": "For decades dark energy looked like a constant. New galaxy-survey data hints it may evolve — and that would shift even our measured value of the cosmic expansion rate.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-03"
+    },
+    {
+      "id": "card_897aa7",
+      "slug": "desi-dr2-unified-tracer-bao",
+      "type": "paper",
+      "title": "Merging DESI's Galaxy Catalogs Into One Cosmic Ruler",
+      "hook": "DESI surveys different galaxy types that overlap in space. Weighting them into a single catalog avoids double-counting the same volume — and the evolving-dark-energy hint survives.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-08-28"
+    },
+    {
+      "id": "card_1096b3",
+      "slug": "dark-matter-and-dark-energy",
+      "type": "concept",
+      "title": "Dark Matter \u0026 Dark Energy",
+      "hook": "Everything we can see — stars, planets, people — is only about 5% of the universe. The other 95% is two mysteries we've never directly detected.",
+      "importance": 4,
+      "difficulty": "deep",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_7d8f16",
+      "slug": "the-cosmological-constant-comeback",
+      "type": "news",
+      "title": "Einstein's 'Biggest Blunder' Was Right",
+      "hook": "Einstein added a constant to his equations to hold the universe still, then threw it out in embarrassment. It came back as the centerpiece of modern cosmology.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-18"
+    },
+    {
+      "id": "card_9735f4",
+      "slug": "general-relativity",
+      "type": "concept",
+      "title": "General Relativity: Gravity Is Geometry",
+      "hook": "Einstein's biggest idea: gravity isn't a force pulling objects, it's the bending of spacetime by mass and energy. Matter curves space; curved space steers matter.",
+      "importance": 5,
+      "difficulty": "core",
+      "date": "2026-06-04"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_08367e#0",
+      "format": "quiz",
+      "prompt": "What does the 'cosmic glitch in gravity' model change to explain the DESI + CMB data?",
+      "choices": [
+        {
+          "text": "The strength of gravity on cosmological scales, relative to Newton's constant",
+          "correct": true
+        },
+        {
+          "text": "How dark energy's density evolves over time, using two new parameters",
+          "correct": false
+        },
+        {
+          "text": "The amount of dark matter in the universe",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe glitch lets the cosmological gravitational coupling G_cosmo differ from the lab value G_N.\nThe two-parameter evolving dark energy model is the usual rival explanation.\u003c/p\u003e"
+    },
+    {
+      "id": "card_08367e#1",
+      "format": "flip",
+      "prompt": "Why do the authors argue the glitch model is at least as good as evolving dark energy?",
+      "back_html": "\u003cp\u003eIt uses one parameter instead of two and fits at least as well. Fit to the CMB alone, it also\npredicts DESI's measured distances, which the evolving-dark-energy model fails to do.\u003c/p\u003e"
+    },
+    {
+      "id": "card_08367e#2",
+      "format": "flip",
+      "prompt": "Which way does the data push gravity's cosmological strength, and how strongly?",
+      "back_html": "\u003cp\u003eWeaker: G_cosmo/G_N ≈ 0.992, a 3.3σ preference for gravity slightly weaker on cosmic\nscales. The preference holds when CMB lensing and supernovae are added.\u003c/p\u003e"
+    }
+  ]
+}

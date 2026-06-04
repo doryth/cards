@@ -1,0 +1,118 @@
+{
+  "id": "card_5e2cf6",
+  "slug": "spirit-bankruptcy-data-sale",
+  "type": "news",
+  "title": "When a Company Goes Bankrupt, Your Data Is an Asset",
+  "hook": "Bankrupt Spirit Airlines' customer data may be sold to Google, and critics are alarmed: 'Bankruptcy cannot become the new land grab for AI.'",
+  "key_points": [
+    "Spirit Airlines, in bankruptcy, has a looming data sale to Google drawing objections.",
+    "Critics warn that bankruptcy cannot become 'the new land grab for AI.'",
+    "In a bankruptcy, customer data is property that can be sold to pay creditors.",
+    "The buyer isn't bound by the promises you agreed to with the original company.",
+    "A privacy policy describes today's owner, not every future one."
+  ],
+  "content_html": "\u003cp\u003eSpirit Airlines is in bankruptcy, and a looming sale of its data to Google has set off objections from privacy advocates. Ars Technica quotes the sharpest version of the complaint: \u0026quot;Bankruptcy cannot become the new land grab for AI.\u0026quot;\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe mechanism is worth understanding because it applies far beyond one airline. When a company fails, everything it owns goes on the table to satisfy creditors — and in a modern business, one of the most valuable things it owns is a database of customers: names, contacts, travel histories, payment records. A bankruptcy court's job is to get value for creditors, not to enforce the privacy policy you clicked past when you booked a flight.\u003c/p\u003e\n\u003cp\u003eSo the practical rule is this: a privacy policy binds the company you handed your data to, in the state it's in today. It doesn't automatically follow the data to whoever buys it next. That's a real gap in how privacy works, and it becomes more consequential when the buyers are companies that want large amounts of human data to train on.\u003c/p\u003e",
+  "source": {
+    "name": "Ars Technica",
+    "authors": [
+      "Ashley Belanger"
+    ],
+    "url": "https://arstechnica.com/tech-policy/2026/09/panic-builds-over-bankrupt-spirits-looming-data-sale-to-google",
+    "published_at": "2026-09-10",
+    "license": "© Ars Technica (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "dataset"
+  ],
+  "importance": 3,
+  "difficulty": "core",
+  "created_at": "2026-09-14",
+  "date": "2026-09-10",
+  "related": [
+    {
+      "id": "card_d53f08",
+      "slug": "your-data-and-privacy",
+      "type": "concept",
+      "title": "Your Data \u0026 Privacy",
+      "hook": "When you type into a free AI tool, you might be the product. What you share can be stored, reviewed by humans, and used to train future models — so share like it's not private.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_1db842",
+      "slug": "pokemon-go-data-repurposed",
+      "type": "news",
+      "title": "Your Game Data Can End Up Somewhere You Never Imagined",
+      "hook": "Data that Pokémon Go players generated for fun has reportedly been repurposed toward tech with military drone uses — a sharp reminder that data has a long, unpredictable second life.",
+      "importance": 2,
+      "difficulty": "intro",
+      "date": "2026-06-12"
+    },
+    {
+      "id": "card_98e80e",
+      "slug": "google-search-history-ai-training",
+      "type": "news",
+      "title": "Google Will Save Your Searches to Train AI",
+      "hook": "Google is adding a setting that saves the photos, audio, and video you use to search — Lens snaps, voice queries, Translate clips — and that data can help train its AI. Worth a look.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-10"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_5e2cf6#0",
+      "format": "quiz",
+      "prompt": "What happens to customer data when a company enters bankruptcy?",
+      "choices": [
+        {
+          "text": "It can be treated as an asset and sold to pay creditors",
+          "correct": true
+        },
+        {
+          "text": "It is automatically deleted by law",
+          "correct": false
+        },
+        {
+          "text": "It transfers to the government for safekeeping",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eData is property on the balance sheet. In Spirit's case, a looming sale to\nGoogle is what triggered the objections.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5e2cf6#1",
+      "format": "flip",
+      "prompt": "Why doesn't the original privacy policy protect you after a sale?",
+      "back_html": "\u003cp\u003eThe promises were made by the company you dealt with. A buyer acquiring the data\nin bankruptcy isn't the party that made them — which is exactly what critics of\nthe Spirit sale are objecting to.\u003c/p\u003e"
+    },
+    {
+      "id": "card_5e2cf6#2",
+      "format": "quiz",
+      "prompt": "What does the phrase 'bankruptcy cannot become the new land grab for AI' mean?",
+      "choices": [
+        {
+          "text": "That distressed companies shouldn't become a cheap back door to large training datasets",
+          "correct": true
+        },
+        {
+          "text": "That AI companies should not be allowed to declare bankruptcy",
+          "correct": false
+        },
+        {
+          "text": "That data centers shouldn't be built on foreclosed land",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe concern is that failing firms offer a route to acquire large stores of\npersonal data without ever asking the people in it.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "card_01a3a9",
+  "slug": "ai-labs-flag-crypto-weaknesses",
+  "type": "news",
+  "title": "OpenAI and Anthropic Say They Found Weaknesses in Internet Encryption",
+  "hook": "Two top AI labs say they separately found flaws in the math behind internet security, and Big Tech is urging everyone to upgrade their encryption fast. The details are still secret.",
+  "key_points": [
+    "OpenAI and Anthropic say they each found weaknesses baked into the math of today's cryptographic systems.",
+    "Both say they disclosed the flaws to the US government right away; specifics haven't been made public.",
+    "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed guidance to upgrade encryption.",
+    "The push is to migrate to post-quantum cryptography, newer math designed to resist future attacks.",
+    "Bitcoin, which relies on cryptography, fell to around $52,000, its lowest since September 2024.",
+    "Rumors far outran facts; treat dramatic social posts as noise until the details are published."
+  ],
+  "content_html": "\u003cp\u003eOpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security, flaws \u0026quot;baked into the mathematics\u0026quot; of current systems, The Verge's Terrence O'Brien reports. Both say they immediately disclosed them to the US government, and acknowledged they were the \u0026quot;frontier SI companies\u0026quot; referred to in an earlier government warning.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eDays earlier, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed US government guidance urging organizations to swiftly adopt advanced, post-quantum encryption in light of evolving AI threats. Markets noticed: Bitcoin sank to around $52,000, its lowest since September 2024. On social media, warnings turned dire, with Cloudflare's CEO writing \u0026quot;Do not ignore this,\u0026quot; while The Verge's Yael Grauer notes rumors of an \u0026quot;encryption apocalypse\u0026quot; keep outpacing confirmed facts.\u003c/p\u003e\n\u003cp\u003eWhat it means for you: the fix is happening behind the scenes, as companies swap in newer encryption. Keep your apps and devices updated so you get those upgrades, and be wary of anyone using the panic to sell you something.\u003c/p\u003e",
+  "source": {
+    "name": "The Verge",
+    "authors": [
+      "Terrence O’Brien"
+    ],
+    "url": "https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "published_at": "2026-12-05",
+    "license": "© The Verge (linked, not reproduced); see also related Verge coverage of the industry statement and Bitcoin"
+  },
+  "topic_ids": [
+    "privacy-data",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "safety"
+  ],
+  "importance": 4,
+  "difficulty": "intro",
+  "created_at": "2026-12-07",
+  "date": "2026-12-05",
+  "related": [
+    {
+      "id": "card_29fbcb",
+      "slug": "anthropic-lattice-crypto-paper",
+      "type": "news",
+      "title": "The 'AI Broke Encryption' Panic Ended With a Paper That's Kind of Fine",
+      "hook": "For days, rumors said an AI lab had cracked the encryption that protects the internet. Anthropic's actual paper turned out to be a real but wildly impractical result. Your data is fine.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "card_1ecc91",
+      "slug": "ai-threat-to-encryption-explained",
+      "type": "news",
+      "title": "Could AI Break Encryption? What Keeps Your Data Locked, Explained",
+      "hook": "Encryption works because some math is easy one way and brutally hard in reverse. A rumor that AI had found a shortcut showed why that matters, and why the world is already switching locks.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-30"
+    }
+  ],
+  "prereqs": [
+    {
+      "id": "card_1ecc91",
+      "slug": "ai-threat-to-encryption-explained",
+      "type": "news",
+      "title": "Could AI Break Encryption? What Keeps Your Data Locked, Explained",
+      "hook": "Encryption works because some math is easy one way and brutally hard in reverse. A rumor that AI had found a shortcut showed why that matters, and why the world is already switching locks.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-11-30"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card_01a3a9#0",
+      "format": "quiz",
+      "prompt": "What did major tech companies urge organizations to do after the AI labs' warnings?",
+      "choices": [
+        {
+          "text": "Move quickly to post-quantum, more advanced encryption standards",
+          "correct": true
+        },
+        {
+          "text": "Stop using encryption until the flaws are fixed",
+          "correct": false
+        },
+        {
+          "text": "Switch all data to Bitcoin",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eAmazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed US government\nguidance to migrate to post-quantum cryptography.\u003c/p\u003e"
+    },
+    {
+      "id": "card_01a3a9#1",
+      "format": "flip",
+      "prompt": "What did OpenAI and Anthropic say they did with the weaknesses they found?",
+      "back_html": "\u003cp\u003eThey disclosed them immediately to the US government. The specific flaws have not been made\npublic, which is why rumors have filled the gap.\u003c/p\u003e"
+    },
+    {
+      "id": "card_01a3a9#2",
+      "format": "flip",
+      "prompt": "Why did Bitcoin's price react to an encryption story?",
+      "back_html": "\u003cp\u003eBitcoin depends on cryptography. Warnings about AI-found weaknesses spooked investors, and the\nprice fell to about $52,000, its lowest since September 2024.\u003c/p\u003e"
+    }
+  ]
+}

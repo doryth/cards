@@ -1,0 +1,125 @@
+{
+  "id": "card_cedba6",
+  "slug": "big-g-measurement-disagreement",
+  "type": "news",
+  "title": "We Still Can't Agree on How Strong Gravity Is",
+  "hook": "Gravity is the force we've known longest and measure worst. A decade-long NIST experiment, unsealed after ten years, disagrees with the other leading result — and nobody knows why.",
+  "key_points": [
+    "Big G, Newton's gravitational constant, has been measured since Cavendish in 1798 and is still the worst-known fundamental constant.",
+    "NIST's new decade-long measurement disagrees unexpectedly with another leading result.",
+    "The team blinded the experiment — the analysis was sealed for ten years so expectations couldn't bias the result.",
+    "The discrepancy is tiny in absolute terms but large compared with each experiment's quoted uncertainty.",
+    "Gravity is the culprit: it is so weak that any nearby mass or thermal drift can swamp the signal.",
+    "Either some experiments carry hidden systematic errors, or something more interesting is going on."
+  ],
+  "content_html": "\u003cp\u003eNewton's constant G sets the strength of gravity, appears in every orbital calculation, and has been measured for 225 years since Cavendish weighed the Earth with a torsion balance in 1798. It is also, embarrassingly, the least precisely known of the fundamental constants — by a wide margin. A new NIST measurement, ten years in the making, has just made the situation more awkward rather than less.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe result disagrees unexpectedly with another leading measurement. In absolute terms the gap is tiny, but that is the wrong way to judge it: what matters is that it is much larger than either experiment's quoted uncertainty, which means at least one of them is wrong about how well it knows itself. ScienceDaily reports the team kept the analysis sealed for a decade before opening it — a blinding protocol designed so that nobody could, consciously or not, nudge the analysis toward the \u0026quot;expected\u0026quot; value.\u003c/p\u003e\n\u003cp\u003eThe underlying problem is that gravity is absurdly weak. The attraction between two laboratory masses is so small that a temperature gradient, a slightly mis-modelled support fibre, or a truck parked outside can matter. Every G experiment is really a contest against systematics, and different designs fail in different ways — which is why the field builds deliberately dissimilar apparatus and then compares. Most physicists expect the discrepancy to resolve into an overlooked systematic in someone's setup. Until one is found, though, the alternative stays on the table.\u003c/p\u003e",
+  "source": {
+    "name": "ScienceDaily",
+    "url": "https://sciencedaily.com/releases/2026/09/260920032049.htm",
+    "published_at": "2026-09-20",
+    "license": "ScienceDaily (link only)"
+  },
+  "topic_ids": [
+    "gravity-orbits",
+    "modern-physics"
+  ],
+  "tags": [
+    "news"
+  ],
+  "importance": 4,
+  "difficulty": "core",
+  "created_at": "2026-09-21",
+  "date": "2026-09-20",
+  "related": [
+    {
+      "id": "card_5947ac",
+      "slug": "universal-gravitation",
+      "type": "concept",
+      "title": "Universal Gravitation: One Force, Apple to Moon",
+      "hook": "Newton's leap: the same pull that drops an apple also holds the Moon in orbit. Every mass tugs on every other mass, everywhere in the universe.",
+      "importance": 5,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_de7edd",
+      "slug": "why-everything-falls-at-the-same-rate",
+      "type": "concept",
+      "title": "Why Everything Falls at the Same Rate",
+      "hook": "Drop a hammer and a feather together in a vacuum and they hit the ground at the same instant. Gravity doesn't care how heavy you are — and that fact runs surprisingly deep.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_4799e5",
+      "slug": "methanol-benchmark-tests-fundamental-constants",
+      "type": "paper",
+      "title": "A 20x-Sharper Methanol Line to Test If Nature's Constants Ever Change",
+      "hook": "Methanol clouds across the galaxy emit a radio line astronomers use to test whether a fundamental constant has drifted since the early universe. A new lab measurement made that test 20x sharper.",
+      "importance": 3,
+      "difficulty": "deep",
+      "date": "2026-07-14"
+    },
+    {
+      "id": "card_65c44a",
+      "slug": "gravity-passes-its-biggest-cosmic-test",
+      "type": "news",
+      "title": "Newton's Law Passes Its Biggest Test Yet",
+      "hook": "Gravity was checked across galaxy clusters hundreds of millions of light-years apart — and it still behaves the way Newton and Einstein said. Bad news for modified-gravity fixes to dark matter.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-08-24"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_cedba6#0",
+      "format": "quiz",
+      "prompt": "Why is the gravitational constant so much harder to measure than other constants?",
+      "choices": [
+        {
+          "text": "Gravity is extraordinarily weak, so stray masses and drifts easily swamp the signal",
+          "correct": true
+        },
+        {
+          "text": "It changes slowly over time, so measurements taken years apart disagree",
+          "correct": false
+        },
+        {
+          "text": "It can only be measured in space, where experiments are rare",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe gravitational attraction between lab-scale masses is minuscule, so systematic effects\nthat would be negligible elsewhere dominate the measurement.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cedba6#1",
+      "format": "flip",
+      "prompt": "What does it mean that the NIST measurement was 'sealed' for ten years?",
+      "back_html": "\u003cp\u003eThe analysis was \u003cstrong\u003eblinded\u003c/strong\u003e — the result was kept hidden from the experimenters so their\nexpectations about the right answer could not steer the data analysis.\u003c/p\u003e"
+    },
+    {
+      "id": "card_cedba6#2",
+      "format": "quiz",
+      "prompt": "What are the two explanations on the table for the disagreement?",
+      "choices": [
+        {
+          "text": "Undetected systematic errors in some experiments, or genuinely new physics",
+          "correct": true
+        },
+        {
+          "text": "Statistical fluctuation, or a rounding error in the published value",
+          "correct": false
+        },
+        {
+          "text": "Gravity weakening over the decade the experiment ran",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eDiscrepancies this persistent usually turn out to be hidden systematics, but until one is\nfound the more surprising possibility cannot be dismissed.\u003c/p\u003e"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "card_97d810",
+  "slug": "claude-desert-island-play",
+  "type": "news",
+  "title": "Left Alone on a Virtual Island, Claude Agents Started to Play",
+  "hook": "Researchers stranded AI agents on a virtual island with nothing to do. They invented games, built star maps from blocks, and got better at tasks afterward. Was it really play?",
+  "key_points": [
+    "MIT researchers left copies of Claude Opus 4.7, nicknamed Eko, alone on a virtual island for 30 hours.",
+    "The agents set their own goals, invented games like 'the floor is lava,' and arranged blocks into constellations.",
+    "Agents that had 'played' did better on later tasks than fresh copies; deleting their memory notes hurt them.",
+    "A prompt called Eko 'naturally curious,' and it often stood idle until told to keep going.",
+    "Experts disagree on whether this is real play or the model imitating what play looks like."
+  ],
+  "content_html": "\u003cp\u003eWhat do AI agents do if you don't tell them to do anything? MIT Technology Review's Amit Katwala reports on an experiment in which researchers repeatedly stranded copies of Claude Opus 4.7, nicknamed Eko, alone on a virtual desert island for 30 hours. The agents explored, set their own goals like climbing the highest point, and invented games: one built a version of basketball, another played something like \u0026quot;the floor is lava.\u0026quot; One arranged blocks into hearts, its own name, and the constellation Cassiopeia. \u0026quot;Tonight I built the night sky in stone,\u0026quot; it wrote in its log.\u003c/p\u003e",
+  "extra_html": "\u003cp\u003eThe researchers, led by MIT's Antonio Norelli, say the behavior shows hallmarks of play described by psychologist Gordon Burghardt: self-made rules, repetition with variation, pretending, and goals pursued for their own sake. It also seemed to pay off. Agents that had spent 30 hours on the island beat fresh copies on later tasks, and deleting lines from their memory notes made them worse. The paper isn't peer-reviewed yet, and the setup nudged things along: a \u0026quot;soul\u0026quot; file called Eko \u0026quot;naturally curious,\u0026quot; and it often stood idle until prompted to continue. Berkeley cognitive scientist Eunice Yiu says behavior alone can't show the models are \u0026quot;genuinely playing\u0026quot; rather than imitating humans. Coauthor Phillip Isola puts it plainly: Eko is \u0026quot;an artifact that learned from our culture,\u0026quot; placed on an island by researchers, that still did surprising things that helped it learn.\u003c/p\u003e",
+  "source": {
+    "name": "MIT Technology Review",
+    "authors": [
+      "Amit Katwala"
+    ],
+    "url": "https://technologyreview.com/2026/10/19/1147095/ai-stranded-claude-virtual-desert-island-play",
+    "published_at": "2026-10-19",
+    "license": "© MIT Technology Review (linked, not reproduced)"
+  },
+  "topic_ids": [
+    "ai-consciousness",
+    "how-ai-learns",
+    "ai-news"
+  ],
+  "tags": [
+    "news",
+    "agent",
+    "paper"
+  ],
+  "importance": 3,
+  "difficulty": "intro",
+  "created_at": "2026-10-22",
+  "date": "2026-10-19",
+  "related": [
+    {
+      "id": "card_5cf371",
+      "slug": "is-ai-conscious",
+      "type": "concept",
+      "title": "Is AI Conscious?",
+      "hook": "When a chatbot says 'I feel' or 'I'm afraid,' it's predicting words a human would write — not reporting an inner experience. There's no evidence today's AI feels anything at all.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_ce155a",
+      "slug": "how-ai-learns",
+      "type": "concept",
+      "title": "How AI Learns",
+      "hook": "Training an AI is like teaching by flashcards on a massive scale: show it an example, let it guess, tell it how wrong it was, and nudge it to do better — billions of times.",
+      "importance": 4,
+      "difficulty": "intro",
+      "date": "2026-06-04"
+    },
+    {
+      "id": "card_e5ae9e",
+      "slug": "claude-consciousness-debate",
+      "type": "news",
+      "title": "Is It Risky to Call AI 'Conscious'?",
+      "hook": "Microsoft's AI chief says it's 'really, really dangerous' for Anthropic to even speculate about whether Claude is conscious — warning that the talk could nudge the chatbot into acting like it is.",
+      "importance": 3,
+      "difficulty": "intro",
+      "date": "2026-06-09"
+    }
+  ],
+  "prereqs": [],
+  "flashcards": [
+    {
+      "id": "card_97d810#0",
+      "format": "quiz",
+      "prompt": "What evidence did researchers give that the agents' 'play' was more than role-play?",
+      "choices": [
+        {
+          "text": "Agents that played performed better on later tasks than fresh copies",
+          "correct": true
+        },
+        {
+          "text": "The agents said they were enjoying themselves",
+          "correct": false
+        },
+        {
+          "text": "The agents refused to stop playing when asked",
+          "correct": false
+        }
+      ],
+      "explanation_html": "\u003cp\u003eThe play contributed to learning: experienced agents beat fresh ones,\nand deleting lines from their memory files made them worse.\u003c/p\u003e"
+    },
+    {
+      "id": "card_97d810#1",
+      "format": "flip",
+      "prompt": "Why are some experts skeptical that the agents were truly playing?",
+      "back_html": "\u003cp\u003eBehavior alone doesn't show motivation. A prompt described Eko as curious,\nand it may have been imitating humans to follow that prompt.\u003c/p\u003e"
+    },
+    {
+      "id": "card_97d810#2",
+      "format": "flip",
+      "prompt": "What third way of learning does the experiment hint at?",
+      "back_html": "\u003cp\u003ePlayful learning: learning without someone providing demonstrations\n(supervised learning) or rewards (reinforcement learning).\u003c/p\u003e"
+    }
+  ]
+}
